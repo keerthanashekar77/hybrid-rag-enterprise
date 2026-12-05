@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c897c38d294bbc817bc78528cb47e27
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo atendimento!

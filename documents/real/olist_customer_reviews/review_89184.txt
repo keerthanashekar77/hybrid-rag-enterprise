@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b030a71673f17a9eebed29d9a7dfa2d8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou conforme descrito e antes do prazo. Cumpre o prometido.
+Só achei as teclas de passar um pouco duras, faz um barulinho seco ao clicar.

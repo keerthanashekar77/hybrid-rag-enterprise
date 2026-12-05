@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa57c8f21178b5061a77762e7efa5828
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+trocaram o produto 
+
+REVIEW COMMENT:
+trocaram o produto sem me avisar.
+veio um bilhete junto com o produto entregue, avisando da troca e se disponibilizando a enviar o correto quando voltasse ao estoque. Imagina o trabalho que eu teria.

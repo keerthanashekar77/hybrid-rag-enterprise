@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ccf62709f079c27307f316fdc2e794a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima compra para quem tem pouco espaço pra secar roupas.

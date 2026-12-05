@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7abe735fa002a72636ab38fcac70330
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho uma Loja maravilhosa que tem tudo que agente precisa.

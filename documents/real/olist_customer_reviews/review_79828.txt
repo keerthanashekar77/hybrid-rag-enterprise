@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed657707e074ec97427d985ed5c4d21f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando produto
+
+REVIEW COMMENT:
+Veio faltando uma cadeira

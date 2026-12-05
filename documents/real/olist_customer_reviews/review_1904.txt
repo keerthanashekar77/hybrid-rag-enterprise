@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91bf2a67e8d316444406c19cf587914a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+No site da lannister a data de entrega seria 04/01, mas no código de rastreio o produto foi postado no correio no dia 04/01, ou seja, o produto ainda está em trânsito no dia de hoje 06/01.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 813a6507f352e877ba58291463df42a7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio faltando um parafuso correto

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff5afb773cc74f8424fc4e5c2f57570a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cumpriu o prometido
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbbc9a2991b4a6a0fdc9ab30c4c0b7af
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+beleza pura

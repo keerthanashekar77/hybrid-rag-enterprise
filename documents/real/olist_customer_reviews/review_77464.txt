@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b9f8967c6489ea04357a9fc58740ae5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ruim de entrega
+
+REVIEW COMMENT:
+ Veio embalado sem proteção, como é de costume ser realizado pelos cautelosos.
+É de conhecimento geral, o Correios não emprega muitos cuidados, por sorte, aparenta não restar prejudicado. melhorem!

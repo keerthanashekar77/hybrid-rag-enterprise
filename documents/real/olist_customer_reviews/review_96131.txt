@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cb3c0cb279f04b99a10ac141fa8586f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido cancelado por falta de atenção da empresa! Receberam e não enviaram a capa liguei varias vezes e sempre tinha que aguardar um retorno que nunca veio depois colocaram no site que não tinha mais!

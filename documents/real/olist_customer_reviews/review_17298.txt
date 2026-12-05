@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f5173eb1a39549202e4ea7f568addb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda não foi entregue, o prazo dado no ato da compra já expirou.

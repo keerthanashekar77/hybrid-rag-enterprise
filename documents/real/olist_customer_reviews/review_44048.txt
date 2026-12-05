@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b533ed5eadd2a897b55d467d8a46b0ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto... Os pincéis são de ótima qualidade e muito lindos, e vem com um estojo maravilhoso, recomendo...

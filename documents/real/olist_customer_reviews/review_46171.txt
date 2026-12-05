@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b757c5b68510d1d1390243961552792d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+Gostei da eficiência da entrega.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f2527b00aba2c4ea2631cbf2a1d0f68
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com péssimo acabamento interno, já solicitei a devolução do produto.

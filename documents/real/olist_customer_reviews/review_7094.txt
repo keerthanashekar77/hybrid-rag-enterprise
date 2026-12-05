@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66810815fe0a68f5501d8cbe1472779d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio numa embalagem superprotegida, o que mostra o cuidado do vendedor para com o cliente.

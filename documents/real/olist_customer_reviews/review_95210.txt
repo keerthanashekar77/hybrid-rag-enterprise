@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe51db9ff7a67edc7468c14e0a2e9aa1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto anunciado era café e recebi preto, porém eu queria a preta mesmo.

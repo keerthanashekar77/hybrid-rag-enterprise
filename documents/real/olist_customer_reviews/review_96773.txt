@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43c8d05a1478e794217ad3b39398022a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi feito o pedido do produto,mas houve problemas com a targaryen e o mesmo foi cancelado

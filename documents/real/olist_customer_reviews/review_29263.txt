@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76b23067a9ab8343b34607f1be84ca6c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Más ja cancelei. 
+Poderia desfazer o cancelamento por favor

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8138944aa954bbc7c286a30839130583
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei desta compra pois a entrega atrasou além de ter um período muito extenso para entregar.

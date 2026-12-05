@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0113affd907a209209ab08413bb54226
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto não condiz 
+
+REVIEW COMMENT:
+Produto comprado foi Moringa em cápsulas, a qual, já fazia uso porém de farmácia de manipulação local. Este que comprei agora não faz efeito algum.

@@ -1,74 +1,62 @@
-# hybrid-rag-enterprise
-Hybrid RAG for Enterprise Decision Support
 
-Project Overview
+# Hybrid RAG for Enterprise Decision Support
+## Shared Project Dataset
 
-Hybrid RAG for Enterprise Decision Support is an AI-powered chatbot designed to help company managers make informed decisions using both structured and unstructured data.
+This folder contains datasets for our Hybrid RAG mini project.
 
-The system combines Text-to-SQL and Retrieval-Augmented Generation (RAG) to answer questions about business data and company documents. A query router determines which information source is needed, while a confidence-based escalation layer helps prevent unsupported answers.
+### 1. Structured data
+Location: structured_data/
 
-Problem Statement
+Main source: Olist Brazilian E-Commerce Public Dataset.
 
-Enterprise information is often spread across databases and documents. Managers may need to search multiple systems to answer business questions.
+Files include customers, orders, products, sellers, payments,
+order items, and customer reviews.
 
-This project aims to provide a unified chatbot that retrieves relevant information, generates evidence-based answers, and escalates uncertain responses for human review.
+Database:
+structured_data/database/olist.db
 
-Key Features
+Database format: SQLite.
 
-- Natural-language question answering
-- Text-to-SQL for structured business data
-- Document retrieval for reports, policies, and meeting notes
-- Query routing to SQL, document retrieval, or both
-- Hybrid answers combining multiple information sources
-- Source-based responses and citations
-- Confidence checking and human escalation for uncertain answers
+### 2. Real documents
+Location: documents/real/
 
-System Workflow
+Contains real customer reviews from Olist, public SEC annual
+reports, and optional Enron emails.
 
-1. The user asks a question through the chatbot.
-2. The query router identifies the required information source.
-3. Structured questions are handled by the Text-to-SQL module.
-4. Document-based questions are handled by the RAG module.
-5. Hybrid questions use both modules.
-6. Retrieved evidence is combined into an answer.
-7. The confidence layer checks whether the answer is sufficiently supported.
-8. The system provides an answer or escalates it for human review.
+Each source represents a different organization.
+Do not treat them as documents belonging to one company.
 
-Technology Stack
+### 3. Synthetic documents
+Location: documents/synthetic/
 
-- Programming Language: Python
-- Database: SQLite / PostgreSQL
-- LLM: Ollama with a supported open-source language model
-- RAG Framework: LangChain or LlamaIndex
-- Vector Database: Chroma or Qdrant
-- Frontend: Streamlit
-- Evaluation: SQL execution accuracy, retrieval metrics, faithfulness, routing accuracy, and latency
+Contains fictional policies created for academic testing:
+- Discount policy
+- Return policy
+- Employee policy
+- Company guidelines
+- Inventory policy
+- Customer service policy
 
-Team Modules
+These are not actual company policies.
 
-Module| Responsibility
-Data and Knowledge Base| Prepare business documents and knowledge base
-Text-to-SQL| Convert natural-language questions into safe SQL queries
-Query Router and Confidence Layer| Route questions and assess answer reliability
-Frontend, Evaluation, and Integration| Build the interface, integrate modules, and evaluate the system
+### 4. Evaluation questions
+Location: evaluation/
 
-Project Structure
+Contains sample questions for:
+- Text-to-SQL
+- Document retrieval
+- Hybrid SQL + document retrieval
 
-hybrid-rag-enterprise/
-├── README.md
-├── src/
-│   └── router/
-│       └── query_router.py
-├── data/
-├── requirements.txt
-└── app.py
+### 5. Team usage
+Member 1: Document loading, chunking, embeddings, retrieval.
+Member 2: SQLite database and Text-to-SQL.
+Member 3: Routing, answer generation, confidence, escalation.
+Member 4: UI, integration, and evaluation.
 
-The project structure will be updated as modules are developed and integrated.
-
-Expected Outcome
-
-A working enterprise decision-support chatbot that can answer questions using business databases and documents, provide supporting evidence, and request human review when confidence is low.
-
-Project Status
-
-Currently under development as an academic mini project.
+### Important limitations
+- Olist does not provide live inventory stock levels.
+- Historical orders do not establish current product availability.
+- Olist customer reviews are not official company policies.
+- SEC and Enron documents are separate real-world sources.
+- Synthetic policies must be identified as synthetic in answers
+  and citations.

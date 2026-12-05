@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ea1a1b5bb41e4093d30dbd5d3466b69
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao vale a pena a reclamação, mas encomendei um carticho preto e outro colorido e recebi dois pretos

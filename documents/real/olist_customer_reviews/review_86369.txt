@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9ad6eb320a7ed6a0a66b48ed02429b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto chegou bem antes do prazo final. Quase não compro porque ia demorar demais. Seria interessante ajustar esse pra de entrega. Sei que é uma segurança, mas tá muito exagerado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1256a493fbf2d6047d845aaac3ddec81
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bem embalado. No prazo
+
+REVIEW COMMENT:
+Gostei. Aplicação delicada pelos detalhes e porque comprei o menorzinho, mas deu certo.

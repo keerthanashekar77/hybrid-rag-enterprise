@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba5fa5d6fe39ade3049fcbc2966fc82c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo 
+
+REVIEW COMMENT:
+celular muito bom gostei bem rápido e super leve eu recomendo.

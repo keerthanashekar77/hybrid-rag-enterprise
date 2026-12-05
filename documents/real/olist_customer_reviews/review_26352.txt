@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 803e822a03730624352b85d6bb2727c3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto com uma grande antecedência. O produto é de qualidade e cumpre com o prometido da propaganda/fotos.

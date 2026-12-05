@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73a12daa7a024fd6a3895ffcb1fc99cb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo ok
+
+REVIEW COMMENT:
+A unica coisa que achei negativa é que o visor não tem iluminação.

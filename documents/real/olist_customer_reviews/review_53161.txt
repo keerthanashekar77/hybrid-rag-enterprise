@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a945a3b76b7ad9955320a6a9000b567
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou dentro do prazo, porém o site demora atualizar o andamento da compra...

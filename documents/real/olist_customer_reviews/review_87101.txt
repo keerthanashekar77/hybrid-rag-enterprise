@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e9e4d3f5d27fab18087abf851da026c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto veio com defeito 
+
+REVIEW COMMENT:
+Duas das colheres vieram rachadas!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d76d4d90a253651a393ba10c27ebd2e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto nao entregue ate 2 dias apos o prazo. Ausência de informacoes sobre o ocorrido.

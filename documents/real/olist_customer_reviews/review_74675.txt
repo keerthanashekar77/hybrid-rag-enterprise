@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 024d56279184e5cb942d9abf28fc14e6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue nao confere com o anunciado...me entregaram um produto. Totalmete diferente..der outra marca....

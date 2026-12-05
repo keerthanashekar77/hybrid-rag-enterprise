@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d34f2fdac1faf9db254624c34f20c00
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Material de péssima qualidade, os iloes rasgados. Preciso de troca ou reembolso.

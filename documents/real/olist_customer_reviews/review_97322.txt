@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceff6079b4931d865da8fad5286b30a6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto em um prazo muito menor que o estimado, o que pra mim foi ótimo!

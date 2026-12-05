@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b73bbac6285251dbf2dd01842e0ce0de
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não recebi o produto nem qualquer satisfação. Por favor, entreguem logo.

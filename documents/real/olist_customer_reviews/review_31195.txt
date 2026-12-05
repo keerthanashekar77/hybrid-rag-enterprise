@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27f34f7957260b0d9e561139a5752836
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo produto
+
+REVIEW COMMENT:
+Gostei muito,acabamento bom,cor bonita so o tamanho que é maior que eu pensava

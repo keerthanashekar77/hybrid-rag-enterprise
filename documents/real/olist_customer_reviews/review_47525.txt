@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf866aa88acb3c2595d0627c7a6bedf7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima
+
+REVIEW COMMENT:
+Não existe rastreamento da mercadoria, pois não há atualização da mesma. Quando houve foi 15 dias depois da última atualização, dizendo que, a mercadoria ainda não havia chegado na unidade SSA.

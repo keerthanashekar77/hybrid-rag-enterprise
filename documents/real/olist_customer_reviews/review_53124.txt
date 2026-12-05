@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d6eadbda0197bd0dda13db3e179117e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto de péssima qualidade !

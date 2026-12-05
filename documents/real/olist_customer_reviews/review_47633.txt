@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed5ca6f65d3f6aef9523179820d7e294
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tinha o produto na cor mostrada no site. Demora em comunicar isso e perguntar sobre a possibilidade de outra cor. Produto ainda não entregue

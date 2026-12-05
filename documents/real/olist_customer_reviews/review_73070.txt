@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56f5ac1c23292d909b75a7d2e00774fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto hoje já testei o produto para impressão e para xérox deu tudo certo.

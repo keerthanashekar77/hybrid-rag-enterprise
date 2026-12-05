@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e09e160c7532013444616096bc75f89
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima escolha
+
+REVIEW COMMENT:
+Fui enganado por esse fornecedor. Não postou o produto até agora e nem nota fiscal. Não recomendo.

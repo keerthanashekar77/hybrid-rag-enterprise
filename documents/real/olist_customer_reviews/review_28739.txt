@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ada8de3a9486cea2fce7f4b00319cf3c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lojas lannister
+
+REVIEW COMMENT:
+Eu gostei de comprar sim chegou no prazo certo

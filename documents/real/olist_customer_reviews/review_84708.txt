@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6928363562453a5782ff77bebe5bfb5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue somente um frasco do L-triptofano, sendo que na nota fiscal constam 2 frascos.

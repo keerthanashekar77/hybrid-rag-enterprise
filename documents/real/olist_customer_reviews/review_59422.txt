@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6798f9878ff9d53eb20c517a8a13ed44
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega muita rápida, e o patins é bom e muito bonito. Único problema foi os parafusos muito apertados.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03772e1a30e1a11c351ff80f0e20263f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue dentro do prazo, porém o produto veio com uma parte descosturada

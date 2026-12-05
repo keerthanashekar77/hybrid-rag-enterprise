@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e86b5488ccde343ba8b2e2c72eaa74df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Desta vez, bateu record. Fiquei feliz. recomendo sempre.

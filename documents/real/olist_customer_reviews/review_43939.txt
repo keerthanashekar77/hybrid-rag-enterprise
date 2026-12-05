@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d419b374d8c1d6ee8ef676b3d5483193
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+material do tecido muito 
+
+REVIEW COMMENT:
+preço otimo,e material muito bom,eu recomendo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4497ba9d409157ae7bc8aaf8fd113307
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+nao consigo dizer precisamente porque o fogao chegou para meu inquilino e nao tenho contaot com ele, so atraves do corretor. aparentemente ocorreu tudo ok.

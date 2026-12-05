@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8f8aa4f2a60b06f49e39b10fb1972c5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto, somente acho que a carenagem do carro é fina, mas o produto em si é bom e super rápido

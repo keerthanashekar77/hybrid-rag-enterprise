@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 707a334be449a3283d0312d4290d8077
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Comprei o produto capa de máquina lavar e secar Samsung 10.1kg e recebi o produto modelo Samsumg referente à 7.5 kg.

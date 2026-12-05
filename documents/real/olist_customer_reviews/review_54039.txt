@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a32952933d2a181dfe8f11d41f9f9b2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o número 44 
+Meu pedido foi o número 43

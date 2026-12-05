@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5c32f239371faa3bdade23da46b2921
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja não respondeu minha pergunta e não recebi meu produto. Comprei na stark e não na targaryen.

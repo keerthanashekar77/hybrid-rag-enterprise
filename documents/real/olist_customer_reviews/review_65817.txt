@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c11b9c3650e886882788fb2f834dd152
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou no prazo, mas estou na dúvida do produto pois não veio nenhum logotipo da Sony

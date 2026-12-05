@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bc2c38cb1ae7c211bef71067808a22f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Chegou tudo certinho mas aconteceu uma coisa estranha, pedi 5 potes e vieram os 5 mas em 5 caixas, 1 pote em cada caixa sendo que cabia tudo em uma caixa só. Achei um pouco exagero.

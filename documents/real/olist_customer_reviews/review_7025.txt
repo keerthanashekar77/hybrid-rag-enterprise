@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b020fc22c27548cc22ee8447edad356
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra em 02/08 e aguardei os 16 dias úteis para entrega previstos, porem, depois de 17 dias úteis, no aplicativo do stark que o produto está indisponível e que tenho que cancelar a compra

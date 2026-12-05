@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 052b83db5c313dc65a07dad376ab69b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra de duas peças mas chegou só uma, sendo que consta na nota duas peças entregues.

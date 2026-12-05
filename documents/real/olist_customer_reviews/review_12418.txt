@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1f4dfa01135ba65f2013f1c9e8dcc58
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei feliz pelo produto, e gostei muito da velocidade.

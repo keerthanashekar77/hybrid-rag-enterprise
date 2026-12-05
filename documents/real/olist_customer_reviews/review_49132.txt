@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 028cad58dbd393e348c73435f8192919
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo 
+
+REVIEW COMMENT:
+A imagem da pintura é perfeita, igualzinha do anúncio. Porém, achei o material pouco resistente e não tem acabamento nas bordas das peças. Mas é lindo!

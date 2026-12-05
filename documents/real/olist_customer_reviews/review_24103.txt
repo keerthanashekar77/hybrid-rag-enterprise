@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c9c501f71dcf81d14d006826972733a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi produto diferente
+
+REVIEW COMMENT:
+Recebi um produto diferente do que pedi e não estou sendo assistida quanto a isso !

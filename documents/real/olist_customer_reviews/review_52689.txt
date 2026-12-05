@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1dc649e1ea6789e7eddbdaf40aaddb1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito com o produto!
+
+REVIEW COMMENT:
+Foi muito bom, dentro das minhas expectativas. Vendedor entregou o produto antes do prazo final, bem embalado, produto correto com nota fiscal, tudo certinho. Está de parabéns.

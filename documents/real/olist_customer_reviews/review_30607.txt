@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c344a383c1899d935f9b0123c7983658
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto só não chegou bem antes porque correio estava em greve. Mais gostei da compra!!!!

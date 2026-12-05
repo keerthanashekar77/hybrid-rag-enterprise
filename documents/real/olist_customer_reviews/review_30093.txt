@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eabdb3245b41ac12ad9302904538202c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Modelo diferente.
+
+REVIEW COMMENT:
+comprei o cobertor e veio outro modelo.

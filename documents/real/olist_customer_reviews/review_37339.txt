@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f29059714a02a0730711137a8a8448b9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sem vidro
+Muito bom produto 
+Chegou antes do prazo

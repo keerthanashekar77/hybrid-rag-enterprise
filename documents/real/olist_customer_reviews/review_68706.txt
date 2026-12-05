@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 168098b366e2b3274e4e458f478ac9ba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto, chegou super rápido em casa e além disso a qualidade do material é boa. Gostei bastante e agora vou usa-la no dia a dia.

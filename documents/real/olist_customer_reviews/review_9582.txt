@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fee6682c7a195d411531745fdcd4d1db
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao recebi a nota fuscal.Preciso que me enviem a Nota fiscal do produto

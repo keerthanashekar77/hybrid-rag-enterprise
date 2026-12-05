@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5f68b1732839c0619cd9997360667b4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto é bom, porém...
+
+REVIEW COMMENT:
+Produto em si é bom, porém veio a cor diferente da que eu comprei.

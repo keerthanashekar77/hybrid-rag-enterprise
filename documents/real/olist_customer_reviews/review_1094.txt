@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f186ad4ad389666cd9482ce1942038d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou mas entregou!

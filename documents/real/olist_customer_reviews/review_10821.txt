@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8223ab24b18df53e6a37eae1fd69d48
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ótima loja
+
+REVIEW COMMENT:
+Produto deixa muito a desejar!
+ Um relógio digital sem luz isso é impossível ao meu ver pelo menos para mim!

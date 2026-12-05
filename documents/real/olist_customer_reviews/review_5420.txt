@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aeda3634e9cb15b0f339f34392a15b45
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Primeira compra, espero que continue sempre assim, pontual, zelando pela excelência.

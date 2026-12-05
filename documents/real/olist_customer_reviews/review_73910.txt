@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2673ed6360dc341a4728dbd632f935b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+ATRASO DE ENTREGA
+
+REVIEW COMMENT:
+Empresa que não entrega o produto no prazo, precisa ser avaliada - são exatamente 30 dias da compra, inclusive com o pagamento já efetuado.

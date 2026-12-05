@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc9d98442e1b036b58ba9dadf51a52ef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo com ressalvas
+
+REVIEW COMMENT:
+veio com uma peça quebrada, nada grave talvez na embalagem não tiveram cuidado

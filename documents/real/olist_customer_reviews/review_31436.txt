@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce76b310dfe772acd994570f7fca9a2d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto entregue foi realmente o solicitado, prazo de entrega foi o informado.

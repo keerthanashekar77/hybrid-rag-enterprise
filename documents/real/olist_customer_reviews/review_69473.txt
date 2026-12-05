@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5118fc0388588e95a1eb25564d1a3946
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente o produto não era do tamanho que eu esperava, mas foi entregue em perfeitas condições e dentro do prazo.

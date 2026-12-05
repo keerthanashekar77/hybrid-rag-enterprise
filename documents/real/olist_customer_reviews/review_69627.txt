@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0397de68fce44f5cdd948f2a5e83862b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+O produto entregue não foi o produto comprado por mim, o pedido foi feito para o Aspirador De Pó Ph Rapid 1000N 127V e foi entregue ASP PO RAPID TURBO PAS02 127V, Desejo devolução do valor pago e reti

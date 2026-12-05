@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1b0f9ee69a79c509eff098467a2fbb0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram os produtos, mas, Não cumpriram o prazo de entrega passou do prazo.

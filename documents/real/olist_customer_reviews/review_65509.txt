@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 828c3114b783f896fba059433600c471
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto, paguei frete e o mesmo se encontra no correio para eu buscar. Um absurdo! Paguei o frete para receber o produto em casa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a470f84c0f59a6ed8f6733031b7dbeee
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Apesar de ter sido entregue no prazo levou dez dias para emitirem a nota fiscal sendo que já recebi vários produtos que comprei na lannister em três dias melhorem isso aí!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f84c7f94a29cb1d53dc607284d5bae9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que pelo preço cobrado no frete, deveria haver mais respeito ao cliente em relação ao prazo!!!!

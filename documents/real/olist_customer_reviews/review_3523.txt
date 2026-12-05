@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8376096f4d2956da3ab2e311c30c504
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei da capa. Veio a estampa certa! Tempo certo! A capinha é grossa. Muito bom!

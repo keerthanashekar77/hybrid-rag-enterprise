@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cab8cba54a55cc19762e10bf029dae6d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+serviço mediano
+
+REVIEW COMMENT:
+Produto chegou rápido, mas me parece que estava mal guardado por está com manchas e sujo. (me parece que estava no estoque faz tempo).

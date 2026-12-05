@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94c785b60f1db2cc7416df3f2326704c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega pontual!!
+
+REVIEW COMMENT:
+O produto chegou antes da data marcada em perfeitas condições de uso.Fiquei satisfeita com o logista.Agradeço a presteza daentrega.

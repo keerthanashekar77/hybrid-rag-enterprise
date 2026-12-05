@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7292e5cb806b92ec0b4545c59b788608
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Produto ok porém demora muito para entregar, parece que tá vindo de China.

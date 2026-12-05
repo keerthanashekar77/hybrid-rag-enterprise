@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 752c0993c4993edea8eac33fda648244
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Consultando o app, no menu " meus pedidos", informa que o produto está indisponível, porém o site tem o produto para a venda; não consigo entender!!!

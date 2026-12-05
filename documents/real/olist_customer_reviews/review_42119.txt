@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 618ab5fa2138dcabd9046d13f1294fb9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pedido ainda não entregue
+
+REVIEW COMMENT:
+A previsão de entrega do produto era dia 01/08/2018. Estamos no dia 03/08/2018 e ainda não recebemos (nem o produto nem NF).

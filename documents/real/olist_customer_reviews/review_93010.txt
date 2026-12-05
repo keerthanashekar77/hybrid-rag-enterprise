@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6590f1ba60504cc128e446309ae6bfbf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Eu solicitei devolucao do valor pois o produto veio com defeito e nao foi aceito pela impressora apontando defeito.

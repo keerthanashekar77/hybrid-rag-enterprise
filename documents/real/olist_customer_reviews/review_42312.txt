@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28a1ff56441c9df5d5bfaead83cd76fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos e veio faltando um produto, enviei uma reclamação e estou aguardando resposta.

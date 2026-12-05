@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef0e9ebf18b0033d57b60ee42b12d65f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+O produto que recebi ñ foi igual ao anunciado. Já mandei email e já fiz reclamação no site. Estou aguardando resposta!

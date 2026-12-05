@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea0295dc22e609716e19683e24874c1c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima loja!!
+
+REVIEW COMMENT:
+Poderiam mandar os produtos tudo junto num mesmo frete, assim economizaríamos na entrega, tirando isso, foram muito atenciosos e recomendo à todos!!

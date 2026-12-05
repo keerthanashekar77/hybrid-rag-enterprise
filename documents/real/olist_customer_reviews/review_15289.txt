@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0d1a361bbba5b9253ef15ba8fa7b54a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não utilizei, mas a entrega não foi feita em casa, tive que ir retirar no Correios. 
+Aparentemente produto bom.

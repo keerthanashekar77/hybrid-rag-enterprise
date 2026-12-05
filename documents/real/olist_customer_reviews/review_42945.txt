@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3447938231fb6ba2fee0231b51eca59
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto muito bonito, gos
+
+REVIEW COMMENT:
+Produto muito bonito, chegou no prazo correto parece um Trofeu, qualidade ótimo para presente

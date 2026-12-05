@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4edb04562e9ffe632e82e59f5b6fc115
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já tem três dias que funciona perfeitamente. É só o que posso dizer.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21ac7b9aaf4cb4e41aa7ed2722a0c2ab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto
+
+REVIEW COMMENT:
+Comprei um plafon com cristal e dois pendentes, consta no e-mail que me encaminharam que foi entregue, mas os pendentes não recebi, somente o plafon.

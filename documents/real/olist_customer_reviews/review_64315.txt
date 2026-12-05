@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4827c3856326655e2cce531312851390
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de péssima qualidade, muito diferente do anunciado e também de produtos desse tipo que corta a luz. Além disso, estou com dificuldade no contato com a lannister para devolver.

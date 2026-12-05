@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35df2a75e8f319d4fe179f529613d23d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Eu preciso q troque 
+
+REVIEW COMMENT:
+O produto veio diferente da imagem

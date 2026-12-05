@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d5cdc856665603f1580e3586bde89a5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mais bonita do que eu esperava. O tecido é lindo e ficou linda na janela.

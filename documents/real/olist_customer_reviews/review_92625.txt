@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4af998cedd7a730d91aadf2ff5416a71
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o relogio veio com a parte da frente solta, e o manual de instruções é pouco explicativo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ad884181871bf82929ca14b7225567e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+a caixa veio danificada e com aspecto de velha.

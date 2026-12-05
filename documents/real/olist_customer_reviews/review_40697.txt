@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8118e88205b0cd1342e85368ed6c0bcf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+Como sempre o baratheon entrega antes do prazo. Mto bom. Parabéns.

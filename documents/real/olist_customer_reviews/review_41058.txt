@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86750203b5e14b3a36c7a0c8612c8b8f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+frete super demorado
+
+REVIEW COMMENT:
+um mês pra chegar na minha casa

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5204d67853f827d1ee32810bf8f2d6c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou beeeeemmmm antes do prazo combinado.
+Muito bom, estou super satisfeita!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da896a5afe7d1b0ae249c2c0bccb89d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Excelente suporte, com regulagem de inclinação bastante satisfatória. Recomendo este produto!!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa086b521df2d133df67f2883eadad21
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me informaram que ocorreu um problema na entrega, e até agora não entraram em contato comigo para esclarecer o que houve.
+Até agora não recebi o produto.

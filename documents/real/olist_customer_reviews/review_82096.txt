@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4d4197abeec6caeaef01372a05ff714
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Recebido no prazo, chegaram os item separados, um em um dias outro em outro dia, mas tudo funcionando perfeitamente!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ff880794dc0a00ad4856e0de2c912f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue 
+
+REVIEW COMMENT:
+Não recebi o produto e não tive nenhuma satisfação da empresa e no status consta como entregue, sempre comprei pela sub e nuca nunca tive esse tipo de problema, MUITO INSATISFEITA, quero meu dinheiro

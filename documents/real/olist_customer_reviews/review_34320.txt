@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e6e9f9788b0a2ced8491d49b63a32b4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é anunciado na foto com 4 pesos para calibração mas eles não vieram juntos.

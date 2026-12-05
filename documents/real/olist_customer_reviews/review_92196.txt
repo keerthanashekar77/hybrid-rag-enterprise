@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0c83ce2e7f68e33188bfa7101d9ec06
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+A entrega pra São Paulo aconteceu muito antes do prazo estimado.

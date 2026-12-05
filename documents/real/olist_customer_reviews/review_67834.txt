@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db8dae6558474743510d1f434b6bae14
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+É bem prático, bastante autônomo e faz muito bem a limpeza. Não tenho do que reclamar...

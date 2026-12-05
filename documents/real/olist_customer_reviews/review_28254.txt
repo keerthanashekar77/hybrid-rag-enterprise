@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c28b1d1bade1e274dc893aaf8b0535d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Incompleto
+
+REVIEW COMMENT:
+Produto veio incompleto, faltando certidão de nascimento e a fralda e não encontrei nenhum telefone ou e-mail de contato para reclamação.

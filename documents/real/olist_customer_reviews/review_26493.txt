@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 115e66d4761de38590d764ac61b9e36c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebido
+
+REVIEW COMMENT:
+Acredito não ter recebido por conta da greve . Mas não indico a lannister por motivo de venda de televisão com defeito

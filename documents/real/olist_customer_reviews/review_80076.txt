@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eeecf0540c4a674f123d57397790b15e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atenção sobre a entrega
+
+REVIEW COMMENT:
+Vocês tem que reclamar com os Correios devido a demora.Não é possível já se passaram 5 dias além do prazo segunda feira irá completar.
+Fico no aguardo da reclamação dos Correios.
+Agradeço atenção.

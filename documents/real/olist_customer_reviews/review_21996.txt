@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd8922055a46d1a0f9e987d3a8702178
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega nota 10.
+
+REVIEW COMMENT:
+ Chegou muito antes da data prevista 😍 Parabéns!!!!

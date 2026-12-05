@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf855e7e3d03c67755603ee3ec6f740a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto conforme o descrito e a foto, porém entregue fora do prazo estipulado por problemas no correio

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c87632da2d3149c3812ca5da44418e6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto
+
+REVIEW COMMENT:
+Não possamos mais ficar sem o perspirex, eu recomendo a todos que tem problema de transpiração em excesso

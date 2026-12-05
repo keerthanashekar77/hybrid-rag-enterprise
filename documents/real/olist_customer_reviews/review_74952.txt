@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bec5a824282dde8cdfe6aaf6b6525a6c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom todo processo ... Não tenho nada absolutamente para reclamar... parabéns!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a4480a7856cae897440eb7229b25252
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+*****
+
+REVIEW COMMENT:
+Parabens o prazo de entrega melhorou bastante

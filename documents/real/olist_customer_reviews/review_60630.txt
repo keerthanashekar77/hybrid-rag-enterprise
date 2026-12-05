@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35319046b2532d70a1358fb96310cc24
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não é o que eu esperava, o som é baixo, para conexão é bem ruim, detestei esperava uma coisa e veio uma coisa muito, muito diferente do que eu esperava infelizmente não recomendo.

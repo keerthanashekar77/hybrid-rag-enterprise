@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb3c78fe8b35f52d4369d69d383fc212
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo.
+
+REVIEW COMMENT:
+Durante todo o prazo, nem a nota foi emitida.

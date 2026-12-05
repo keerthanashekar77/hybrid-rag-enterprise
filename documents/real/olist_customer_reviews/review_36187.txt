@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24697b1f8e78fdb9d2316bcaa2c6e216
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Comprei o produto e está com 5 dias de atraso na entrega e ninguém entra em contato para explicar. Eu não consigo contato com a loja.

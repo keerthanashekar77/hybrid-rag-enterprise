@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2026cc24ae47d44bdfb8fbe3b38b78d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relogio
+
+REVIEW COMMENT:
+Gostei.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d16d1a7491ec2a06c392744f9177d1ef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só teve problemas com os correios que fizeram 5 tentativas para entregar a mercadoria , mas fora isso , todo o resto foi bom !!!

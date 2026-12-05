@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73e85a295c3028a2283eb8182a8ac56b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao entregaram
+
+REVIEW COMMENT:
+Ja e a segunda encomenda que não chega na data prevista. A anterior demorou muito e essa ainda não chegou

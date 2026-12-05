@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d041d799681ab5221f1fd956d1d59f7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindíssimo!
+
+REVIEW COMMENT:
+Super fácil de colar e fica super lindo!

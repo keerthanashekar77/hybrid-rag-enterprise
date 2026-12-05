@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f01446f8957b17a489cea2b2b77c1e97
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota dez
+
+REVIEW COMMENT:
+Parabéns vcs foi entregue antis do prazo. eu recomendo obrigado luiz

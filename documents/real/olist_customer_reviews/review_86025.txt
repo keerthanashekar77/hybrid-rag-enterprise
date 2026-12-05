@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 481f2db41ea6571226192db2b584fa6e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto excelente cumpre o que promete cheirinho delicioso,amei,amei,amei!

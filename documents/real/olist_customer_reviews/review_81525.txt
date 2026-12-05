@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2904e4b8dc7f4317993cb7d645f1a85
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O fabricante não entrou mais em contato comigo para explicar porque os produtos que comprei não foram entregues.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f90220e4ad97915593771b65c25ee3c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na hora da compra, a foto do produto é um e veio outro, mas com a mesma finalidade.

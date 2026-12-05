@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c91097d5f017e8117c4930db4bc51c66
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação 
+
+REVIEW COMMENT:
+Estou extremamente chateada com a compra, pois até agora não tenho notícias de onde andam os produtos. O prazo de entrega já extrapolou e nada. Quero que tomem providências urgentes.

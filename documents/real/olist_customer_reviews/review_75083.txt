@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0c8a0e62ecd027577c1cfdb38c8f1ee
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto, entregue rápido, apenas uma ressalva, não veio na cor que escolhi, fora isso tudo certo

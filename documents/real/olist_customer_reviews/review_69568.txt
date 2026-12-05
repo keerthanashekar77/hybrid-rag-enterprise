@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e659942e3780146fb97c8e211ba2d85
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Mas a entrega năo foi feita por completa faltou outro trio nichos, gostaria de saber se a entrega vai ser feita em 2x

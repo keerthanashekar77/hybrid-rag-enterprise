@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09e90e3936db197d43b9bde1291c307d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega nao feita
+
+REVIEW COMMENT:
+O pedido esta como se fosse entregue mais nao recebi nada

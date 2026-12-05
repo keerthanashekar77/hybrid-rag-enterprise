@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af7c5cbf4bb52c9f686828ffe06a4f6e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto,paguei o frete e não foi entregue em casa. Tive que ir buscar.
+Péssimo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9cec2829cd4998f4d6ea00861d2a689
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo. 
+
+REVIEW COMMENT:
+Você vendem e quando temos problema como no meu caso mandam entrar em contato com o parceiro. Empurram o problema. Comprei e paguei por 2 unidades e recebo apenas 1

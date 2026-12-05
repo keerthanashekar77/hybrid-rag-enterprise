@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3096cede7bf1dd20ff6607c7ee786e7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+amei a mochila da minha filha.

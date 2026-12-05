@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b01f56415d8fd608605b7a1673abf6cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns lannister.com
+
+REVIEW COMMENT:
+Qualquer produto que eu compre com você ,recebo dentro do prazo e das qualificações.Continuem assim.É a seriedade do trabalho que fará o Brasil virar um país de excelência na prestação de serviços.

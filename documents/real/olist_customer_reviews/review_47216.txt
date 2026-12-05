@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3ac96719aada8e7d197ff55ddea4d12
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+O produto não é aquilo que pensei. Parece imitação bem barata.

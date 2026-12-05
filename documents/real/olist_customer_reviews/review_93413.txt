@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb4d0ce750b3542055ae832b4d3bcca4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega errada 
+
+REVIEW COMMENT:
+Fiz a solicitação de devolução, pois comprei a película para o zenfone 5 selfie e veio o do zenfone 4

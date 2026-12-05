@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3c165b01367a95b0b75372603fe8fd6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue antes do prazo e em perfeita condições com nota fiscal.e.tudo

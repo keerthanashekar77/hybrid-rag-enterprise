@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3e737e1eef1aa87ad5c92bcbf7396dc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Entrega foi rapida sobre o perfume é bom mas ja tive melhores mas pelo valor vale a pena

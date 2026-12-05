@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 780d06f3d4a6cf29181986194b9c23bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema é o envio pelos correios, pois temos que ir ao centro de distribuição pegar a encomenda. A venda e entrega foi feita por empresa parceira.

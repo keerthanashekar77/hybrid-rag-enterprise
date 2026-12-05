@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47d8487055416af863e81cb7f28f4f19
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo.
+
+REVIEW COMMENT:
+Prestação do serviço adquirido executada perfeitamente, dentro do prazo e atendendo aos plenamente ao direito do consumidor. Super recomendo.

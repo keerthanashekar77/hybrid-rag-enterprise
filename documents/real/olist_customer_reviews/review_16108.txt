@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2c2d4d3b4f7a9fa42e60649bd8a9855
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei sim .só acho que como compramos pela americana deveria chegar tudo junto

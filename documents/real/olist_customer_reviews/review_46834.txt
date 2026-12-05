@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 767595f6cbb3f45f3d3fced0aecc7fed
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio dentro de todas especificações. Ótima qualidade.
+Porém a caixa veio rasgada e reembalada, me obrigando a abrir e testar o produto nos correios da cidade.

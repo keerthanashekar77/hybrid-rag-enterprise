@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5630f20edc34695d0b5daf86dc590767
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Atraso no entrega 
+
+REVIEW COMMENT:
+Acredito que tenha sido atraso dos correios , ainda não recebi o produto .

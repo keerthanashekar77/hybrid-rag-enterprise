@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2da8623704f2a31c2f57526043b28458
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom! 
+
+REVIEW COMMENT:
+Relógio muito bom, mais bonito pessoalmente!

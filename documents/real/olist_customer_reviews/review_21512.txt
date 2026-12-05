@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b1c6bad461d722c0e428b2ad4e5cafe
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A colcha é macia e bonita, porém, eu esperava que tivesse um tamanho um pouco maior. Mas o produto é sim muito bom.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3355f7dd6280519c31a73e7819523ea
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Mochila mulher maravilha
+
+REVIEW COMMENT:
+Excelente

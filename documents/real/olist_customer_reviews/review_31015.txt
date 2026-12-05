@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8e14f9760ef6679d468a83bc48d8de4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega é muito extenso. Eu não sei se apareceu antes, mas só vi depois que paguei. 
+O produto chegou vazando.

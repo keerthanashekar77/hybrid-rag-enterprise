@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e83365a2599c645e08374e7b16558e6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ao comprar o produto esperava que pelo menos em seu interior, o mesmo tivesse um elástico que segurasse o notebook.

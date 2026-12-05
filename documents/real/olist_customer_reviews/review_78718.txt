@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66aba14bb9ae52201797bedad4b91d5c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só tem que melhorar o tempo de entrega. Chegou antes do prazo, mas demorou pouco mais de suas semanas.

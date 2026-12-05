@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d43ba66c2170cd8c67e694e5c0e41d8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomendo
+
+REVIEW COMMENT:
+não foi o produto que visualizei não compro mais nada pela internet nesta lojha

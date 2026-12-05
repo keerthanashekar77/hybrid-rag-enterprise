@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db5be41fbd2f5f305ddc8ca9c3dc473e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tem o mesmo reflexo do original (Reflexo no tamanho padrao)... +compensa o custo benefício!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46f25e7d703d3c2141818cd05b8819d8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns pela rapidez!
+
+REVIEW COMMENT:
+Obrigada pela rapidez! Fiquei muito satisfeita com a entrega tão rápido, muito antes do previsto ! Sempre gostei de comprar com vocês. O produto é excelente. Recomendo!

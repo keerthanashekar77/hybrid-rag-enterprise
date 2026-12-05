@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b070195d0d1272935abef5e1dcf0c9e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei!
+
+REVIEW COMMENT:
+Lindo o Lençol!

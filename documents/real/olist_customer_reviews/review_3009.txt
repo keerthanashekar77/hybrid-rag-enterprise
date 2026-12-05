@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a47b1dd5336773ce156b344b1f2aff0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto difere
+
+REVIEW COMMENT:
+Produto não é o mesmo mostrado, o fone não é auricular e tem cerca de 30cm, a embalagem veio danificada, rachada e faltando pedaço, o vendedor não retorna o pedido de devolução e ressarcimento.

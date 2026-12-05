@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e562621b62675521d241e0a27a1ca900
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preço adequado ao produto. Entrega do produto feita em um prazo menor que o estabelecido no momento da compra. Chegou bem embalado e bem protegido.

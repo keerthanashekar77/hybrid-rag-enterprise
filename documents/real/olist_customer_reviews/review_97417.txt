@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9be3c9722389548409bf4cb39d07e347
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Negativo 
+
+REVIEW COMMENT:
+Ao verificar disponibilidade do produto havia em estoque, ao terminar a compra, após o pagamento descobri que não tinha o produto em estoque, então tive que ficar ligando para devolverem o dinheiro.

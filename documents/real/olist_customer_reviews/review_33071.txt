@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18651239aa9e038a2e9e9f69557175f9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+De todas minhas compras que fiz tive sucesso, nunca tive problemas algum, recomendo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7243abbcc141cf4109c70f6bfbd736ca
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nao chegou completo
+
+REVIEW COMMENT:
+O produto nao chegou completo. De 3 itens só chegou um.

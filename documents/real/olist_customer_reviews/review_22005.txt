@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b7dd354f960fec98e64acc6cf68ab51
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido não foi entregue, porém já recebi e-mail informando que foi entregue, e quero meu pedido.

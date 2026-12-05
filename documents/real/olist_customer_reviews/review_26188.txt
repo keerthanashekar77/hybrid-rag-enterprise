@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac8f8a6e0d980aae7905fb9b3480078d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do tapete. É muito bonito, porém achei o pelo baixo.

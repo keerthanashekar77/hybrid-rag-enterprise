@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f5310c68c4e9a2c3d5bd708df07d212
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não funciona
+
+REVIEW COMMENT:
+Boa tarde,
+Ao receber o produto,no caso um relógio, a pulseira do mesmo já estava com havaria e em seguida quando coloquei o horário correto em alguns minutos o relógio parou e não voltou a funcionar

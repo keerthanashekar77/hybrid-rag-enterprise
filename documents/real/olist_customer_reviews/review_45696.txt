@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 534100b99398bfa0b9ffbf40fc8c7757
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria bem protegida e embalada,entregue no prazo,sem avarias.Estou muito satisfeita.

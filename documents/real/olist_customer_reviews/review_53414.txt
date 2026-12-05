@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea698ec8b5263e156c2f1ce2e36823c8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só achei estranho receber um e-mail informando que haveria ar raso na entrega, diz o cancelamento e logo em seguida recebi o produto no mesmo dia

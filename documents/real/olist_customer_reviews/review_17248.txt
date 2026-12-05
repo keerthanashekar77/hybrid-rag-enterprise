@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78420988bdc7bf4dac19e4fe4ccdbd6a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Autenticidade 
+
+REVIEW COMMENT:
+O vendedor poderia especificar que o relógio se trata de uma réplica. Nem a embalagem me agradou.

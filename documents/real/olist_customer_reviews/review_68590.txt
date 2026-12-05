@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22a4e269c7e62e9aab7536d9f1180d09
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+melhor custo beneficio 
+
+REVIEW COMMENT:
+A cortina atende todas as especificações, veio no tamanho certo, cor certa, do jeitinho da descrição. Tão boa que voltei e comprei mais duas. Recomendo.

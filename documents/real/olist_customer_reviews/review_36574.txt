@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6192897f85cb2aff6dd1fca56fddb45e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pedido divergente
+
+REVIEW COMMENT:
+comprei um capacete Taurus zareef v3 branco número 58 porém me mandaram um kit de pistão para cg 150 erro grosseiro por parte da loja espero que resolvam logo esse problema pois o capacete é presente

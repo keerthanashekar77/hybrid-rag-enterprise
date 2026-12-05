@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81e2f3f9f9ab4dea091b20c7a652290e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Só recebi um relógio ontem. A empresa não me enviou qualquer informação sobre entrega separada dos itens e prazo para entrega do outro relógio. Enviei email informando e ainda não obtive retorno.

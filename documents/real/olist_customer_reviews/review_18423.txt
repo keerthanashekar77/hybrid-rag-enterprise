@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4adbb023fd0ab6d84373f8f2f20a9ef5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido veio incompleto 
+
+REVIEW COMMENT:
+Vieram faltando produtos e até agora ninguém respondeu meus e-mails.

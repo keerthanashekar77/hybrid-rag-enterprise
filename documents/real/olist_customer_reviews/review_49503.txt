@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b04755969f401703034739a68acf0b3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Chegou no prazo e é bom o protuto

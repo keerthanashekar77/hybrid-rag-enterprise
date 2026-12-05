@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b265b1557d0d44a32df50b4fbf98c7b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+amei o produto
+
+REVIEW COMMENT:
+Chegou antes do prazo! E adorei o celular é maravilhoso, eu recomendo! Já testei produto e estou apaixonada pelo desempenho. Ele é grande mais é confortável na mão.

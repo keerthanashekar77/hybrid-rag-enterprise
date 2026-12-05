@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67f52d466554ffe40e2b3f2611c2a5a7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Instalei primeiro o cartucho preto e ao que parece as tintas são de qualidade duvidosa, impressão saindo com falhas, os tubos são diferentes do anúncio, pelo preço pago mais o frete ficou caro.

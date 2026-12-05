@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93ae3d70a721582a8c0a1d28d804f947
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pedido incompleto
+
+REVIEW COMMENT:
+Boa tarde, nessa entrega estão 2 pedidos e chegou para mim somente a mochila, o controle air mouse não veio.

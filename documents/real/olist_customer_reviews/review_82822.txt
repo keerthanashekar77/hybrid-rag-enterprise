@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57db9f1b9ba0b6c4abcb4eb40e83c182
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo.
+
+REVIEW COMMENT:
+Creme maravilhoso para dor nas pernas. Recomendo.

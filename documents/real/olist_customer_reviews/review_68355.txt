@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8db8ac0784a54cf5f37a83fdc88fa2fa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega parceladas
+
+REVIEW COMMENT:
+Não gostei da entrega em várias datas diferentes! Diferente de todas compras feitas on-line que utilizo!

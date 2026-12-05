@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdf69195de599720c7b0292fb09fa55d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ainda tenho dúvidas
+
+REVIEW COMMENT:
+Boa tarde!
+Apesar de marcar sim, achei estranho o envelope estar rasgado, parecendo violado.
+Só vou ter certeza do produto quando usar.

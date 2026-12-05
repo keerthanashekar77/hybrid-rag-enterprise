@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67f98e9ec7d20b6e39c806909565213c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Descepcionado
+
+REVIEW COMMENT:
+Não recebi o produto até hoje,oos correios alegam que foram até o local, eu estava o dia todo em casa no dia que eles falaram que foram até lá,e as outras tentativas de entrega TB não realizaram

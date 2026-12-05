@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f8cafb0bdf2f13c7d2406c36296592b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Qualidade não tão boa
+
+REVIEW COMMENT:
+A qualidade poderia ser bem melhor,e a cor não é tão bonita quanto na imagem

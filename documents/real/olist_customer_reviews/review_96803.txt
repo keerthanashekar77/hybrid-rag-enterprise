@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b2a43ec15f983f589ecd097455b283d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio corretamente no prazo, porém a nota fiscal eletronica foi emitida incorretamete. Foi emitida usando como razão social o local de entrega e o cnpj do local de cobrança.

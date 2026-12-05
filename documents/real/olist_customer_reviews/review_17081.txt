@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 750e563540da2f000293d963702ade0f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do produto, entregaram antes do prazo. Porém o microfone veio rachado na parte de baixo.

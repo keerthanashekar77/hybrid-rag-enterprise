@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e9334d33c1e64167920675211fb1aee
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa, porém Spotify não funciona, mostra opção de facebook e não entra. É um pouco lenta também!!

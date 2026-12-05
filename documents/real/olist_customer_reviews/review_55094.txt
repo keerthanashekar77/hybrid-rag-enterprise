@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4deced9fc8e2ffea24dc10f87f6fafd9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo!!
+
+REVIEW COMMENT:
+Lindos pendentes

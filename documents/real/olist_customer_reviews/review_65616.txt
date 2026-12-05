@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 273120c482a64369a7a64743e245c979
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sei porque recebi um email do stark que fazia referência a "Imprevisto durante a entrega do pedido". O produto chegou conforme anunciado. Não houve imprevisto algum.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5413211efa4372ef637627d1e59d2f82
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relógio Cássio masculino
+
+REVIEW COMMENT:
+Ótimo produto, chegou antes do prazo e com melhor preço.

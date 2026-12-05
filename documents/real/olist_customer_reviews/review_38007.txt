@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a64d8d5eb2b53275f2f4e19d73308e01
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A única coisa que eu não gostei, foi que o produto venho sem a nota fiscal.

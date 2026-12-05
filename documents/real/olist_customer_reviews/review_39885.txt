@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d9d34ab320a65d476024f1146155415
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A foto do produto não corresponde ao modelo vendido! Recebemos um produto que não era o que queríamos, um absurdo! Propaganda enganosa!

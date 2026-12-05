@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0fcc74d37e499bd4f73ddca4ffb9a64
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+O pedido chegou antes do prazo,meu filho amou a mochila.Obrigada

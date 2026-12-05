@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 872b0a6374bd5ab3b5ade0ebb28ff731
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de péssima qualidade, veio danificado!! Dinheiro jogado fora!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b15d222685ac39d3110c61bff09b6e6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+A alça da bolsa arrebentou no segundo dia de uso. Simplesmente se desfez. Minha filha ficou atrasada!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad20e4772c02fa44040fe219a2a172b6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Faltou o chuveirinho 
+
+REVIEW COMMENT:
+Na imagem do produtomostra o chuveirinho mas veio sem

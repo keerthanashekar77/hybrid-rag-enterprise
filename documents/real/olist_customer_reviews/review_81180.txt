@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 847e04c1fabd29748790e74c1430c603
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo
+
+REVIEW COMMENT:
+Não entregou o produto e nem deu satisfação

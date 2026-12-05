@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 871586e5b572f8c5d8b07b091e396e6e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O calçado demorou para chegar e já havia sido usado. O solado estava como se já tivessem usado.

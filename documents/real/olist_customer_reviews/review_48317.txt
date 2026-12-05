@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4351439dd25ba98fba59ca10dfbbd061
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou bem antes do previsto, é igual a foto e a qualidade dos pincéis parece muito boa.

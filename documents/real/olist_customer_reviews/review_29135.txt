@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d55ebcbe4bbcf9c842471f10b1b82f1a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cartucho original
+
+REVIEW COMMENT:
+aparentemente cartucho funcionando tudo certinho, e a impressora reconheceu como original

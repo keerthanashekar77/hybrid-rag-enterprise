@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 673b85fc62a811fd9de6f499d5a4c9c4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio todos os produtos no prazo certo mais veio uma peça Errada...

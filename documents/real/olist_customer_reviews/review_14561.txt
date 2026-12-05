@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a333f2fe51944b92ce68ef890185dc1b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Especificação enganosa
+
+REVIEW COMMENT:
+Comprei um controle Sony Rm-yd047 e recebi um controle Kdl40 W-1004

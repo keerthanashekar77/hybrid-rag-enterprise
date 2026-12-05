@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c12fa0af04c822b40b15db1dda45745
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de respeito
+
+REVIEW COMMENT:
+Uma vergonha uma empresa vender um livro, mas entregar outro que de nada serve para meus estudos. Optei por comprar com a empresa e agora não há mais em outras e nem nessa porcaria... revoltado.

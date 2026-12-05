@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4964b712511de5c351d07b12d57e5cc7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Recebi parte dos produtos, ou seja, uma manta na cor palha. A cor ROSA não chegou, até esta data (28/05/2018).

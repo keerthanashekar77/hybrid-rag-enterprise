@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74cb79919088f7872ff765118bf25de4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Melhor preço e entrega antes de prazo. Mais uma para a minha lista de lojas confiáveis. Grata!

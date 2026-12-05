@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50b8c557d8dd265d4417824162c5888c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Maquina de Tosa 
+
+REVIEW COMMENT:
+Ainda não foi feito tosa com ela , mais em principio muito boa

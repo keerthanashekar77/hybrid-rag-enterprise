@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e55e0ca5a1ec21cc2073bf3df3e2f30
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Produto não correspondeu minha expectativa.E muito frágil. Não recomendo. Ja veio estrgado.

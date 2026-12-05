@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdc0bd072186ba7097165ec74875f0eb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+produto bom
+
+REVIEW COMMENT:
+Não testei as tesouras ainda... mas parece ser boa.

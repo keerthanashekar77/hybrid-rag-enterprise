@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c177bd75cb8bbff3f8ce6842201c7b6f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei!!!
+
+REVIEW COMMENT:
+Além do produto ser de excelente qualidade a loja teve toda preocupação em me atender bem e me informar sobre a cor do produto! Isso é um grande diferencial no mercado hj em dia! Estão de parabéns!

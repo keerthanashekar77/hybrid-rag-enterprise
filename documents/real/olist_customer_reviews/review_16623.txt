@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f16dee6de72d9dcf6b644a19233a39da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom!
+
+REVIEW COMMENT:
+Ótimo material, feito com um excelente acabamento!
+Recomendo!

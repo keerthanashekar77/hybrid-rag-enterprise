@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29779056b8e8e8dc45effacaef7b8470
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com defeito, o toner está manchando demais os papeis, até parece que está no final da impressão.

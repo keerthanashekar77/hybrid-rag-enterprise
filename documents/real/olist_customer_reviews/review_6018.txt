@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99f1b8c7375ffb25df3f411e1268cd7f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adipômetro Sanny
+
+REVIEW COMMENT:
+Recebi antes do prazo previsto, é ótimo e vai me ajudar muito na prática clinica. Recomendo!

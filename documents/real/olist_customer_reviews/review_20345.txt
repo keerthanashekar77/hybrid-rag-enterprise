@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ba790c8d2e841929c346e8da5c6abed
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfação do. Cliente
+
+REVIEW COMMENT:
+Sempre que tentei rastrear meu produto o site estava fora de funcionamento

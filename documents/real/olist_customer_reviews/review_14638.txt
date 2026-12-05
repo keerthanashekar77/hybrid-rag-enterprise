@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6be4d7e8b8ba138c6ebae6bba4d14fc5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito bom, chegou antes do prazo em perfeito estado. Bolsa linda!

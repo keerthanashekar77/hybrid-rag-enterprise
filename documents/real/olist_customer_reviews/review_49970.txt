@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac57a5e116e95f1b04e07e0b57a5f6f5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia. Comprei o produto com previsão de entrega para o dia 17/08 e até hoje não recebi. 
+Att.
+Milton

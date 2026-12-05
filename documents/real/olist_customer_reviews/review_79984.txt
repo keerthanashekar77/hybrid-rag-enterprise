@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07dcf38560b8c50e101b3281edda6112
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda nao utilizei motivo pelo qual nao posso emitir minha opiniao quanto a qualidade do produto.

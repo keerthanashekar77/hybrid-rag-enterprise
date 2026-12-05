@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c58280939363439540f5e35a91a5e296
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto não confere
+
+REVIEW COMMENT:
+O produto entregue não é igual ao exibido na fotografia. Quando abri para montar achei as prateleiras um pouco estreitas. Depois resolvi comparar c a foto online e constatei que é outro produto.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c8b9947280829d0a8b7e81cc249b875
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Anúncio ambíguo dá errado
+
+REVIEW COMMENT:
+Lentes de contato são positivas, para hipermetropia, ou negativas, para miopia. Tenho hipermetropia, preciso de lentes positivas.
+Foram entregues lentes negativas. Ninguém me atende para resolver.

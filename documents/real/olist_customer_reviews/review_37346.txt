@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ab608f5a744c8f9c9c449fe54de96de
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto comprado veio incompleto. Fiz a reclamação e até o momento não recebi qualquer retorno.

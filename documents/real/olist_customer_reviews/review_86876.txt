@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed8dc0be0cdb5c6d849776ef489a4bf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A garrafa é igual o que pensei, mais não dura muito tempo quente o café ... cerca de 1 hora só mantém

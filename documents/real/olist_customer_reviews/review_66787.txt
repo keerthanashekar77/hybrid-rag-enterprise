@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 475222e589bbaeac43093fcf2c855301
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Capa cadeirinha bebê-carr
+
+REVIEW COMMENT:
+Gostei. Bom material. Bom preço.

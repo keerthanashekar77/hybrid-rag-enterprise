@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d7b903bbd7d3b762ad60115c30185f2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom, embora o sabor, nao tive como esvolher , nao gosto de chocolate. Entrega rapida

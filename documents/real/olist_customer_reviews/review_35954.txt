@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43f32fa8b0b6eaf74033bdb392a481a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito
+
+REVIEW COMMENT:
+Tudo 100% desde o Pedido até a Entrega e a Qualidade, Satisfeito,
+RECOMENDO...

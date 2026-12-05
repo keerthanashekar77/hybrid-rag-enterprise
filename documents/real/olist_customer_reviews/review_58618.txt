@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c95bc5d3cdd34cf9698e69308b545f48
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Espero receber no meu produto mesmo q fora do prazo, assim posso mudar minha opinião sobre a loja

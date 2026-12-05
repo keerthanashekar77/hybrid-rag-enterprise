@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69a1da5ee773fe4d68b8e27567e2185c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Na minha opinião não veio exatamente o que pede, pois não vei os dois conectores vermelhos,,,mas deu certo

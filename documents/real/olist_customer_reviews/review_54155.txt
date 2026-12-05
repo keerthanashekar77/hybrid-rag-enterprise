@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42f4cf7ee7d96f2d2465b6f203e531ba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Produto dentro do esperado 
+Estampas diversas e bonitas 
+Ainda não testei para ver se enxuga bem.

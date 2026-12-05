@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e6b3e9b3559f895fe71446d124303a8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Meia boca
+
+REVIEW COMMENT:
+Produto com qualidade razoável. Falta melhorar o acabamento.
+Caro demais pela qualidade do material...

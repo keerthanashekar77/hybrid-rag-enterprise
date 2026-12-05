@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b70a20de4d773c7d77843695098779d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu cancelei a compra, estou esperando a devolução do valor conforme o e-mail recebido.

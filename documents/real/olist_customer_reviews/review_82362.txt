@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbc58b983315a34a3c81dd19b003dffa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo
+
+REVIEW COMMENT:
+produto ótimo entregue antes do prazo, agora é só esperar o friozinho do sul passar pra testar no meu banheiro

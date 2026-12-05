@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f3ce710839dcf62389d5187ece2d4e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Me enganaram
+
+REVIEW COMMENT:
+Fiz a compra de 2 conjuntos, e apesar de constar na nota fiscal os 2, somente 1 conjunto foi enviado no pacote. Quero meu outro conjunto.

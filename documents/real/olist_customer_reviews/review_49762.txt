@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67418605ab8f9414a2e238bbcdde1312
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito TOP o produto. Lampadas de ótima qualidade, que iluminam muito bem e consomem quase nada.

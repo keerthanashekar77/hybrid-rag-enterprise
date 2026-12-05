@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 200e97c3760ae66937859b03653ccabd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Bem.legal os canudos

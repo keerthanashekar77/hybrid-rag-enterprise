@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 970f76b6787c1344e5cb37a50cfbf9ab
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendimento de primeira qualidade. Vou continuar a ser cliente.

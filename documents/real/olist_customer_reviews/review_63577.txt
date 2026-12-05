@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75e659c8ca6e2872f6d35430337e5dc6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo atendimento
+
+REVIEW COMMENT:
+Gostaria de saber como deixar visível a hora. Leva apenas 5 segundos no visor ao apertarmos o botão. Tem como fazer isso ? Posso colocar em 24 horas ? Como acertar a hora, se adiantar ou atrasar ?

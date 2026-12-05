@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d3ffe9953e28737dd4c634216c9eef4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gosto muito de comprar nas lojas americana São muito pontual e a entrega rápida.

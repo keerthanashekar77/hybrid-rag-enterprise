@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3514fd00653caace61ea8ad6cd20c017
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto que eu escolhi no site, mas achei digno a empresa mandar uma carta explicando o motivo. Por isso não irei trocar. Super recomendo.

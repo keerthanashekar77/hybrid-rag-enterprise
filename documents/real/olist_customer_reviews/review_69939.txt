@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddeb944cad8c597ee45d421a640f164e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A empresa cancelou meu produto mesmo eu esperando um mês, e não me deram um parecer. Aguardando o produto, será primeira e última compra! Com um frete caríssimo!

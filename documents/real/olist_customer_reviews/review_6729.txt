@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9973a8e3b13fd415733a5068d58140d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relógio Casio feminino
+
+REVIEW COMMENT:
+Entrega dentro do prazo, tudo certinho!!

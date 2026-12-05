@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4433ebc14c69e56090cb4e96d574d9c3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Acho que o produto deveria ter um prazo de validade maior.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d3b6596123fe1a1b6b736200bcb50b1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou no prazo e é como descrito porem na parte de tras do produto ficou desnivelado, faltou acabamento.

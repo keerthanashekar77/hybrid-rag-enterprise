@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44b7e745838a4567bea39348717073cb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou no prazo estipulado e o produto é de excelente qualidade. Indico para quem estiver em dúvida, fixa muito bem no celular.

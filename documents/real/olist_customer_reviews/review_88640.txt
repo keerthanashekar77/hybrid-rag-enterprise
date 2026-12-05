@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df36d28de846593cdbc153e28f195cd5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Seria maravilhoso se diminuíssem o custo do frete que ainda é muito caro.

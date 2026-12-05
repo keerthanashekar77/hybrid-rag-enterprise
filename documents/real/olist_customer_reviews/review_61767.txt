@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4a347787e3d3c1d8d4bea25ed38d222
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Falta 1 produto
+
+REVIEW COMMENT:
+Foi entregue somente um dos produtos.
+O arranhador de canto está faltando entregar ainda.

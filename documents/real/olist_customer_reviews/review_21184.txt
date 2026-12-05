@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a20eb879de62e2e2ef54074f5f71db9f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cadeira que eu comprei não chegou, me enviaram outra, além de esperar quase 1 mês o prazo de entrega do produto ainda recebemos errado.

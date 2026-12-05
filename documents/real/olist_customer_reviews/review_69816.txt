@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f53fee7428c6bc090f954df111b6e0f0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto incorreto
+
+REVIEW COMMENT:
+Comprei um leitor de Blu-Ray, porém veio um leitor comum que não lê Blu-Ray. Solicitei a devolução do produto há dois dias e a lannister ainda não tomou providências.

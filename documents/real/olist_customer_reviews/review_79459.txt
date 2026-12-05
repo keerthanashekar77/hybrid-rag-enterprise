@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b0991b804c1f59ff08aed876cd41c5b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Logisca competente porém nada adianta se o produto não está completo.
+Não posso utilizar o produto incompleto

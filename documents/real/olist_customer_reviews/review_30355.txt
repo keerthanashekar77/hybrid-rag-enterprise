@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f683cdbdf58d83a900ba15a1df6351b2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Grato
+
+REVIEW COMMENT:
+Solicito a evitarem o envio de tanta papelada de propaganda junto, em muito repetitivos a cada compra. 
+Lembrem-se: NÃO HÁ COMO SE TER PAZ SEM ECOLOGIA.

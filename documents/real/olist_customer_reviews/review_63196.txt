@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97ef2707f46b7d685e1da2b0c67be7fd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre comprei no stark e a entrega sempre foi rápida, mas agora este produto não foi entregue.

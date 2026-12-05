@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38fc895ea0a2aa253a46a6fdbb65aaf5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+mega recomendo
+
+REVIEW COMMENT:
+Recebi meu produto corretamente e dentro do prazo,verificando na caixa esta tudo correto,mas ainda não montei.Produto lindo,cor perfeita,amamos.
+SUPER RECOMENDO.

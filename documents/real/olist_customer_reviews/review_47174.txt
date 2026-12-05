@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75af1e1795850c2407c73221960b3d1f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otima
+
+REVIEW COMMENT:
+É a segunda vez q estou comprando, a mercadoria chega antes da data prevista. Estou satisfeita com minha compra .

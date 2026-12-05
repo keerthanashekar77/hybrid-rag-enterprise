@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 003cc6161d7a2593f2525cce0c330d32
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito rápido a entrega! 
+
+REVIEW COMMENT:
+Amei o conj! Foi entregue rápido! O conj é perfeito

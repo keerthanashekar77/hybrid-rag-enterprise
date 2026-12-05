@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd3a38574dce5ca54d9475f70832f21c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto que pedi, comprei 2 luminárias e recebi APENAS 1
+ESTOU SUPER INSATISFEITA

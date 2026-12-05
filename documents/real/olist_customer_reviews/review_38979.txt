@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31b639279dcb50e0d972f6543481e2e0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Podia melhorar apenas o tempo de entrega.
+Recebi no tempo previsto, mais poderia ter menor prazo.
+Recebi o produto como especificado. 
+Recomendo sim.

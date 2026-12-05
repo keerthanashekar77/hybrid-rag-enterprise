@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5981ae276b32c4b5d69ed39efd08d0a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+como posso avaliar o produto? só posso avaliar o tempo de entrega que por sinal está atrasado.

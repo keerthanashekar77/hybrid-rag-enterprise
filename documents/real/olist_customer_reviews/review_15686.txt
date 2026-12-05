@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b93753633fb990e3c74dc9474c9d9e53
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo atendimento
+
+REVIEW COMMENT:
+O objeto comprado nao foi entregue a venda cancelada e em nenhum momento o vendedor entrou em contato comigo para me informar

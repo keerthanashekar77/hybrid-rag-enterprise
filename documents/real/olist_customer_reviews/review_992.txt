@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 286a461fcd1b94e24227817fa93f8a57
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não corresponde ao que eu comprei, a película é muito menor que a tela do celular e não cobre toda a tela.

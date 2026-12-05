@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a32345081c149e0850db894cf22dc03
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Só recebi as panelas 
+
+REVIEW COMMENT:
+Não recebi o jogo de colheres

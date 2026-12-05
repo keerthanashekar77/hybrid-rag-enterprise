@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a8becea75ddeafc9a476d5de46696a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi, está incompleto 
+
+REVIEW COMMENT:
+Recebi apenas uma caixa de lente das três que comprei e paguei. E não recebo retorno para resolver a questão.

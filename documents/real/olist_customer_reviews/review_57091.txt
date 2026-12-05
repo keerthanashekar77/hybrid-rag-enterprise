@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f57a1ad072ee53003ec220f50445342
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não gostei do tempo informado da entrega, mesmo tendo vindo antes, foi muito exagerado
+claro que eu receberia antes do previsto

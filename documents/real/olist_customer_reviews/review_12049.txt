@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87fd335973d9705b9c82ee68d314a8c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito ruim 
+
+REVIEW COMMENT:
+Meu produto constar que foi entregue mais não chegou nada na minha casa e hoje de manhã eu liguei na central da lannister pra saber o que aconteceu e atendente? mim informou pra ey esperar até terça

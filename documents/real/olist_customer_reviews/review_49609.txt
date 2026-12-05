@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d79d483f058dc640b8948650d14562f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O filtro foi entregue perfeitamente, mas uma das velas que o acompanham veio com defeito.

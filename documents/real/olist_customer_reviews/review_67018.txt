@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9682e213157788365257ba787969f33b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otima
+
+REVIEW COMMENT:
+otima compra entrega rapida

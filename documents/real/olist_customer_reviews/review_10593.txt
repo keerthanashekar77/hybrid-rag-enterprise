@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05a4879e7e161809c8bf4d8171b0c670
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda estou aguardando a entrega do meu produto, mais de trinta dias de espera e nada de chegar.

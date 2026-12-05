@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 800b8ee7ba7b89e615910b52e4b2f4f0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A qualidade do cetim poderia ser melhor, mas de modo geral o produto é bom.

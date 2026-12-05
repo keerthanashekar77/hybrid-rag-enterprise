@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5796047f40aa1f6a7b80f8a8e35fcbf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Sim
+
+REVIEW COMMENT:
+Boa tarde, motivo é o seguinte
+O meu pedido era uma máquina de costura Galoneira 3 agulhas foi entregue uma máquina de costura Galoneira 2 agulhas e não consegui falar com o fornecedor

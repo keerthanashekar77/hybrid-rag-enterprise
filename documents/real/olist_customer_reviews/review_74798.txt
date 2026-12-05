@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bbad5d13167b7fc87a31a92251a6de88
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super Recomendo
+
+REVIEW COMMENT:

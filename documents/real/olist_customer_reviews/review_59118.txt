@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7fc033af2ece8187b358f40d43a6b6e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Conforme o esperado! 
+
+REVIEW COMMENT:
+Só tenho agradecer pela seriedade da loja, de ter enviado logo o produto, bem embalado e protegido. Grato.

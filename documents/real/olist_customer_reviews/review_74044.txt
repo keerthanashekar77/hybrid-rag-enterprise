@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ad43a57bb88d52531c6facae014a8ae
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Produto entregue corretamente. Na minha opinião o que pode ser melhor é o rastreamento.

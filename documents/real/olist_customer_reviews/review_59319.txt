@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc31605d33a65a68258480700bc6f87b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo custo beneficio
+
+REVIEW COMMENT:
+A película ficou com ar nas bordas, acho que é para as bordas do zenfone são arredondadas...mas mesmo assim valeu a pé a

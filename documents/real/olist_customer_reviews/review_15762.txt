@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 858d458b39082890e96fbb1fed8c2a52
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora recebi o produto correto e no prazo o produto veio com Defeito.
+Estou aguardando o contato do fornecedor para efetuar a troca.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f9476263ce8bf1f37045cff473fc886
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido 02-671663252 
+
+REVIEW COMMENT:
+Cancelei o pedido e o mesmo não foi estornado. 
+Obs: Já fazem 3 meses

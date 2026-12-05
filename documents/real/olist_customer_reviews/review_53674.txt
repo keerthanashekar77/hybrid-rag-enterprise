@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33c72b5830923cd768fa76c738f6d402
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei!
+
+REVIEW COMMENT:
+o suporte pra grelha é bem mais fino e frágil, a cuba tem várias marcas de solda em diversos pontos o que dá aparência de um produto feito em um ferro velho.

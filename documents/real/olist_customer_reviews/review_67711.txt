@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32fbf6c11887296b35662f212b378974
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente!!!
+
+REVIEW COMMENT:
+Estou me sentindo muito realizada e satisfeita com essa compra. Esse relógio por mais que pareça ser másculo tem que ter muita personalidade para usá-lo e é de um charme incrível. Sensacional

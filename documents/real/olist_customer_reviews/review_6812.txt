@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e98c6485a5b20c9644e1dd3125e40ed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprar na stark e comprar certa entrega e atualiza o status do pedido via email recomendo a todos

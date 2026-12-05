@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8908ad12ebc283352dc07bb7040ba653
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em perfeito estado (até o momento). Demorou um pouco, comparado a compras anteriores. Porém recomendo o baratheon e o produto. Abraço.

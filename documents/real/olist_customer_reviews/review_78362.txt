@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3ac7f284f550007e269b7d526bebd53
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei!!!
+
+REVIEW COMMENT:
+Amei meu relógio cassio, bem leve e nem precisa levar ele para diminuir a pulseira, ele tem uma trava que vc mesmo pode fazer issso.

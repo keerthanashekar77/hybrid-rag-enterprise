@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f74f266ac9d15d865ced07f7486c597
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O atendimento foi muito bom, a rapidez na entrega superou minhas expectativas e o produto foi entregue em uma embalagem de proteção, além claro do item estar funcionando perfeitamente bem!

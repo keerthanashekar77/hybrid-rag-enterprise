@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05369626de3379a1a26fa24e22048214
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ Entrega parcial
+
+REVIEW COMMENT:
+Comprei 2 produtos, no entanto apenas 1 foi entregue até o momento. No aguardo do Contato da loja para acerto!

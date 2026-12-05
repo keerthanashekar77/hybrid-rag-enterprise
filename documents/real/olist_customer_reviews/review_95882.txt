@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff40f38705c95a8eceea1a0db29bff66
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Comprei 02 relógios e um veio correto e o outro totalmente errado.

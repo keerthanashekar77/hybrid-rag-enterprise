@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b399edffb45924aa34e06ccfab7513bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Então... Fiquei surpresa em receber a mercadoria antes do prazo previsto para entrega.
+Estou muito satisfeita com os serviços prestados.

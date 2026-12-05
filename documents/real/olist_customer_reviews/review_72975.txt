@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4b5cba849d461dc065544ffbdc37463
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo 100 por cento
+
+REVIEW COMMENT:

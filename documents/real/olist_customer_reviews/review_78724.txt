@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4c6540209a24e7769655f55d8a20493
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto na cor vermelha do anúncio e veio na cor preta. Não solicitarei troca pelo trabalho que vai dar e porque, independentemente da cor, a função na cor preta é a mesma.

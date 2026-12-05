@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13c4f7497ce2f3ae34e441c7514215f3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A empresa deixou de dar enfase a marca do item que estava sendo vendido. Acabei com um produto chines de qualidade duvidosa.

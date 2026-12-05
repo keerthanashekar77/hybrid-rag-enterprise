@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bccbe20275c5ca847160e9ca42aa220d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregou produto
+
+REVIEW COMMENT:
+Sem comentário , não recebi o relógio Cassio .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 806a1957ff8cbc748448e062ac9affc5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Perfume com defeito
+
+REVIEW COMMENT:
+O produto recebido em embalagem lacrada, após abrir observei que o perfume estava com tampa do spray com uma colar envelhecida e com arranhões e a parte metálica solta. Desconfio da originalidade.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdea5bf2b68897e7d1b45eb51db0f18b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+sombrite
+
+REVIEW COMMENT:
+na verdade nem abri a caixa, mas está escrito sombrite!!

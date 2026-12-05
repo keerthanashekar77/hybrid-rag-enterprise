@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2560c2a66dfe3341ce8a57a8e268a5c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Avaliação do Mop giratóri
+
+REVIEW COMMENT:
+Então! Vocês não pediram avaliação do produto, eu estava pronta para avaliar, joguei dinheiro fora! O Mop não presta, propaganda enganosa, o cabo só mede 1,00 metro, tenho estatura baixa e mesmo assim

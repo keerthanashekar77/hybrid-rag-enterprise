@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4faebdf74e934f7b66d8da301d77d774
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Vou usar o produto pra ver se é o que promete ! Se não for vou denunciar !

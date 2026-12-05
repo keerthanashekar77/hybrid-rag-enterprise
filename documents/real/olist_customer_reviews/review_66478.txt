@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 428864d148621bd89ac5ca142b0e15af
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto veio faltando peça o que o impossibilita de usá-lo. Como faço pra entrar em contato com o vendedor. Quero um produto novo ou o meu dinheiro de volta...

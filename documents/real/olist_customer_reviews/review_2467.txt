@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24b2d434709c901b14bca606ef51cecd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Bom produto a minha princesa aprovou ??🐕

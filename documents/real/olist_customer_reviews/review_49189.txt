@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 338084a6f213912faa2ab6b87c6d388f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+É um kit bom de qualidade, no entanto o pincel de esfumar é muito magrinho.

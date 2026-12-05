@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96a2b5167187b3cfde60cd245d421132
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Loja pontual
+
+REVIEW COMMENT:
+Superrecomendo. Ótimo atendimento e bons produtos.

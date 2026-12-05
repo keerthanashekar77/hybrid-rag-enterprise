@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45ca85d3a9ce8406d3291753acce966d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+5 estrelas.
+
+REVIEW COMMENT:
+AS lannister sempre pontuais.

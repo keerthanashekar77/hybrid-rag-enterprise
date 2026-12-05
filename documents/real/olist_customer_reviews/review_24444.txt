@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d27c2efd9421cde0945261467fb1a025
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+BOA ENTREGA
+
+REVIEW COMMENT:
+Não gostei do produto, pq ele é muito grande, mas é de ótima qualidade, só não é o q eu procurava...

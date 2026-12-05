@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c7a2b989035d96cd218d9b9f352c098
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto diferente da foto
+
+REVIEW COMMENT:
+Infelizmente o produto da foto é diferente do que eu recebi. Como a burocracia é muito grande para trocar, vou ficar com ele mesmo.

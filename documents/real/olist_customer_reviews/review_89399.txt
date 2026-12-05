@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ebadc22cfcf79aee972ae7009d6b2d7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película ficou menor que o aparelho devido a sua tela ser curvada, como podemos fazer?

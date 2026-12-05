@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ec53ff8dd23b7e8a90cfb4082cf3f85
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo atendimento
+
+REVIEW COMMENT:
+O produto demorou aproximadamente 50 dias para ser entregue. Além disso eles me enviaram um produto de outro modelo, totalmente divergente ao anunciado. FUJAM da parceira targaryen.

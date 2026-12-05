@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d18bad91398c54df81cafc7b59e435d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que o assento seria um pouco menor, ma já me acostumei. Produto em ótimo estado e funcionando perfeitamente.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: faeccb7dc26c1f48cdfc3881c6644f8b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Primeira vez que compro e o pedido veio certo, funcionando e dentro do prazo.

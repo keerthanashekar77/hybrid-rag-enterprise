@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0897cfdc3612d0942f33b22a3dd9cd8c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Tecnologia japonesa

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 117c08edcd4cf5c43118fefa4e0dab79
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Prazo não cumprido
+
+REVIEW COMMENT:
+Houve atraso de 6 dias em relação ao informado e não houve atualização da data.

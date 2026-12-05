@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67756d84a71c958f3c19cd41a7580d9d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rede maravilhosa 
+
+REVIEW COMMENT:
+Adorei

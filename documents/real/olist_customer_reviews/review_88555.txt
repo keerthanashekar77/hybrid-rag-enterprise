@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 024319cfbf2156b9b8a0a50c3aef45b7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendado
+
+REVIEW COMMENT:
+Me surpreendi. Estava com medo de comprar por causa da má fama da lannister.com
+
+Agora voltarei a comprar no site.

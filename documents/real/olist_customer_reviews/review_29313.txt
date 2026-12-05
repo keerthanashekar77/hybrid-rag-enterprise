@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8bfdbbe1b81198977776595047a0d98
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Suspeita
+
+REVIEW COMMENT:
+Acontece que, na mesma semana, comprei outro relógio da mesma marca em outro site, e este enviou-me dentro de uma caixa da Orient mesmo, o que não aconteceu com o relógio comprado pela site lannister

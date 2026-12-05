@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f9005e33af4e9098cb514dd5f44b0bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssimo atendimento.
+O produto não chegou.
+Já liguei diversas vezes e não me posicionam.
+Após escrever uma reclamação, me responderam dizendo que iriam apurar, mas mais de 20 dias se passaram e nad

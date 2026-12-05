@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44e4c5a939b122bbe9e4688a50e44167
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Único ponto negativo é a embalagem do produto!
+Caixinha da Casio muito feia,
+E que não oferece nenhum tipo de Proteção ao objeto!

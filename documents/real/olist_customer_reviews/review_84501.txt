@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 486fed80178943ecdec90413036af979
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Funcionou corretamente. 
+
+REVIEW COMMENT:
+Produto com funcionamento correto, porem qualidade do material muito baixa.

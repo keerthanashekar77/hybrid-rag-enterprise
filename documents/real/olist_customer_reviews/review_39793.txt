@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 341aa5f2e049abdcf01324107401e6d8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+sim recomendo
+
+REVIEW COMMENT:
+produto bem simples, não muito resistente pelo visto, mas pelo preço vale a pena.

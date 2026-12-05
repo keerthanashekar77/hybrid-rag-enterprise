@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ef716b6f672d016c160b4187f0b071f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria entregue 7 dias antes do prazo estabelecido. Parabens baratheon

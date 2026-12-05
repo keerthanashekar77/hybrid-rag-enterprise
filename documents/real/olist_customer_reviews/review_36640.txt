@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88cd8bb48fb54b0e7a42902d1383f847
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gosto muito de comprar pela praticidade e fidelidade do cartão com desconto

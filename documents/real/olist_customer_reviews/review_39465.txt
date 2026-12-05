@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f738b7f44b5be61ae982e3ea9c87289f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja entregou rapidamente, bem embalado. Recomendo a loja, mas não o produto.

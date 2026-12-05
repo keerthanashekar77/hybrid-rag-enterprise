@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f0b2d90543efaf906caac20ff4ed83f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Outras lojas estão dando um suporte de comunicação mais rápido e com a entrega também mais ágil

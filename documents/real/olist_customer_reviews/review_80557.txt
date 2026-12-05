@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ecb6c38b166531663fdecce49dc1a6f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me venderam algo que não tem na loja. E continua constando como se tivesse 1 produto em estoque.

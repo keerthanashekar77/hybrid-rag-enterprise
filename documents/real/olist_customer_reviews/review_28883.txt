@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54ee4ac3ad09faa2237f8a844b4d7b92
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Coloca anúncio q o produto está disponível e na verdade não tem produto em estoque

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c49f6b5cef87291f38f2b1fccf57c3c6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confiança
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0b96ba79d596f91b5ea273b9183b363
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo Ok
+
+REVIEW COMMENT:
+Capa chegou conforme compra, qualidade satisfatória.

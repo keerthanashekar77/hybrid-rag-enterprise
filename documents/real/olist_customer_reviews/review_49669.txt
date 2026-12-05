@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 068d8eb8e288e07e76b3e86b4a793f31
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O perfume é perfeito... 100%
+Só que a entrega demorou um pouco, geralmente as compras que faço pelo Américas chegam muito rápido... Bem antes do prazo mínimo...

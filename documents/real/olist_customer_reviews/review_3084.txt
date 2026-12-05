@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 101dd34c03c31b22d56fa2f1973b1e85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otima
+
+REVIEW COMMENT:
+Apesar da greve dos caminhoneiros não houve muito atraso.

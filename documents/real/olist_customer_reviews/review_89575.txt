@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff25dab86f7fc3fab00de25bf1489a30
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou, no entanto não cobriu a tela toda como descrito e não é de gel, é película de vidro comum

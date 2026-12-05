@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 928491f9ad93ae20de89668ea4a968e0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Só a NF
+
+REVIEW COMMENT:
+A NF foi entregue mas até agora nada dos produtos. Aguardando a entrega para recomendar a loja.

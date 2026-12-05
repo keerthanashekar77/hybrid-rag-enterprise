@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14282bc70be9bdda515182fb1ce62af4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+muito corretos, mas a minha escilha pelo produto foi errada

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28abc29a8eb4b7bef7ce1cb43dd3cc36
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de ter recebido o produto errado, recomendo. O produto não tem a memoria informada. Mas como estou precisando vou ficar com esse mesmo.

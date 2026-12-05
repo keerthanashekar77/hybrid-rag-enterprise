@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9743ae99d7c809d4fe6e83fe7c72cd54
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou rápido, dentro do prazo, as fivelas estavam meio desbotadas.

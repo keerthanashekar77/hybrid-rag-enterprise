@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a26e6ab76194128dc1b473d60cbae2a1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega rápida,falha prod
+
+REVIEW COMMENT:
+O produto chegou rápido, no entanto o braço do encosto da cadeira estava instalado ao contrário. Eu tive que desmontar e recolocar para ajustar o produto de forma correta.
+Não havia manual para tal.

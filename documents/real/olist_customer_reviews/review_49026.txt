@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b095c03b6a10243a06c58f3f8d2b668f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu produto, deu falha na entrega e ninguém entrou em contato 
+Por favor gostaria de saber se vão entregar ou devolver meu dinheiro

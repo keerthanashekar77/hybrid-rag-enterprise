@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34ae480fe2cec3fa921d33b72b32572a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Mais ou mesnos
+
+REVIEW COMMENT:
+Comprei 3 unidades de delfetores do Ar-condicionado, só fui recebido 2 unidades. 1 Não fui recebido até agora. liguei ao vendedor 3 vezes e disse que vai mandar, já faz mais de 1 semana,. nada.....

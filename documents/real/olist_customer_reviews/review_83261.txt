@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e21a80eea8af4c40c61e96affe0f3a83
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto que consta no Pedido e na Nota Fiscal não é o que foi entregue a mim. O Pedido e NF são para Capa Case Carteira Preta, porém foi entregue película + capa em gel transparente. Quero a troca.

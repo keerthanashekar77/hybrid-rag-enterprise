@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5ffba2e8295cec77424fe5dc22f2dd7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso 
+
+REVIEW COMMENT:

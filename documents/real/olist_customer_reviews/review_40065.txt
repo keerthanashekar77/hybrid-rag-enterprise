@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 510ccfe4dbd8df0f0b94b239ce6e01f8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto inferior
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f656da44d1ac2f2be9875b2cc4ce7a94
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo 
+
+REVIEW COMMENT:
+Achei muito bom comprar c vcs

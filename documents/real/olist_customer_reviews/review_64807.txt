@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 434b90dea540070a2a53a26185a29552
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo, porém...
+
+REVIEW COMMENT:
+O produto chegou no prazo, acordo com o que está na foto, porém o mapa não é completo, algumas partes não aparecem... não gostei.

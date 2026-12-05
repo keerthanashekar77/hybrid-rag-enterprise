@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cfa8a62cd97f213de2dfe3854b480d62
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomento produto e parceiro.
+Produto chegou antes do prazo, funcionando e com todos os acessórios. 
+Porém, a embalagem foi danificada durante o transporte. A caixa chegou com avarias.

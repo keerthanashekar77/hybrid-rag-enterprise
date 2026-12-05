@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d4a3f1765974c4b0f1f07bb6ce1bda3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção
+
+REVIEW COMMENT:
+A compra feita em janeiro, não entregue, agora, com restituição do valor através de voucher, nada de entregar.

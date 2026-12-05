@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b8587ddf04c07065740340e4753a9b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa na entrega,ruim para 
+
+REVIEW COMMENT:
+Boa para a entrega,porem tive meu cartao bloqueado apos esta compra.Logo após fazer a compra ,no dia seguinte o BB avisou que estava bloqueando meu cartao de credito.

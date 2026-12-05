@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 592f7e6106642583c61e25ecf2cb8cef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SUPER RECOMENDADO 
+
+REVIEW COMMENT:
+Gosto muito da loja e de consumir os produtos, porem só não gosto de trabalhar com os correios para entregar as minhas encomendas....

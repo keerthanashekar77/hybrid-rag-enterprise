@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec2382bdadbb1cac6a7e7ec1aec2a667
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com defeito, relógio soltando o fundo. A própria pulseira do relógio o fazia soltar

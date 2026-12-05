@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99858c2ee75228a1cd8afbdaa5e37b7f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+Chegou a pouco, antes do prazo, produto funcionando corretamente. 
+Não dei 5 estrelas, porque ainda falta avaliar a durabilidade do produto, rsrs

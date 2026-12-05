@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c4e9b69cfdcd45f69531467695237e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O produto nunca ligou ou acendeu nada. Passou um bom tempo carregando mas nada aconteceu

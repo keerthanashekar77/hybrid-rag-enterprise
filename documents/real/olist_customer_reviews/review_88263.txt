@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 058ac520863d0c0d57e3cf920de368d4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto!
+
+REVIEW COMMENT:
+ A capa e a pelicula atenderam as espectativas. Ambos os produtos se encaixam muito bem, é claro que a película não cobre totalmente a frente devido ao "corte" 2D da tela, entretanto a capinha resolve

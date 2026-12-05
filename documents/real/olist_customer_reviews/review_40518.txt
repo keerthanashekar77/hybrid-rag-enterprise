@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d807318c6ed8193c569cad0f755131fa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tenho como avaliar porque não recebi o produto, mas acredito ter sido por problema nos correios (greve de motoristas).

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c93a4cc9ca8a3e1148b82d0425be9c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Comprei uma Esmerilhadeira 110v e me mandaram uma 220v. Não tive retorno até o momento.

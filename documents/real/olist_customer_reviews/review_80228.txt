@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84a7061cdc4f24ab1aa024c9bd595b6f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindos
+
+REVIEW COMMENT:
+Ótimos!! Uma pena ter frete, mas estou muito satisfeita!

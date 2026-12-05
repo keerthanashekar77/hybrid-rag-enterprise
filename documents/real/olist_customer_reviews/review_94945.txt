@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6b11927bdeea5f5786a486aa301d183
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto estava previsto para ser entregue até dia 27/03 e até hoje dia 03/04 não recebi.

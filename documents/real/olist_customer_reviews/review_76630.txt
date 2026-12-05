@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a559395babb637d7999a5716873d882
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ola. Ontem recebi meu Revoflex quebrado e faltando pedaços. Quero saber como troca-lo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 384ccfc60303d6c6cc45651300f67a7e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo, veio em perfeito estado e bem em balado, chegou em 10 dias super antes do prazo.

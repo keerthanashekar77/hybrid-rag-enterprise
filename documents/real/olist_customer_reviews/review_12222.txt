@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efa2e42246bfe580af1b33ae96edc78b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Exelente
+
+REVIEW COMMENT:
+Já uso esta pastilha à algum tempo, ótimo produto.

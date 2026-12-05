@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9acbb9c41a974fa5fdd57e6bf85846a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota Dez
+
+REVIEW COMMENT:
+Muito bom!
+Estou recomendando para muitas pessoas: agora mesmo estou repassando para um amigo em Acopiara - CE.
+Gostaria de ser um representante aqui na minha cidade.

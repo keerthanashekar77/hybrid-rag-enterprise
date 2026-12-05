@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53b686fac427f7a62d0f32047dacd2fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+O produto é pequeno, porém de boa qualidade, e muito lindo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70dc122cb381c36bb405197904788449
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pagamos o produto e o frete. O stark informou que o produto ficou parado no Correio, mas o correio não nos informou que o produto estava la. Pagamos o frete até nossa casa.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb51d990e13eede824f5cf615f0d7167
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu pedido, como devo proceder para uma nova postagem ?
+
+Grata,

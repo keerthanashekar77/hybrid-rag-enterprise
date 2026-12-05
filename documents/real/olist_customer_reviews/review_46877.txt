@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 565a7bc14e1f825b163c6a51d74f4206
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Bom dia. Por favor pode me informar se vcs já me enviaram meu pedido de volta? Estou no aguardo. To precisando dessa mercadoria!

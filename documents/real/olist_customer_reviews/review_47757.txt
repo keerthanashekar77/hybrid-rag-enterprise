@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5a13962daf17458e2139021d0ba97f3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Produto entregue errado, comprei um produto recebi outro totalmente diferente.

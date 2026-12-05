@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04ac671da9c58d9111811d06df6d2513
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Dez
+
+REVIEW COMMENT:
+Eu gostei de tudo.Continue trabalhando com dedicação,atenção e zelo.

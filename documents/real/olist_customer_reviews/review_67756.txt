@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da4de3d19e5b90636ab88e1919fdd00e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+Não recebi o produto corretamente e não obtive resposta ao questionamento que fiz. Comprei o produto com 120 cápsulas e recebi apenas o de 60 cápsulas.

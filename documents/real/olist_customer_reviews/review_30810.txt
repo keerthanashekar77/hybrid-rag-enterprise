@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a3ff573ad87fe549fa3ce5c3f07b2cf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+tudo certo
+
+REVIEW COMMENT:
+Tudo certo
+
+Acabei nao gostando do cetim, mas tudo certo com a entrega e o produto chegou como o esperado

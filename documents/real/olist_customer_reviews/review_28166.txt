@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 237ad2054a0b3375cc64b6a7e6e08683
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+obrigado produto bom
+
+REVIEW COMMENT:
+bom produto , vou ainda fazer o teste da lavagem ainda

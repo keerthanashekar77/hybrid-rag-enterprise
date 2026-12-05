@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f14cabd169ba0d0ecb7433e55c72aca2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Chegou no prazo dado pela transportadora

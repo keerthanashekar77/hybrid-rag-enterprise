@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 393123cf50678c8c2e0921146719d7a9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A lâmpada tem um som razoavelmente bom mais deixa a desejar na iluminação é muito pouca e o meu interesse era realmente ultiliza-la para tal

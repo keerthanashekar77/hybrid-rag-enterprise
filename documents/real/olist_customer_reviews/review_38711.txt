@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa96c5866627abf8d7c8e2e371eb2504
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido era de 2 cortinas, porém recebi apenas 1. Quando receberei a outra?

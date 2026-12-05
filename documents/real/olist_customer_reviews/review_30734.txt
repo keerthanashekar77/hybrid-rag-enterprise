@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c32e3ab33d96cb52eb3981e6dfc3f9c4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Recomendo, porém um dos meus pedidos não chegou do tamanho correto. Mas no geral, foi uma boa compra.

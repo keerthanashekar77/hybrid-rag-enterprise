@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dce4900da65c78bfeb7b56efa0dd59e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+PRODUTO INCORRETO
+
+REVIEW COMMENT:
+Recebi as lentes de contato com o grau errado pedi 
+4,75 recebi -4,75 pedi 5,25 recebi -5,25

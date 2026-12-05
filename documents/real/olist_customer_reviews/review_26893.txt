@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c33f92b62a822db77b38b88bc7ad237
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não recebi. Os correios não atualiza o site. Quero saber o que aconteceu.

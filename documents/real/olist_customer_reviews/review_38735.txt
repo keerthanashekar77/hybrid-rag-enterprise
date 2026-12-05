@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fb0ae76c2b0405cb99251c49e2b251f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei muito,só achei q é muito pequeno.
+São quadrados de 30cm e não de 45 cm

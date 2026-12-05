@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 897702f9f3fe72f18863ffc09e7ddef3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto bom dentro do esperado, entrega rápida, pena que algumas emissoras não libera o sinal digital via satélite, como globo,record, gazeta,

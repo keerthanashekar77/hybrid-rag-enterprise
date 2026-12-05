@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f54e915fb2be62e8497873a69bfa151b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre entregam no prazo, sem avarias, sem estresses, muito bom, obrigado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa2ea4b6e84c1c0fc4f3a6d468c55183
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Amei, muito linda e bem feita. Atendeu minhas expectativas.

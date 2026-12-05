@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b21c9bac60c92e8b6ba770accf270445
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é lindo e super leve. Fica lindo no pulso. 
+Sobre a entrega, chegou antes do prazo como sempre.

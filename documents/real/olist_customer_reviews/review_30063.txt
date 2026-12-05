@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e453260163d404cf3b07e977df27f993
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia o único problema que eu tiver que busca o produto no correio só isso já é 3 vezes com vocês.

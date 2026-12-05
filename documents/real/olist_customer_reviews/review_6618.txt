@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 334f482925d3aa622ddc1f0766af4736
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso
+
+REVIEW COMMENT:
+Banquinho de ótima qualidade.. Adorei

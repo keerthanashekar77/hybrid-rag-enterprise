@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f7ed09b98de20ce43a56ec76b674951
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Deu tudo Certo!
+
+REVIEW COMMENT:
+So achei q a Luz enfraquece muito rapido! tem q colocar pra carregar toda hora!

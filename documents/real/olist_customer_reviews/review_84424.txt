@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20e4793779b086b53af56a8ea4b94f71
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Parcialmente entregue 
+
+REVIEW COMMENT:
+Recebi sente 2 unidades do produto, e comprei 3 unidades..

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc03012724b4db8837684e376b6eeacd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto sem descrição
+
+REVIEW COMMENT:
+A compra foi equivocada por não haver descrição informando qtd de pipetas presentes na caixa.e na imagem que se apresenta trata-se de uma caixa que contém 3 e foi comprado esperando 3 porém só tem 1.

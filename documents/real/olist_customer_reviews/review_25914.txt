@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72c81a6a9dcf354f87393c361caa13ce
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de boa qualidade
+
+REVIEW COMMENT:
+E muito bom poder confiar em uma loja virtual produto de boa qualidade e muito rápido a entrega ,ótimo trabalho!

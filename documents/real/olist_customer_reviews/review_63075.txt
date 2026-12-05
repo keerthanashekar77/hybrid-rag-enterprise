@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1d4d25a699e5209dbea9ab56e4379eb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfação
+
+REVIEW COMMENT:
+Recebi o produto correto e dentro do pazo. Satisfeita com a compra, com a mercadoria e com a lojas lannister.

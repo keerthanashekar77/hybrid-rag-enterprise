@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a297e4ba9ce71eebc150ae6ca85e1bcb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+tapetes automotivo
+
+REVIEW COMMENT:
+Ao contrário do que era anunciado, o jogo de tapetes automotivo NÃO se encaixou corretamente no Citroen Aircross 2018, principalmente o do motorista. Mesmo cortando partes dele NÃO ficou legal.

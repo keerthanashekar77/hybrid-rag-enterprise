@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 985dbac2172bbf6b32bcca35da50d7a0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruim 
+
+REVIEW COMMENT:
+Não recebi o produto na data prevista e nem consigo rastrear

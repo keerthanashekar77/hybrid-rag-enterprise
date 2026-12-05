@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0902caa9df6e499f3aa6d5acb55f6c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+A loja lannister é referência na entrega de seus produtos sempre comprei e recebo muito antes do prazo, mas esse parceiro, nãorecomendo.

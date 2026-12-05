@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e34d7ca05296d868e693409be6a45d54
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto veio errado
+
+REVIEW COMMENT:
+Produto veio errado e com um pedacinho do pano rasgado

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24040b0114230e6113ea96d0161ff4a9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+mto bom
+
+REVIEW COMMENT:
+chegou antes do prazo, e o produto mto bom

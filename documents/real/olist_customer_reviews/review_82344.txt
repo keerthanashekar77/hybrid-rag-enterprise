@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70a272d1c01754b91a8709ae7efe27be
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+zero
+
+REVIEW COMMENT:
+uma das poltronas faltando os 04 pés palito

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b64694f8da34c98dc8734f15ad74ba86
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fornecedor deve ter agido de ma fé, pois comprei duas unidades e só chegou uma.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b4c7655aadab4cf1eb81eddf40afcaf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Poderia ser melhor 
+
+REVIEW COMMENT:
+Demoraram muito pra colocar as coisas no correio

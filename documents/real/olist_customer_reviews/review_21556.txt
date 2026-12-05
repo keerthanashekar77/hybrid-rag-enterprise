@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f51de224914539ecac4ad066fcaa5a1e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+O produto veio embrulhado numa embalagem inapropriada e com isso o pote do chá acabou ficando danificado durante o trajeto. Quando abri a embalagem o chá estava todo derramado

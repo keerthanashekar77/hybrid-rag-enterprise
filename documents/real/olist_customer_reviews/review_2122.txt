@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 476b812a7e4fc972646eb390517bddcb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima
+
+REVIEW COMMENT:
+Recebi ante da data entrega, a americana está de parabéns, o tapete muito bom, cor bonita eu super recomendo...

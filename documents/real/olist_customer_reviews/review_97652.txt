@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd7872c2e8a4aedd31e308e5005b220d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei sem informações de rastreamento em tempo real. Chegou o produto é o rastreamento não indicava isso.

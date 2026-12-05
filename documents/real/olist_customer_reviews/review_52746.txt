@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 945552359381c20f8e692b034ba74c44
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto insatisfatorio
+
+REVIEW COMMENT:
+demora na entrega e produto de baixa qualidade

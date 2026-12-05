@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4e84d2279af74e9336d0c786d6abb78
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+O papel de parede é lindo, supera todas as expectativas. Produto entregue antes do prazo.

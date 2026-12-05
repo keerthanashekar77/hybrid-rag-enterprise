@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19a446583991325bc207214763eea124
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kit Abstem Pare De Beber 
+
+REVIEW COMMENT:
+Recomendo. Produto veio até antes do prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3417aa576662236ea66ef37b0558d6fd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda nao recebi a compra
+
+REVIEW COMMENT:
+Nao recebi a compra acreditando que seja por motivo TALVEZ da greve dos caminhoneiros, porem niguem entrou em contato para esclarecimento. Me gerando Dúvida realmente o que esteja se passando!.

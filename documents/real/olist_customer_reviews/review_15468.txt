@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00a3f1ef430d3984dece2f39d6cbf431
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O ótimo
+
+REVIEW COMMENT:
+Gostei muito da panela e do vendedor chegou no prazo

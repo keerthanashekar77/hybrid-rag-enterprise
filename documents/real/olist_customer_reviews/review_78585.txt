@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd43124cb8d2c34b7839e01a67c0c646
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Não usei ainda so fiz um teste e parece ser um produto mto bom...entregaram antes do prazo e veio tudo certinho.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afef03e9561e4321c46c94c6df9c6827
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina infantil
+
+REVIEW COMMENT:
+Muito linda. Ótimo material. Superou minhas espectativas. Entraga muito antes do prazo. Obrigada!

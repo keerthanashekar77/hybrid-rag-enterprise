@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 659ce33e2ba9b51a83056aaaf3fc92a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou OK! Mas a embalagem veio toda danificada, ainda bem a Antena é resistente.. Pena que não tem onde eu colocar as fotos.
+
+Abraços!

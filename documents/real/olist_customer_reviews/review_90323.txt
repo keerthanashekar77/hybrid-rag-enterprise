@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bc7434bd3185b311a6d4016a03ea06a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não vi o produto pessoalmente mas o prazo inicial foi extrapolado.

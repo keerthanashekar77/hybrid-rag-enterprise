@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c326cc8b2ff60f30ceb556f4581d7a4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está quase completo, porém ao invés de vir um controle original, veio um alternativo.

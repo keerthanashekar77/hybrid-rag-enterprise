@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e52f58b44b46886bcfbaecf6e66ba026
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue bem embalado, em ótimo estado. O único problema são os Correios, que demoram muito. Foram 24 duas para receber o produto. Mas é uma ótima loja e eu recomendaria para amigos!

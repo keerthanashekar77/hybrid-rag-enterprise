@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57e19d283d4caf90389cbfe35f490f06
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Função controle 
+
+REVIEW COMMENT:
+Algumas funções do controle não funciona ; porém as funções básicas está ok

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14def5e6b6021ae117c181c039258033
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não chegou no prazo
+
+REVIEW COMMENT:
+Ja paguei a 1° parcela e ainda não chegou

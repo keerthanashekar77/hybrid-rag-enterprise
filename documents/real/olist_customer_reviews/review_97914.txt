@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d994f4a7b065361eaddea05bd528909
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gostaria de saber como faco para receber o produto que realmente comprei e devolver o produto errado.

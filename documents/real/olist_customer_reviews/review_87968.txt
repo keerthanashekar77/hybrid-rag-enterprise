@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 905f7a43f18905597465564ae6deb958
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi pedido incompleto
+
+REVIEW COMMENT:
+Paguei por 2 unidades do Perfume Miss Gabriela Night e recebi apenas 1 unidade.

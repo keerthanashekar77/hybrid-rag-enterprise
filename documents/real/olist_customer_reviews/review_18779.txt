@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aea67f89b3841f780d8eed0beabd3398
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não veio de acordo 
+
+REVIEW COMMENT:
+O carregador anunciado não confere com o entregue, na caixa do produto vem até escrito a amperagem qual eu necessitava ,porém no carregador consta metade da amperagem oferecida pelo vendedor

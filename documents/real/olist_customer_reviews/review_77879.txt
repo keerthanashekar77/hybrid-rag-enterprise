@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e76334c93e9af507d48bc63dba788ae1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabéns recebi antes do prazo combinado, super indico pois me manteve informado de todos os passos antes do recebimento é de pessoas responsáveis assim que precisamos... Parabéns

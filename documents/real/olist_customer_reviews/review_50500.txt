@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d0f408f4dbc8d4ea87b6c5d5ab48775
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue dentro do prazo, entretanto veio com um amassado na ponta do Long...

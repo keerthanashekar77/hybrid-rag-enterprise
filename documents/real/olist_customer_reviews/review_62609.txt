@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 888c5dc2b24b36d92619a1dbee973da3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo produto
+
+REVIEW COMMENT:
+ Ameeeeeei o produto que inclusive chegou antes do prazo, mas confesso que tomei um susto quando vi o tamanho pois no site aparenta ser um pouco maior. De qualquer forma, ele é ótimo e estou amando!

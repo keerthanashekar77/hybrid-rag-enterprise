@@ -1,0 +1,16 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a472c47d928bf4cd8b6a7a30345eeb7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Bom dia,
+
+Recebi meu pedido no prazo porém o pushing ball veio ressecado e descascando. Como devo proceder para receber um em boas condições? 
+
+No aguardo,
+
+Vanessa

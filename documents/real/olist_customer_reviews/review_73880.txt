@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ce941c85b5ae1ae2862a7344cbb845
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+O produto é bom mas exige um pouco de paciência para usá-lo por causa de suas lâminas pequenas

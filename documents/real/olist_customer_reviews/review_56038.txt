@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b3149eabe3d80fae592727f31f103dd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+muito bom 
+
+REVIEW COMMENT:
+Excelente produto muito bom

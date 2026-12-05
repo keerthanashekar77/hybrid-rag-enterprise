@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5538348a48a05d585b5f6e40ba5205b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi meu produto antes do prazo. O cobertor é de excelente qualidade, estou muito satisfeita.

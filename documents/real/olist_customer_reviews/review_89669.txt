@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3975a2d7a39b69a8af9b8433ad7a4088
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Medio
+
+REVIEW COMMENT:
+Lençol um pouco curto.
+Precisa melhorar.
+Porque as comprar para cama casa e conforto são ótimos.
+Para parceria precisa rever a qualidade.

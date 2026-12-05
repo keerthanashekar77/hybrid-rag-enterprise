@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95afcb84f1a639860e5dc19e0ca3cb2b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo cheg antes do prazo
+
+REVIEW COMMENT:

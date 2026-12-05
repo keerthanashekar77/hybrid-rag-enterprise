@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c91fb2601d8d06e7e3c9ee4f79060c0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Otima
+
+REVIEW COMMENT:
+ Sistema operacional de compra fácil de ser manuseado e compreendido. Entrega rápida e o metros comprado corresponde com o da propaganda. Compraria novamente .

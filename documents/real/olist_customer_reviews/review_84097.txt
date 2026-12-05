@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fec3000dd1edabf27f78ee06f3abebe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Comprei a caixa de simparic com 3 comprimidos e entregaram a caixa com apenas 1 comprimido, solicitei a troca no dia 29/08 e ainda não tive nenhum retorno.

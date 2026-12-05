@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbafcc549363560790bf2e28730a7f36
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Comprei um jogo de latas e recebi MARMITAS!

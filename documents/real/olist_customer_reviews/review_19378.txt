@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7731a91dd46b3556ca99d3b3c34373ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Perfumes
+
+REVIEW COMMENT:
+Comprei dois perfumes, o Tommy Hilfiger recebi caixa lacrada parece ok, mas o perfume da Gabriela Sabatini a caixa está sem lacre e tem etiqueta auto adesiva fundo do frasco lado externo. Será falso??

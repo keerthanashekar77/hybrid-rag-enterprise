@@ -1,0 +1,15 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16cbf959cfdb88c47ee2a29303547ec2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota máxima!
+
+REVIEW COMMENT:
+Muito obrigado,
+
+Excelente atendimento,baratheon e fornecedor targaryen .
+Voltarei sempre ao baratheon. 
+Atenciosamente,
+Fernando Antonio Polycarpo Gomes.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33526a04c7941ab386cc410962b171a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+relogio de parende
+
+REVIEW COMMENT:
+muito satisfeito com o produto e a entrega

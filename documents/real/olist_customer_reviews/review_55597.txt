@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4735d69a263ba04fa00533b8f3d317b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de qualidade 
+
+REVIEW COMMENT:
+Entrega com 10 dias de antecedência
+Por isso só compro no stark

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2352f0c7b4fe903c071e032c9d6d6593
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pedi 2 desktops chegou 1
+
+REVIEW COMMENT:
+so recebi um desktop e na nota fiscal vieram os 2 estou com medo de nao me entregarem

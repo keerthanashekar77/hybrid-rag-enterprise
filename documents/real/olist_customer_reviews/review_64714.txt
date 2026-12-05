@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71f038dc8ff8c3fe824878b34c0a51f4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está de acordo com o que é mostrado, a qualidade não é ótima, mas é o esperado por um produto deste preço.

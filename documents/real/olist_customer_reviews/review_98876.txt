@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57e17fb636b56e67ea9a40c9f2a02527
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bons quadros
+
+REVIEW COMMENT:
+tem boa qualidade e acabamento

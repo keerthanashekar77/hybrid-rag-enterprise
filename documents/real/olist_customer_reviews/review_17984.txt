@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d38bf00b95dbf4dcf2820177584ade9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não entregou no prazo por isso a avaliação ruim. Ainda não recebi o produto

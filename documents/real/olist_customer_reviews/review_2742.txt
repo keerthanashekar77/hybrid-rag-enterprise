@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80aa84ef8c5e289d84d1735060740d61
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+solicitei devolução
+
+REVIEW COMMENT:
+não obtive retorno até o momento

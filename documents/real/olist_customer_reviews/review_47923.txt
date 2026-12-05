@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d56ddc412e7725060f044aa15d7073d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Rápida entrega porem colocaram só meu primeiro nome foi difícil fazer a retirada no correio

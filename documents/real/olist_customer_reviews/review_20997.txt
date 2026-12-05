@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28a9bfa90eb24efe91bfc50b7cc1b4d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim recomendaria pq alem de vir correto veio ate maior do que eu esperava

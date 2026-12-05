@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6edc82aed8285a03faae5a51ed36eb0e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue no prazo, entretanto tive que pegar nos Correios, pois disseram que nao foram atendidos, porem nao deixaram aviso. Fiquei sabendo por email do stark.
+Quanto ao produto é bem lega

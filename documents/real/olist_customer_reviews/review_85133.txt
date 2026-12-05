@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c990009034e1fc83904584b26b5fd25
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nem NF foi emitida!!
+
+REVIEW COMMENT:
+Pedido realizado no dia 18/07 com previsão de entrega para o dia 26/07. Hoje é dia 30/07 e nem a NF do produto foi emitida ainda!
+Pior... Sem nenhuma satisfação de lannister nem targaryen...
+Péssimo...

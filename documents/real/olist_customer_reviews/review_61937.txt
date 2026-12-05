@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30e1842e97acf7abf6d5f3d36ecedd7c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eficiente
+
+REVIEW COMMENT:
+Entrega muito rápida. Gostei. Se precisar, volto a fazer negócio. Agora só falta testar se o produto funciona pois o teste leva um certo tempo.

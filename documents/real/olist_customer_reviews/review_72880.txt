@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 069514f19868af8a75ebe98f43d33900
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Tomei 40 capsulas e ainda estou vivo, portanto é um bom produto.

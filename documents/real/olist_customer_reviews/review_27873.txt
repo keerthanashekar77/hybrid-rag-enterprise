@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cb4dff15cb0bfae18db9857cf0455f4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Compra cancelada e reembo
+
+REVIEW COMMENT:
+Tentativa de compra: 3x
+Cancelada por n motivos. Já reembolsada. Por favor, esqueça que eu existo? Não quero mais receber e-mails ou ligações a respeito!

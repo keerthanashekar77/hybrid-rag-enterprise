@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d8011977de9e1331ef6353d1ef622ef
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Desfavorável !!!
+
+REVIEW COMMENT:
+Achamos desfavorável pagar por um frete é ter o desconforto de buscar na agência dos Correios .

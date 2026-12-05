@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79ba63b5e2113df41f0097eb9e9d143a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o vendedor foi pontual na entrega , feita dentro do prazo combinado,e confiavel.

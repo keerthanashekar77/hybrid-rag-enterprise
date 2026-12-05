@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fe72f719dc088c3eaed6fda02b077c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor errada
+
+REVIEW COMMENT:
+Comprei o produto na cor laranja, foi enviado na cor vermelha, ate desanimei de devolver, o processo de troca sei que ia demorar, esse parceiro targaryen deveria ter avisado que a cor estava em falta

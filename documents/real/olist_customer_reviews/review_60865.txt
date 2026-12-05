@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7516b945750658964b64128d3de72de
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo seller 
+
+REVIEW COMMENT:
+Entregou antes do prazo, apesar de não ter o sabor escolhido, o seller foi atencioso, ligou no dia seguinte, me dando outras opções. Super recomendo, entrega a jato!

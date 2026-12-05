@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ecd8552c5fabe586455a849370b4198
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido totalmente errado, não tirei no correios,veio errado o produto 
+tive que ir aos correios,e já tinha pago o frete(CANCELAMENTO TOTAL)

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cd91ba388e06035714e1776db85ec11
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio sem nenhum problema, chegou antes do prazo estipulado e é muito simples para montar. Recomendo.

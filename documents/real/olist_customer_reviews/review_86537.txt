@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6584fc3ecce7158ef3a687466cfa1bb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Produto faz oq promete ...faz a leitura dos erros e apaga se necessario ...e chegou muito rapido...no meu caso 3 dias

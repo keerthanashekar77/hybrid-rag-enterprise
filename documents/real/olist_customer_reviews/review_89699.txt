@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4db34232e511af6c285aad652d4e5367
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O meu pedido era composto de dois produtos: pneu Maggion aro 17 110/90-17 60T Vipe e Pneu de Moto Maggion Aro 19 90/90-19 52T. O item: Pneu Maggion aro 17 110/90-17 60T Viper não foi entregue.

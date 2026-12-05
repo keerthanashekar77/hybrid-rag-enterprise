@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 633dfa0c56ae5c0c7f2e90620ad55b2f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+A lixeira serve só pra por contonete e algodão sujo muito pequeno

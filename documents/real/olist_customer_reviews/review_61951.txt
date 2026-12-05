@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eaf77fff2564e301d10b2a335babf44b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lamento informar que ainda não recebi o produto adquirido.
+Estou desapontado com as Lojas lannister. Sou cliente antigo e isto nunca aconteceu antes.
+Peço prontas providências

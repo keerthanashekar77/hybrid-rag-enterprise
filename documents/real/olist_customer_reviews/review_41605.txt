@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a430c3923f187d00e67e7fef037109d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mochila de.ótima qualidade..infelizmente aquele antigo problema...pago o frete e mesmo assim tenho que buscar minhas encomendas no correios...gerando mais custos..

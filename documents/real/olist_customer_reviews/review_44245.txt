@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b96cb3fd98ba13f5a573fc64dfe1ee10
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o pedido de uma referência porém chegou outra.
+Estou com dificuldade de resolver o problema.

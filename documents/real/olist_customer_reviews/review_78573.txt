@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62d68905605e2398997788c26b9e0096
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Gostei do produto, mas dois dias depois... Estava 60,00 reais mais barato.😐

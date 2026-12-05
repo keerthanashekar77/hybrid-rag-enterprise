@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c5db134eb6b1acaccc406e82f34b09f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto fragil, estrutura toda de plastico ressecado, desconfortavel.
+
+Não recomendo o produto.
+
+Mas vale ressaltar o ótimo atendimento da lannister e rapidez na entrega.

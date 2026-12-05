@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b24fab07cfb3ca5b34f71a8b9934fde
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olha pelo que eu vi e uma ótima empresa porém só não me agradou o fato da entrega que se prorrogou mais do que eu esperava

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d2ebd7492d92dfb6a5737ba33a58f920
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de má qualidade, de material frágil e diferente daquele ofertado.
+Não é sequer robusto e apresenta falhas na fabricação. Como faço para devolver?

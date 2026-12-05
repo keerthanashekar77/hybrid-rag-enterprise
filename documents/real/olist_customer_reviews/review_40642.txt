@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30db3beab6efd31f72732fb15c2862dc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esta loja tem um ótimo compromisso. A mercadoria foi entregue com semanas de antecedência. Os produtos chegaram perfeitos e bem embalados.

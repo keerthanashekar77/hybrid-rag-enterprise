@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36f4478e93bb401c1938f739d085591a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito recomendado
+
+REVIEW COMMENT:
+Nem todos os parceiros de baratheon são idôneos como este; Estou me incomodando com um Purificador de Água marca POLAR, adquirido através o baratheon..............

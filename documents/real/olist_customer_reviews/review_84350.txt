@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b44c0f4d0cdb8ae7289069d703ca6db8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incomplete.
+
+REVIEW COMMENT:
+Fiz o pedido de duas lumimarias e só recebi uma.

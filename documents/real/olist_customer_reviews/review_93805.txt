@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 867c38cfbcd204534450b238734e4bbc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo de entrega, produto entregue com segurança, bem embalado e em perfeito estado.

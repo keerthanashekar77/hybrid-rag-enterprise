@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d347a4ddae83c0b8a9438522ecb7dfb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido sendo dado como entregue, sendo que eu ainda nao recebi.

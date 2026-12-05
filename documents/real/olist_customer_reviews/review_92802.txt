@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ce4e38f4eadd993bb5b2e60bb7f7bec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bonita
+
+REVIEW COMMENT:
+Amei a mesinha, que pena que me confundir na cor, comprei achando que seria branca, mas é nude. mas tudo bem, muito bonita, vale a pena

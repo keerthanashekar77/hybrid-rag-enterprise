@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c9f4896350c87c2f785b1b8be767748
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra, o cadastro, recebi notificação de que o pedido foi entregue em uma unidade do correio, fui na u nidade e nao estava la. Aguardo retorno imediato, todos os itens estao acontecendo o mesmo

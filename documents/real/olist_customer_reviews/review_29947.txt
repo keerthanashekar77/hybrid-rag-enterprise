@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f54cd2c8e8986790a962e3657390e1d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim 
+
+REVIEW COMMENT:
+Bom dia!!
+Gostaria de saber como que vai ficar
+Como eu ainda não recebi o meu produto

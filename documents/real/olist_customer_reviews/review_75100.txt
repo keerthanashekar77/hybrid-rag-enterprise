@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cca79f1e5c4dcf95bfadc53c7a97b4ff
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Aquecedor a gas
+
+REVIEW COMMENT:

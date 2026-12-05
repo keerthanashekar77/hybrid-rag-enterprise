@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa8c7fad85e2310540569bdf67fb25b1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recebimento de produtos 
+
+REVIEW COMMENT:
+Recebi somente um dos produtos, falta um.
+Poderia mandar o código de rastreamento?
+Quando receber o outro produto farei novamente a avaliação.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56610fa87188c93ee5993a5e98a7b092
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apenas obtive uma informação errada e comprei um produto fora da especificação..mas no geral quanto a empresa e prazo nota 10..

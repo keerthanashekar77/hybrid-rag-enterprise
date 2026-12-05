@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1c8a4c31e8c7baecf7db50c988e5527
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao entregam produto
+
+REVIEW COMMENT:
+eu fui na lojas lannister pra comprar no site lannister pensando ser seguro mero engano, me enviaram embalagem com nota nao sei se e e verdadeira ,o produto nao veio e paguei a vista no dinheiro.

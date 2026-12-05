@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80a26b4ee1a6aff31f37986403491366
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo.
+
+REVIEW COMMENT:
+Recebi o produto com atraso(recebi somente apos reclamar), não veio o laudo da cadeira conforme a NR especificado no produto, não veio o manual com instrução para montagem e a base (pé) veio com risco

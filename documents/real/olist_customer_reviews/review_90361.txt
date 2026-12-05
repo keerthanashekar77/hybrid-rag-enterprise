@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02c5426a54d34d28a32088cf69167730
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de não ser profissional, o produto atende bem a pequenos reparos em casa, além do preço ser muito bom.

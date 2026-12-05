@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b96b124951ba9a116788b9008341ee9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não chegou no prazo, e não tem data para a entrega.
+Já pedi o cancelamento.
+Quero reembolso.

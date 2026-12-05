@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6199bf17a85a73b61d5e43a596b95b5b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma cadeira de escritório e está chegou no tempo previsto e é de muito boa qualidade

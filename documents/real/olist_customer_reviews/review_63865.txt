@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d20b2e2272e869dbdc7f194d98e76a9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O carregador é muito bom, carrega em poucos minutos e garante horas de telefone, para carga completa basta pouco mais de 1 hora.

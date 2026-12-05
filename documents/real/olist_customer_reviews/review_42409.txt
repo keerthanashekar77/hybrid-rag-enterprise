@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e210ce645469e7eb44209cb28f6bf097
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto pra receber no dia 31/01
+E recebo ele dia 11/01 . 20 dias antes

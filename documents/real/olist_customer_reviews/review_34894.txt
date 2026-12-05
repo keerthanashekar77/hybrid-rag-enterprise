@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7afbe6ef708d0ae150028f52512230ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto corresponde exatamente ao apresentado no anúncio, tais como cores, tamanho, textura...
+Muito satisfeita, recomendo!!!

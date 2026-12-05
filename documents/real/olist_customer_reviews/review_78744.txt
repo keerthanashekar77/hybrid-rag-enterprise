@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b870c394b01b5819a2df099f224b1cf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+aguardo retorno
+
+REVIEW COMMENT:
+Entrega rápida, produto bonito mas uma das mesas veio com um pé menor do que o outro. Estou aguardando a empresa resolver este problema.

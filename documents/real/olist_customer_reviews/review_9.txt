@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9bf720beb4ab3728760088589c62129
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+aparelho eficiente. no site a marca do aparelho esta impresso como 3desinfector e ao chegar esta com outro nome...atualizar com a marca correta uma vez que é o mesmo aparelho

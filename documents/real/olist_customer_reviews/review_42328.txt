@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1960bcbcb43dbc59b615f82547e10203
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Costumo receber os itens bem antes do prazo dado pelo site. mas como o Correio anda atrasado, desta vez foi no último dia previsto.

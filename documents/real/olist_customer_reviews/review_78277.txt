@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40e7e406d2aadf3fb95b04e41909b29a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Básico e Rápido
+
+REVIEW COMMENT:
+Produto bom, mas a embalagem feita para envio pelos Correios deixa a desejar. Pode melhorar.

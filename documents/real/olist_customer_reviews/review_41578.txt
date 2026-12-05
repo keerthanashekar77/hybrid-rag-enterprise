@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e25999bf7aaaa6030eae32f9ec7a7e3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto nessa loja e não recebi no status da loja consta que o produto foi entregue.

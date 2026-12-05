@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60d7d8686099e4682199966963c66ae2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Houve problemas
+
+REVIEW COMMENT:
+ enviaram um email falando que não tinham no estoque, eles deveriam confirmar se tinham ou não no estoque no momento da compra e não depois que efetuei o pagamento.Falta de organização no estoque

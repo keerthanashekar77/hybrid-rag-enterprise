@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56a879c57a3b6118c13d30799d1ae6a2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Pedidos anteriores foram recebidos. Somente essa ultima compra não foi entregue ainda.

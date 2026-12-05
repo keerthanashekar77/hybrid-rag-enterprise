@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70f814478ea3019fff8677f0aca6a54b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom!
+
+REVIEW COMMENT:
+O fichário é ótimo, gostei muito. O bolso que vem dentro é meio largo e não tem elástico, logo no transporte as coisas guardadas ali saem para fora... Mas tirando isso ele é perfeito

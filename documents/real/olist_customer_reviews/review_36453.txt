@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af07804a2d53e8639954baf97fbf803a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto cheio de defeitos. Já solicitei devolução do dinheiro, estou aguardando retorno

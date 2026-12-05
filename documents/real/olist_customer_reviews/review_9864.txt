@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47afd7b910ff2244e70dcaa59937755e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre compro na stark e as entregas sempre são na data prevista, as vezes ate chega antes

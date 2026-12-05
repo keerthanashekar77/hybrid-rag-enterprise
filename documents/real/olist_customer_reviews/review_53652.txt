@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b948dcaaa76c166e78628262127e680
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Furadeira Stanley
+
+REVIEW COMMENT:
+Produto ok. Loja muito rápida.

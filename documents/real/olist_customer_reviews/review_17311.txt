@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21d33068d3dfe0561f1b60cc9be732e8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Meu pedido
+
+REVIEW COMMENT:
+Fiz essa compra já tem quase um mês, e até agora ainda não recebi meu pedido.

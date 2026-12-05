@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc69158eb223d2e98bbaaba4c9f81c87
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já foi cobrado no meu cartão de crédito mas até o momento, não entregaram os produtos e agora?

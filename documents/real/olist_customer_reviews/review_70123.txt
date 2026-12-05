@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9359e6f27fbe7d1397c40031341540c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega Top
+
+REVIEW COMMENT:
+A entrega estava prevista para 16/08 e foi entregue em 08/08!!!!!!
+
+Excelente, produto chegou intacto!

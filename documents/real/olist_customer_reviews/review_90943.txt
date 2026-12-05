@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac07d522efe22ee864da5a49b3e87f06
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não é tão confortável
+
+REVIEW COMMENT:
+O produto não é tão confortável. Pensei q se ajustasse confortavelmente à cabeça e ao trapézio, mas não se amolda tão bem assim.

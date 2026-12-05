@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 438fe4022fc830fe3bb159983edd13d6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Remessa com valor alto
+
+REVIEW COMMENT:
+comprei 5 unidades de um mesmo utem e me foi cobrado 5 fretes. Terrivel

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b5afefbbcfd69807bab110d1ffe7cda
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+achei o prazo da entrega um pouco demorado...contudo, suponhoo que a greve dos caminhoneiros deva ter afetado de alguma forma...

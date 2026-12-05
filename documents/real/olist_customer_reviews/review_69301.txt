@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cba45d3fa18d26bd7c6935fca4449feb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+muito bom material super 
+
+REVIEW COMMENT:

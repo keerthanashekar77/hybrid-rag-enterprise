@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 763e7d05316c7defbead9bc116208b5f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega no prazo, o produto é bom, porem a embalagem durante o tranposte foi toda amassada com avarias... melhorar o serviço de entrega.

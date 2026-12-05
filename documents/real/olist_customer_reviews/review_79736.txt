@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9abe82df39e950e1e0c1a5969e22571e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto e até agora não me entregaram, nem me deram qualquer tipo de satisfação.

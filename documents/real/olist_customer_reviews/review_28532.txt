@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f143b4254265e2ee46406904b7a5b746
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto no prazo. Recomendo o vendedor , pois eles da Americana são compromissados.
+Obrigada!

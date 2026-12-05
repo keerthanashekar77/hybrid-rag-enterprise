@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbd10344065568345dadbd904bb51dc1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido
+
+REVIEW COMMENT:
+Já abri um chamado e não tenho resposta de quando terei o produto comprado.

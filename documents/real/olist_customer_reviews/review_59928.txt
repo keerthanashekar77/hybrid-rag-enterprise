@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9cf1b341e0a14fb94022101fa6c4604
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entregaram antes
+
+REVIEW COMMENT:
+Recebi com surpresa o produto bem antes do prazo definido na compra.

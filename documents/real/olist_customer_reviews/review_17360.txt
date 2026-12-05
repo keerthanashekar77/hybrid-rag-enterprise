@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b76914fad8489589b7eca037a01c7dc6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+Produto recebido com riscos, descrição do produto não condiz com a realidade.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45b3000bcd10464ac178f32cd783fc83
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive um pouco de dificuldade pelo fato do número da residência está incorreto. Nos deu tudo certo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8db6d994614bcc929d44d89152cee0a2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom prodito
+
+REVIEW COMMENT:
+O travesseiro tem excelente qualidade

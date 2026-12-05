@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 563374a910b848445e9d0d50a0d65bc7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demora na entrega
+
+REVIEW COMMENT:
+demora na entrega

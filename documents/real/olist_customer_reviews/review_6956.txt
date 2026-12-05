@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b2b9ac65739f66309f4ca13b999dc19
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+algumas informações do site do correio desencontradas diziam que o produto não havia chegado na unidade de minha cidade.

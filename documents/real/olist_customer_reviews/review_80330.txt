@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08ee9c1b1da47ffd2a7c7163aa134b16
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendaria pois fiz minha compra, efetuei o pagamento e após alguns dias recebi um email que os parceiros não entregariam na minha região.

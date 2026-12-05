@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d62a96c11871f278906a1123555fb9a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de qualidade, acabamento primoroso com bordado e entrega antes do prazo.Fiquei satisfeita com a escolha!

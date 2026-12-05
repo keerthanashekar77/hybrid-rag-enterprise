@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6aed65c2ae30760c5c950f95d1c124f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capa que comprei veio menor que o previsto, sendo que a marca do carro e o modelo era compatível na loja

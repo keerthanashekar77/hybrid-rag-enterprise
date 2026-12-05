@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbd68bde483e90e5e14a0d0e608b907f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chá seca barriga 
+
+REVIEW COMMENT:
+Chegou super rápido

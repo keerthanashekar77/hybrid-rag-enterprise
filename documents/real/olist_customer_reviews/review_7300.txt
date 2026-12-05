@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bea175d990526fa16d7d6d5ea071d065
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue pelos correios tendo que ser retirado... Pq os horários não batiam.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 070fcffce3b0a655482d4f5f11607599
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+loja Medidas Bolsa Grande: 32cm de Altura x 45cm de Largura x 24cm de Espessura
+realidade
+consumidor Bolsa Grande: 28cm de Altura x 38cm de Largura x 14cm de Espessura

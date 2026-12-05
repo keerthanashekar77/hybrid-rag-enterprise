@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84b178ef93e0b367f901d4263bee2a3a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Naara
+
+REVIEW COMMENT:
+Eubrecomendo

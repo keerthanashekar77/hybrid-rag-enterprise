@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad0f5b61c49281e7ccac5a986968f347
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não comprem na targaryen
+
+REVIEW COMMENT:
+A empresa terceira targaryen não é confiavel, eles vedem produtos que não tem, você paga, espera, não recebe e depois tem que correr atras de reembolso.
+Não recomendo de jeito nenhum está empresa, e a su

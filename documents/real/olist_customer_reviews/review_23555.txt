@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c169a9e130193e8343151c84accb258f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito recomendado.
+
+REVIEW COMMENT:
+Ótima compra. Produto entregue no prazo.
+Só fico muito injuriado com o imposto cobrado pelos governos.

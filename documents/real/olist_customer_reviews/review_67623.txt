@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d351ad232c9e018edafa9f34f5d03e63
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+produto não veio conforme o comprado.

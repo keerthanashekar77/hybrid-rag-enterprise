@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3320c7579b87d355511ba06b4d18aa4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atende as especificações. É bem simples, mas condiz com o valor. Ficou bonito na cama.

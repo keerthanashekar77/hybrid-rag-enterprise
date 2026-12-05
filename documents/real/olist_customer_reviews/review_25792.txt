@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc4575ec6755d4f1d79ddd2f12b80b12
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A rapidez para resolver a troca me deixou bem feliz. Sem burocracia e com bastante eficiência.

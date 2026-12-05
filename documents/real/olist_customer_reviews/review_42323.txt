@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dba8b25261a1f7f5e1f32b1203796812
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabenizo pela eficiência e comprometimento, do vendedor com o cliente. Além do produto corresponder exatamente ao que diz o anuncio, a entrega do produto superou minha espectativa.

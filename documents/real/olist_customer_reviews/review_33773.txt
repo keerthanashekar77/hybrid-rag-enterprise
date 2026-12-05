@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: facbf3a7042565f608ce5dd2f5ca7c9b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relogio
+
+REVIEW COMMENT:
+Muiuo boa

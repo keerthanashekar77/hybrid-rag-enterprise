@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a15d904c9e9cfb9f11a9752fbf1b6a7d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+comprei um botox plastica dos fios e me entregaram uma progressiva da zap, muito insatisfeita ...primeira vez q isso acontace

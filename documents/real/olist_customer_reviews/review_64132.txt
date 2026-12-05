@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a8fb2a3a77dab1c301506cd5af2e845
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue, ate a data também não foi ressarcido o valor não gostei pois se não tem o produto não coloque a venda.

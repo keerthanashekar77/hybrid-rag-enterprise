@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17b3a989f0a87769c633d0ed07ad1319
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+A tinta não é de qualidade boa, entupiu a cabeça dos bocais de tintas da impressora.

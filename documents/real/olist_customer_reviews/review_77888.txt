@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4986bb2932a43462ff2ff1751af9ae5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Atende o esperado!

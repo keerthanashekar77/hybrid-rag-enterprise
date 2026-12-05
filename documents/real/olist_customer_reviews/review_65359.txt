@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16d353779b7e746727313fe0b83a5cb3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otimo
+
+REVIEW COMMENT:
+produto chegou em bom estado, e a qualidade bem superior a algumas que jah comprei , percebece que e bem mais resistente

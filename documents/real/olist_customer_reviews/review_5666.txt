@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f70f315a383a7e0d4f253107b5b34173
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+não recebi o que comprei
+
+REVIEW COMMENT:
+no site comprei o produto o original embalado, inclusive com o preço maior, porem recebi o produto desembalado, enrolado em plastico bolha muito diferente do original, diferente do que comprei..

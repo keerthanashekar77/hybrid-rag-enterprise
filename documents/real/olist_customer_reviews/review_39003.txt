@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76575700bd0fef8974ff82601ad505bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ainda não chegou
+
+REVIEW COMMENT:
+A tercerizada me enviou email culpando os correios...

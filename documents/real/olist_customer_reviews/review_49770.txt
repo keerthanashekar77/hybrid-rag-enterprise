@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e67084522c92fecab73ff064333c4d62
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou muito satisfeito gostei do produto recomendo a lojas americanos 
+Vou continuar acompra com você

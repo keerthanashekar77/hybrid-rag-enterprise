@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d61e9970cfb1669c490645d74bf7405
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega super rápida
+
+REVIEW COMMENT:
+lannister está de parabéns, entrega super rápida.

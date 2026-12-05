@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ded176f58e62a0b64346e4aed245ccd1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+melhor custo beneficio de produtos semelhantes disponiveis no mercado

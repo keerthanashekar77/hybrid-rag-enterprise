@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 599e2a8d1c0c82f50ac6d898c2efaa94
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito ruim a entrega do correios... No site constava 3 tentativas de entrega e os correios não deixarem nenhum aviso de entrega em minha caixa de correio...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72e2c4bbd8ad5d2eec29b795d95afbe2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Prazo muito longo
+
+REVIEW COMMENT:
+A entrega foi realizada no prazo estimado, mas a compra foi realizada no dia 16/ 04 e a entrega no dia 06/06 quase 2 meses e não tinha opção do frete mais rápido. O site poderia rever essa política.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f1657174bf9b83165da972c16b656f5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+Paguei o frete, porém, não vêm em casa o produto, outra coisa a foto do produto foi uma, o que foi entregue foi outro produto. Que por sua vez não veio pronto pra ser usado, tive que cortar pra usar.

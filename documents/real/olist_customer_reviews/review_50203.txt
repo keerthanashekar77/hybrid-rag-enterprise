@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1c6a8e793edfe92994affd611b92aa9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+exelente
+
+REVIEW COMMENT:
+por ser a primeira compra não tenho o que reclamar ,foi bom de compromisso.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f705be88be989c7560bc8dfd5d79dcc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mesinha veio muito bem embalada, em perfeitas condições. Dentro do prazo, tudo correto.

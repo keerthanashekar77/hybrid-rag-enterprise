@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b703b9bca2536eca02a03e9f8f00fc47
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prazo de entrega para o dia 22/08, porém ate o momento não me entregaram o produto

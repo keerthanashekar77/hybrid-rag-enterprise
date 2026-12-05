@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2591f6277be80b0c25627c745ec900c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Paguei e não recebi 
+
+REVIEW COMMENT:
+Essa loja nunca mais

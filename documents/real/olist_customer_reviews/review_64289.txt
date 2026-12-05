@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0759c200a1d9ec728ba380676bccb583
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Naorecebi minha encomenda
+
+REVIEW COMMENT:
+Não recebi minha encomenda e a mesma conta como entregue. Estou tentando contato com o vendedor e até o momento não tive retorno.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 896b228e1623e6b8f20f2b3782750d48
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não funciona 
+
+REVIEW COMMENT:
+O mini scanner não esta funcionando, preciso fazer a troca do produto

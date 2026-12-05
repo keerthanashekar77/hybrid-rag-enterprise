@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31db4f9c6c262ac89aab6f7e4c9014e7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recebimento tardio
+
+REVIEW COMMENT:
+Só recebi o produto após intervenção do Procon. Eles cancelaram a compra e abiram outro pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a20162c1b120bf3cb5ebc263197504b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o que comprei
+
+REVIEW COMMENT:
+ao realizar a compra de uma cortina tecido blackoute conforme foto do anuncio, e recebi uma cortina de plastico, nada parecido com a foto do anuncio, sempre comprei na baratheon e isso nunca aconteceu

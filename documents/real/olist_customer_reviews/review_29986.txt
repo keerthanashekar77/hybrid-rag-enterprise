@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 728795566669c2f36ab5118fcde3af33
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+targaryen 10. lannister 0.
+
+REVIEW COMMENT:
+Comprei o produto em Junho. Após pagto disseram q não tinham o produto em estoque e propuseram vale ou dinheiro em 10d úteis.
+
+Vencida pelo cansaço, refiz a compra e deu certo 2 meses depois.

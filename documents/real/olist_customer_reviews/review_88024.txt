@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94c5693f7d8c98da89c3d014fc936bb0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Modelo do relógio
+
+REVIEW COMMENT:
+O modelo que eu buscava era um maior do que o comprado. Como não tinha uma imagem do relógio no pulso de alguém, não ficou claro o modelo e gerou esse engano.

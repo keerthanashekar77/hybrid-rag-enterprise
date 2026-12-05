@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a75fbfdd0e2d8c9285edc0b65879551
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido entregue errado.
+
+REVIEW COMMENT:
+Fiz uma compra de um produto e recebi outro produto.

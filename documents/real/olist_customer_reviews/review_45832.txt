@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3aae1141577275792d2c2b724f49819
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto que eu pedi não foi entregue, entregaram outro no lugar,
+Falta de respeito da loja lannister com os seus clientes!

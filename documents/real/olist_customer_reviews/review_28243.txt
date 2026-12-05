@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c7cad7063cd09133cd0e5a5ee540de3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Mas os botões são fracos na pressão de fechamento

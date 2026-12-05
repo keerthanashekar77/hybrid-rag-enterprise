@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ee3c291219411d6da1a62f056058fec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 10
+
+REVIEW COMMENT:
+Sempre me atendendo com maior responsabilidade esse site, adorooo.

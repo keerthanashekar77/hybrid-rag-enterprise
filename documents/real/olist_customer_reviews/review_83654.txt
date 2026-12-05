@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 494fa4e20c0a57c2f565a2d43a41462b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto Ruim
+
+REVIEW COMMENT:
+Relógio com Defeito

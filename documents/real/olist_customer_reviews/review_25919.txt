@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fc913ded51851d30a7ee9413e77d3c9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Recebi o jogo bege o vermelho ainda nao

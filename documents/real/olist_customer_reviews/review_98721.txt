@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cff282aa6b1661a8b29c0c790c42e5ff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio tudo bem embrulhado, chegou no dia informado, ótimo produto . Recomendo!

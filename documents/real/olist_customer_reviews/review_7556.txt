@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f149cfaf9ec98e580e5cf5e000b5aaa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo
+
+REVIEW COMMENT:
+desejo o ressarcimento do valor pago e não quero o produto.... me enviaram um produto totalmente diferente do solicitado além da cor ser cinza e não preto o modelo veio para um carro diferente do meu

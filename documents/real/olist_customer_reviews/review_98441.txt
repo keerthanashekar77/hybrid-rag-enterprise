@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 162b2345ef3cc0551c0a32058840a2ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+Estou preocupado, pois até agora não recebi o produto, e nem fui comunicado o porque está atrasado.

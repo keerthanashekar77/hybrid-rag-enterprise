@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8210bb31459a84e6b7e5c42367d1c127
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade incompleta 
+
+REVIEW COMMENT:
+A propaganda é uma caixa com três pipetas, mas me enviaram apenas uma pipeta.

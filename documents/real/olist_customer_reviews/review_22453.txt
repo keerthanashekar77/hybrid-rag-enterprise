@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf73701b5b5b3896c9530b11ec89e8d9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto excelente
+
+REVIEW COMMENT:
+O produto é ótimo, minha única reclamação e sabre a entrega, que não foi feita na minha residência

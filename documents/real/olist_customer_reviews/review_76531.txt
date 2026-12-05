@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e5b80a664dfaad7f64dafff8e8d018a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+foi entregue uma cadeira antes do prazo porem ate o momento nao recebi a outra

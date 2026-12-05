@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0250c3964e5ca77ecac2db28d78aa89f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa compra
+
+REVIEW COMMENT:
+Gostei da capa do Xbox

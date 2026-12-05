@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bad80abf6bc799b1c731a90f1a761689
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recebi pedido incompleto
+
+REVIEW COMMENT:
+Foi entregue somente parte do pedido, sendo que os produtos eram da mesma loja

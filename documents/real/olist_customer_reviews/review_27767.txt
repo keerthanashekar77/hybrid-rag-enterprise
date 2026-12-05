@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 981ce71403e17f9540c416f431a7c6d2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O parceiro lannister (targaryen) cancelou a compra e até a presente data a lannister não me informou como devo proceder para a restituição do valor pago.

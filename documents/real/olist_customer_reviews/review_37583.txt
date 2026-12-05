@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4387477eec4b3c89b39f3f454940d059
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+tranquilo
+
+REVIEW COMMENT:
+chegou um dia depois do prazo, mas em perfeito estado.

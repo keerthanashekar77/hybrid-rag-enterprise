@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1f07bd016a804b8e38ba7dcbe65d663
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+BOA COMPRA E ENTREGA MEGA
+
+REVIEW COMMENT:
+Ótimo custo benefício . Muito satisfeita!

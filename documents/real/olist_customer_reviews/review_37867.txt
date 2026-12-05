@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04c377db9e026afed8d38404a910c00f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto, adorei, chegou antes da data prevista para entrega, porém tive que ir buscar nos Correios e só me comunicaram isso 1 dia antes do produtor retornar para o fabricante.

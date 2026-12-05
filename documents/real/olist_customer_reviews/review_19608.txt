@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 671ac88df4b1b29a8c7a049140189bcd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+Ainda não entregaram o produto (data máxima de entrega já esgotou). Espero que mesmo com atraso eu receba o produto. Não houve nenhuma informação por email ou telefone, o porque da não entrega.

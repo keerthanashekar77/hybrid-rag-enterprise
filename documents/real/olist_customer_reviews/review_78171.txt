@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 735ad119a24ea4a9d6fbfcd9f296920a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A equipe targaryen entrou em contato comigo e mostrou que respeita os clientes

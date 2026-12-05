@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3794a8409797f2c05b177f54e4105c69
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incorreto
+
+REVIEW COMMENT:
+O produto comprado não foi o recebido,estarei entrando em ctt com o vendedor.

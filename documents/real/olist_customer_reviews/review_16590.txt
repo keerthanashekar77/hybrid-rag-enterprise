@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06d4759251d186697714a0c1a3fccb0c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendado
+
+REVIEW COMMENT:
+boa boa noite . o tablete esta travando muito

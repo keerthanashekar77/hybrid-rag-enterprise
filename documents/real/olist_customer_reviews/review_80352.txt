@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e313e28672ccec17e6e1612899299623
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Suporte tv
+
+REVIEW COMMENT:
+Gostei do produto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 493df4388d821e8fe154543cceafa20d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Tamanho
+
+REVIEW COMMENT:
+O quadro na foto parece ser muito maior do que realmente ele é.

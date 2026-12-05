@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c077fbe69b84abe12774536d0904060
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+Adoro stark entrega sempre bem antes do prAzo.
+Produtos ótimos

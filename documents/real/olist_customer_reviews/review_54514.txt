@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91dfad2e79a07e06a4b6d53c206cef28
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O kit de cloreto de magnésio vale mais a pena do que comprar individualmente nas farmácias e drogarias.

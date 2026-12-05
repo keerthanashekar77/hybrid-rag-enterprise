@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c15e9447787185951cc99a3f69a8f7dc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+No fim o prazo acabou sendo de 30 dias, bem mais do que o anunciado

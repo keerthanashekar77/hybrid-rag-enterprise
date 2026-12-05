@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4eed0937529c145938bdfcb03ed14d2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito, obg.
+Recomendo muito e serei um cliente muito presente.
+Estou, satisfeitissima.

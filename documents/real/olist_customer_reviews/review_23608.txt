@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21adb757aaef1f7f6240352b33d30e5a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega sem informações
+
+REVIEW COMMENT:
+Apesar dos produtos da loja serem de bom custo, o tempo da entrega e a falta de informações para o cliente sobre o andamento do pedido, deixa muito a desejar. Infelizmente não recomendo a terceiros.

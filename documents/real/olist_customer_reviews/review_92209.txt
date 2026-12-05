@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46ee6eaca194413758f200a6974b7e4d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Propaganda enganosa
+
+REVIEW COMMENT:
+No anúncio diz 240 capsulas mas só recebi 120, caracterizando assim crime de propaganda enganosa de acordo com o artigo 37 do código de defesa do consumidor

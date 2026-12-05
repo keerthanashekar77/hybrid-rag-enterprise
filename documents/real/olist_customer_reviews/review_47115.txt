@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c401a80efe63c34dbd890d19e79311a7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Insatisfeita apenas em ter tido que ir retirar nas agências dos Correios, uma vez que paguei pelo frete.

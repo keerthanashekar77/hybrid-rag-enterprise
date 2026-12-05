@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16c4802ea5c28830deef826f1f0b6941
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em meu pedido dizia na publicidade que teria uma trena 2m. A trena não veio!

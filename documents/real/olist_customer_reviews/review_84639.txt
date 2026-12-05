@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39dafb020b5e77c237041b88569db7b0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O hub que recebi não funciona com meu Apple CD Player externo, ou seja, não é um multiplicador de porta USB.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ca4f0c14bd70b836b3f05d6e115860d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um kit de 3 produtos e foi entregue apenas 1. Propaganda enganosa!

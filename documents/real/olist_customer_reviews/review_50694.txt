@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fba572d64e0fa6d6bbfdd06b5704e6c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz uma compra e não foi feita a entrega no dia marcado, estou aguardando uma resposta!!
+Grata fabiana

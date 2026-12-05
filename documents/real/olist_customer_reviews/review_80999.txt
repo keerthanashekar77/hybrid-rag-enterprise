@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ea1a4c03356983fb0ac9ab44a7b03cf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mesmo sendo em periodo de fim de ano. Achei muito rapido o atendimento. Obrigado.

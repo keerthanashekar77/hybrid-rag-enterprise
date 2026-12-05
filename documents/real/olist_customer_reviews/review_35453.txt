@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: faf5353e864ae43e76a472b039d0a1a2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei dias sem uma posição do status do produto , informando que algo de errado aconteceu na entrega

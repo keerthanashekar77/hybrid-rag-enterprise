@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d05843f19339db42477d8855fa69026d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tive que ir buscar 
+
+REVIEW COMMENT:
+A transportadora informou que eu estava ausente em casa, sendo que passo o dia todo em casa não teve nem opção de ligar para reclamar ..

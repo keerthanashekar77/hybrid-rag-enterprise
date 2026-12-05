@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f4f4efff28e8872522bbba90393b7df
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A data de entrega do produto era até 6 de dezembro e o produto chegou no dia 22/11/2017, bem adiantada.

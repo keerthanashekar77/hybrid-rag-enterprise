@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c81bd857bc1711b4f9cba7c927f16144
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Acredito que esteja atrasado em decorrência das greves.

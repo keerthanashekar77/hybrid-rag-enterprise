@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51759d8321ae577fc2d577b976f8130f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi
+
+REVIEW COMMENT:
+Está perdido nos Correios.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bde5784e34d5ba860afb5f85d4d97433
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega Rapida
+
+REVIEW COMMENT:
+Produtio chegou bem antes do previsto, a garrafa chegou sem nenhum problema aparente agora farei o teste de uso para saber se a garrafa é boa.

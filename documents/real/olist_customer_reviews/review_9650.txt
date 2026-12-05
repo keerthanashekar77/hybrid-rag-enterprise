@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce42a8b69a1f006400c700bb5616f736
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Demora na entrega 
+
+REVIEW COMMENT:
+Até hoje nso5tecdbi eu produto e é bem satisfações

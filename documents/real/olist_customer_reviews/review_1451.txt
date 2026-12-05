@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26466061ecf0630db081aea8581b871b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Defeito
+
+REVIEW COMMENT:
+O produto chegou bem antes do prazo, mas com defeito, veio quebrado o lugar de fazer o encaixar. Muito bonitinha, mas frágil. Tentei realizar a troca pelo site e não consegui.

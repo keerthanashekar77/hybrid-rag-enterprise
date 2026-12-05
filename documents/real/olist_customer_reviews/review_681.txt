@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e87c331d21a3fb3085079a9b32f4a56c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+Gostei muito , o objeto veio o mesmo comprado, já comprei em outras lojas e veio outra cor ñ Gostei! Com lannister tudo ok.

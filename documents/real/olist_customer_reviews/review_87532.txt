@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5e55d131e51bd5f0dccc56c9096a951
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Paguei duas luminárias e recebi só uma, estou tendando devolver desde o dia que recebi mais ate agora nada

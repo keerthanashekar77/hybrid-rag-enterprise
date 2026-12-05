@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8464791b649258bd1807650cc155014
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom custo beneficio 
+
+REVIEW COMMENT:
+O tapete chegou e a qualidade é boa.

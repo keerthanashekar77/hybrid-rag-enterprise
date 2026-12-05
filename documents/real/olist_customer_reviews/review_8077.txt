@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b77da58943f12a6562df928e821440c9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Solicitei o cancelamento 
+
+REVIEW COMMENT:
+Em função da voltagem não ser a da minha região solicitei o cancelamento da compra... Estou aguardando o estorno do valor pago no cartão.
+Grato

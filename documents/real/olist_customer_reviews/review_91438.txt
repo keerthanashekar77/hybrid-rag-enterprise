@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f9c46986c8990debd941ac4f936e95d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo
+
+REVIEW COMMENT:
+Produto entregue no prazo, material muito bom, já veio montado conforme descrição do produto no período da venda.

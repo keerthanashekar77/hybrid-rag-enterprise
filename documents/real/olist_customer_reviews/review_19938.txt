@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2ba84b9fda1f36c6b2ae25097ef72e0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi super rápida, está de parabéns. A bolsa é bonita, mas eu pensava que o material era melhor.

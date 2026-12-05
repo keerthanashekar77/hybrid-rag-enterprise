@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1414100e5e04a4b7a2ddb9b080ec71b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pelo código de rastreio que foi disponibilizado pra mim diz nem chegou na unidade do Correios do meu município
+Já passou do prazo de entrega.

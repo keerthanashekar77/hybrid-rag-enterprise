@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97b75ddaf041b0f141f0dc8617f58661
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Simplesmente vc paga por 2 produtos mas a loja/site entrega um e te cobra pelos 2.
+Impressionante!!!

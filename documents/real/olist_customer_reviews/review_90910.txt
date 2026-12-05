@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f07589f27657a39d2d7cba90c38cd654
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Paguei o frete mas não recebi em casa tive que busca nos correios ,longe da minha casa

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5f692a4e47f015faa3f8a9b9d36aa03
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima compra, o prazo era para o dia 28, e chegou no dia 10.
+Eu paguei a entrega econômica. Super recomendo essa loja.

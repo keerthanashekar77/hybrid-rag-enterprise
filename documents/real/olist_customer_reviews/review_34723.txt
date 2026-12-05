@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e8c191415aece16ba1ac896f535b484
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Enganado
+
+REVIEW COMMENT:
+O produto foi roubado no dia 24/04/18 no correio e a loja não se prontificou em enviar um novo.

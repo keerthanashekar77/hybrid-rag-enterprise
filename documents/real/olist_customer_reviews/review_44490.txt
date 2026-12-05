@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42006f4285a74fe6aeef976170d01e60
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+0
+
+REVIEW COMMENT:
+A loja vende um produto muito caro mas a qualidade é péssima

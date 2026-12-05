@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9127430dbed91fff9f8be5b50f3c808
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+uma loja muito seria o que vende,cumpre com prazo direitinho 
+otima

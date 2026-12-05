@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cec0dfdf4408bef61c7d93b02a41f92c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssima impressão
+
+REVIEW COMMENT:
+A foto do KDT está com chuveirinho e o meu veio sem o chuveirinho, logo não é o mesmo produto. Houve outro problema... me pareceu má-fé da loja, mas como meu porteiro cometeu um erro, então....

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ddeb5159e6cdaa562843c1e6b32ba84
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A única divergência que eu tive foi a atualização do site que não acompanha a logística. Achei que o produto iria demorar para chegar. Fiz um pedido de cancelamento, mas recebi o produto no mesmo dia

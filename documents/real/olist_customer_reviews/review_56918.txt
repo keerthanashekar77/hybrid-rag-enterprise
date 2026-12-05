@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d199bccd68b67266244fd9e225d6f77e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou insatisfeita com o produto comprado...
+Não era oq estava na descrição...
+Na descrição estava escrito rolo e não um pedaço q não dá para fazer nada...

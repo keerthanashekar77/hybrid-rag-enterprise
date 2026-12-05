@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fa1a852a56406283704f49720016285
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde.
+Até hoje ainda não recebi a minha compra.
+Tentei entrarem contato com vocês e não consegui.
+Quero que seja devolvido o valor pago, ou a mercadoria com urgência. 
+Aguardando o retorno.

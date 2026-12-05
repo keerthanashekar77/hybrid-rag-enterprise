@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc8af8ba87a87d3c5210f3ad3de3f659
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue e nem ligaram para avisar o motivo de não ter acontecido a entrega

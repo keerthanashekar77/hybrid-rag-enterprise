@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d90d600c94da3f52f85add77a68fef1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito demorada. Compro muito na Net e por morar em uma região metropolitana todos chegam no máximo em uma semana.

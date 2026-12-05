@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2db03cab424d6d9008c2dce7d6757ef1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Fiquei satisfeito com o produto adquerido, atendeu a minha expectativa.

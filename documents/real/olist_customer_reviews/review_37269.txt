@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a02df0db15a7e4f1ba462a2b939a532
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu produtô, a data de entrega era de 09/11/17.
+Gostaria de saber o que aconteceu com meu produto.

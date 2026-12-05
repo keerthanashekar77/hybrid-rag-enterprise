@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ed4df9e21def5033d20475c0e568c92
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega errada
+
+REVIEW COMMENT:
+Eu adquiri 2 (duas) unidades do produto, mas só enviaram (1) uma, porém na NFe enviada na caixa diz que foi faturado 2 (dois) produtos e foi debitado no meu cartão o valor total compra. Como resolvo?

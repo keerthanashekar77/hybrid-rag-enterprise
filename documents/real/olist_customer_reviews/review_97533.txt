@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 960f1dc42251b4fdfa41d260f5c8e3cf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Os quadrinhos são lindos...

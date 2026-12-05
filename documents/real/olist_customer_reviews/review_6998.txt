@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bde06a769a934fd5e54ef3a8019a4e72
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de respeito com o consumidor! Até a data de hoje, 29/01/2018, não foi feita a entrega do produto.

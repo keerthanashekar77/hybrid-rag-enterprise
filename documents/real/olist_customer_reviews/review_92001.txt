@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab7c89dc1bf4a1ead9d6ec1ec8968a84
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+Comprei um produto de uma marca e recebi outro inferior ao que comprei sem falar que me cobraram frete é tive que pegar no correio

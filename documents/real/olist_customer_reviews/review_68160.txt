@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea9b4bd2f02654a60504474278dc2325
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não corresponde
+
+REVIEW COMMENT:
+Comprei uma garrafa que era pra ser térmica e de térmica não tem nada

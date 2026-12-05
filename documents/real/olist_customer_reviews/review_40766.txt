@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c739ac8f7823321ba2afe6f94dde28c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+vendedor rapido na entrega, o produto veio como descrito no anuncio. nota 10 pro vendedor

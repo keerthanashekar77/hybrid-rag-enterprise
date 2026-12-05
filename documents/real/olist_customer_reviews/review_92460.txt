@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a57b61de931e82f09abf18a41271ac0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+O produto recebido é diferente e inferior ao adquirido.Não confere com as especificações anunciadas.

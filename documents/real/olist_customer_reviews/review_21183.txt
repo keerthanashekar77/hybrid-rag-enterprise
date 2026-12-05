@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 676c554a88771af1264e81fa10e7e760
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionado
+
+REVIEW COMMENT:
+A pergunta é, quando vcs irão entregar a minha mercadoria que já foi paga?

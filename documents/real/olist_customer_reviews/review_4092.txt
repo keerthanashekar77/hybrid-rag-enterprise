@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf3953190a955e0f2e4a8552279713b8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido entregue foi diferente do da imagem do produto da venda. Inclusive produto foi removido do site depois da entrega.

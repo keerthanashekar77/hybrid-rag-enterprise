@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f6e9699013cd3929f5afc72ee8af297
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+boa compra
+
+REVIEW COMMENT:
+boa compra, agora só acompanhar os resultados

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07440dff5293ea24c5fac25a473c2eef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Sempre comprei nas lannister é essa foi a primeira vez q comprei e não recebi a mercadoria

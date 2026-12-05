@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d08bba6d656adbdc54eaf30b29532e89
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega faltando
+
+REVIEW COMMENT:
+Comprei dois produtos na loja só veio um. É no site está dizendo que foi entregue os dois. Fiz a reclamação a 4 dias e ainda não tive resposta.

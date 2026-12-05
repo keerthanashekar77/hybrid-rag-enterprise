@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ede510a059fd07ccec20bff19a227fa3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não emitiu nota fiscal do produto, produto pago em 25/10/2017 - Hoje: 13/11/2017.

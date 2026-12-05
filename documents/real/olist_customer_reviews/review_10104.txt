@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bbc42789eb069b08765ebadaeee4e71
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+produto devolvido 
+
+REVIEW COMMENT:
+o meu produto foi devolvido do correio quando fui pegar e até o momento não recebi

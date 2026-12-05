@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca70cf8792727da384ba1b6e384cfbf6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recebi produto com defeit
+
+REVIEW COMMENT:
+Recebi o produto com defeito! Como proceder para devolver? Aguardo orientação.

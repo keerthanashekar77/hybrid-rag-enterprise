@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1af064a7e948651d963cb35703ae3a55
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi enviado um produto que não corresponde em absolutamente nada com oque comprei.
+Com fortes indícios do engano ser proposital.
+Nem mesmo em sites de televendas menos expressivos, ocorreu tal fato.

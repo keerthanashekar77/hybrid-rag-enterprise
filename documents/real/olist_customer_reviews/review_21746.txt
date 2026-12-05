@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 611793bc968aac5d1a9c623d1ab8aea6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bacana
+
+REVIEW COMMENT:
+Não é o que espera, mas dá para usar.

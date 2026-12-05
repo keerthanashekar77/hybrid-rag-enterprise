@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 302a306110f1644dba1d952dc291fd4c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou a metade do pedido, ou seja, as fronhas em número de oito da cor bronze não foram enviadas.

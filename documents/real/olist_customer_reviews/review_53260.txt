@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf5bcd59f69c6840dc0f1d9732abf47d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não terminamos de monta-las, mas eu acho que está tudo correto, recomendo a loja.

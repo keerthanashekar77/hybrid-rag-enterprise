@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c355e2913545fa6f72c40cbca57729e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Frete desproporcional
+
+REVIEW COMMENT:
+Ao comprar 11 lixeiras, tive que pagar o frete individualmente, como se tivesse comprado apenas 1 lixeira. O stark poderia ter montado 1 caixa maior com as 11 lixeiras dentro que seria mais barato

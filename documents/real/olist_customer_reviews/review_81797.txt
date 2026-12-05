@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b4f6e77a7bfc8aaecb66219bac6b9eb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom produto.
+
+REVIEW COMMENT:
+Gostei da compra, mas a descrição do produto quanto ao seu material, não é verdadeira.
+Pela burocracia na troca, prefiri ficar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a49eefb9e76ce92c81ef0dde4a431ff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esperei semanas para o produto chegar e quando o prazo da entrega acabou, recebi um email dizendo que teve problema com a entrega.

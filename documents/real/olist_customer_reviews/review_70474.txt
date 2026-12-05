@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c2cc9644e4c9bb77092c7971cc436bc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quem embalou devia ter colocado o produto em pé e não deitado, pois o referido produto vazou da embalagem!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9b7d628e6897f747062f1e7236cf4e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra de relógio masculi
+
+REVIEW COMMENT:
+Lindo relógio, perfeito...muito elegante...meu marido adorou!

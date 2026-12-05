@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f30d59d024a381d49e85a1ecfe0d79c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não é original 
+
+REVIEW COMMENT:
+O produto é bom, porem é vendido como se fosse da Sony (original) mas na verdade não é original e sim uma réplica.

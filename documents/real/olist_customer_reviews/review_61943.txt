@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee72ce44903a7907d3c84f46ef2dd863
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo!!!
+
+REVIEW COMMENT:
+Recebi o produto em perfeitas condições e dentro do prazo.

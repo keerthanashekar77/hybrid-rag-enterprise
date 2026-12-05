@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0966b61e30c4a07edbd7523f59b3f3e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto
+
+REVIEW COMMENT:
+Comprei o produto e depois eles informaram que não tinham no estoque, mas no site da lannister ele continuava disponível para venda. Já solicitei o cancelamento da compra, porém não obtive resposta.

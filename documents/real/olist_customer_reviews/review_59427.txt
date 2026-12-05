@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dafd881e3f2e32e13a60a0bad4547004
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+feedback
+
+REVIEW COMMENT:
+Muito bom este feedbeek de entrega

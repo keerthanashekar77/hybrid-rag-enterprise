@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af4b4e5e7cc290c42e0935df9ff3479c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto entregue foi muito inferior ao da foto demonstrativa do anúncio. DEVOLVI

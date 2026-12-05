@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cc217cdcf3d4c3aec8a027679e21f89
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recomendado
+
+REVIEW COMMENT:
+os parceiros da lannister são ótimos mas ainda estou esperando o produto que comprei

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31938103922393f681c7f0c0fc14cd20
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mercadoria quebrada
+
+REVIEW COMMENT:
+O produto chegou com a voltagem errada e quebrado. Aguardo a troca da mercadoria.

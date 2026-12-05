@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9a703ce4f5ae752f1ea894775d250ff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto chegou quebrado
+
+REVIEW COMMENT:
+Produto chegou quebrado e não consigo realizar a troca pelo site da loja.

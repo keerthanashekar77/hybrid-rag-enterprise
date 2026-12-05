@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 115faf732ae2a6adbc96dc35069621e5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cuidado com a imagem
+
+REVIEW COMMENT:
+A única observação é que se trata apenas de um teimosinho, o que pela imagem parece que receberá dois.

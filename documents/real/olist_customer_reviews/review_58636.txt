@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19b99fd79d81fab77d8b7ba4f7a5c799
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Desconfie duplamente
+
+REVIEW COMMENT:
+Duas coisas inquietantes: na nota fiscal só consta 1 frasco, deveria ser 6; a inf. nutricional dá 100% de V/D por cápsula e o modo de usar recomenda o consumo diário de 2 cápsulas.

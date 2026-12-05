@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a30a8067bca018fab5817eb471ac44f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O.produto se encontra nos correios so fizerao uma tentativa e eu estou viajando gostaria de saber se tem como algum dos meus sobrinhos pegar o mesmo

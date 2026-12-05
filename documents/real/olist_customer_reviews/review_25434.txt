@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33a26356ae145bf4a27c25447e5d1f01
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito!
+
+REVIEW COMMENT:
+Se contar ninguém acredita! A capa chegou ANTES do smartphone, ambos foram comprados no mesmo dia, mas a lannister nem emitiu a nota fiscal ainda.

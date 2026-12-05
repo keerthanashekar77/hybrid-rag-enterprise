@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ec6546881c0f5dbc6fc2054c706c3ce
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei 
+
+REVIEW COMMENT:
+Super indico, empresa top...

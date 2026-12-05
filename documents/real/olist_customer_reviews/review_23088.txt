@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35ee767c6d8dd29df4b683ac20d34c9b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Prazo
+
+REVIEW COMMENT:
+Há diferença de prazo de entrega.

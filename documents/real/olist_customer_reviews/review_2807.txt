@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fd59975900e997c6785ec9da06787aa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+nao foi o esperado
+
+REVIEW COMMENT:
+no mostroario e um e o produto e outro

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae7c4721024efe600df6ac3fa7e52c58
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com nota fiscal, abaixo do preço da concorrência, entregue antes do prazo especificado

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db8f21db0519c6ab351e3bbf641439ca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima qualidade 
+
+REVIEW COMMENT:
+Carteira veio conforme anunciado e é de ótima qualidade, recomendo!

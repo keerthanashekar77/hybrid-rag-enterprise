@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47241d51bf3749ec7ad04962507ac2df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente 
+
+REVIEW COMMENT:
+Amei o produto... A entrega nunca vi tão rápido, comprei em um dia chegou no outro. Parabéns para a transportadora targaryen e a lannister pelo excelente trabalho, atendimento e compromisso.

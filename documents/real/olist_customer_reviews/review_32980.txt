@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dde1ee3144f40fc9a80df16bb989f4a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vou devolver
+
+REVIEW COMMENT:
+Devido incompatibilidade vou devolver, ótimo produto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2ae500f28aab47adcb9f215fac99b5b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo concertesa
+
+REVIEW COMMENT:
+Nota dez para todos ,loja ,entrega super rapida relogio lindo gostei demais !!!!!1

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43cc7aac762dbd5d93a8354a946d85d9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei.
+
+REVIEW COMMENT:
+Entrega antes do prazo panelas são bonitas porém a frigideira veio amassada.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3bbe9aebc3d205399f59fadf59e9d42
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeita
+
+REVIEW COMMENT:
+Mochila ótima e lancheira também!!! Entrega antes do prazo...

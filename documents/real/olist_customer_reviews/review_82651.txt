@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71b27805083cffce474f1bd4263a3b02
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou satisfeito, mas seria melhor se o sistema de entrega não foce pelos correios, todos os produtos a cargo dos correios nos causa um transtorno por ser uma empresa inconfiável, torna a insatisfação

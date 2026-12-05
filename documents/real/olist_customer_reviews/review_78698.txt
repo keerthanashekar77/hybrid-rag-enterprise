@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64f2b30c7d2cad0b1b608642a0a84e25
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfatório
+
+REVIEW COMMENT:
+Eu não tive motivos para reclamar. Sempre me trataram com presteza.

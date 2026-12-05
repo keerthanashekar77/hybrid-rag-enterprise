@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66bf8e132d14cff2d0ae1145e3f70795
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Preço justo
+
+REVIEW COMMENT:
+Entrega ágil. Produto excelente poderia ter um acabamento melhor.

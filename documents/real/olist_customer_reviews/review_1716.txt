@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 979fdfc1766453994df684ee9637ec80
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio diferente 
+
+REVIEW COMMENT:
+Produto veio diferente ao anuncuado. Liguei e só esperando o código para a devolução do produto e reembolso do valor pago.

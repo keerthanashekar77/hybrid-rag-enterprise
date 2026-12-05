@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7037dc9fa53f82379589ef255fbfd0d8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+entregue corretamente 
+
+REVIEW COMMENT:

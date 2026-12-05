@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2d88e5f45a8f1f5215146eeb66d49c7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra e tudo ocorreu conforme foi comunicado pela empresa. Estou satisfeito com o atendimento e atenção da empresa com o cliente.
+Atenciosamente.
+Paulo Roberto Dalben.

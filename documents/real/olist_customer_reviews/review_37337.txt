@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6e3915b3670164d7ff568eb2db3aa88
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Amei o produto, entregou antes do prazo. Muito feliz, minha filhinha de 7 meses amou.

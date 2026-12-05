@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f03a9c134207b5f149bfc911469608a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com a estampa desbotada.
+Não faz justiça ao que foi mostrado no site de compras.
+Medidas corretas mas deixou a desejar no quesito beleza.

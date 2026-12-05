@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40100562b4c65bc39a1feee1c171bb12
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nao recebi
+
+REVIEW COMMENT:
+Meu relogio nao chegou

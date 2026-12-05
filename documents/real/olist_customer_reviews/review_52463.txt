@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a361afb3224a82115cdd08fb60b0528
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto quebrado
+
+REVIEW COMMENT:
+Recebi meu produto e está quebrado. Não consigo devolver pq o site das Américas não deixa.
+Preciso de um retorno

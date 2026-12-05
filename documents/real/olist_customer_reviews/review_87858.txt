@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4baf825ed3f84d3dd4b6b97ea951fa1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendeu as expectativas dentro do prazo indicado.
+Não ocorreu nenhum imprevisto relacionado ao produto.

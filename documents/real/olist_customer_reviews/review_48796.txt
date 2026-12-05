@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85a0537b1cab74ec5a1525c3e60c6467
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendo, porque comprei um marron, e passou do prazo e não chegou.
+Esse chegou mais o outro é da mesma loja e não chegou.
+O prazo era até sexta.
+Agora vou aguardar chega o outro.

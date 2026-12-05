@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 967b0e60c5ee39c56e26e3b441c0eaab
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dentro da espectativa. Produto chegou no tempo prometido, em bom estado.

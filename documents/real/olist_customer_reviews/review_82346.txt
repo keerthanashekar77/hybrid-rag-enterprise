@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3172e32bc52d8dde2aa5c6cb36cddfd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja está optando por um meio de transporte sabidamente com problemas estruturais, sem compromisso com os clientes.

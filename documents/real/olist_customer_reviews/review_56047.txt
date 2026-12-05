@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 365a8708db2878154916b372f72e17ef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendado
+
+REVIEW COMMENT:
+loja mto boa

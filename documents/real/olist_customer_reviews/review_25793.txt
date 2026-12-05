@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0b4e92a39bc8b93bc4ff121772819ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois de muito tempo de espera mandaram o produto para uma agência dos correios que nem sei onde fica. Fui pesquisar e é bem longe! Não achei justo ir até lá, pois paguei o frete pra receber em casa!

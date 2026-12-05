@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3153710333d5f537679eb85bc07bf953
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Arrependimento total 
+
+REVIEW COMMENT:
+A impressão do quadro é péssima. Detestei e estou tentando fazer a devolução do produto

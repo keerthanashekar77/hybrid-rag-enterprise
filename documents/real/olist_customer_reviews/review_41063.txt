@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0a1df38173b0296c8cfb65fd0e1e361
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Apesar de terem me enviado um matizador de uma outra .gostei do produto ! pedir da marca mairibel me enviaram da hidracollor mas como eu tinha tirado o lacre antes de conferi o produto deixei pra lá .

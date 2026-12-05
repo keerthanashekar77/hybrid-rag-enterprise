@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49afa8bc01b5b6aa01e875a0785cc7bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mause barato
+
+REVIEW COMMENT:
+Mause barato e bom ótimo recomendo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 11526907a9d9e94078d44fb1c4abb4ec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confiável 
+
+REVIEW COMMENT:
+A entrega atrasou em apenas um dia. Devido à despachos aquém do horário para distribuição. Um dia não faz diferença alguma. A "targaryen" é parceira há tempos, e nunca tive problemas com a "lannister".

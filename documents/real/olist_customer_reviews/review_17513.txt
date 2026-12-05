@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a84f2bf7fd1e2c2f29199f76c46d5238
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recebi o produto que é bom mas no anuncio falava que viria o controle e o mesmo não chegou.

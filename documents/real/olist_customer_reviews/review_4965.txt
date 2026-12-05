@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d04051e8bfce56a92e0834faa72d7a7a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Encomendei 2 carrinho da mesma loja 
+Mais recebi somente um com a nota de dois carrinhos
+Estou no aguardo pelo outro produto

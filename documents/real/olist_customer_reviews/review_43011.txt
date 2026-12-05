@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56b0a761e8e5b8fa1ac43fb1dfb8ad3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Orivel
+
+REVIEW COMMENT:
+o produto veio com a caixa do mp3 quebrada e sem a parte da caixa que estava quebrada , e com um grande defeito na bateria.

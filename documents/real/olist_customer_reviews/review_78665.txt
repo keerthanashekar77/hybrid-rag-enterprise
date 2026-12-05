@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b017dafe7c59c8aaf92ab3fa1ca54d78
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda não foi entregue e o prazo já está vencido desde o dia 06/03! Gostaria de uma atualização de vocês sobre está situação! Obrigado!

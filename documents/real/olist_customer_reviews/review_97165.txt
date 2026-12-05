@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7e9a79b157a77f2b176767e16124553
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendado
+
+REVIEW COMMENT:
+Não foi entregue o mobile de carrinho.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1a9b3fbea92e83c4a08229da82a0136
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente 
+
+REVIEW COMMENT:
+Super Recomendo!!!
+Loja Muito boa
+Tive um problema com os correios, o produto sofreu extravio no caminho, entrei em contato com a loja informando que não recebi o produto e prontamente resolveram

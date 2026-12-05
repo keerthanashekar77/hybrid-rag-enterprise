@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0499c7fe87611ea8ba76fc6ddceaad0e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo! Produto errado
+
+REVIEW COMMENT:
+Demorou para chegar e não veio o produto que comprei. Produto mau embalado, Produto errado e NF dentro do produto em nome de outra pessoa. Péssimo! Quero meu dinheiro de volta!

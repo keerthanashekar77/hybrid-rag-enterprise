@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f5a2dbe5ccce73a9d053a542baabd1c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO COM DEFEITO
+
+REVIEW COMMENT:
+Preciso alizar a troca do produto que está com defeito e não consigo registrar a solicitação no SITE. No item "TROCAS E DEVOLUÇÕES" sempre informa que está com problema de comunicação.
+Aguardo retorn

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5a2bd922645770b148755d89a577853
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao entregue
+
+REVIEW COMMENT:
+Minha compra ainda está presa nos correios. Sei que não é culpa da loja, mas algo deve ser feito! Preciso do equipamento para trabalhar e ele não chegou!

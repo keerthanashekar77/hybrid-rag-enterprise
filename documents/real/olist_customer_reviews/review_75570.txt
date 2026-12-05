@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edb2a55c055efbb898171ec9fd840ab9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Usei o secador uma vez só , na segunda o fio da tomada pegou fogo.

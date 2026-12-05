@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 912343626f370ead5ef2e85a9d757e22
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+falta item
+
+REVIEW COMMENT:
+talvez chegue em outro despacho

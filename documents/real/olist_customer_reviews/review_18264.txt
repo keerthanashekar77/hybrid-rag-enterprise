@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1fcbf740c2191cdbe2378522690d12e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Paulo 
+
+REVIEW COMMENT:
+Eu paguei o frete e gostaria de ter recebido em casa como todos os produtos que ja comprei.

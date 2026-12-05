@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b42a606687e048a7a33669b84bf8690
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfeita com a compra
+
+REVIEW COMMENT:
+Gostei muito da pontualidade, da mercadoria,mas infelizmente o produto nao foi entregue todo. Pedi 2 kits e me enviaram só um. Como faço pra receber o restante?

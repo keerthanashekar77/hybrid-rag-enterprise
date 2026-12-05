@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a4a59ba2f6ffd2ab64d38122a957cba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recomendo
+
+REVIEW COMMENT:
+produto veio quebrado e mas de uma semana estou tentando resolver e ninguem fala nada . um absurdo pois paguei por ele inteiro e nao pela metade .

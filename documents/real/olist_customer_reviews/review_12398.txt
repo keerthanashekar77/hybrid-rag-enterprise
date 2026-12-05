@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8705d42adbcd3182c575cdf862302836
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Não estou em casa
+
+REVIEW COMMENT:
+Estou em viagem, por isso ainda não recebi o produto.

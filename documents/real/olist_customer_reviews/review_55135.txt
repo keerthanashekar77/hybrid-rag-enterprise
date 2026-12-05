@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9562a9640c9bea4e43a21cac378d8781
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cutter muito bom, a unica parte ruim é que as espatulas somente encaixam, nao fixam, ai quando despeja o produto tem que segurar com outro apoio.

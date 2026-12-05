@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddcc0f4f6de9d30500e9e39e2127046d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra do produto Rebotec
+
+REVIEW COMMENT:
+Estou satisfeito com a entrega do produto. Parabéns à loja pelo ótimo atendimento! Recomendarei a mesma para outras pessoas.

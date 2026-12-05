@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce101c122a22608be5d6ba81b4a08080
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Preciso receber meu produto!

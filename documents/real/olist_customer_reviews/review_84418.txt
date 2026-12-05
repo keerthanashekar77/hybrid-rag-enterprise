@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: faf1a9a55f20bf03661c87c19dae1d92
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até o presente momento tenho sido atendida dentro das especificações do produto e prazo de entrega informado.

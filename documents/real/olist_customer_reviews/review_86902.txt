@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e760839bf2e95526c08cd98abaa16804
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindíssimo
+
+REVIEW COMMENT:
+Adorei o pendente! Ainda não instalei, mas vai ficar maravilhoso na minha sala! =)

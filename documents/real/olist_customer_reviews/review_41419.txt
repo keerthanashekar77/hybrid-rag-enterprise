@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a3d65da103828be4fcd1d381ff863e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tapete veio com defeito,com uma mancha branca.
+Pois o mesmo é cinza escuro , e fica bem visível o defeito.
+Realmente fiquei muito triste com produto que tanto sonha em ter em perfeita condições.

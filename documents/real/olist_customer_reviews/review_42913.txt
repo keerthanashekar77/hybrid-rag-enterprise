@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41b58b6026bb03ba48125f0b42fd4b70
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei muito satisfeita com o produto e tb com a rapidez na entrega, entregaram antes da data de previsão.

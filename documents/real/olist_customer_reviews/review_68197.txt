@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 336e6ecb9664903e2d582f1203e5b1ba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo
+
+REVIEW COMMENT:
+Comprei um Produto , e veio outro completamente diferente !!!!!

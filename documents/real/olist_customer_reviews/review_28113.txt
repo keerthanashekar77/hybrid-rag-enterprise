@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53fa17c349c4b3dcbbadd8aad2eb559b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Comprei o copo cristalino e chegou o leitoso. Serve, mas desagradou-me por ser de qualidade inferior.

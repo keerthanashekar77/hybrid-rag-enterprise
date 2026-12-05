@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6e5431f5c825cde6802af0f30bd8eaf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei a cortina, bom caimento, acabamento escurecendo bem o ambiente. Superou minhas expectativas, apenas achei o Bege muito escuro.

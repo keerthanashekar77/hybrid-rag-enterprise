@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f61e12de83228fa74304ec5096cb79d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto muito bonito e a entrega foi super rápida. Previsão era para dia 16 e chegou dia 28. super indicado.

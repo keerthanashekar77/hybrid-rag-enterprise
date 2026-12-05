@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14bd11245c3ec97c47db26f0e5d88743
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ O produto foi entregue sem problema,só posso 
+ dizer se está certo depois que consultar o 
+ mecânico. obrigado.

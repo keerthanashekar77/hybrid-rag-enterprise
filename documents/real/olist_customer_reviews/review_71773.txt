@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 567b5fcbb939e9c7357320d26cbdf4fe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+MUITO BOM
+
+REVIEW COMMENT:
+cubo bom, porem vem com os parafusos meio soltos .

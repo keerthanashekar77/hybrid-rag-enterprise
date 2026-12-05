@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dc5e6edeb0fc2cc0b95d21e149d996a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei o prazo para entrega muito longo (40 dias) e a loja ainda atrasou um dia.
+Pela primeira vez, comprei um produto no baratheon e esperei tanto tempo. O presente de Natal chegou quase no carnaval.

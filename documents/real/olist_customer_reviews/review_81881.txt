@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01cb6d702e5233235f4125309d184bf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eles demoraram muito para entregar meu produto, o prazo era até dia 13/03/17, mas até hoje nunca recebi. Creio que essa loja deve melhorar sua pontualidade, porque estava precisando muito do produto.

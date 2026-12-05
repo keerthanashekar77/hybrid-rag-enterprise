@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f79d45437fabc8818adfc625ba9bf526
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é ruim, não funciona e não firma adequadamente na cabeça, sai facilmente durante a noite

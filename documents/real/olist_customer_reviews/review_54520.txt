@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab9a3c29c4b67aaca311cad95058153a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei este produto adorei os benefícios que contém nele. A entrega foi satisfatória!!!

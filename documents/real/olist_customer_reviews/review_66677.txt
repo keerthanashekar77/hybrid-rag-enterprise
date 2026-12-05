@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6d23aa5f1190c09129345b363de8e37
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+gostei 
+
+REVIEW COMMENT:
+É pequena deveria ser um pouco maior

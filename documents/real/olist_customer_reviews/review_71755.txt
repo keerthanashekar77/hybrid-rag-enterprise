@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5a6117da9e539f1a08e0443644788ff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sugestão 
+
+REVIEW COMMENT:
+Apenas um detalhe, a película de vidro não é recomendada para o Xperia XA1 pois a sua tela é abaulada e a película não adere nas margens. A película recomendada é de Gel.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff9ec55d9d4d0d2c46cdb45f4c1b4910
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cumpre o que promete
+
+REVIEW COMMENT:

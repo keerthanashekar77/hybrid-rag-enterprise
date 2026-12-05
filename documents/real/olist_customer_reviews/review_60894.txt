@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45356b921c317565a85a7830994e288f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Boa noite. Solicitei a fronha preta e recebi marrom...

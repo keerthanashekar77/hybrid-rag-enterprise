@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55edfc7697e8da852cfed4f2c93787b9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto falso
+
+REVIEW COMMENT:
+me venderam um produto falso. Logo após a primeira formatação nele ele parou de funcionar, contactei a assistência da Sandisk relatando o problema e me enviaram um email dizendo que o produto é falso.

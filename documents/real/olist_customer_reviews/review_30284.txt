@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c003c58ad1a4915b94afef4b6ca5271
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+Não recomendo para este tipo de produto, visto que o mesmo foi entregue com os parafusos que fixão os componentes todos enferrujados, como era urgente minha necessidade nao tive como devolver.

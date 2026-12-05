@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 095d64baca2fe257a3dfe98da12f0460
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente serviço
+
+REVIEW COMMENT:
+Tudo transcorreu conforme acertado.. Gostaria até em adquirir, que não consta em tela, dessas capas (tamanho por encomenda: enviando a medida), para dois som de mesa, é viável?

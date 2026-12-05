@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62b22cf8987a8a48d638c4bcaf7024ce
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Em partes
+
+REVIEW COMMENT:
+Sou cliente há anos, porém sempre há divergências e problemas na entrega, consta como produto entregue, porém foi entregue apenas 1 produto, aguardo solução!

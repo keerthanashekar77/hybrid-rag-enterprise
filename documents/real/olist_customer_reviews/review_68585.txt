@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b77200a7cbfba12d399cea6ab05f0056
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito linda tecido excelente recomendado.
+A única coisa que não gostei foi do valor dos fretes. Podia ser frete único e mais em conta.

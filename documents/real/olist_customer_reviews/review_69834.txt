@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa94c44f1539dcab4c8b936951d319d6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Chateada
+
+REVIEW COMMENT:
+Paguei frete e não recebi o produto. Fui até os Correios, tinham devolvido. Muito chateada. Vcs não deveriam usar os Correios como transportadora.

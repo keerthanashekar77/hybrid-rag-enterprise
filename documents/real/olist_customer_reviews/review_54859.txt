@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb3e580f779650bcf586bbdbec2858f0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+nao tenho reclamacoes

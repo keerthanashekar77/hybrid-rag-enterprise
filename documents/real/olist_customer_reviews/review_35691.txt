@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2055cac51ad40754138bfed4d778344
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ruim
+
+REVIEW COMMENT:
+Setup é chines não funciona corretamente.

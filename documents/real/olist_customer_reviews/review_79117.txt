@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 371d3a892917017b32ada644ba1f301d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto bom
+
+REVIEW COMMENT:
+produto bonito, porem com acabamento mau feito

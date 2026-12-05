@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 679c0e911bed52d5404ba07a1e2e1715
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue no dia seguinte da compra, ANTES DA DATA PREVISTA. Gostei !!

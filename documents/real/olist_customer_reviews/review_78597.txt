@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9958682e9a3eea5beb7a32fde4612f65
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Jogo de toalha
+
+REVIEW COMMENT:
+Gostei do prazo.

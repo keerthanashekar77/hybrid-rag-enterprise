@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c53079ef16fa59b2fec31f6f48dfd186
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto até o momento não chegou, já passou e muito do prazo, e ninguém me da um retorno.

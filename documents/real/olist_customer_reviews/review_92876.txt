@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f93a732712407c02dce5dd5088d0f47b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue dentro de embalagem do fornecedor sem os parafusos de fixação das partes.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 824d9780d0313771024a0c70fe9dd9a7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Erraram na caixa acústica
+
+REVIEW COMMENT:
+Apesar de ter sido entregue rapidamente, substituíram a caixa METEORO pela caixa BORNE. Quando tentei reclamar nas lannister o sistema estaav fora do ar. A guitarra e acessórios estavam corretos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 910cfa0f385c892c405b48acaedf3382
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+A mesa mesmo sendo pequena é bonita e me atendeu bem. Quanto a entrega tive problemas com a transportadora correios mais foi resolvido.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6de64652050e3690c7bcc8ad746b90df
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto ainda não entregue, e a última informação que passaram faz mais de 10 dias
+Continuo no aguardo.

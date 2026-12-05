@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4ec6d93789e37e779f86f3b7a9982e5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi nem ao menos, nenhuma notificação do destino do produto... É uma falta de respeito com o cliente.

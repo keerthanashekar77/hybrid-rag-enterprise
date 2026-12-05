@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56e857607d894b7e1d6bfca0b5ebb9e8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O material não é tão bom
+Os detalhes são grosseiros 
+A pulseira não permite regulagem adequada

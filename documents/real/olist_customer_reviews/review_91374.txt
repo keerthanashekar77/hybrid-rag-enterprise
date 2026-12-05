@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64b0d9816689f0f4dd0f06127d5d0dfb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Gostei do produto, veio bem embalado, e era do jeitinho que eu imaginava.

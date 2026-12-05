@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52018484704db3661b98ce838612b507
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito frágil !!!
+
+REVIEW COMMENT:
+Achei o produto muito pequeno e onde fica a "tela " com os botões do microondas sai com facilidade. Não tem um bom encaixe...

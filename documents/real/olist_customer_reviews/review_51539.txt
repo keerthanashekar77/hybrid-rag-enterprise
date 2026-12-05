@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b64e487c58e0790f34911fc9b7939827
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade
+
+REVIEW COMMENT:
+Não lembra em nada um cobre leito. É na verdade um lençol com tecido mais grosso e áspero. Já solicitei devolução

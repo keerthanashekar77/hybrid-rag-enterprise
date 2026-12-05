@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 909b69f5894c4b1a14264b64f98b4e10
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito Chateado com atraso
+
+REVIEW COMMENT:
+Muito chateado em pagar 25 de frete 
+e ao menos enviar no SEDEX 10..
+ou algo parecido.
+
+esperar quase 20 dias. e nada

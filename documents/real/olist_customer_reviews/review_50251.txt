@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28ef7ea1532ed7eb57904e7e55e9f6a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicito o cancelamento da compra pois a cor do produto difere muito da foto anunciada no site do vendedor.

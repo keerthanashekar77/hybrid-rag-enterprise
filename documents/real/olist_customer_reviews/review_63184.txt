@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ea6d21c1c1b510f96f7917419175197
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto demorou muito a chegar,e a vasilha de colocar ração veio um pouco amassada,

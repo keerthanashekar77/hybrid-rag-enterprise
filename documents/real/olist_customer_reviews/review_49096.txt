@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcbef667390aafa23e9d20e93ea9e5af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto ótimo. Ótima qualidade, muito confortável e aconchegante. Meus felinos amaram.

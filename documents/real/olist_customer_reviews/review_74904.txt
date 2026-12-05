@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 862d51a2b8b8a73b22b22b1502c6335b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja muito boa, já cmprei outras vezes e essa foi a primeira vez que atrasou!!!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b942bb8edd1c815cd011efcf4e05024e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bem embalado e chegou em menos de dois dias após a nota fiscal ser emitida.
+Recomendo.

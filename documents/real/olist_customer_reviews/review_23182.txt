@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47676a246458b42506986a0c5b9dc94c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+entrega foi dentro do prazo, material de qualidade, bonita, porem chegou rasgada.

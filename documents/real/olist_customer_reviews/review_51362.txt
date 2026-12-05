@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37bd4ebc1e9465415453c41f71eaa6a6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom o produto. Só não gostei do prazo de entrega, muito demorado.

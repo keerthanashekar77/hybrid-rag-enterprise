@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b418f47f5f940ca554e3010f3c009c8f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Como não recebi o produto,não tenho como recomendar.
+Favor entrar em contato comigo para esclarecer.

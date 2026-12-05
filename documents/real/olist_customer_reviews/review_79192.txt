@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06cd9d207dfbdde70cff4074b5b3dfaf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mochila Denlex DL0011.
+
+REVIEW COMMENT:
+Bom produto, resistente, bom acabamento, ótimo espaço interno.

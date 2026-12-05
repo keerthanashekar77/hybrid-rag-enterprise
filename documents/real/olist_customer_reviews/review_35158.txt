@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf0b0091259a3839db4a335aa1b4c8dd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega perfeita 
+
+REVIEW COMMENT:
+Recebi muito antes do prazo. Amei! Foi meu presente do Dia das Mães.

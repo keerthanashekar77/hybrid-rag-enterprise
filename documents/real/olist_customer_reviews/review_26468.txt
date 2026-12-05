@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c139edcf8b223915f78d5a487a6b5500
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega incorreta
+
+REVIEW COMMENT:
+Boa tarde, recebi apenas 1 par de luvas x11, como posso entrar em contato para receber o segundo par? Agradeço desde já...

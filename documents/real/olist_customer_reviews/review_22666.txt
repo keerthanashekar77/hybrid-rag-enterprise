@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7fa8926e5fcb57beadd6baadcc093689
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto inferior as minhas expectativas, parece 100% sintético. Mas pelo preço é bom.

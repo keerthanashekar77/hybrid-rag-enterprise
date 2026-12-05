@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69cb53f8c670d38d607fe3083b4fbbcd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo! 
+
+REVIEW COMMENT:
+Roteador cumpre o que promete, realmente atravessa paredes.

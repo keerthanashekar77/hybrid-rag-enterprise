@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f807d9018684b10d06ca569cdd62c0af
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Compra kit maria escandal
+
+REVIEW COMMENT:
+Estou em dúvida se é um produto original o kit maria escandalosa...pois o nome do produto é um papel colado...estou em dúvida mas ainda não usei.

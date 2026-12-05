@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 397af12009650f370c819563b8e6c68d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio errado
+
+REVIEW COMMENT:
+O produto que comprei veio em desacordo .
+Estou no aguardo do produto que comprei.
+Fico chateado com isso, pois mandaram um produto Ching ling no lugar e oque me chama a atenção é uma empresa errar.

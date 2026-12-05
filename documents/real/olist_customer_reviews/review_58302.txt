@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30e7e338d14fc95a5aac82ae9cdcf2c6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom negócio 
+
+REVIEW COMMENT:
+
+Relógio original, na caixa e com manual, parece ser frágil e de pouca durabilidade mas é original e igual ao anunciado.

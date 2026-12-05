@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5498ba63a9af481c25f2f0b98b6b264b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tenho receios
+
+REVIEW COMMENT:
+Esta é a primeira vez que não recebo o produto

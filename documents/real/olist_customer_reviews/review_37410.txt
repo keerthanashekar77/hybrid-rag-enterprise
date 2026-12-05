@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af500adf58ab55b8bdd27be8cf81aeba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Top compro sempre
+
+REVIEW COMMENT:
+Muito bom SUPER INDICO!

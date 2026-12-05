@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94ca38619d7e64f94facac403a99682d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto de qualidade
+
+REVIEW COMMENT:
+O produto é bom .Custo -beneficio vale á pena. Só nao fiquei tao contente porque não é 1005 algodão.

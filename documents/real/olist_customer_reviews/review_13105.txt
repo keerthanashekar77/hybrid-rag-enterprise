@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d260277a7aa9c0b43085988159b47726
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Aparelho muito bom
+
+REVIEW COMMENT:
+Aaprelho atende expectativa para auxiliar no tratamento com fisioterapia.

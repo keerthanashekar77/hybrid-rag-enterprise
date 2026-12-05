@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43a9357b0136ea0479069accd5ea0676
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+excelente produto, liguei um ar condicionado portátil de 12.000 BTus. Tudo OK.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f2b0346e93196f248181eccd7cba58d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto não foi entregue até agora. A previsão de entrega era 04/04 e até hoje, 06/04, nada.

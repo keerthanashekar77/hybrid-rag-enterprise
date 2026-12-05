@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a2a38e90310dcc099d87233c2dd2fbc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cancelamento da compra 
+
+REVIEW COMMENT:
+Desde o dia 15 de agosto eu solicitei o cancelamento da compra em questão e até a presente data não obtive retorno.

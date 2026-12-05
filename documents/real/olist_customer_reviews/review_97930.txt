@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 204438d765af0adaf4edd282a01c735e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+REPROVACAO DO PRODUTO
+
+REVIEW COMMENT:
+A entrega foi feita corretamente, dentro do prazo. Mas a qualidade do produto nao eh das melhores..

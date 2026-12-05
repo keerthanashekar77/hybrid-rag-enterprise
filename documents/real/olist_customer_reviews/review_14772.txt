@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c2c3051e99aa85bb1f2260f51e59f49
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pedido com 10 toalhas 
+
+REVIEW COMMENT:
+Não recebi ainda esse pedido

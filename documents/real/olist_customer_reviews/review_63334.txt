@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88834299d278c558dc9d76e61f0c2388
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+3
+
+REVIEW COMMENT:
+Comprei 2 robozinho e paguei e veio so 1 robo de 50 unidades comprei 2 robo pra vim 100 unidades e veio so 1

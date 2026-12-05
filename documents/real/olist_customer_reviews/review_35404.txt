@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b811ce1136aa62076a39e8b8957dcd5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Mais infelizmente comprei 06 lixeiras e chegaram só 05 lixeiras

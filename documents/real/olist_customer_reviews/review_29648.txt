@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf703e251309f59e2db9776270cf28bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei, parabéns. 
+
+REVIEW COMMENT:
+Parabéns, recebi o produto antes do anunciado.

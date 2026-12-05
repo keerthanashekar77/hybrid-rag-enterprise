@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: caca64f71d73695719939294fa88c791
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entregue x anunciado
+
+REVIEW COMMENT:
+Produto de boa qualidade e atendeu minhas expectativas. Minha insatisfação esta relacionada a questão do cabo, que no anunciado diz 3 metros e recebi 1 metro. Terei assumir um custo adicional.

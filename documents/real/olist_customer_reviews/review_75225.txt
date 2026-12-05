@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34f3cd394e3eb4075ed95224164e017c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor entrou em contato informando que não possuía o produto da compra, diante disso foi escolhido outro no lugar.

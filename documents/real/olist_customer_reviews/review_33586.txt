@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9deec776b35252a1660b2439abeb9e38
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+PRODUTO RECUSADO 
+
+REVIEW COMMENT:
+Pedi a devolução e já recusei o produto há dias. Mas infelizmente a lannister.com NÃO É um site confiável .

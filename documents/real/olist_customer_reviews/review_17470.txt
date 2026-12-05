@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dc6b1dfab4fc8303ea318faec36a73e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto exatamente igual ao anúncio, porém levou quase 30 dias após a compra para receber.

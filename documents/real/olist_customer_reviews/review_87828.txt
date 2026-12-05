@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9989a2b67c5d83fa24cef205772dd0b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssimo
+
+REVIEW COMMENT:
+Eu pedi o cancelamento desse produto antes de lançarem a nota fiscal, vocês deram continuidade no procedimento e entregaram o produto que infelizmente meu zelador recebeu, mesmo tendo sido orientado

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2de2f2ccac0ff270f62bbd95984922bf
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película do pacote não é adequada para o aparelho indicado; é menor que a tela e não acompanha a curvatura da mesma, podendo acumular particulados nas bordas. A capa serviu normalmente.

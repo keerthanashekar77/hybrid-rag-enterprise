@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a16de84e54832907eaaa4084dd0d90d2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo produto
+
+REVIEW COMMENT:
+Almofada linda, cor linda e grandona. Fiz uma excelente compra.

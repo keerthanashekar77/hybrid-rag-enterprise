@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ae297a5353312db3c47746c3b1a8527
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ O meu produto não veio conforme a compra,faltou um item. (planilha de avaliação).

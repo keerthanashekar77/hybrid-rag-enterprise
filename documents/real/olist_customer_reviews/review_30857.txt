@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a77696c7b42da1121205a92ddae7b5c7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto não atende a sua finalidade, pois não tem o conversor de hdmi para chá.

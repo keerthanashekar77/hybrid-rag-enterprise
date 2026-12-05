@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dbba3ef1fa8a1a6f4ae1de6b6fd092f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ê importado da China e não possui nenhum manual em português. Deixou a desejar.

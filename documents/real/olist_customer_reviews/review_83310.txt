@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0eaef1006347966bb8d9df149b7fb69
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Duvida acho que havia pedido uma bolsa preta e me enviaram duas bolsinhas coloridas o pedido veio certo?

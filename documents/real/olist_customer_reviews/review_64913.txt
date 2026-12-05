@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c0baa799dd3fa60c906590be84b0273
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprar nas lannister.com é bem confiável. Entrega garantida e no prazo. Recomendo.

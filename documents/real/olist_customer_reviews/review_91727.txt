@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85290a706bc1eb761cf962df269cd1bb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+Não recebi até hoje

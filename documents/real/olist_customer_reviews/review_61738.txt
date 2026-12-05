@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1323fc7bc118e902322367ce662344ba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tirando o fato de que na foto o relógio parece ser prateado e que na descrição diz que é preto (ele é prateado - eu preferiria preto) e que a nota foi emitida com um valor diferente, tudo OK.

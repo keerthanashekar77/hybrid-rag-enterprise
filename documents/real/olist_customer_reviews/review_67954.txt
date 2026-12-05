@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ef7c7b43ae449415675a6c34720b78e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo produto 
+
+REVIEW COMMENT:
+Gostei do que comprei e ficou muito legal na moto

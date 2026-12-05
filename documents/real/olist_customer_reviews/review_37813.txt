@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1552dd7e036af008561d1a65bb12a622
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda não recebi 
+
+REVIEW COMMENT:
+Ainda não recebi produto e já enviei mensagem para a loja sobre tal situação.
+Estou aguardando resposta
+Sempre comprei na loja e nunca tive problema, espero que agora resolvam a situação

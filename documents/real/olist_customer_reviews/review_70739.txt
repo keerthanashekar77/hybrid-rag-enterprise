@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a7ae4ca802c14fdff19558a4fee8727
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive dificuldades de manusear o produto mas fui bem orientada pela assistência técnica da HP.

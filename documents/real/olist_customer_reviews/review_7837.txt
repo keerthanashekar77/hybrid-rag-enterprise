@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db2e05029f564b8953ddf3766e3b99f5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou com meu pedido desde 15/02, ainda não recebi, gostaria de providências.

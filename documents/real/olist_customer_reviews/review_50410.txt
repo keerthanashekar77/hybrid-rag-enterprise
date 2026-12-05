@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5cba8bf344b3cd25e28cc401cd3a89e7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou no prazo e tudo OK. Recomendo.
+Poderiam ter enviado uma cópia da NF junto, pois a mesma foi recebida apenas eletronicamente.

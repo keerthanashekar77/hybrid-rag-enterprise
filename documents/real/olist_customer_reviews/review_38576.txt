@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7be5a34ce10bf066ff8013867a3f004
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mandaram apenas a nota fiscal do produto sem a mercadoria, por isso não recomendo

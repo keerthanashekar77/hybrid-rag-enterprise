@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94f8ab9447f8eb39ed2c902712caf1bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Perfeito tempo de entrega chegou muito antes do prazo determinado fico lisonjeado e agradecido tanto a empresa quanto a transportadora.

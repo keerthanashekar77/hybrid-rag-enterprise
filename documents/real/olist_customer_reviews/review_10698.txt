@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c88935c0144ef18368420018e18f177a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não muito recomendável
+
+REVIEW COMMENT:
+O relógio esta atrasando, mesmo após ter tido seus ponteiros reajustados por diversas vezes. Além de estar tentando trocar o produto e não obtido êxito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f2d72bec3f76b37047967ded26335f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Diferente
+
+REVIEW COMMENT:
+Foi enviado produto Diferente daquele do anúncio. Solicitei devolver o produto e receber o valor pago, porém ainda não tive resposta. Espero resolver este desagradável problema de forma consensual.

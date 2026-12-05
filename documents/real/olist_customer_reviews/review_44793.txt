@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e83b6485b7379a38d52f8cbb8a1bcc7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mandou produto de cor errada, a embalagem chegou aberta e a poltrona cheia de cocô de rato.

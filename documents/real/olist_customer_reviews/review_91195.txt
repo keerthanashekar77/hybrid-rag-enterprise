@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f0cd5312c451eb0b746d9e0617e57f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Chateado
+
+REVIEW COMMENT:
+Sim é um sistema interessante de compra porém com algumas situações negativas gostaria de registrar minha insatisfação com relação a compra de uma torre de chopp que me enviaram errado

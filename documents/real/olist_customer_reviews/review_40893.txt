@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b7e1acab40b5a906d8f82e23d1c8687
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+mais ou menos
+
+REVIEW COMMENT:
+A parte da cortina em pvc veio descorda mas produto é bom compraria novamente

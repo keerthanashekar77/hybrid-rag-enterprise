@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1d91f5481b7e7a48c0ceefd3feb4ba5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto muito bom, bonito , porém veio faltando cristais e fica faltando de um lado , mas espero que a loja enviei o que faltou.

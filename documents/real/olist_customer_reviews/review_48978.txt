@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ad40910813e5836d9698b103b222e65
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+7
+
+REVIEW COMMENT:
+Não gostei porque tive que busca no correio nem entregaram na minha residência

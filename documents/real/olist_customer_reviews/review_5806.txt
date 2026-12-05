@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dfec57a2eeca47759f1bc36f72fd96b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo! 
+
+REVIEW COMMENT:
+Boneca original em perfeito estado.

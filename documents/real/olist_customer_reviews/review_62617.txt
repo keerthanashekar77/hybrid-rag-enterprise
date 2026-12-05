@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e030812d8c91d9cc0bdf07298bbb612
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o pedido e acompanhando foi informado a entrega do produto, aonde não ocorreu até o momento!

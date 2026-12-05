@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3502e8bea8fdd4b3d742891e1a1b8d90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+maravilhoso
+
+REVIEW COMMENT:
+produto igual a propaganda, muito bem acabado. maravilhoso.

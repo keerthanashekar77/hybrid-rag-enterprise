@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 239f380355f65dcb68551f07d16fc4a8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Toalha 
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo, recomendo o baratheon.

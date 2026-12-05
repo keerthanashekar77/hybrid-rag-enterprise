@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 975a0b1030c5f60d85ae5431fb40162b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou corretamente e sem complicações. Design elegante e discreto.
+Obs.: Possui um leve relevo no vidro, uma espécie de pirâmide octogonal. Muito bonito.

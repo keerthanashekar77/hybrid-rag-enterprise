@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6461bf12e723ae0324f5248219b54e6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Enviei e mail comunicando q o produto tem defeito e solicitando reembolso. Até agora estou aguardando resposta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06ba77893723a9357f7e681bf336fb2c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mini receptor de TV Digit
+
+REVIEW COMMENT:
+Produto excelente, preço melhor ainda, entrega no prazo. Perfeito!

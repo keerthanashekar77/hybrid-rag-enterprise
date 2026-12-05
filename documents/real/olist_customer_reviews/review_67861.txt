@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdb99aee5b9d12289e40e8ae2002c93a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só acho que poderia ser um pouquinho mais barato.
+no mais foi ótimo a relação.

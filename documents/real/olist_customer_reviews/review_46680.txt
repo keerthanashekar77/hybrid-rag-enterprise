@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b361f79a49d353fe005273cc5dd725d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi a mercadoria
+
+REVIEW COMMENT:
+Não recebi minha encomenda é já mostrou pelo rastreamento q já foi entregue e até hoje nada.

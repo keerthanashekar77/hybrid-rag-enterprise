@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0d8a84693b073fa90c69667c924ff8f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja está de parabéns. Obrigado pela atenção e atendimento. Produto chegou! 
+Mas fico triste pela demora que ocorreu devido ao serviço do correio. Triste por o correio chegar a esse patamar.

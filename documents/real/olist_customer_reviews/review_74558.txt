@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bab6d565d15cd0e292a67fb901aab300
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+100%
+
+REVIEW COMMENT:
+Antes de acabar vou comprar mais

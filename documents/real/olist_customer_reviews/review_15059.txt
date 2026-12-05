@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27a719bab5bfc6c6f88edc032bb109a2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Incomodou um pouco por conta do atraso. Aproximados 20 dias. Mas valeu.

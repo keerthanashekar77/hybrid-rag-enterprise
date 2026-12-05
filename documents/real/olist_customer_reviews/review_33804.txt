@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e33201d95dd99ef2fc82d81732957b2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu achei a entrega um pouco demorada,e as especificações que estava escrito no site não são iguais a do produto

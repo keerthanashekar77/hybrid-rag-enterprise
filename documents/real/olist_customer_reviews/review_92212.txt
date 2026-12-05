@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1ee4afeb390f7d9b9966fddfedf3ef2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cumpre o objetivo
+
+REVIEW COMMENT:
+É menor do que eu esperava, mas é bem bonitinho, deixou o banheiro mais apresentável. Compraria novamente.

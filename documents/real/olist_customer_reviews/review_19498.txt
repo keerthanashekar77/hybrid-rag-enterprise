@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c609f82bcf7a90292a5940205ebd7e93
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto 
+
+REVIEW COMMENT:
+Ainda não recebi o produto. 
+Já paguei a primeira parcela do cartão.

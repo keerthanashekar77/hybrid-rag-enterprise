@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd6f283a1308f75b894c315359b521d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+não gostei, efetuei a compra, paguei pelo frete, e o produto esta nos correios bem longe de minha residencia, quero meu estorno.

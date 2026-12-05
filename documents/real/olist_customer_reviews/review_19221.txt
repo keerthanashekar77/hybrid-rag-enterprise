@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6415e11dbe7872c1a44b5a4d3cae947
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embalado perfeitamente, amei!
+Só gostaria que as favas não fossem cortadas, gostaria que chegassem inteiras

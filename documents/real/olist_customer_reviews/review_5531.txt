@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73925631ba33c322f310fa0a01283e76
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Gostei muito do produto, pelos macios

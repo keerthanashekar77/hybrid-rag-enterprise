@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 994b1fac50d384a99f0e0f1c2918f185
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+Comprei o modelo Casio Digital Vintage LA680WA-1BDF Prata ,porém me enviaram o modelo Casio Vintage Digital Fashion A159WA-N1DF Prata.

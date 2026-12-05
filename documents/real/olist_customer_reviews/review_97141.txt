@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ac69ee25b6ceeb2cc1675c34254f0f3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estas empresas que mandam os produtos desmontados, mandam com o numero "exato" de peças, o problema quando falta... faltou uma porca

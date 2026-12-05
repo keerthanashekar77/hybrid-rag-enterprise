@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a97a2be3f668f7c6d75a218b2dba8720
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+5 estrelas
+
+REVIEW COMMENT:
+muito eficiente ,entrega feita 12 dias antes da data prevista

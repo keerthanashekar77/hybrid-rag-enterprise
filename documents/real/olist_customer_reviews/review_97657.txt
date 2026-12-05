@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00b6c055922e0ed2d88efdd252b2fb64
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+gostei muito
+
+REVIEW COMMENT:
+gostei, muito bonita.......

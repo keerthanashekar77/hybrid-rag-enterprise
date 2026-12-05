@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a0c4417bf4f48e594a23d90d8d7581c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+a caixa estava meia aberta e a data de garantia que não sei se é a validade está muito proxima 06/2018

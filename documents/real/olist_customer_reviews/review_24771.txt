@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6fbeeba8ce77342619aa0311aff42d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Diferente do esperado
+
+REVIEW COMMENT:
+Tem um bom aumento, mas ainda não é o que procuro pois, vc tem que ficar muito próximo, tem que quase encostar no objeto que observa.

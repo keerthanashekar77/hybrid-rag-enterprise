@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2c2218cf6b63e953f3901f9d838003f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendedor responsável, rápido em entregar. Produto certo. Fiquei muito satisfeita. Recomendo.

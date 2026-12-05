@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c7348dbdae957a76d7886476cbc97e1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Dúvidas...
+
+REVIEW COMMENT:
+Não funcionou, o equipamento não consegue fazer contato com o celular, preciso fazer mais teste para ter certeza, mas aparentemente não funcionou.

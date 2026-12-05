@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dacbba6fa0fb5bbe678d0d3007b0be10
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de respeito com o consumidor, nem me procuraram pra dar uma satisfação

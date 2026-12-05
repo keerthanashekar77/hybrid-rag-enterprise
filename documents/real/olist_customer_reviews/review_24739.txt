@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00061f2a7bc09da83e415a52dc8a4af1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa do produto veio com uma pequena avariação, mas de resto veio perfeito...

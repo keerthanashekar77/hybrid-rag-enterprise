@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceea38b31a5a6c55d09d5c190aade249
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Prezados, recebi o produto até antes do prazo previsto. Porém, a pipoqueira não funcionou. Exalou um cheiro de queimado e pulou um milho de pipoca sem estourar. A voltagem está correta. Peço troca.

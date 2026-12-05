@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38878bafc676263af50211706ab39e7c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+PRODUTO FORA DE EMBALAGEM
+
+REVIEW COMMENT:
+Produto sem embalagem e etiqueta. Não entendi a proposta. Creio que veio de uma tecelagem, pois os lençóis vieram sem embalagem do produto e etiqueta.

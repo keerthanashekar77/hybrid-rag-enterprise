@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdc19e734eab622dbbd2162a226278de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue super rápido! Porém não foi entregue dourado conforme informado, e sim prateado! Não irei devolver porque sei que a demora será um transtorno.

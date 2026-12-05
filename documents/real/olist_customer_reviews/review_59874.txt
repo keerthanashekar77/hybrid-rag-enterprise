@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fdc6ce12cb319cb9c173af525080d3f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou satisfeito com a compra, daria 5 estrelas se o frete fosse mais barato!

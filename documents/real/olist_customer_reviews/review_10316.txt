@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce5ca80e8d65bb954be0233c815711e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parece que o produto não foi testado antes de sair da loja, tempo de espera perdido, produto defeituoso.

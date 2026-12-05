@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e6386e1cb625fe4fdbd3d101d2cb687
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mandaram um modelo inferior ao que comprei e ninguém resolve agora.

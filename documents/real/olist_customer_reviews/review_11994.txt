@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03ba490d83feaba677aede829ff79db1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Meu produto
+
+REVIEW COMMENT:
+Bom dia, meu nome é Ana Paula Amancio, e ainda não recebi meu produto,. Peço que me dê uma posição , pois já faz muito tempo que comprei. Sei que devido a greve dos caminhoneiros tudo estava parado.

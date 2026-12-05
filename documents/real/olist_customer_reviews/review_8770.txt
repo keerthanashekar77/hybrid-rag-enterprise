@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20febe29f23cdee32db9532860db7341
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfação
+
+REVIEW COMMENT:
+O produto veio com a lente de outra marca que causa alteração visual já comprei anteriormente um óculos da mesma marca e não tive esse problema. Parece que só a armação e original.

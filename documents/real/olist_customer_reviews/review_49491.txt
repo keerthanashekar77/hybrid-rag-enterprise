@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a53fed7f9006ef9325efa365e6a1992
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+nao recebi
+
+REVIEW COMMENT:
+aguardando o produto desde dia 13

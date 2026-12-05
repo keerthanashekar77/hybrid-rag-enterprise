@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c9d0e7a53245b11b39d47e84b3d7ac9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+7
+
+REVIEW COMMENT:
+Infelizmente o produto não era o q eu queria, as dimensões nao e informada do produto .

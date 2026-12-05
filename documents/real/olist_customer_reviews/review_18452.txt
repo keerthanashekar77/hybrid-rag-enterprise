@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec4bf7a1377a7b21237b8ece3b666946
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabéns, saiu tudo como eu imaginei, o produto é ótimo e a entrega foi antes do combinado, parabéns outra vez. Boas festas a todos.

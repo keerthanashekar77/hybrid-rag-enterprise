@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9acc2273b31b949190b1e828d326a926
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Show
+
+REVIEW COMMENT:
+Produto chegou conforme anúncio

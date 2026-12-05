@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a7ef385ee9080d0edef043521ec3114
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto diferente da foto
+
+REVIEW COMMENT:
+Gostei do relógio, porém a foto que esta ai não é nada igual ao que vem.
+Não recomendo.

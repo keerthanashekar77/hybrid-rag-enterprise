@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a5ae0241cc3b71a2ebeaafdac23168f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deveria ter mais opções para um produto que veio pela metade.
+Fiz a compra de dois relógios, recebi somente um.

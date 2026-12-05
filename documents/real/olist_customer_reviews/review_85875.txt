@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3925b740d70eb26c3aefd1cabe5c8143
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor incorreta
+
+REVIEW COMMENT:
+Quantidade minima

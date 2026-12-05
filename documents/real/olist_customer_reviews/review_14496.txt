@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2f848c14ae4b774fd3a0842aa435a5b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto ruim de má qualidade.
+Laterais da cortina desfiando / desmanchando.
+Para um produto de 165,00, não condiz .
+Insatisfeito.

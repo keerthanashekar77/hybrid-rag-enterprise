@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a854278109ac48d0a19b5a30590af27
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gente eu fiz o pedido de 3 bebedouro e so foi entregue um, tem outras entregue?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 817bf80f198fe79311b13572332cc969
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em algum lugar houve uma falha: comprei seis vidros de óleo de coco, um deles estava com a tampa amassada e vazou aproximadamente 1/4 do frasco, me aborreci, mas não posso afirmar quem foi o responsáv

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 619ec92710d17c5fd70018c3ee9ad4cf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O melhor 
+
+REVIEW COMMENT:
+Veio como o combinado produto original eu recomendo em lojas fisicas muito caro .

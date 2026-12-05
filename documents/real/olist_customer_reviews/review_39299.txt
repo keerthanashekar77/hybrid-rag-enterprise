@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f0a75259f61f692aadf8400a97e46a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deveria ser entregue todos os produtos de uma só vez, afinal já foi cobrado dois frete, que acho errado isso ,mas minha opinião prá ficar melhor e essa.

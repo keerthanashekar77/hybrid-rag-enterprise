@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64e19c385c1026d61f22cdf85a0b42f8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recebi a cadeira faltando dois parafusos, fui no comprei e montei a cadeira

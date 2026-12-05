@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 631d1fbe8db293dd7ad93b6cdae940f6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde, recebi o produto não compatível com o apresentado na foto e nem compatível com o valor... Desejo efetuar troca

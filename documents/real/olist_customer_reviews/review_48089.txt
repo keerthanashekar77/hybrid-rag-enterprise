@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97a8e78c9b29af3ed3a454d82a5ed310
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente loja
+
+REVIEW COMMENT:
+Adorei o produto e o carinho o brinde!

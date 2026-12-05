@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe3ed37f8447cf637b8433c92451513a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ainda não recebi o produt
+
+REVIEW COMMENT:
+Ainda não recebi o produto. Apesar da greve dos caminhoneiros, os demais produtos referentes a este pedido (e a outros) já foram entregues. Será preciso que a loja verifique junto à transportadora...

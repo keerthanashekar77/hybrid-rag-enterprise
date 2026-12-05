@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ce9d69b3090e93c33e18de78c029403
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou antes do prazo estipulado, muito bom. Produto de boa qualidade, encaixe perfeito no smartphone

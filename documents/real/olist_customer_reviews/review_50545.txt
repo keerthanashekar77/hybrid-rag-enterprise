@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 510a5c60f473c07f3cb21d6506c0b4ba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SUPER RECOMENDO
+
+REVIEW COMMENT:
+Muito bom, realmente funciona, tirando as dores do corpo.

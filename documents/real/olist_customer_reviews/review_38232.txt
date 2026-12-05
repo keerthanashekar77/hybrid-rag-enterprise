@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cffc9d6f9230a7eb234ba6f3574db1ff
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi no prazo. Produto inferior ao mostrado no site. Não gostei.

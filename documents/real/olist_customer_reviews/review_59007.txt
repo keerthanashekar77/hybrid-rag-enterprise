@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b0adccd993fe865dc205586fc9fd045
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo ok
+
+REVIEW COMMENT:
+Produto parece ser bem frágil mas atende a expectativa.

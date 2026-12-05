@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0b8a75fcb5b8311f01d5e12347d7e32
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita 
+
+REVIEW COMMENT:
+Sou muito grata por vcs serem tão competentes, parabéns! obgada .

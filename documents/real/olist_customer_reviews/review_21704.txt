@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f222fcfc65ff1398b47dc51ab30d8d60
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fantástico
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo, a entrega foi super rápida !!
+Recomendo essa transportadora !!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 382b9a329506a02938a67de41483aca1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto sem.identificação
+
+REVIEW COMMENT:
+Por ser um.produto de uso oral, é esperado que seja especificado claramente o material do qual é feito e a firma que se responsabiliza legalmente pela produçao, quimico etc
+Produto sem responsavel

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f97ad7d35270638277b3209506431b82
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de alta qualidade
+
+REVIEW COMMENT:
+Amei o material! Protege bem , com alças ajustáveis bem reforçadas , super prático por ter um fecho bem comprido.

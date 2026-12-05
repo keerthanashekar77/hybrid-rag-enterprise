@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5a848c6a67b48a0f85bb44ef9fe5c5a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+entrega
+
+REVIEW COMMENT:
+comprei relogio de homem e recebi relogio de criança estou tentando entrar em contato pra devolver mas não consigo falar com ninguem nem por telefone... recebi dia 1 amanhã ja é dia 5 quero devolver .

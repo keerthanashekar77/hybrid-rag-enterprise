@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98ee8e44acc6e6a2986386f53160ab24
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelência na troca! 
+
+REVIEW COMMENT:

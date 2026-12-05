@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf47ad2fb60cae3f74b943646f685c94
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Totalmente responsáveis, produto entregue, informação dada ao cliente, preocupação com o cliente. Recomendo.

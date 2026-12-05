@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65a8df3dfc633bab93334857a125db21
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SUPER RECOMENDO
+
+REVIEW COMMENT:
+Boa Tarde.
+
+Produto entregue ANTES do prazo estipulado, com qualidade e segurança.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec99cf3ef9a84993f1e55aa4fc615c42
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Esperando
+
+REVIEW COMMENT:
+Estou aguardando a dupla de quadros, pois so foram entregues as cortinas!! Apos receber, altero minha avaliação!!!

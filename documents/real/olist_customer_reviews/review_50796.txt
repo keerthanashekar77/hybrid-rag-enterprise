@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1db3b4ae1a3252075e1bcb338303e7f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega da loja é demorado, mas se a gente nao tem urgencia, fica tudo bem.

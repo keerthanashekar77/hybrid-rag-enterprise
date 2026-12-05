@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0100dc88768c6ca8b1b419fde8a50fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto até o momento... Segundo o site está entregue. Mas entregue à quem??? Eu não recebi.
+Pelo rastreio aparece PARADO nos correios do Rio de Janeiro.
+Aguardo retorno.

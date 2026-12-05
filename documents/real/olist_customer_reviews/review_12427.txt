@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05104976125ea1e5cc04bc1f506a436a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atenção! 
+
+REVIEW COMMENT:
+Coloquei que não foi entregue por que eu que tive q ir buscar. Eles não entregam na minha casa... E outra uma semana de uso o fone já está dando problemas!

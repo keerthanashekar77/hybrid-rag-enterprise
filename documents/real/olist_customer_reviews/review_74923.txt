@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2047aaabab2869c1080a51c3e6b64ce
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 10 
+
+REVIEW COMMENT:
+Comprometimento e dedicação com o cliente.por isso indico pra quem está com alguma dúvida referente a loja;e sobre o produto atingiu perfeitamente as minhas perspectivas.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa89b2c9bc90956a517714880dfeb6ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relogio casio
+
+REVIEW COMMENT:
+Site seguro para compras..

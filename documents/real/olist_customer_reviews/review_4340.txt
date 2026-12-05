@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8aea472a57fff07c40f9c6a4caaa3234
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+propaganda enganosa
+
+REVIEW COMMENT:
+no anuncio esta como original e me enviaram um produto similiar - propaganda inganosa

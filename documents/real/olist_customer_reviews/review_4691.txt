@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9ada76953fa490d8a254d2e28f353ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendaria simplesmente pelo fato dos envios poderem ter o mesmo problema que o meu.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67ff89e045f61cd73790e9866d3dc6ea
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto muito bonito
+
+REVIEW COMMENT:
+O produto é lindo a entrega foi super rápida, porém me entregaram errado...comprei um de 2,5 L e me entregaram um de 1,5 L, estou aguardando retorno do parceiro.

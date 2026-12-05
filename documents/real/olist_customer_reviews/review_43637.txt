@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f582b7a7e9046f8c9b886bf10820fba4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Já foi melhor!
+
+REVIEW COMMENT:
+Muita demora pra entregar o produto...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5410087995e1ebb53c26ce8e52ff29e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom 
+
+REVIEW COMMENT:
+Adorei os produtos somente achei muito ruim ter de pagar 2 fretes para o mesmo produto do mesmo vendedor

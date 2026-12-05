@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ba66cc7f94f613ad60852e42e42e7e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do modelo ser compatível com a impressora, a mesma não aceita o tonner. Realizei um teste com o tonner que comprei em outro lugar, este também, phaser 3040, e a impressora leu normalmente.

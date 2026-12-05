@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96c36d3faf307d34e6087d144458450f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+ELOGIO
+
+REVIEW COMMENT:
+Produto chegou corretamente e no prazo!

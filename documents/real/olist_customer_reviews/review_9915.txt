@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f0204c837c9b96a76c8da513f40ab17
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+tamanho
+
+REVIEW COMMENT:
+Pensei que 16 cm fosse o comprimento do menorah (total do espaço entre as velas) e não a altura.

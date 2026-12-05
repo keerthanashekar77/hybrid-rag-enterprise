@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a00afe395584af6a6a6fcddd256c8c7f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma arara de roupas e quando eu acompanho o pedido fala q foi entregue dia 11, mas eu ainda não recebi

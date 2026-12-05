@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41c843dab306ff15365492a2dd8c3cef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi ótima toda a negociação. O produto chegou bem antes do prometido.
+Tudo certo

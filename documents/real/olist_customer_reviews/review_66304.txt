@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b0e4ed8dcbabec5410a8b28f0405cd6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lustre duplo aramado
+
+REVIEW COMMENT:
+Super recomendo 
+Amei os produtos

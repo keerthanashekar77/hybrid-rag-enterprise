@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79f5d148d1ff5ef1e6cbf9ac6d38f7dd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois lustres conforme o pedido e paguei o valor de dois, mas só recebi 1. Preciso receber o outro.

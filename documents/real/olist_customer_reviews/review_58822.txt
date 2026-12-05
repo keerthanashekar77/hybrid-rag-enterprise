@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d93ef0caa7a160caec60b4d6833415a6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação 
+
+REVIEW COMMENT:
+Estou muito insatisfeito com essa loja, qualificação zero, não compro mais nesta loja se fosse o stark retiraria ela da lista de parceiros, venho entrando em contato a dias e sem solução alguma.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93aa1607392862dacfb4b54774480f1d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Regular 
+
+REVIEW COMMENT:
+Loja em si é boa pena a americana nao da suporte ao cliente

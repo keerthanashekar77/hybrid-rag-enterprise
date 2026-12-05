@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72b96eeec6f77bbfdc38148e46667c01
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não compre com essa loja
+
+REVIEW COMMENT:
+Boa tarde
+O produto que comprei não chegou! Chegou somente a nota fiscal pelo correio. Absurdo!!!
+Minha sobrinha recebeu dos correios um envelope endereçado a mim, quando abri só tinha a nota fiscal

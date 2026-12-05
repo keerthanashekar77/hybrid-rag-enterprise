@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c17fcfaca02575c7e0ea991578a5e1a8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei sem querer porque não tinha a foto do produto, mas minha filha adorou!!!

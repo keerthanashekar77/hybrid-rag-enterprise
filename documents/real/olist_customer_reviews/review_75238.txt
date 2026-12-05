@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d554a2374156f36bdb7e0e6dbcad2d0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda de maaaais
+
+REVIEW COMMENT:
+Sensacional... Eu tinha medo de ser outra coisa, mas é muito linda. Pra quem é fã de coração, eu recomendo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32d29d9903eaaae11d418d087f442fbd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom, o relógio é lindo, porem estou desconfiada se é original ou uma boa replica. Ele veio em uma caixa estranha da Casio que não é igual as que vejo por ai, dos originais que são pretas e quadradas.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83e135b20ff2283297db69b97b00857c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Descrição deixou a deseja
+
+REVIEW COMMENT:
+As informações da descrição do produto eram poucas e me levaram a idealizar um produto um pouco diferente do que comprei, não satisfazendo totalmente as minhas necessidades.

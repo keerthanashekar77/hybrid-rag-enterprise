@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40a0d43c361fd8433d1e982929fd635f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nunca mais compro!
+
+REVIEW COMMENT:
+Comprei 2 bolsas com 2 garrafas do fluminensevno mesmo pedido, iguais, recebi 1 bolsa e 1 garrafa, na nota constam 2 e só recebi um código de rastreamento sem nenhuma informação de postagens separadas

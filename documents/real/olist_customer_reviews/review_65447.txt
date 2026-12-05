@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b13efaac3f8cb7730ba737059abc614b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei 5 kg de bicarbonato, mas foram entregues somente 3 pacotes de 1kg.

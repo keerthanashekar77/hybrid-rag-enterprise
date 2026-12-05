@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a32aa7d8d3f344fb31eac306336daac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PEDIDO INCOMPLETO
+
+REVIEW COMMENT:
+Cobrado duas caixas de lente, com a nota fiscal e chegou apenas uma das caixas , utilizo lentes de grau diferente . aconteceu erro na separação do produto e empresa não entrou em contato até o momento

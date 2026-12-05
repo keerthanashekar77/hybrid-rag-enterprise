@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 297a6cbb707aabf7bf2fd71dca333168
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega nao foi feita , pedsimo atendimento . E nao fazem estorno

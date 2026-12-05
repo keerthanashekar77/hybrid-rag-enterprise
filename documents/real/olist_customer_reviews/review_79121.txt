@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f15f0c533a12e29594c41ac50ce1379
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendada
+
+REVIEW COMMENT:
+Produto em timo estado, muito legal

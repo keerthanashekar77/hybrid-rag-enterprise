@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 711b9be9c346d9ecdb9d38a5e1e7e39b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O controle está com problemas e fiz a devolução do mesmo e estou sem reposta a duas semanas

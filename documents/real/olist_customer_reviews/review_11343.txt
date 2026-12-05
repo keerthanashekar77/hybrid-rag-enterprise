@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e06ca49e4892725cc2a5425f4d39048a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa empresa
+
+REVIEW COMMENT:
+Tudo conforme o esperado, excelente

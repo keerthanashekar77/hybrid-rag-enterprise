@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8efc9ad397c5d6a387d07826e5ffcacf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de qualidade. A trama é bem feita. Não gostei do acabamento, tem grampos à mostra e levemente torto.

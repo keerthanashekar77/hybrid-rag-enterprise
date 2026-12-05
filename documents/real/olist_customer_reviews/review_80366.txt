@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9644b981a4d023c5392dd06bfc8cdc0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me enviaram um produto, porém não foi o que pedi. Pedi um termômetro Rosa da linha iColor, porém não me entregaram o que pedi.

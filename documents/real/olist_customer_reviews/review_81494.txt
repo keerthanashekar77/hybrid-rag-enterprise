@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90141430d83cd8c4e59b6a4cc206daae
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto mal feito
+
+REVIEW COMMENT:
+O fio da peruca é de boa qualidade, mas ela é extremamente rala, muito rala, cheia de buracos. Dá pra ver a renda da toca da peruca, o cabelo embaixo. Qualquer um nota que você está de peruca.

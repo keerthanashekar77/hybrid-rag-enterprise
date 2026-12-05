@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5d249c736d0e3a5b29868b9c59e30fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mercadoria 
+
+REVIEW COMMENT:
+Comprei recebi no combinado nada a reclamar ,indico com certeza at jose

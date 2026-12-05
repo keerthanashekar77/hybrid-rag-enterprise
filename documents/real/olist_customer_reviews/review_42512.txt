@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b70a3be341959c3c0ea4bd4def0b526
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto, enviei mensagem não me responderam, liguei estou esperando até agora o retorno

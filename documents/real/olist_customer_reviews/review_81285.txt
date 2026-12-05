@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a44945cc37c23d95b5415ad68e8beaf1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+deveria ter um certo tipo de cuidados com as emtregas e saber se receb i ou nao

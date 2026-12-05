@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fbad22605b487c2794be60878143398
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sabia que eram quadrinhos para emoldurar. Isso deveria estar nas informações do produto.

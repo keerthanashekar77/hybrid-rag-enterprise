@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aadf5fc042b64c57d336c1ad8a28a455
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Devolução 
+
+REVIEW COMMENT:
+Recebi o produto 1 dia após a compra, porém ele veio com defeito. Fiz a solicitação do estorno do valor e a devolução do produto. Estou aguardando a resposta.

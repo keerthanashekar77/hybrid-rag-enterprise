@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a28ec7941efe2655038ddb642b53c2af
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de relatar minha insatisfação quanto a venda do produto, não recebi, e não consigo adquirir outro produto pelo mesmo valor.

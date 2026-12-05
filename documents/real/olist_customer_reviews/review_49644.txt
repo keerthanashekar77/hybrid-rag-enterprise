@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b8ad3ea3b815c2a51fe5b7d9a6492e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, infelizmente o produto não veio conforme o anúncio.
+Se tratava de um capacho, mas o que chegou é praticamente uma borracha, não tem utilidade de um tapete. 
+
+Gostaria de realizar a devolução

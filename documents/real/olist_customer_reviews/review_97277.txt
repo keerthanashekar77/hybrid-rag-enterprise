@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6b945a54e2461068b09cdc3d465304d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendado
+
+REVIEW COMMENT:
+Apesar de estar no prazo de entrega o produto demorou muito para chegar, fiz o pedido do mesmo produto em um concorrente do stark que entregou bem antes.

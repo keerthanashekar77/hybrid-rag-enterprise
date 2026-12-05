@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33df8843af208f8c4418211eaa6af067
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+produto está de acordo com o que é vendido, mas a qualidade do material e baixa.

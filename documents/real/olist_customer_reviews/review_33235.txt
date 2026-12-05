@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00a379dfab816a83741012b71b264098
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto.
+
+REVIEW COMMENT:
+O prazo de entrega era até dia 08/08/2018 e até agora dia 10/08/2018 não recebi o produto. 
+Completamente insatisfeita.

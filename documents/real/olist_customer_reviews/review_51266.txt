@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27c0ea3b1286c30e92f05f413398d055
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+mediana
+
+REVIEW COMMENT:
+o produto foi entregue com atraso

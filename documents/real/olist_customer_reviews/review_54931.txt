@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71c7839f5c8ada2b0bb433d9b1b60068
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a compra foi bem tranquila o produto chegou antes do prazo 
+as tesouras são otimas super recomendo 
+estou bem feliz obrigada

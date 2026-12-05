@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4590ed099269ca54d108cfeee1fcc542
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou com embalagem toda amassada, nota fiscal correta(com 110v), porém, o produto é 220v.

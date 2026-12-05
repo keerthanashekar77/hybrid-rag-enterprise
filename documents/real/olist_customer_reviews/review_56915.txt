@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9b1a16d2ca6e795f2f0eae75bf622b0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto superou a expectativa. Com relação a embalagem, devido ao transporte pelos Correios, houve avaria na caixa do produto. Se fosse algo frágil iria ocorrer dano. Demais tudo otimo

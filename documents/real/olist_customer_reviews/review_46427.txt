@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57c81c283a192e74b48c36108ad73101
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vou Instalar ele hj
+
+REVIEW COMMENT:
+Muito Obrigado

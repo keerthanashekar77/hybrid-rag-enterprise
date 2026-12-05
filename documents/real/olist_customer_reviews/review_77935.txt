@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b07e96261a6c3f0dd713dd75a1d0658
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esta cascata de fibra de vidro atende perfeitamente ao que se esperava. A entrega foi rápida. Estamos satisfeitos.

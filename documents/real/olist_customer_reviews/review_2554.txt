@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b0b02914575b69cd6787aba9f79a73b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Primo do 10 de valiacao
+
+REVIEW COMMENT:
+Recebin antes do prazo ainda esse ano vou compa de novo com vcs

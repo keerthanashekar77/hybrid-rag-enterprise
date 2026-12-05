@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49bf06962eeb0701f8757f0a7d6d74d1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei o cancelamento dessa compra, entrei em contato várias vezes e todos os atendentes confirmaram que a compra foi cancelada mas no site continua como pedido a caminho.

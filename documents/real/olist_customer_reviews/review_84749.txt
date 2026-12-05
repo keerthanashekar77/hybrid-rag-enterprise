@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e889059fa947bfca9780a3d700b5108e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me enviaram o modelo de 2+2 sendo que na descrição do produto falava de 4+4. Por isso a avaliação está baixa, estou aguardando a troca....

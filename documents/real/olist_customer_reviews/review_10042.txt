@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6f0b540e89f9b3f6f256e9c5c739f6f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entregue 
+
+REVIEW COMMENT:
+Produto entregue, avaliado e instalado! No prazo e perfeito.

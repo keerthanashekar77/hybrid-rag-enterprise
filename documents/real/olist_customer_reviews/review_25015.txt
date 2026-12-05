@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9079949c454893e04a89e8c331a0156e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima
+
+REVIEW COMMENT:
+Paguei por 2 unidades do produto e só recebi uma.

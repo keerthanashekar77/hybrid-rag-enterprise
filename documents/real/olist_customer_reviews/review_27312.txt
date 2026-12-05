@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d669b4dec428bc8362a8b39ed61aaae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto quebrado
+
+REVIEW COMMENT:
+Recebi o produto quebrado, e até o momento não recebi nenhuma posição dos fornecedores.
+Uma semana sem nenhum atendimento de qualidade.

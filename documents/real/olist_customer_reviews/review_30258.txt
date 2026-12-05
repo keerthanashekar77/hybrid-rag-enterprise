@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d5d2c4b53d1185f9184aac9e441e521
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prezados o produto veio faltando o shampoo e o creme de hidratação. 
+
+Na embalagem veio somente o creme de pentear.

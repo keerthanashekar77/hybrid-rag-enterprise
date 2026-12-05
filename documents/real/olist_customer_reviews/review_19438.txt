@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00bcee890eba57a9767c7b5ca12d3a1b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido ainda não foi totalmente entregue. Continuo aguardando pois ainda não expirou o prazo de entrega.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09be8ba0b5c0e3195ef77302707a192f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recebi parcial
+
+REVIEW COMMENT:
+Eu recebi somente os quadros, até o momento. Faltam os lustres, mas ainda está dentro do prazo de entrega.

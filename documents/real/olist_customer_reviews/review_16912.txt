@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 483a06928959b498933c3b7efe98a755
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embalagem do produto totalmente descuidada, produto delicado sem nenhum tipo de proteção.

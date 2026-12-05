@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15a8702db12279bdbd97a9f39a529bd5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Descaso
+
+REVIEW COMMENT:
+Depois de 25 dias esperando pelo meu produto, fui informado que tiveram um problema de logistica, e iriam cancelar a entrega, porque não avisaram antes, quero meu dinheiro de volta.

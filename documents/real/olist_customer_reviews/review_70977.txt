@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f83c27b5d5d61505da0a4ce01db3dfd3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto com defeito
+
+REVIEW COMMENT:
+estou desde o dia 22 tentando resolver o problema do produto ter vindo com defeito, mas só me atendem no atendimento eletrônico.

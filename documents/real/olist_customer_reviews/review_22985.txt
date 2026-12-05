@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 614c7adfc74985b5d111c1e38f0ad0cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito!
+
+REVIEW COMMENT:
+Chegou antes do praço, nada a reclamar.

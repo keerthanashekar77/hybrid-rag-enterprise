@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2149fe82b3e2d55f500ffe8406412733
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto entregue errado
+
+REVIEW COMMENT:
+comprei a mochila da Patrulha Canina e veio a mochila da Frozen. Estou tentanto trocar o pedido no site e dar erro de conexão.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 675bc8cd15e6b9225582b9161288670f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto de baixa qualidad
+
+REVIEW COMMENT:
+Produto de baixa qualidade, na foto engana bem, bota esquerdo não tem função, o digital somente funciona se vc aperta um dos dois botões da direita e logo apaga, instrução em inglês e chinês.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df81ce0f4ef34bd3096776fcc5ecd246
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em perfeito estado. Porem, demorou bem mais que os outros sites concorrentes

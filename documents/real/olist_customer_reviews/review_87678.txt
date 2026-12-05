@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a73856e2f2c866a815c475a95832765
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo excelente
+
+REVIEW COMMENT:
+Teclado chegou e funciona em todos os aparelho, menos no macbook pro, que era pra o que eu queria. Mas ok. Era um risco que eu corria. Mas o atendimento foi excelente e tudo veio como esperado

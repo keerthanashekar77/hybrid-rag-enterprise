@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c0a3c7a61e6e3720d7dd4d4f45122d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto não atende a especificação técnica. Atenção. Sou engenheiro eletricista. Produto de baixa qualidade.

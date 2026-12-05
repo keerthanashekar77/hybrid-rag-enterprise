@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd9b5a4a4e319a975fc817ff0254cbd4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+tudo ok
+
+REVIEW COMMENT:
+tudo ok. produto original, lacrado, com nota fiscal

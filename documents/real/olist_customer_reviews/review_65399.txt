@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a572776650593b33c1a7bb4e7f8f650
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Atenção
+
+REVIEW COMMENT:
+No computador ela parece maior, para quem que uma carteira mais compacta, vai gostar.
+Eu gostei, mas achei que seria maior.

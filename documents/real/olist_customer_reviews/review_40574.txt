@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0db1abdd06cc1539b6dad30898d02bb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ele veio totalmente errado, preciso que vocês respondam meu email sobre devolução

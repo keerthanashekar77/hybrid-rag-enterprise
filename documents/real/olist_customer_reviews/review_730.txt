@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc80e8ed42d1d4ac3dbe8e800672d01c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei a qualidade do produto muito ruim, não veio nenhuma bucha ou parafuso para fixar na parede.

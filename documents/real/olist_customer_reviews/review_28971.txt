@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b415a35a700ab8411988f58b4db6daf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi solicitado na cor tabaco, mas veio nas cores tabaco e verde, mas tá tranquilo...

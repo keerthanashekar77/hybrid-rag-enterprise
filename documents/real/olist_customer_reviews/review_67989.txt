@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cee5a8cb995db00cc6582d61fb8f63f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei.
+
+REVIEW COMMENT:
+Não gostei do tratamento ao cliente faz pouco caso não esto contento com a loja.

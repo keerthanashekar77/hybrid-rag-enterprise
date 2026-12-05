@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f313336cf2b038a3ef433d8e48aec4d5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Não recebi os cartuchos
+
+REVIEW COMMENT:
+Já recebi as lentes, porém, não recebi os cartuchos. E não consigo rastrear o pedido no aplicativo.

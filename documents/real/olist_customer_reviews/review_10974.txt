@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15d19cc3fdb1b3bdea39f23b8f3a7a11
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Como ser profissional 
+
+REVIEW COMMENT:

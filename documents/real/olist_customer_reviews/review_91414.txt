@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 244e081969a4166ee413ecc790807e53
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete grama sintética é de qualidade muito ruim, desfiou inteiro no primeiro dia.

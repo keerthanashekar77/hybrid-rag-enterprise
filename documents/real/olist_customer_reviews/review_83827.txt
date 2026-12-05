@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81c0952b750d74fa259592bdb837e42d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+10! Gostei muito! 
+
+REVIEW COMMENT:
+É um site muito legal e até agora achei segurança em fazer compras neste site, e os produtos são de uma boa qualidade.

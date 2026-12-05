@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2cdcd4c94e29518c33449c5afe27583
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei muito.
+
+REVIEW COMMENT:
+O erro foi dos correios,que entregou o pacote no prédio em frente ao meu.Mas deu tudo certo.Muito obrigado.

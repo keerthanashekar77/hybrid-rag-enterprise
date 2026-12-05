@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30bef37a80d21494c619aea50b367550
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima Loja!!!!
+
+REVIEW COMMENT:
+Não recebi o produto. Previsão de entrega era dia 13/8 e consta que sequer foi despachado ainda, sendo que hoje já é 15/8. Péssima Loja.

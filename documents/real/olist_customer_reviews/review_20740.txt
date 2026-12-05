@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd36f36524f5f3cc085c07a839d31a37
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+COMPRA IDEAL
+
+REVIEW COMMENT:
+Compra realizada de forma fácil, rápida e entrega dentro do prazo!

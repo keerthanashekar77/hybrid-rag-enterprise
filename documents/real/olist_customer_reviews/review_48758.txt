@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12cac2e81071090f280a21a9e267ec86
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfeito
+
+REVIEW COMMENT:
+O pen drive não está transferindo as gravações pro cartão de memória.... Ele diz que não precisa de Quick para encaixar o cartão de memória, mas esse tem o Quick... quero trocar

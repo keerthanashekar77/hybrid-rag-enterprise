@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 991a833f96a0e2a37ff3edab5969e44d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+Entregou antes do previsto, minha filha amou o relógio.

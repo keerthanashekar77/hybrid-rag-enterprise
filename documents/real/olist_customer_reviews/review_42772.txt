@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 149e55a5e2cbc1bcdaa30bae10dd2c5a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo produto
+
+REVIEW COMMENT:
+Compra tranpquila e envio rapdio

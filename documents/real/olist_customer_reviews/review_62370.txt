@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efd2e87c44bebee6e88c8677e9e94448
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Diferente da imagem
+
+REVIEW COMMENT:
+Comprei a cadeira que julgava ser a mesma da imagem, chegou uma semelhante porém não atendeu minhas necessidades, a cadeira não certo, ela cede pra frente conforme senta, não possui estabilidade

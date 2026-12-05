@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: beca5b5e9460824d84352c01cb89b421
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei muito satisfeita com a compra do produto, as características são realmente como estava no anúncio. Ótima qualidade. A entrega também foi bem dentro do prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6cb31f8b07b595bf517c4bc1e86d35d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Empresa confiável
+
+REVIEW COMMENT:
+Empresa responsável é comprometida com a entrega correta e antes do prazo combinado. Parabéns

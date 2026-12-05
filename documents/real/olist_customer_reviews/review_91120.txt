@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f510ee6758ee5af3f189cbf3a3393a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+Tudo correu bem. Entretanto, a pessoa que fez a embalagem poderia ter não passado fita adesiva por cima da Nota Fiscal. Por causa disto, eu não tenho a NF, pois foi toda rasgada. No resto, tudo ok.

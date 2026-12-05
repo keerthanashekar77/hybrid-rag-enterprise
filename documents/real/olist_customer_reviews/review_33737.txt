@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4900d7e0244efd7479b3f3a80643be7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom, porem não otimo
+
+REVIEW COMMENT:
+A unica proteção foi a propria caixa do produto, que veio toda amassada. E por ser um produto colecionavel, a caixa é de gran importancia. Deviam colocar pelo menos dentro de uma outra caixa.

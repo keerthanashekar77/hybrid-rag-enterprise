@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50a6272e4de975f1b97fca4f68157f84
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora o produto tenha sido entregue no prazo, mais demorou quase 1 mês para chegar!!
+O prazo foi muito alto!!

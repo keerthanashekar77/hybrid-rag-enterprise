@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d505913f0e487f72d47fa0813d00222
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lannister de parabéns 
+
+REVIEW COMMENT:
+Amo comprar nas lannister, entrega muito rápida e super recomendo o site!!

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfee6abeb1d68f04563ff2499a4dccfd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:

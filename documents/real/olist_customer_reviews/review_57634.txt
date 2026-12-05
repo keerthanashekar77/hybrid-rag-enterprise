@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80f1a60aab67dd9a56cc211cf8874382
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Uma porcaria
+
+REVIEW COMMENT:
+Meu produto veio errado a voltage que eu pedi foi 127v e mandaram 220 que nap serve de nada para mim ja solicitei a troca pelo site da lannister mas nap time nenhuma resposta. Me sinto lezado.

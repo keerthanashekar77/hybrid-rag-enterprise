@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d953888a914b67350d5bc4d48f2acab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido foi realizado no dia 5/5/2017, e até hoje 01/6/2017 não o recebi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67b1dc65d26c33458a65a0dc85c2d682
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto recebido divergente ao comprado, gerando frustração e perda de oferta de outras opções analisadas.

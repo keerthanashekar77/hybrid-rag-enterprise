@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6fd940e7a2a1f206de9cc3e4abfef433
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom, a entrega foi antes do prazo esperado, tudo certo, só achei que as cápsulas eram em gel (liquido) !! Do resto está tudo Ok

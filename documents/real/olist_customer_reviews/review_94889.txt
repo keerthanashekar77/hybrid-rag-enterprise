@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3fb8682db347b51435096bfdfa799825
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+N recebi o produto 
+
+REVIEW COMMENT:
+Nao consegui rastrear meu produto depois de quase um mês de espera apareceu que ele ja estava voltando a loja porque não fui retira lo , mas como eu ia retira se nao me informavam aonde meu produto ta

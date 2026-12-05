@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ed4f86f537498adc199e28f682e2946
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Panos de pratos lindos com ótima qualidade acabamento ,mas é importante avisar que não são as 10 da foto que vem...vem 10 mas de modelos e cores aleatórias.

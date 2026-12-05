@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 675b1c40d6b0d4397714c1087eeafb01
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto funciona como prometido. O único detalhe é q é idêntico a manta/coberta de microfibra, eu testei com uma manta depois q chegou e funciona igual, então acaba sendo um produto caro. Mas é bom.

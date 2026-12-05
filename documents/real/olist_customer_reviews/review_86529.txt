@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e79714832b01797085c10409669150d5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom, mas atrasado.
+
+REVIEW COMMENT:
+Produto bom e vendedor confiável, só pecou no atraso da entrega e necessidade de e-mails para acompanhamento. Compraria de novo, mas podem melhorar.

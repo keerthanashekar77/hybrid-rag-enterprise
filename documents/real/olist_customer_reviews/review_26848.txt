@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf5c8d9f52807cb2d2f0a0ff54c478da
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega faltando produtos
+
+REVIEW COMMENT:
+Fiz pedido de 6 produtos e só recebi 2.

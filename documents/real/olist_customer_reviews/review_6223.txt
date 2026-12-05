@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e3c64d86c6701af13d8d0e899dd6b1c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Grau incorretp
+
+REVIEW COMMENT:

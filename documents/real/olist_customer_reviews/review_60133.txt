@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0362e923f805ae4dce58fd78c86c96c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Chegou bem embalado e bem antes do prazo estipulado!.
+Ainda não montamos a fruteira,mas já agradeço pela eficiência.
+Grata
+Mary

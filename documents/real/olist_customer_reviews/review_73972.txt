@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6633cc9b9695c1fd9c51bd5afca04286
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Chegou
+
+REVIEW COMMENT:
+Chegou como o esperado

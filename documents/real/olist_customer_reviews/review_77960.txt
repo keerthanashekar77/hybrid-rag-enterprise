@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 657ea9232c582c9e40330a60f68dc189
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+O EVA tem um cheiro muito forte, como o de algum solvente. Mas o material é de boa qualidade.

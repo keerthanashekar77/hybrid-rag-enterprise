@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9800ab70491d72cc23404e99a34986ba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+Material chegou antes do dia marcado

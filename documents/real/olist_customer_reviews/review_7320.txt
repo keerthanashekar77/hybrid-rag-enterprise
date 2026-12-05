@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 897ef7424df8edd3139511b631ae8e94
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei 96 unidades (2x48), porém somente recebi 48 unidades (1 caixa de 48) 
+preciso URGENTEMENTE do restante da compra, pois faltou metade do meu pedido
+estou aguardando contato referente reclamac

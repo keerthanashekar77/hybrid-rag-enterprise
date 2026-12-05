@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4cfa6c1beefe05bb9c7d2ec59a3773a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compramos e efetuamos o pagamento para 2 e recebemos somente 1..
+Estamos aguardando retorno quanto ao email enviado qdo no recebimento do mesmo.
+Não recebemos a nota fiscal da compra também.
+
+Att

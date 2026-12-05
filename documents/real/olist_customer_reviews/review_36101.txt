@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7c061a1028ca02063801272ba6297f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Devolução não efetuada
+
+REVIEW COMMENT:
+Solicitei a devolução e até agora não entraram em contato

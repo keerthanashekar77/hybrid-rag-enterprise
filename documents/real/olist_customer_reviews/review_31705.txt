@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58edf3f5f282ab91e0f6a6f2b85af02a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+TAvaliação da entrega Car
+
+REVIEW COMMENT:
+Adquiri 4 cartuchos 41 Canon e recebi somente 2 até o momento.

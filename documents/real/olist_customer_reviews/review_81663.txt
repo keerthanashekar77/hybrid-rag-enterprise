@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bb2f9c66f255ce7f266291901ba9c26
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Mercadoria incorreta
+
+REVIEW COMMENT:
+Faltou na entrega 10 rolos de etiquetas

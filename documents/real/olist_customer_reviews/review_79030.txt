@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acd0ff1b0e910297101c81d7c9602232
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+A entrega do produto chegou bem rápido, antes do prazo... e o Pendente é muito bonito, ainda não fiz a instalação, mais acredito que vai ficar ótimo depois de instalado

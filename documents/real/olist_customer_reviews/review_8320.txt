@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a5c80e67090c3a500008823e3dd8eb8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Quero a troca

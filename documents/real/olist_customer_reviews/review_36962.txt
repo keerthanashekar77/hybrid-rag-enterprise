@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 019bdbaef5b5121c9b1811976aa510a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Não veio as duas mercadorias pedidas, apenas uma das unidades foi entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3708e02f3ae7cf8e715ce16e826e952
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produtos fora de validade
+
+REVIEW COMMENT:
+Os seis shampoos a seco que recebi e que compunham o kit que comprei estão vencidos. A data de validade em cada um deles é 06/2018. Solicito ressarcimento do valor pago.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40001f4b6e1a35f0b99fc4f44078ab27
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou tentando ver se os parceiros da stark continuem com seus compromissos aos seus clientes. E pontualidade

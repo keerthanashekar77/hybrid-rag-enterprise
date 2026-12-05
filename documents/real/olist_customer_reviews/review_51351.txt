@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4317fe882d992cda2fb3d51baeb2751c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz encomenda do produto cancelaram meu pedido, não consigo acessar o vale que está bloqueado, e sem falar que continua disponível no site, acho uma falta de respeito, quero saber como vou receber.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71e99de0514a59f2e5ac80e89773802a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Desta compra não gostei.
+
+REVIEW COMMENT:
+Veio um relógio feminino no lugar do relógio masculino que eu pedi, fiz o cancelamento e a devolução do que eu recebi e também sobre o estorno e não recebi nenhuma resposta.

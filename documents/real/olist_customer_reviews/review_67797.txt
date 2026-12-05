@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0005a1a1728c9d785b8e2b08b904576c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na descrição do produto quando fui efetuar a compra, estava detalhado os pentes de disfarce.
+Quando recebe o produto verifiquei e notei que não havia os pentes 0.5 e 1.5

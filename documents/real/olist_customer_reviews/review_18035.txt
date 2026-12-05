@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49fe48be474d1436868ce63799d879ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Indico
+
+REVIEW COMMENT:
+Ocorreu tudo bem em relação ao produto solicitado e prazo de entrega, sendo que a entrega foi muito rápida, só não posso ainda qualificar o produto (jogo de chaves estrela EHC), pois não foi usado.

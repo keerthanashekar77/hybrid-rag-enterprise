@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4296bf3920be4eaa22d4f0cd0c3467b9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Fui buscar o pedido nos correios mas só constavam 2 itens , faltou um a ser entregue

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: becde0f445f588a3118a3c12bf1bef9a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Controle remoto
+
+REVIEW COMMENT:
+Funciona perfeitamente

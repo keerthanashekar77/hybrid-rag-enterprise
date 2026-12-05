@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 148e062419478699b7c98e0666e538a8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só um pouco pequeno, como já mostra a descrição! Fora isso é realmente muito fiel à imagem.

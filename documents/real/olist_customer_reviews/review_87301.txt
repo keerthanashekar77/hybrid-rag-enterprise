@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04c3465b312fdf85de8e4cf4dc186600
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Aparentemente, o chaveiro é legal. Mas, como comprei para presente, não sei ao certo.

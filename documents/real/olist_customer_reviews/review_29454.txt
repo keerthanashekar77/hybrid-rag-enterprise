@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c51937c0ea3f397cbf08be8fbdce3730
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo preço
+
+REVIEW COMMENT:
+A entrega poderia ser em 5 dias. O preço compensa.

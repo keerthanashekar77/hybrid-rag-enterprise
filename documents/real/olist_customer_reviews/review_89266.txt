@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fec76d3c7d37a989bdd3a22911340c75
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando o produto até agora!
+Espero que a loja lannister tome as devidas providências.

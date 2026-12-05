@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cf52f585ea2179c0bfd06b1a7acf3f4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Talvez não seja uma mochila de grande durabilidade mas pelo custo benéfico é um otimo produto

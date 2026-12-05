@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c252ac96b969b3f1f2c4b266a7a98c28
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um dos controles não está funcionando gostaria de saber o que é necessário para trocar ou a devolução do meu dinheiro.?

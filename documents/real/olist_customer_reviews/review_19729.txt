@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87b8f9f472fb04cdbf53fb55a3591b5f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto veio correto, mais veio com defeito na tampa, preciso torca~lo

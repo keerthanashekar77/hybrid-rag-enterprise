@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32e4fa9bb468884309b58b9348de70c3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido veio errado 
+
+REVIEW COMMENT:
+Comprei duas unidades, foi entregue somente uma.

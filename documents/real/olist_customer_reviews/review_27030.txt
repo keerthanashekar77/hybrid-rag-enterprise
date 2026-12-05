@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62a7bb29522188f4c6467125ea02e867
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+comprei enganada
+
+REVIEW COMMENT:
+Não fazia a menor ideia que toalha social era o mesmo q toalha de mão, aff

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85b1e09d7a230790544ffb86902bf77b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Surpresa Excelente
+
+REVIEW COMMENT:
+Super Recomento, meu produto chegou no dia seguinte da comprar super bem embalado. Parabéns!!

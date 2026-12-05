@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba41c48ea14a8b704c1645f32aedefa8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei do acabamento. Nem do bordado.
+Poderia ter sido trabalhado melhor.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87fa3e925b3406c52f70ca7c5faccce6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou 8 dias após a compra, em perfeito estado. 
+Recomendo está loja. 
+Nota 10

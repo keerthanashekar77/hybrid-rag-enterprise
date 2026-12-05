@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60402252b419752cfe565a2a99f9cb55
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja utiliza os Correios para o envio e a entrega, prevista até 31/01/2018 foi realizada em 08/01/2018 muito antes do previsto. Parabéns por utilizar os Correios. EXCELENTE!

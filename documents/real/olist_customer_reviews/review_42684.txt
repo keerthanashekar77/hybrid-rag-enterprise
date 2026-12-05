@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dddd54d8113f120fbbbbe593502a2d47
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora na emissão da nota levou mais de semana pra isso, demora na entrega ainda não recebi.

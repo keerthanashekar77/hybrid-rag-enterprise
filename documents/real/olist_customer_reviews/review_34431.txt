@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbecebecbe32df9dc3411b1e35b5484c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atende à função, porém o cabo é rígido demais. Difícil de enrolar e desenrolar para guardar. Preferiria que fosse mais maleável

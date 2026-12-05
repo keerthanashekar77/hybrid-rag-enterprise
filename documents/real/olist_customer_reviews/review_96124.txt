@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcd1f5bd3d7c694c6e68bd6b5e7f24a4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Atendimento Prestado 
+
+REVIEW COMMENT:
+Um dia antes de vencer o prazo de entrega recebi e-mail que a entrega não tinha sido efetuada por não encontrar ninguém em casa. Informação não procede. Agora manda retirar nos correios.

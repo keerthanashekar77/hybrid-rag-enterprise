@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82f4132e89e21a9294ff6bee8e6a9a3a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os caras não descansam.
+Recebi a encomenda em um Domingo!!!

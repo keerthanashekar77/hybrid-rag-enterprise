@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2365a103706753a90b96a806e02061bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kit muai tai
+
+REVIEW COMMENT:
+Muito satisfeito com o produto e o atendimento.

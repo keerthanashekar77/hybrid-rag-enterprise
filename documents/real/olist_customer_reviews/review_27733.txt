@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70102042893558dbf834b15a4b4fcbcb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Dificuldade para receber.
+
+REVIEW COMMENT:
+Quando comprei o produto e paguei envio pensei que fosse receber o mesmo em casa.
+
+Recebi email mandando que fosse pegar nos correios. Não gostei dessa informação. 
+Fui buscar. Foi devilvido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4433add7ec1811cbdb34a289d636f1f3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito rapido a entrega
+
+REVIEW COMMENT:
+Entrega antes do prozo

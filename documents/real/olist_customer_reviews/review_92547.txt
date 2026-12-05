@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a3d9b3ab1e5b13b14eb818050343b5b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Top
+
+REVIEW COMMENT:
+Recomendo.
+DEUS abençoe.

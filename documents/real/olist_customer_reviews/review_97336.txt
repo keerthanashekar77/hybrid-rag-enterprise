@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41056c68216a5174be6c39a7b4d596c2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Na espera
+
+REVIEW COMMENT:
+Nao recebi o produto ainda o correio ainda nao mr entregou ..estou esperando era pra eu ter recebido dia 24/4.

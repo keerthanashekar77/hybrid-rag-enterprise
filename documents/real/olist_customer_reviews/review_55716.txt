@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e7fbf44c317d9ac6b87b0330fed92f1b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois que paguei, a loja falou que não tinha o produto,isso foi ridículo,perdi tempo e dinheiro

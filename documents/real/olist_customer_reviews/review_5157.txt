@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e332eda82fe7ca4e86daf4f71ca785df
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto
+
+REVIEW COMMENT:
+Dos 7 produtos que comprei recebemos apenas 1 mandei mensagem mas até agora sem resposta

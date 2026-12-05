@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 274b74ab9a2f1b057969351bc8e6b9e9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabenizo pelo respeito ao consumidor, cumprimento de prazo na entrega do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 465a9ee52befcd11131e1f522fce467f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Alteração de sabor
+
+REVIEW COMMENT:
+Comprei o sabor Lemon Lime mais o vendedor me ligou falando que havia terminado e me entregaram uma de banana

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 221acf4033f18fbab8e09d105429367f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cartuchos falsos
+
+REVIEW COMMENT:
+Não recomendo, pois quando coloquei os cartuchos na impressora para usá-los apareceu uma mensagem da HP na tela do computador dizendo que os cartucbos não eram originais.

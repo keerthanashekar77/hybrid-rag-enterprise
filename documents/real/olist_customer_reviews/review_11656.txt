@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 929ccb6e3021ed4afe8860fe50791967
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado 
+
+REVIEW COMMENT:
+O produto veio diferente do que eu pedi paguei frete é tive de ir aos Correios em uma agência muito distante de casa

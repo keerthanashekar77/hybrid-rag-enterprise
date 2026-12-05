@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbd3991898630a7003a6c900b2b0ed7c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi a encomenda, mas poderia ser breve a entrega,e sem frete pela tamanha da encomenda.

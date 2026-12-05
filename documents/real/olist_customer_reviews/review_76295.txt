@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48d94e7406a8d5cbf7505590d86ff0ea
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entrgue dentro do prazo, porem nao foi entregue o produto com as caracteristicas q comprei.

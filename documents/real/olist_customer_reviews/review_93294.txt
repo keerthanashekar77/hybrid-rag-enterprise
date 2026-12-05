@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93d1d708e3c14a6565de485c5f62b516
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+recomendavel
+
+REVIEW COMMENT:
+Tive que buscar o produto em Irajá, pois não tinha a aprovação de chegar até o meu enderêço

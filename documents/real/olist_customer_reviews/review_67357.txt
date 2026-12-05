@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64c04b1fbf1d65307ee77fa046ea3b7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A entrega foi pessima
+
+REVIEW COMMENT:
+eu comprei o produto e tiver que ir nas lojas dos correios para fazer á retirar 
+mas paguei entregando na minha casa então acho que eu fui lesada .
+pela loja recomendo o produto preço .

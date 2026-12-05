@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed329ebc4bca317d28016c839ecc714e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mandala
+
+REVIEW COMMENT:
+Produto bom..fácil aplicação..

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b34a8b59a65874925bc12d1551e5256
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprem, mas o frete e muito caro, poderia ser mais em conta, ou entregue na loja de sua cidade para não pagar frete.

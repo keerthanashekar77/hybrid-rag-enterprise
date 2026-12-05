@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05ad157e8f606d82b474fd05703b7610
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+sastifeito
+
+REVIEW COMMENT:
+o protudo como eu esperava so que não tive tempo de destalo mais garando que muito bom

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a5ec149ca0570ddff60135606190445
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+O produto chegou bem lacrado e em perfeito estado, mas houve demora na entrega.. Passou do prazo previsto.

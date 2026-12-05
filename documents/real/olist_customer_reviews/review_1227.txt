@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e61f390f3e0aa3b112e56091d2b9ee3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido cancelado
+
+REVIEW COMMENT:
+Pedido foi cancelado e mesmo assim a loja enviou o produto. Devolvi o produto e quero o estorno da compra em meu cartão de crédito.

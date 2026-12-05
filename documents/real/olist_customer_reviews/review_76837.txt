@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7449c09ba5f15012c1927e8230c8fd07
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Errado
+
+REVIEW COMMENT:
+Até agora, não consegui entrar em contacto para resolver meu problema, e o telefone de sac só com secretária eletrônica e que não dispõe de mecanismos que levem a falar diretamente com um atendente

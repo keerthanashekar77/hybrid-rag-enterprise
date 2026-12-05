@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 685b6ac77f0d5c2dc070c3016e8bfe4a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou de forma correta, embora o Correios da minha cidade não tenha um bom serviço, a compra feita no site foi sem problema algum.
+O produto chegou em bom estado e é melhor que esperado.

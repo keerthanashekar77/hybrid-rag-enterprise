@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd0589dd69b11dbb8ca5adbe3fb753e6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mais q pontual
+
+REVIEW COMMENT:
+Fiquei super contente , chegou antes do prazo !!!!

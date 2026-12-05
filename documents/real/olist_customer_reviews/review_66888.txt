@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1cfa1831820d2e3c0d6994a86491206
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom vendedor, entregou o produto em perfeitas condições e antes do prazo estabelecido.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18eadded4d37d643ad53765a205ad45b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Apesar de falar que o cooler era compativel com o meu purificador na descricao do anuncio, NAO É.
+
+Tive que devolver. Ou seja, esperei a toa.

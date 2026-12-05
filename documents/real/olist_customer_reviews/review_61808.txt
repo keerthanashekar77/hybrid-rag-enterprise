@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 984fa77b154dff230f52eb3a26b75ede
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do atendimento porém recebi apenas uma unidade das duas compradas aguardo solução do problema obrigado

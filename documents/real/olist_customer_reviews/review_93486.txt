@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd44ffc289cdf93e89ac256b6e478366
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+4
+
+REVIEW COMMENT:
+produto sem embalagem

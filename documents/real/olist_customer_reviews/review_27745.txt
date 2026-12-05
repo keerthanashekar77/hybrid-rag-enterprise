@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3263e5243c28ebe706f7500cf88054ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+1
+
+REVIEW COMMENT:
+Sou cliente da lannister a muito conforme comprova nos pedidos agora receboo meu pedido faltando itens. Comprei 6 itens e veio apenas 5, como que envia faltando. Quero uma solução rápida e imediato.

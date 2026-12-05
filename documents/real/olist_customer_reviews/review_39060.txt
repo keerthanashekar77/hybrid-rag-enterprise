@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d4109569482ba175b5497482e79522a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de saber o fazer, pois a caixinha de som veio sem a bateria, na caixa diz que vem, porém não veio e não tem como ligar ela?
+Caixa muito pequena, o site não disponibiliza essas informações

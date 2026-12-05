@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4755deb9ed712009d8442d24e290118
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noite!
+
+Infelizmente o produto é bem menor em tamanho do que imaginava.
+Gostaria de efetuar a troca.
+Grata

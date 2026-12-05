@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83ce5e6768db49face91c92a88888ea1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sem notícias sobre a enco
+
+REVIEW COMMENT:
+Realizei a compra e não consigo rastrear o objeto e tampouco saber onde ele está e nem previsão de sua chegada. Porém, a compra já veio na fatura do meu cartão. Lamentável.

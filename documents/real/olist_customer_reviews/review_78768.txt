@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b82f79b806b4374a7b1315d1881d1ba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O capacete recebido foi fabricado em 2016, e a polícia diz que tem validade de cinco anos, então perdi alguns anos.
+Mas o capacete é se boa qualidade e recomendo.

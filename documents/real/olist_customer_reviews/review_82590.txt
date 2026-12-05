@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 484bc55c468ac3e8d5ca1ab45b24ff99
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Jogo de lençol
+
+REVIEW COMMENT:
+O anúncio deixou de trazer informação sobre o tecido, dando a impressão de que era 100% algodão, por se tratar de percal. Na realidade, era somente 80% algodão. Também não dizia de quantas peças era.

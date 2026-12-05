@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 843b7dada8b84daa895c7978c62f9e43
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Preço Produto Prazo 10
+
+REVIEW COMMENT:
+Produto entregue antes do prazo prometido. Isto é muito bom!

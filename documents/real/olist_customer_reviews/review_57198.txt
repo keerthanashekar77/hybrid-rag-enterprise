@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ab8357ecb12f6b03ee66996c0250c6d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Usado
+
+REVIEW COMMENT:
+Tablet chegou com a tela toda arranhada, todo zuado, um monte de aplicativos baixados. Comprei novo veio usado. Já solicitei devolução estou aguardando

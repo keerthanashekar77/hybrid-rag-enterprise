@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f18209d8f562e6e43f73013f3e9aa40c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega ok produto errado
+
+REVIEW COMMENT:
+Adquiri a cortina pois gostei dos detalhes e preço e preço, mas a cortina chegou com a cor muito diferente da imagem, e sem os detalhes. Apesar de ser bonita, não a instalei, e não sei se vou ficar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8164479321ad8dee50301cba9250bf42
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto antes da black friday e até o momento não foi entregue (quase 1 mês de espera).

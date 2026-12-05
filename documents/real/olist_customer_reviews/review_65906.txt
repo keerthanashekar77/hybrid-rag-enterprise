@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86f21bf63784876b9fd6d35f46581d72
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Os outros produtos, a loja ofereceu mas não cumpriu com a entrega.

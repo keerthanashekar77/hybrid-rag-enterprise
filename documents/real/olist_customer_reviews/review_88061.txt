@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d7aed3d4801f8607e1fd449c6c11fd2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja ótima, sempre comprei e chegou antes do prazo, apenas este produto está atrasado!

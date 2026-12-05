@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1af798bd24f3f874cf16d2d2e02d981
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Fora do prazo combinado.... Não compro mais nesta empresa, e nem indicarei para terceiros...

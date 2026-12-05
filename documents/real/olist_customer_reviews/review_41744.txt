@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2df5ebb637dfe6f39497c081655a0275
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu só acho que poderia levar menos tempo foram quase 20 dias para os produtos chegarem.

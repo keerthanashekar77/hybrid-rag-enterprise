@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1853610c46a77ba436f5e06e16ec8302
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto correto, porem veio quebrado na ponta.
+Gostaria de ver como posso proceder?

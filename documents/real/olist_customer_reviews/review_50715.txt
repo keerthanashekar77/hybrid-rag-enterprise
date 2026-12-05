@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b67b6f2b2675c892382cac4ba30ef88d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto é bom, mas peca um pouco na dificuldade de olhar a hora.

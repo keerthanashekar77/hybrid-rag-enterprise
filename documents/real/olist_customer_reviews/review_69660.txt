@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d27bd1b2efafff52bd15c05de80e282b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Boa tarde, , único problema é que o produto comprado e faturado em NF era um elefante de pelúcia CINZA de 65 cm e veio um elefante ROSA, 
+Confiram por favor.

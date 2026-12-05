@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6eea6fed0b356b11cf7e35f76320b03
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Srs, efetuei a compra de 2 produtos, entregaram apenas a Varredoura Feiticeira Mod. Compact Plus, sendo que o parceiro foi a targaryen, e o pior é que consta no site lannister como entregue os 2 produtos

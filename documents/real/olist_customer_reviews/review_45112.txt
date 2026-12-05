@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0dc47dbdd63f9e034b321b138d0d9092
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cancelei o pedido no mesmo dia da compra, mas eles simplesmente ignoraram, não responderam minhas mensagem e é impossível falar também com as lojas lannister. Nunca mais comprarei nessas 2 lojas.

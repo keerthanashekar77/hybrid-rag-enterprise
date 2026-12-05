@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae4b3fa4cd849e5cc41f1faa613d28e2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeita
+
+REVIEW COMMENT:
+O produto é para uma pessoa, ainda não foi testado, espero que funcione bem num fogão por indução, que é o propósito. 
+Obrigada a todos! Parceiro e lannister!!

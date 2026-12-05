@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98b44f8fc418ac64b3d764d949a94cd0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou identificar a voltagem na embalagem, e na nota fiscal, é necessário abrir a embalagem pra ver que existe um selinho, com a voltagem colada no motor.

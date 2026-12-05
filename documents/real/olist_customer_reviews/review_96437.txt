@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4767da9668302c3be3309b51f5600db
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Qualidade e entrega ótima
+
+REVIEW COMMENT:

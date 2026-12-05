@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30cc18e46e6a888afe8a75262a6f021d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Supeer recomendo...
+
+REVIEW COMMENT:
+Desta vez recebi o produto em tempo hábil... Obrigada!

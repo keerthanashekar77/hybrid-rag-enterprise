@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 098a17af931400d21917fe24f3346b53
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora no final informou um prazo muito longo para entrega, a mercadoria foi entregue no prazo

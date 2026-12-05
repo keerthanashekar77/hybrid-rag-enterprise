@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86ccb38f30e2df75998a24bc06860169
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o envio apresentou problema no transcurso do pedido. Contudo, o produto foi entregue dentro do longo prazo dado.

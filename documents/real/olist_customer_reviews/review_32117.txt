@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b95d76914bb5cec919366223c2f3190
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete é muito bonito, mas veio menor do que o especificado no anúncio. A medida informada era de 2m x 2m e veio 1,80 x 1,80.

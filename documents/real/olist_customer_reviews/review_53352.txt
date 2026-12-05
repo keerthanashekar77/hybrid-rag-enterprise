@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cf51ab464bdd9f7b282f5fe72391383
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz um pedido que além de não ser entregue, foi encaminhado para retirada nos correios de outra cidade. Total absurso!

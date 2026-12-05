@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 563cc94852488599d7c665e7f9fb7ab1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+cicero
+
+REVIEW COMMENT:
+excelente parabéns toda equipe

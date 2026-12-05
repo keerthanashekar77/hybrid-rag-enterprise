@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c738d688c1adff662d0e0e01f8ba756d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Poderia ter mais cuidado com a embalagem caixa estava com rasgo, porém, os produtos estavam completos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96cd7d516765eee5049d171debc21ebd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Celular é bom só não gostei do carregador poque tem que ser uma tomada com entrada grande

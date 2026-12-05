@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c39bf040d6c444d6b306bae83f9f49e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto até o momento. Já extrapolaramse todos os prazos e estimativas. Aguardo uma posição urgente.

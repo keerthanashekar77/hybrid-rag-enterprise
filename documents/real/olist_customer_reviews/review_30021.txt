@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c162a9eb881c1a8a2e5bcec41cd2cfd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+São toalhas mais finas, porém já esperava por isso, e pra visitas inesperadas são ótimas.

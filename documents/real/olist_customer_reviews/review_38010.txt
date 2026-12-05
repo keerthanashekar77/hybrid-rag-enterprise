@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2431a0e08b6e889d8acf165d559a4d3a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+ainda não montei
+
+REVIEW COMMENT:
+Parece estar tudo ok, chegou dentro do prazo.

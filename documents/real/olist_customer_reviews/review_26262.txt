@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12dfd48a9e526859cc845d4856be12eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu não sei o que está acontecendo, eu preciso do produto urgente e até agora não chegou. Tem mais de um mês

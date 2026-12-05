@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a1b38c5fdab4a0c42553ae02457159d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde vocês falaram que ia entregar no dia 10/01/2018 e até agora não chegou na minha casa

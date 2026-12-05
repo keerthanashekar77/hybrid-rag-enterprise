@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fe3c4dff68cddab1e0b9291b683c1fc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta quantia
+
+REVIEW COMMENT:
+Eu comprei duas bonecas lol é só veio uma

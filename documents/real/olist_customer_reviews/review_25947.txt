@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7c6365fed8c291cfac8b74f173b7a4f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfeita com o produto 
+
+REVIEW COMMENT:
+Gostei muito do produto, só não gostei mais porque tive que retirar no Correios.

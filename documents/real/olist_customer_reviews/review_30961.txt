@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d14cc71ad2d00bf56df0686d956d6ac1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito 
+
+REVIEW COMMENT:
+Recebi o produto e fui testar porém não funcionou, entrei em contato com a empresa e informaram que vão reenviar um novo. No aguardo

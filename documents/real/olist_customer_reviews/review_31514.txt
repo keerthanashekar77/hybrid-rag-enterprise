@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bbfc7badbed2f1828e22b6d629201bd4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom atende o que eu preciso, não testei ainda o carregamento da bateria por energia solar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a12362add53762f2cdf644889917fea4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Meu produto veio errado
+
+REVIEW COMMENT:
+O pacote até chegou, mas quando fomos abrir para conferir e usufruir do mesmo nos deparamos com outro produto totalmente diferente sem nenhuma característica do que realmente pedimos! Oque devo fazer?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a908872306574c9405b29a838aee5521
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega parcial
+
+REVIEW COMMENT:
+Recebi somente 1 item.....faltam os 2 jogos de lençol e a compra está no site do baratheon como entrega efetuada. Peço para verificar o ocorrido e informar qusndobirei receber os itens faltantes.

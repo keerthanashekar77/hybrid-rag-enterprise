@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32e3f54d03f202e02cfc79f9fd91fd06
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já entrei no site e fiz minha reclamação, pois, infelizmente, o produto foi mal embrulhado e a maquiagem veio quebrada e danificada. Gostaria de receber outro produto ou meu dinheiro de volta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a9578b7213cdc97d31f2e5b5a359bdf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Produto entregue não foi o que comprei. Estou tentando contato com a loja e não estou conseguindo

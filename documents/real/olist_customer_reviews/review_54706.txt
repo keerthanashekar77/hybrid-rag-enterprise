@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7789aa644b371ea2081e308da732c567
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de um produto
+
+REVIEW COMMENT:
+Fiz o pedido de uma base 300 revlon e um pó revlon, paguei pelos dois. O pedido foi feito no dia 24/06/2018 e na entrega chegou apenas o pó, a base não estava junto.

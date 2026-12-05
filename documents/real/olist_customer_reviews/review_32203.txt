@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 512e1bc04cba5e60dd9771fd860c6dd0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+precisa melhorar tempo de entrega, produto levou quase três semanas pra chegar.
+E já tinha pago, pelo produto.

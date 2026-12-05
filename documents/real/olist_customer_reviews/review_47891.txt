@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edd9339c2bbb9d43caa9dd4984474273
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Atraso
+
+REVIEW COMMENT:
+Era pra chegar em 7 dias úteis porém não foi entregue ainda

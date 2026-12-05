@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1e48a14ba64e8d42111f392a85cbb09
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otimo
+
+REVIEW COMMENT:
+fiquei muito satisfeito pois comprei uma capa para o celular e eles enviaram ainda uma pelicula, achei muito boa a ideia.

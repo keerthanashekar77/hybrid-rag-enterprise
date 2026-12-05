@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 404b2949c065b6dbade2af97cfa93527
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei tapete para carro, solicitei para modelo Polo Sedan 2013, mas veio tapete universal que não encaixou corretamente.

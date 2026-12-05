@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab34dab91f92a58e3dace8a2d099b0af
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim, recebi apenas não chegou toda a entrega no mesmo dia, 2 rolos foram entregue em um dia e o restante no dia seguinte.

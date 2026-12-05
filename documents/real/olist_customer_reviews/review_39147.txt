@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f248cce45f86c074a86cbf117d2b1b5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente produto
+
+REVIEW COMMENT:
+Atendeu às expectativas. Belo jogo de xadrez, com excelente acabamento nas peças e tabuleiro. Tamanho nem grande, nem pequeno, ideal para transportar.

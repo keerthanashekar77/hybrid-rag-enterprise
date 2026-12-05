@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c7207c23f4eb8c3b374c9b6f11d75b7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 1000
+
+REVIEW COMMENT:
+No prazo, como sempre!!!!!!!

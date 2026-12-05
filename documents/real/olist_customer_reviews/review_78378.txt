@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18fc9f8587ebe1c7f604cb74c9364dfa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO RECOMENDO
+
+REVIEW COMMENT:
+O espelho tem uma qualidade péssima. Não é compatível com os espelhos já adquiridos por mim do mesmo modelo (10X).
+Solicito a devolução e a restituição do meu pagamento.

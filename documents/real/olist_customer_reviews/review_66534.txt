@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 001e7cf2ad6bef3ade12ebc56ceaf0f3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessima
+
+REVIEW COMMENT:
+O produto chegou e estragou sozinho

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0f9153be6d430178e9a23d78d3c1261
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relógio
+
+REVIEW COMMENT:
+Pedi o produto errado, solicitei autorização para devolução, até agora sem resposta.

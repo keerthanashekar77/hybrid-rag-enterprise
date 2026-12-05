@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e04d4af0a4a1090bf68ccfee2dd809ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+venho outro modelo de relógio casio, diferente do relógio que comprei.

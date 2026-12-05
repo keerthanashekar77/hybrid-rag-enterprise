@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be00592915ef8e320b1604f87cb91239
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi tintas que não eram originais, imediatamente entrei em contato com a loja e recebi o valor de volta.

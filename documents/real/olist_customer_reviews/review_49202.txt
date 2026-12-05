@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d725a73ed0e99e678f0a6862e3d09539
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi um email dizendo que eu não receberia o produto.. Quatro dias depois, a iogurteria chegou... Não entendi, mas fiquei contente.

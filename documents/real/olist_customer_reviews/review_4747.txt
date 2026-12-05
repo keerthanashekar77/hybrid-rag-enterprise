@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 965e8f78c89b04c028a6713e589c06d2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto vei bem antes do fim do prazo, veio com defeito em umas das funções mas como foi presente nao quiseram trocar, mas funciona bem e gostei muito.

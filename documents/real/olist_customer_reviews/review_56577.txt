@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3b7594cc1a07125979df784dbec5c5e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recebi meu pedido
+
+REVIEW COMMENT:
+Olá, meu pedido não foi entregue, quero saber o que aconteceu se não for resolvido eu vou querer o meu dinheiro de volta.
+Agradeço desde já.

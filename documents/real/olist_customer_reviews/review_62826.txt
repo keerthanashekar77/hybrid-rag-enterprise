@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcaa9390e85fe694eefdf1e33f77b3b5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não aguento mais esperar por meu produto, uma falta de comprometimento com o cliente.

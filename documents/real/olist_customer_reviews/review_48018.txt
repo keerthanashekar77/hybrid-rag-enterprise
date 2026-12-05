@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94d97c26cd5ca2a98749be9e672b44d4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei a devolução mas já se passaram as 48h e ainda não recebi retorno.

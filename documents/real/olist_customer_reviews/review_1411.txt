@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abc18731ca4cab4fbe4c9e29e2a700ea
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi uma outra encomenda dessa loja.estou esperando eles me enviarem as duas proteínas de 2kg...

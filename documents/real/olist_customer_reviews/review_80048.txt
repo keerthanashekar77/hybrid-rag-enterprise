@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c1beae7711b189eeb2b75d2e689a9c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto com defeito
+
+REVIEW COMMENT:
+comprei dois cartuchos de impressora que vieram embolorados, e falsificados.
+e agora?

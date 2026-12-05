@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83b38224c814740db730aad1c72c7a3f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não posso recomendar aind
+
+REVIEW COMMENT:
+O Produto veio com defeito.

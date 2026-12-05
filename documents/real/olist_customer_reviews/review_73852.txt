@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73cb420370a44a68c6aa184d54b0bc19
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+O unico senão de tudo é que o frete foi cobrado como se fosse duas entregas e foi tudo enviado em um só volume, pelos correios isso tende a reduzir um pouco o frete total. No mais tudo em ordem.

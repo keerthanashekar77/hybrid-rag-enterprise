@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76431a049e67e903e616499cb2b32f0c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só faltou o produto ser de maior qualidade. Mas funciona tudo corretamente,chegou 1 semana antes do prazo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a0ac163171ef70a5386eae45e6a799e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Dispenser d - muito bom 
+
+REVIEW COMMENT:
+Produto de boa qualidade

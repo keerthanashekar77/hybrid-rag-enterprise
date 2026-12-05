@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42326771e9fef8586133e2e6102f87ca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomento
+
+REVIEW COMMENT:
+no site o produto ta de uma forma e quando me enviaram enviaram na cor errada, sendo que nao tinha opções de cores, e no anuncio o produto era branco

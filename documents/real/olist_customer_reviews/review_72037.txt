@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9dd9df2aeed4645e230e7528a5b1d9ba
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recebi o produto no prazo de entrega só que o bico de engate veio rachado

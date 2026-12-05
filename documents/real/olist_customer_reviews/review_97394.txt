@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed7200b041e08a9814ac30587b7e62bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não estava achando capinha para o modelo do meu celular e esta encaixou perfeitamente.

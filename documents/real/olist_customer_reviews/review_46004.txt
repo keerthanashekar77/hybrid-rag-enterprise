@@ -1,0 +1,16 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 908d1d255f2d754f743ccadc6cff3b3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Depois de muito tempo somente hoje recebi uma mensagem com a seguinte informação:
+
+"Boa tarde Valter! 
+Agradecemos por entrar em contato.
+Lamentamos a demora em lhe retornar!
+
+Seu pedido não foi

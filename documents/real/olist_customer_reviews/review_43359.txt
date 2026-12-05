@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf082b2bb0204ce0ba54ba584cbd3fd4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vcs colocam um produto para venda sem ter em estoque, vcs acham que sou palhaço!!!!!

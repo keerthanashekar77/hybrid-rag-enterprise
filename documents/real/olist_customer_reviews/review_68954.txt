@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b30659f06b33fcd3ffad36f031b503e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Devolução e troca
+
+REVIEW COMMENT:
+Comprei um carregador Motorola turbopower 15W, mas chegou aqui em minhas mãos um carregador que não encaixa em nenhum Motorola, testei no Moto G4, G5 Plus e G5S Plus, e em nenhum deles o USB encaixou.

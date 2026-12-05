@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0b673967b0be0bfcc14490d3d1842a8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo como prometido
+
+REVIEW COMMENT:
+Entrega no prazo e como descrito no site

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d95ca1fcb72812383e41e2eb7ca65dc2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei 4 rádios e so recebi 3. Estou esperando o restante.

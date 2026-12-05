@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13a6b84d8ffc29e4607ddcb4170cd8a4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando meu produto até hoje. Paguei o valor do frete exigido.

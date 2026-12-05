@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e47c4c77d188f893a6534dbca93d1ef0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu produto e não recebi meu dinheiro de volta. O atendimento esta péssimo, a mais de duas semanas entro em contato e não obtenho nenhuma resposta.

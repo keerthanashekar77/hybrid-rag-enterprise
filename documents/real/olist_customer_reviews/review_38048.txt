@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed256dd516630a01186afc04b6af7e11
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entregou voltagem dif.
+
+REVIEW COMMENT:
+Entregou voltagem diferente da compra.

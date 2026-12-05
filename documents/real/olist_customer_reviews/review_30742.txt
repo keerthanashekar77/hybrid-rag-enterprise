@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 259ab6d981e68ad563951cdfe524f86c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Película de qualidade, mas não cobre a tela inteira, as bordas ficam expostas...

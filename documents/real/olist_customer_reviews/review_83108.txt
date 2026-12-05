@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51375acfdef4d742df94640aa60d385b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Disponibilizam o produto no site do stark, porém o mesmo estava indisponível na loja. Concluí a compra, que por sinal foi aprovada e depois me informaram que não seria possível me enviar o produto

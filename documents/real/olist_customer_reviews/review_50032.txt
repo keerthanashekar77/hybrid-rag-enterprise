@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bef5d5c7e0fa907f3aefa9d3873c4f90
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não recebi o produto, acredito que o prazo dos correis foi muito longo.

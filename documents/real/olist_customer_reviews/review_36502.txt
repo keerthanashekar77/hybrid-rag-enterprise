@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 782c1d4000bc7ae3d9aef9046000c4f6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente vendendor!
+
+REVIEW COMMENT:
+Tudo perfeito! Entrega duas semanas antes do prazo final.

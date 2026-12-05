@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4765a33a4ab50002a81f461694f64563
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super rapido!
+
+REVIEW COMMENT:
+lannister sempre rápida na entrega, o quebra cabeça é lindo, já comecei a montar!

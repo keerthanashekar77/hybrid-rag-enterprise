@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34f44d3f393579e65a58c014b825cf81
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Por mais que na descrição do produto houvesse o tamanho e o material, a aparência dele na foto digamos que seja nota 10 e o produto ao vivo aberto da embalagem nota 9

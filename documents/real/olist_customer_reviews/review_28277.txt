@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e71783fc8cd92f708d13542f6d17ff7f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto
+
+REVIEW COMMENT:
+Dessa vez eles tinham o produto e nao me devolveram o dinhiero

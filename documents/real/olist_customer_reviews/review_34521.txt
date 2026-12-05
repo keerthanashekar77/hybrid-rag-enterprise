@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f5112688e80d5d79344cac900d6bd0b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto divergente
+
+REVIEW COMMENT:
+Recebi um produto divergente, como efeito a troca?

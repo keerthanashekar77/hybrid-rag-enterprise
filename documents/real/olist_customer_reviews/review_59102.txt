@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57e15c1ad29a85e248eeefad05d29453
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+3 dias entre a compra e a entrega, tudo muito rápido e eficiente, melhor compra que já fiz aqui na lannister, gostaria que todas as entregas ocorressem dessa maneira.

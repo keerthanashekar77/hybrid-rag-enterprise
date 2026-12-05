@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbf352b18a26c6a86a53cca922facd25
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+mandei uma mensagem, para tentar resolver o problema e ate o momento não tive nenhum retorno

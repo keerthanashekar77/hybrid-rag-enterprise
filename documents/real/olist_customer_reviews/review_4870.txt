@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f6a8c5dbe911618a3e81e7fa7914114
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue corretamente, embrulhado em plástico bolha dentro de uma caixa de papelão.

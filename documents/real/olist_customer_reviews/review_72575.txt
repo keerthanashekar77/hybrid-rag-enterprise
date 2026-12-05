@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 412d792bed01aa8c9d9bbc92e8e5e1ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Estou super chateada com as Lojas Americana,pois fiz meu pedido mês passado e até hj não me entregaram e a entrega era até o dia 07/05.

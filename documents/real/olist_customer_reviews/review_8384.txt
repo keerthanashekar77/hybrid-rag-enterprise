@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce771c5895b52f1d306746c60afba9b0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto muito antes do combinado, em bom estado. A única coisa a ressalvar é que a embalagem poderia ser melhor.

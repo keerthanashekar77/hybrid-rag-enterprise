@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d65f5b3f39a8bab190ca8c315452bf9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+2 produtos
+
+REVIEW COMMENT:
+Já sou cliente da americana a muito tempo,
+Sempre foram eficiente tanto na venda como na entrega, e desta vez não foi diferente 
+Estou muito satisfeito obrigado americana.

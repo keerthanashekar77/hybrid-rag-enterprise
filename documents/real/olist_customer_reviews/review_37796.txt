@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8023e0c57ff641ff4ddedebd343128b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de responsabilidade
+
+REVIEW COMMENT:
+Não esperava que as lannister se associasse com empresas que não cumprem com a pontualidade e o compromisso feito. Estou profundamente desapontada.

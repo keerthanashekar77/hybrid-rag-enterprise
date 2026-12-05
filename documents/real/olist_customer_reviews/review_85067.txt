@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcdad86f44c780bf1aaf24b66dd97753
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sem produto em estoque
+
+REVIEW COMMENT:
+Comprei e depois me avisaram que não tinha estoque, situação extremamente desagradável.

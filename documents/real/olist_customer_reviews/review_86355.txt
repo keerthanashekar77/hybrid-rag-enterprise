@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de6a26eab8b3a87c4d4ec2e2a8c2495e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Farinheiro 
+
+REVIEW COMMENT:

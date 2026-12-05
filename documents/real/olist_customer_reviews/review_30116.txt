@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cae2524ce4d7c4658153705a054c722
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente alcance.
+Só acho que o foco poderia abrir mais.
+
+Entregaram uma semana antes do prazo, muito bom!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1397417a57ad1bbfe8d639df8cdee908
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Atraso de um dos produtis
+
+REVIEW COMMENT:
+Recebi no dia 09/07/2018 apenas o relógio, a luminária não

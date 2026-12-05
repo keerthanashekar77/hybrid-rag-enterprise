@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cb3659728a1beea766bb63eaa1cd1f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A previsão para entrega seria para até 12/12/17, e até o momento não foi entregue!

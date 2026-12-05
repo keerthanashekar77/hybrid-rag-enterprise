@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 688e3682bd719f71232cc322252fb045
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo em ordem, apenas como das vezes anteriores recomendaria embalagem mais amigável com menos fita plástica.

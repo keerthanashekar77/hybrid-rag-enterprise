@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80188fc06b9703f7d2f6f5fac4e11984
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é extremamente frágil e não consegui posicionar ele, ficou inutilizado aqui em casa

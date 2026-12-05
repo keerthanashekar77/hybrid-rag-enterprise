@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cfc5ee5cb1e43d70d3dd6f28b2b50d9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Poderiam ter a opção de frete por sedex ou transportadora, para agilizar a entrega.

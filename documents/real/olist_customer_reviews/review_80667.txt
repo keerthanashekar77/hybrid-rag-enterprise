@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 066e2edfc5e388bb574fda4a61911b9c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A qualidade do produto é boa, porém alguns furos do fundo do recipiente precisam ser reabertos com um palito.

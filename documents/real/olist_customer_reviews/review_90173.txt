@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdb1faa859205ebd457e594dfab53801
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue antes do prazo estabelecido, deixou apenas a desejar em relação as características do produto, espera uma cortina mais espessa, não voltaria a comprar este item.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0e836a1f8ee9e25d78d68727016e70d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cola para Cílios
+
+REVIEW COMMENT:
+Recebi rápido.....recomendo!
+Só deveria descrever a quantidade da cola no anúncio!

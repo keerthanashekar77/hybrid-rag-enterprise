@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5c61b4a6a49433438da01c86ae0db90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+A entrega tudo em ordem, não tenho o que reclamar, chegou bem antes do prazo, com relação ao produto ainda não sei pois tomei apenas 2 até agora.

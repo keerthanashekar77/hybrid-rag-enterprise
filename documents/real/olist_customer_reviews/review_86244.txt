@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c7bd0abf84a8261c6d1af7ebb5819ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+pacote da mercadoria bem fechado, sem avaria e bem antes do prazo,

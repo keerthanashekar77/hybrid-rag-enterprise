@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87f02de231ca3b969e0f14e62c11f04c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Linda, mas achei que fosse maior. Achei o preço elevado pelo tamanho da maleta.

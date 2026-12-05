@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1a90f68f1eb2b0f154dbfdace7bdab6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Fui enganado!
+
+REVIEW COMMENT:
+Comprei um produto e vocês me entregaram outro.

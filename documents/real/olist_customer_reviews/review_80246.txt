@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4055525efb230dfd940236b7888f2012
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ja pedi devolucao 
+
+REVIEW COMMENT:
+Ja pedi devolucao, nao gostei do produto,veio com a caixa do brinquedo com um rasgo, como se algurm ja tivesse aberto ela, a cartela de adesivo veio sem 2 adesivo,as cores nao foram legais.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5492e5f6cccb69b3bfb5b0c1242e69b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+100%
+
+REVIEW COMMENT:
+a primeira vez tudo otimo aprovado

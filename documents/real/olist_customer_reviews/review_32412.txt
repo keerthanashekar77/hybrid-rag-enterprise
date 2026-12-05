@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87d30b7fd5316c576377b79548be7d84
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+insatisfeito com a loja
+
+REVIEW COMMENT:
+comprei o modelo da foto (modelo EP 760/1) e recebi o modelo anterior (modelo HV 700)

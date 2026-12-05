@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 830bae1b14f630e9137b07c70940c0d8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+05
+
+REVIEW COMMENT:
+Não goste da qualidade do produto .Por ser embalado de forma inadequada a tinta soltou .

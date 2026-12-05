@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35ffe37898d6f8bccb4fb1a1f7e545dd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto noa condiz com o que esra descrito nele, não consegui mexer no relogio de forma nenhuma.Quero devolução

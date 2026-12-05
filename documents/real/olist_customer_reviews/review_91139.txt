@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61cbfd453bec6d149c4607df0632496f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente não fui eu a receber, mas foi entregue antes do prazo.
+A pessoa foi retirar no correio pois não encontrou ninguém em casa.

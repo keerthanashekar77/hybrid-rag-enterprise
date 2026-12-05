@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 649b01370e30b79f0df619bf8ebc9201
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recebi o produto. 
+
+REVIEW COMMENT:
+Não posso avaliar porque NÃO RECEBI O PRODUTO.
+GOSTARIA DE SABER PRA QUEM FOI ENTREGUE SE EU MORO SOZINHA?
+Aguardo solução para o problema.

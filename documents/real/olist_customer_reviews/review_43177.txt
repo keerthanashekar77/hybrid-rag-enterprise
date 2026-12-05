@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35642e42741af129914f2cd0ab468289
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltou atualização
+
+REVIEW COMMENT:
+O produto foi entregue porém a atualização do status de onde ele estava ou se já tinha sido enviado não aconteceu. Recebi mas de surpresa pq o app não me atualizou de nada sobre o status da compra

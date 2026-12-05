@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 453a132be6c4bc81afa3196c3851a133
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente loja.
+
+REVIEW COMMENT:
+Variedades nos produtos, de qualidade, cumprindo todos pontos até a entrega. Certeza que voltarei comprar. Obrigado.

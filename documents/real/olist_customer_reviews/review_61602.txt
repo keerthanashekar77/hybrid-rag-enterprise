@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07b0c48ffce8f9ad9878efed80bb428d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+rrrrecomendo as lojas ame
+
+REVIEW COMMENT:
+muito satisfeito com minha compra!!!!!

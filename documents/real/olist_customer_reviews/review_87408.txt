@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9cbace8b4f2406f3a0a9c404d60a2328
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não funciona
+
+REVIEW COMMENT:
+Boa tarde
+Coloquei o cartão de memória no celular porém ele não está funcionando
+Preciso devolver e quero outro no lugar

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5499acc5807b92e82c4789054f71c37a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+olhando no site parece ser preto e branco, porém quando recebi percebi que as cores eram cinza e preto.

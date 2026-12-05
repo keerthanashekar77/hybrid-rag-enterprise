@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d965a3a3a9aae822a8f40ddf0184df1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nãoque eu não recomende s
+
+REVIEW COMMENT:

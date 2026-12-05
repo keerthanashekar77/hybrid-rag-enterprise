@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc96fd43377b13532b1d09c7321fb5cb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A garrafa é muito pequena, não acredito que tem 1,2 litros conforme mencionada na embalagem e no anúncio.
+Não recomendo a compra do produto.

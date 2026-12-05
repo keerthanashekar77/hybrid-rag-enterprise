@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6a9052634caae576f272ecf2e3a9b1e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendo a ninguém, comprei um produto e até hoje não chegou quase 20 dias depois da compra.

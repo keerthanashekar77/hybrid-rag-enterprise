@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c41deac864c11ed028c447061d233e3b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido com entrega parcelada
+Ainda não recebi o outro produto
+paguei dois fretes em um pedido
+A compra foi feita por Lourdes Marli Barichello Conceição para o meu neto mateus, menor de idade.Pai re

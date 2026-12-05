@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1aaa4f61529fb2b392016a694b437885
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já paguei e ainda não recebo o perfume.
+Não enviaram nem a nota fiscal. 
+Gostaria de saber quando vão ser entregue 
+Aguardo
+Obrigada

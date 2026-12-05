@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c41f512e2783cc1d84227b9afee153d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o valor da nota fiscal não veio com o valor total pago, simplesmente chaegou sem o valor e frete cobrado

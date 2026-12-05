@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f3c9dee0b510175b90cce425174b78e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com mais de um mês de compra passando o tempo estimado de entrega.
+E até agora sem previsão de entrega.

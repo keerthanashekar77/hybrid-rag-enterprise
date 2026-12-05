@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14a031b045ef8ce4a2b6e08d1fc5623b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mochila grande e boa qualidade, poucas divisões s compartimentos. 
+Bom custo beneficio

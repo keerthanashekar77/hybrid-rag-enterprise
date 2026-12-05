@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0bd8d3c647ff6125dc1689eecf809a90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Frete alto
+
+REVIEW COMMENT:
+Reduzir o valor do frete

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a0facc85fc2b839b8c194436787402b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Gostaria de trocar. 
+
+REVIEW COMMENT:
+Eu escolhi o conjunto safari dourado e veio branco! Não gostei é quero trocar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c15c44713017f9821fa52fdef328d9c3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Capa de Celular J7 Prime 
+
+REVIEW COMMENT:
+Gostei do produto. Recomendo

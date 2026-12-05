@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1de5187f980fd88f8bfc01ed31614f84
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto em ordem. Mas um pouco de demora no processamento e envio de informações (separação no estoque,preparação pra envio, nota fiscal) antes da entraga à transportadora.

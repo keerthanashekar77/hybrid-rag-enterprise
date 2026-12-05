@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb1bbde87c6437700f49e7c841f09485
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eles são excelentes!!
+
+REVIEW COMMENT:
+È o terceiro cubo que eu compro da targaryen via stark, e todos os três chegaram como deviam bem antes do prazo.

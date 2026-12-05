@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd0cba59df3a0bfd6e21bdd9cfefd7bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo com empenho
+
+REVIEW COMMENT:
+Ainda não testei todas as funcionalidades do produto, mas aparentemente tudo está de acordo, vou testar e posteriormente concluo. 
+O relógio foi entregue em tempo recorde.

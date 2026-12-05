@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29afb9bd764e2f5be034429f3d6811cf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mandaram o produto errado
+
+REVIEW COMMENT:
+Mandaram outro produto no lugar do que eu comprei. Comprei uma bumbleebe mandaram uma Batgirl, que já temos, minha filha aguardava essa boneca ansiosa, pois estávamos atrás há muito tempo.

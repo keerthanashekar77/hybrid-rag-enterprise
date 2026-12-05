@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 913ed16681197337e68e936fc28b8370
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+4
+
+REVIEW COMMENT:
+Sempre que compro com vocês não tenho problemas nenhum pelo contrário, recebi a mercadoria até antes do prazo.

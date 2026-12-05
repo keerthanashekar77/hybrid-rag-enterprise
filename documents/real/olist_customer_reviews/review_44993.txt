@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 261e56a43de07e1b1bc9e8615c8e8aa9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou de mais para entregar e quando chegou o dia da entrega eles falaram que não tinha o produto. Mas devolveram o meu dinheiro.

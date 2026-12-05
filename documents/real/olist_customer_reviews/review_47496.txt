@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db7f48023b3aaa3002217d55bf03ee3c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou quebrado quero por favor meu dinheiro de volta e o que faço para devolver o produto.

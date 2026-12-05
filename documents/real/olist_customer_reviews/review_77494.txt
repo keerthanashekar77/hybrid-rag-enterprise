@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ba78ea9b6527e1882ae9c8a47c8f4b4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja parceira de www.lannister.com e por isso merecedora de crédito.

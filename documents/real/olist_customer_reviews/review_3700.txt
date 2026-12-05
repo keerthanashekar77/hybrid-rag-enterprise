@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1829b9fc61d2f28d8668cd5bde29e3f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+O copo não é exatamente como está na foto, apesar de avisar que é de plástico semi transparente, também se fala que a tampa é preta e ao contrário disso a tampa é branca.

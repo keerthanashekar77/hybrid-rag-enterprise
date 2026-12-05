@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 994486484c66c852cd60fed6ff0da2f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto já passou da data de entrega e não consigo saber o que aconteceu. Até agora nada.

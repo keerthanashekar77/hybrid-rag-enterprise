@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 749301535fc8f3a2576d3c52fcbc886c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo
+
+REVIEW COMMENT:
+Material totalmente ruim e diferente da foto quero saber como fazer a troca

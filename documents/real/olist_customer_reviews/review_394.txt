@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 327eb42fa668b532239f44713415a37a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+nao entrega do produto
+
+REVIEW COMMENT:
+recebe apenas 01 peça do produto! estou precisando da 2 peças restante!

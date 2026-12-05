@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 482538374ee64ae910d1c2e2d7d58f28
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos vendidos e entregues diretamente pelo baratheon são sempre entregues antes do prazo estimado.
+Este pedido está sendo uma exceção.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: baa1cc285dc359539824dcc3d6799044
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado 
+
+REVIEW COMMENT:
+O meu produto veio falsificado . o passo 2 da progressiva veio quebrado .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 549fcae8637a343a18425a3706cf8b3f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa não veio em bom estado, o produto teve que ser limpo, mas está funcionando.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36f34e0afd0f39f2a94e0988c4a5047c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Poderia ser melhor embala
+
+REVIEW COMMENT:
+O produto não chegou danificado mas a caixa já estava prejudicada. poderia ser melhor embalado. Como sei que isso depende do cuidado dos correios dei 5 estrelas. De resto tudo certo. Produto e prazo

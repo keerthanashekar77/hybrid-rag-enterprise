@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5efadf4b12dd71ad2003ee3b7f2b24c3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Medio
+
+REVIEW COMMENT:
+Soh chegou 1 capa

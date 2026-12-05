@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f92b34d1e66d16dfe85adfbf914dee86
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Não podemos admitir uma rede tão conceituada como lannister.com ter como parceiro uma empresa dessa!!!

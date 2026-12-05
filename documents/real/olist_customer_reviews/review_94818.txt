@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a994ff8265aed38e21cb63b2d8402b09
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+comprei 2 itens e recebi 
+
+REVIEW COMMENT:
+comprei 2 itens e recebi apenas 1. achei q fossem mandar em encomendas separadas e estava esperando. viajei por 15 dias e quando voltei nada do segundo item. estou aguardando solução

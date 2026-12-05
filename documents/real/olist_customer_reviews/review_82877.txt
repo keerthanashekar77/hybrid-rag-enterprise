@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62e138c8749daff0e0074cd937a0886d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei e chegou outro produto de cor diferente e qualidade bem inferior. Só transtorno nessa compra.

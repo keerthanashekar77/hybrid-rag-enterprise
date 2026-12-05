@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52a0e677ce75fbd71b0644f2de4466bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adorei
+
+REVIEW COMMENT:
+O livro é demais. Estou amando. O produto chegou antes do prazo.

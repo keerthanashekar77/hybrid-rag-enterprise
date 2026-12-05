@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36f66ebfbd144aa6fb39338bd87b0bf9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aguardando a entrega
+
+REVIEW COMMENT:
+Fui comunicada do atraso!

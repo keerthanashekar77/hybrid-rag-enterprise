@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d10435d438f4f2582d83a8cb0f007ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma luminária pendente, entrega de acordo com pedido, no prazo combinado é produto em perfeito estado.

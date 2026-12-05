@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 807cabbf50cda6f87625bd1c61a6977c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo sistema para compra, porém, não fui informado da data de saída do produto e nem que o produto já estava em transito, recebi de surpresa, e isso me deixou receoso durante a compra.

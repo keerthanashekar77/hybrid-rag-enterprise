@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e393acae9e64be5b2a7d48ef2ae87710
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido correto, antes do prazo. Porém, a pelicula já veio um pouco trincada na lateral esquerda.

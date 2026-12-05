@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65d304f392228e0b497f19d67ac76d90
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Melhorar embalagem
+
+REVIEW COMMENT:
+O produto veio conforme a descrição, mas um pouco machucado, com manchas. O produto veio embalado em uma camada de papel kraft.

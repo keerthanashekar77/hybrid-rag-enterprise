@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5a04e8b14a30499f45857da5edfea7e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu nao recebi meu produto. Ninguem me informa o que fazer. Já liguei e mandei email.

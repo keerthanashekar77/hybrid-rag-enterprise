@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c2bcfd34cbb64f130a03aeb7c0d6c75
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Vrio com defeito
+
+REVIEW COMMENT:
+O relógio veio com defeito.como faço pra trocar?

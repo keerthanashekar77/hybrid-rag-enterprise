@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc70ac8fe045f98aac3bc1c2797f6788
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei
+
+REVIEW COMMENT:
+Comprei o controle no dia 23/04 com prazo para entrega ate dia 10/05. Porem o controle chegou no dia 25/04 pela manhã. Super rápido a entrega, e estou muito contente com o controle. Obrigada!

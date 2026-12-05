@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62ce4e3989a3477928510bb4d1064cc4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vendedor Sem Compromisso.
+
+REVIEW COMMENT:
+Comprei 3 plafons de led, 2 ralos inteligentes e 2 luminarias. Um dos ralos veio quebrado, comprometendo a funcionalidade do mesmo, e as 2 luminárias simplesmente não foram entregues. E ate agora nada

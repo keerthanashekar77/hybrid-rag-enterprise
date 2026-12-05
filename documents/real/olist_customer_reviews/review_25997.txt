@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d16b2207d93383dc91aa5da54cec3d0a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto ainda, sabem que o correios é uma porcaria e insistem em fazer esse tipo de envio????

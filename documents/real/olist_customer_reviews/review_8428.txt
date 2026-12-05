@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 230c3aecc2d5f855e6dd4ce8a98ecf13
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os fretes cobrados muitas vzs são maiores que o valor do produto. A empresa baratheon deveria reconsiderar com os parceiros valores de fretes mais acessiveis, ou até mesmo pelo vlr.total da compra.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3124a5d54e93ba5ff18e0b1db8737f08
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+Segue eu fiz o cancelamento de compra desse produto, solicito que não sera mais necessário, pois foi eu que não soube mexer com o relógio, esta funcionando perfeitamente tudo certo obrigado.

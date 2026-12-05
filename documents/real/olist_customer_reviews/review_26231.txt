@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e384d0296a755e6bdb36620e29841159
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bebedouro vida mansa
+
+REVIEW COMMENT:
+Agradeço, mas acho que demorou um pouco pra chegar ,pois levou mais de 15 días .mas mesmo assim agradeço.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5d37fd7edf7a0833228d03ce7eb7531
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Funcional
+
+REVIEW COMMENT:
+Funcional, mas poderia ser melhor. Veio faltando o botão de vedação do pegador, mas não comprometeu a beleza do produto.

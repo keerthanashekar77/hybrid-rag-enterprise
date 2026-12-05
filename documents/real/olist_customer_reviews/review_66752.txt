@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcdab55f44bb436dc1b014c0cd004cf8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega super rapida
+
+REVIEW COMMENT:
+Produto muito bom , só me incomoda um pouco o barulho q fica com se eu estivesse deitada em um colchão com plástico, deve ser porque é impermeável

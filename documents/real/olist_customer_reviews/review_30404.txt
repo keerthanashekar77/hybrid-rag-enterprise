@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 068687bed88cddd9705b861e5ff18fec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Chego uma semana antes do prazo, paguei na terça na quinta feira da mesma semana já estava na minha residência.

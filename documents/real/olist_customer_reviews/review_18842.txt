@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3bddb2b41050ba947411a0fc9143fcbd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Esterizador de mamadeira 
+
+REVIEW COMMENT:
+Bonito prático super indico

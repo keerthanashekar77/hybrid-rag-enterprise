@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5448a97fc343f6f23807effd01938241
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PÉSSIMO ATENDIMENTO 
+
+REVIEW COMMENT:
+Bom dia 
+
+Comprei 5 cadeiras e só recebi 4.
+Preciso saber como será meu reembolso de 1 cadeira.

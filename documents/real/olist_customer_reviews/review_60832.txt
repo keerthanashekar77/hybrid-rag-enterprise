@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c78c4a4e91fabadbe0e21df0b2d10ba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos que me mandaram foram replicas do que eu solicitei. Produtos de péssima qualidade!!!

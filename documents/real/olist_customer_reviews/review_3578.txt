@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52ffca67c47f7bc4350f82b1d2c20dec
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quando comprei o produto havia no estoque, logo depois recebi a informação de que não havia no estoque. Aguardo providencias e resposta de como trocar o produto por outro ou o dinheiro de volta.

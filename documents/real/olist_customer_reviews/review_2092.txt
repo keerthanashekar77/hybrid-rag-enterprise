@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68743b7445ab5ce45c40b8490752c44d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo atendimento
+
+REVIEW COMMENT:
+Recebi produto errado à uma semana. Aceitei mas o valor do produto entregue é menor. Pedi reembolso mas até agora nada, faz 9 dias já

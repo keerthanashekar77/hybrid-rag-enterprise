@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b177fcb9ffb753496f019d4ca317479
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Muito bonito , acabamento excelente. Deu um toque de classe à minha cozinha.

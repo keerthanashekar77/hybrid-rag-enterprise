@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 736781fe643ac5d2d2b468bcfe193adc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Película Baseus 3D Arc Em Vidro Temperado Galaxy Note 8 não é me enviaram do iphone SE

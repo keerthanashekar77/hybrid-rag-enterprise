@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a38c072854d468d2cb7dd3aefde599c5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+O prato é de boa qualidade mas é bem pequeno. Recomendo apenas para bebês.

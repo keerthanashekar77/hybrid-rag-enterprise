@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc6e05c3335f87caadbcd6c80de46ad2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SUPER RECOMENDO
+
+REVIEW COMMENT:
+Gostei bastante do produto e meu gatinho também gostou!! :D

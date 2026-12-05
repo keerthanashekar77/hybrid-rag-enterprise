@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc382cd676f08eb90614a59793568c19
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei muito.
+
+REVIEW COMMENT:
+Suspensão muito boa, um pouco dura mas normal todos são recomendo demais pra quem quer dá um abaixada no goleta.

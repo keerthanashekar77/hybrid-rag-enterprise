@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2bb02fdf5637a68cd5d13c78c37c3376
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Defeito
+
+REVIEW COMMENT:
+Produto c defeito, tentei por várias vezes, mas foi muitas, devolver o produto abrindo chamado na lannister e não consegui.

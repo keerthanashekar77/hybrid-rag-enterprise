@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc22b5be95b78b75981e0941fde2d34c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cartucho que comprei chegou dentro do prazo e a validade é bem longa! Estou muito satisfeito!

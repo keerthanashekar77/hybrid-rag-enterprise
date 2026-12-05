@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 013d92e415d1de7bf3b3b706f1b6d292
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Minha filha adorou o relógio,muito bonito e de ótima qualidade

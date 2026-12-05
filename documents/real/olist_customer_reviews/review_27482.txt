@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cd1a4eb4b9a14b5a991a897f096d443
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei o produto excelente, porem nas fotos do site não informa que é produto Chinês, que aparentemente parece ser bom.

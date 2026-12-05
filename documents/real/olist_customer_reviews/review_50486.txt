@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4992b3b826ff19edba39e9a4d9dae26
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao chegou o produto
+
+REVIEW COMMENT:
+Chegou a nota fiscal e nao chegou o produto , liguei nos correios e eles falaram que só chegou o envelope, quero saber sobre o produto , e o codigo de autenticidade nao confere , da no nome de outra .

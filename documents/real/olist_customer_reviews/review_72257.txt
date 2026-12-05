@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5de010b46ae0907273f83e91822a024
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega descordenada
+
+REVIEW COMMENT:
+Poderia ter recebido o produto na loja a 50 metros de minha residência.

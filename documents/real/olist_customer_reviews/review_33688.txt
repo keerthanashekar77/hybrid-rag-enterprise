@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a03ac1d748cc1533566bf2c8199159d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entrega do produto
+
+REVIEW COMMENT:
+Falta de respeito com o cliente.

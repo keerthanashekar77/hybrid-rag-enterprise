@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96baca12064c33aaee05b2a4be3f3f2c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Melhor loja do Brasil.
+
+REVIEW COMMENT:
+Primeira vez que comprei na lannister online , e agora trocarei o ML pela lannister.com

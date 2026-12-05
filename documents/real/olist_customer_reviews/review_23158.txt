@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e744b459a81d067a5c0a90c621296e61
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com indícios de uso, faltando cabo RCA, adaptador para fixação no para choque e broca para furar o para choque

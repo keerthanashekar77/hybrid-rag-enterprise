@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7110bcab44594321876407867f1fc66e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O fabricante utiliza a plataforma na internet da lojas lannister para vender seu produto. Resultado: facil de encontrar o produto, preço muito bom e entrega rápida. Parabéns!

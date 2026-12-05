@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85dd1b320b4d8dcb8e905abbc53f8ed0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebemos o produto dentro do prazo, nem recebemos qualquer comunicado avisando o atraso.

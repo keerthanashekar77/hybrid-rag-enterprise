@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13a60be94bc36bf7c5f1e0a849cdd6e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Problema com os correios, não realizou minha entrega, a lannister não me deu posicionamento.

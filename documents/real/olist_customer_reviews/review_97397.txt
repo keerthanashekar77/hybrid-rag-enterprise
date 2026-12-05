@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72366f977e624d8ec1d8cbaadbbf3c7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente meu produto não foi entregue até o presente momento e já entrei em contato duas vezes com lannister.com que não meu deu retorno sobre o que aconteceu com o meu produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e134db9b2f9178ed55725a25b33e48c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto não foi entregue na prevista de 19/12/2017. Compra efetuada em 28/11/2017 pago integralmente em 01/12/2017. O que ocorreu com a mercadoria? Qual o prazo?

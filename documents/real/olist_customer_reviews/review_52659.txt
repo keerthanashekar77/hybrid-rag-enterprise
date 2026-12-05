@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2b4be96b53022618030c17ed437604d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Pensei que seria entregue antes do prazo mas nenhuma coisa nenhuma outra

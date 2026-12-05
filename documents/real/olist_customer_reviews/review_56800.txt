@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b00b03aa8a123e124b6c8674275138ef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom, porém
+
+REVIEW COMMENT:
+Uma das araras veio torta, os furos para fixação na parede também não são alinhados.
+Produto tem qualidade porém estes item precisam ser melhorados

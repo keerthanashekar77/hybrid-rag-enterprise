@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86f86502108b157c71437274d7a60be8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Aprovado
+
+REVIEW COMMENT:
+Produto entregue antes do prazo, + n considero fenômeno, já q pediram 20 dias pra entregar. Já testei o controle, td ok, o bluetooth já estava funcionando, aparenta ser mesmo original. Satisfeito.

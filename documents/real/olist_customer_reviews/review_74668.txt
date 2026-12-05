@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dbdb81783a3c754dc9441826510a36a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom.
+
+REVIEW COMMENT:
+Faltou a nota fiscal que não chegou com o produto ,e nao esta no email, que informa 
+ que já foi emitida ,e não recebi de maneira nem uma , fico no aguardo ...

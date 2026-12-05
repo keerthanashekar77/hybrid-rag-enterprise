@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13fe5b8b3ad46c558f0c53939589776b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+O relógio mau teve contato com a água e já parou

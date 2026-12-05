@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2fd73f1bd0c6aab4bc4987c2b550c94
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O travesseiro é ótimo, supriu muito bem a minha necessidade, vale a pena comprar.

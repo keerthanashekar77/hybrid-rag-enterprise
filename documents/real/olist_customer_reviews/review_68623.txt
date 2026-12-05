@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30eb9be01da3f3407bb948e99ad5613e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Relógio 
+
+REVIEW COMMENT:
+Produto chegou, mas a qualidade é bem baixa.

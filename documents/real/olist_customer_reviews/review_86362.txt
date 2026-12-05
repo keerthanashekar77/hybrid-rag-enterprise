@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9433f58821239b782c8861534af7e5bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Cortina linda e de boa qualidade, ainda não estalei, mas ja vi que vai resolver meu problema com a luz do brindex.

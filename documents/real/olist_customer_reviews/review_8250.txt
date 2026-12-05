@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd65ebf209e7f649ebd0db15a8f61b24
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A Mercadoria chegou no prazo, conforme o Pedido e em condições perfeitas.

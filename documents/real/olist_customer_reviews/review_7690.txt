@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f08b9fbb16d480bcb3c53db1eaf49da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do prazo para entrega em 12 dias úteis, o produto foi entregue em 01 dia útil;

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b14fc8930e4f3f413b6cb90f3c20b741
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendedor atencioso
+
+REVIEW COMMENT:
+O produto não foi entregue numa primeira tentativa, provavelmente por falha dos Correios. Após ter sido devolvido ao vendedor, recebi a encomenda em dois dias, após a AB Araujo ter entrado em contato

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cdd33ec05cf28374828827789437fc3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Supe recomendo os produto
+
+REVIEW COMMENT:
+eu super recomendo gostei muito este produto e igual a o que visualizei na internet, amei, recomendo, e a propaganda e verdadeira alem da qualidade..

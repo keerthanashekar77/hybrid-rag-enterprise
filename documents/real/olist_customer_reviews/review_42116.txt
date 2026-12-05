@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3591b137120676965cee41e9cdb29cd0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendeu bastante as minhas expectativas, fácil manuseio em relação ao ajuste de horas dentre outras funções.

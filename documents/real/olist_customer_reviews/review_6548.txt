@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ef662a8188539a6881080ef916fddf0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Aprovado
+
+REVIEW COMMENT:
+Tesouras afiadas em perfeito estado , design bonito e super faceis de manusear

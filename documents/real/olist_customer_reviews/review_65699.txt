@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c21b2e93c438ce5e3f2c7ee2776922e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Preço x qualidade
+
+REVIEW COMMENT:
+O produto foi exatamente o que eu solicitei e ainda me enviaram uma fita métrica e um lápis para marcação. Show! obrigada! Super indico.

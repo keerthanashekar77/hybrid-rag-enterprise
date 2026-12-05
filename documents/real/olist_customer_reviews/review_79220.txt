@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff9475663788de57817b221392697cce
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bolsa de manicure 
+
+REVIEW COMMENT:
+Tudo ok

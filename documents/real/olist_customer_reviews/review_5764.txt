@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f790aa049bfa6a4143c96ad40711c558
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preço atraente, mas demora demais a entrega e não tem acompanhamento via e-mail de por onde o produto anda

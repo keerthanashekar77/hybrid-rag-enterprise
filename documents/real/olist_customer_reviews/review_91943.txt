@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 610d01be21a4553d8ae1b2c4000c2703
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebido o produto
+
+REVIEW COMMENT:
+Não recebido e ninguém responde os meu email
+Nem a atualizar o acompanhamento pra saber se ainda vou receber minha em comenda

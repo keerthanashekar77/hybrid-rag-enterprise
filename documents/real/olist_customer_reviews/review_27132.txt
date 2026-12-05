@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b10c12d389da3bd306ab31f1867c754
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa Loja
+
+REVIEW COMMENT:
+Excelente loja

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2dd5d5bb33639803c8078b84ee9d539
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Bom produto, frete caro.

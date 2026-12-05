@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35ea60fdf15c6d4bfaf7750309268f06
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o meu produto e ao enviar um pedido de suporte, não fui respondido dentro do prazo

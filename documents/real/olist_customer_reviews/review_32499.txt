@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bbf2cbe3fa966e8988c2ff247b7a3330
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Impressionada 
+
+REVIEW COMMENT:
+O produto chegou antes do esperado e em perfeitas condições, embrulhado para presente e com todos os cuidados necessário. Recomendo ?

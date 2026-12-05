@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c31af7b37cf89bd6d945fcc664937338
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Devolvi o cartucho, pois comprei um produto e recebi outro. 
+A empresa já recebeu o produto. 
+Peço a lannister.com informar quando será realizado o estorno no meu cartão de crédito.

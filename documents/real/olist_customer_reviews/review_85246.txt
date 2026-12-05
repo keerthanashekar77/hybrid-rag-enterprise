@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 141d7ee98d9a50269f84d9a3c5330cba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+lannister super pontual!
+
+REVIEW COMMENT:
+Adorei a rapidez da entrega

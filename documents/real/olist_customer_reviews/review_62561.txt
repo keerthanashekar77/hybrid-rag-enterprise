@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9edb1acec4ceb154e425aa9248286f7e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima qualidade
+
+REVIEW COMMENT:
+Rede muito boa e resistente

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 943c8463c068840f3d3b804d7ac955db
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Defeitos e faltas 
+
+REVIEW COMMENT:
+O produto chegou no prazo até antes isso foi muito bom, porém o mesmo veio com alguns defeitos na pintura e faltando alguns parafusos. Mais esta ok.

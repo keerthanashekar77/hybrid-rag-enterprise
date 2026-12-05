@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ac347121eefa52ab9ed2cb87693afb0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou super confuso sobre outra compra que fiz q aparece cancelada sendo que nunca cancelei. Por telefone diz que a entrega será até o dia 06/06. Super fora do prazo. Atendimento pelo telefone pessímo

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48a928c553c276852b35ce90fedfeee2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto apresenta riscos, aparência de usado, apesar de estar funcionando.
+O produto foi entregue em embalagem, porém envolto em papel bolha, não acondicionado em caixa.

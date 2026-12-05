@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d677832afa9db3b30b1ae12129ef4018
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Enviei um comunicado para as lannister sobre o produto que me foi entregue faltando um dos pedidos!
+Até agora aguardo retorno!
+Vou acionar a policia caso não seja enviada uma resposta sobre a regul

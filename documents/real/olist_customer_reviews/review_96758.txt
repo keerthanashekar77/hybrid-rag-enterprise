@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc38d740da287b3c64f4d1f3d4ee4f86
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Veio errado
+
+REVIEW COMMENT:
+Comprei bege e veio preto com desenho diferente

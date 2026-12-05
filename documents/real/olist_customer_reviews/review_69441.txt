@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb4f1bfbc3032fb262e0548f93fe6087
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo sist. Entrega!
+
+REVIEW COMMENT:

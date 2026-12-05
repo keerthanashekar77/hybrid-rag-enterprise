@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f8df73aeab603648dec28a5f6cfadc3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 4 cofres e só recebi 2.
+Por favor, o que fazer para resolver este problema?

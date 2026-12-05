@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b226cacb0f9d03a94be963d2d8ceff65
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+o produto chegou bem emba
+
+REVIEW COMMENT:
+produto chegou bem embalado, infelizmente, comprei o produto errado. vou fazer contato com o vendedor para tentar trocar o produto.

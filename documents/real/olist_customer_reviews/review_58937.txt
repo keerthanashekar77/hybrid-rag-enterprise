@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43bc3119f6a029c0b7293bf06ac67f38
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente prestação de serviços e muita eficiência nas entregas sempre cumprindo os prazos.

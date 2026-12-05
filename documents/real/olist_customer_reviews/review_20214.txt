@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 141c7645c99eed7a80fa7ec9d6c40ad0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora para entrega e também os fretes são muito alto poderia avaliar o cliente pela quantidade de compras

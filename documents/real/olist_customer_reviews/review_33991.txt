@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1562a930fc574b55669f07e580d8f6ff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Comprei uma balança porém veio estragada, troquei as pilhas e ela mesmo assim não funciona, fiz a solicitação de devolução no mesmo dia, e até hoje nem o site nem a loja me retornou com uma posição.

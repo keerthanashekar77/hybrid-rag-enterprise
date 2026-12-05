@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e25a89b2b006e7da0ff978bdcfe66db
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos, mas recebi somente um.
+
+Entrei em contato e ainda não recebi resposta

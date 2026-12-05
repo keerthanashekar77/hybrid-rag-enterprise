@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 996763a377a7e96ea28f02058d1e1883
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero o dinheiro de volta
+
+REVIEW COMMENT:
+Só chegou uma licença com o selo da Microsoft e a outra veio impressa na nota fiscal, o que achei muito estranho. Além disso a licença não funciona.

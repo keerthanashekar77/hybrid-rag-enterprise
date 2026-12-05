@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b0e92124b8a170cb0d9bb34154aa70a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto, capa de proteção com ótimo acabamento, com detalhes na parte traseira que fazem toda diferença, material flexível que dá muita sensação de segurança, com entrega antes do prazo.

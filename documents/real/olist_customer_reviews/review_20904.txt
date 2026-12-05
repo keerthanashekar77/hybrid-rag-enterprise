@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df5f65d2dec68b07404b0aa6f09aee32
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já fiz varias solicitações de devolução, sem retorno.
+Aguardo.

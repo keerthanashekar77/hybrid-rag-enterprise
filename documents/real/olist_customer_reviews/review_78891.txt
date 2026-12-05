@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cca30720d5165714d3c1d64cf85e34b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com a caixa do Lego amassada e é presente. Não é porque não pedi embrulho que não tenham que ter o devido cuidado.

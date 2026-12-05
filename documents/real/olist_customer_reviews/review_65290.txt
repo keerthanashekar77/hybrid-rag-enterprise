@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8e084f74fa06f591e326975ca18a905
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Modelo errado
+
+REVIEW COMMENT:
+Na foto o modelo é sh013, recebi um sh012

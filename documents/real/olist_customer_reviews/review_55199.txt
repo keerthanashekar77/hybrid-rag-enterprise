@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab86581e77285de292e93cb8d740c088
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Valor do frete é um absurdo...mas ainda bem que chegou antes do prazo que era de um mês.
+Mas chegou tudo certo conforme a descrição.

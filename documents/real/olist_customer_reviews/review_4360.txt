@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 104d88e666e2ec697eee4ce419862e5a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi o produto errado
+
+REVIEW COMMENT:
+Recebi um produto da mesma marca, porém inferior ao que eu havia comprado, sem aviso algum do fornecedor.

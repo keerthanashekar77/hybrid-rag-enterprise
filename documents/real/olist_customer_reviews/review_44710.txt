@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f00e76913de005d1e688bde18d970dff
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou surpreso por ainda não ter ainda recebido o produto. Porém, acredito na Boa Fé dos negócios praticados pela loja lannister.com.
+Suponho que tenha havia algum problema independente da vontade.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab29316ca52a6f49c3e55b77c1d6e4bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja enviou o produto corretamente. A agilidade também foi uma ótima característica.
+Podem comprar com a targaryen sem receio.

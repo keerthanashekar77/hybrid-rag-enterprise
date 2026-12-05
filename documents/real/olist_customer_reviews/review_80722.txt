@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5cd6b7de7b48a41dbeb7bbb3fc5813f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sobre a qualidade e eficiência do produto no momento não posso comentar, visto sem previsão para uso. Simplesmente comprei casa seja necessário.

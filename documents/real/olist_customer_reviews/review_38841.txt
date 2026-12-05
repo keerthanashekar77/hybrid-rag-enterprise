@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7a423a542937b74dff48feaf2dd1126
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido já tinha um longo prazo para entrega e ainda atrasa. Produto não recebido ainda.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc355d449ceaea8f858ef33c4eba83fa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou esperando o meu produto ser enviado nova mente. Para as agencias do,correios

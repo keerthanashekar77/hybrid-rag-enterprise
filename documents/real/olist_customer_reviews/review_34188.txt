@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7031b05cc11f30cbe06d8ec8ab1b58b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Que bom seria se tds os demais sites/vendedores praticassem o mesmo.

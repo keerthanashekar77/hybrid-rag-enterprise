@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 761d39ded287ade72b1e8bdd95fe0253
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei pois a gentes faz um pedido,aí ele vem em vários embalagem várias entrega.
+Acho que seria ótimo fazer só uma embalagem do uma entregar.

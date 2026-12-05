@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61504b58bbd4959c4ff676a93d713b04
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tamanho do produto é muito pequeno, e não havia especificação das medidas, o que me fez crer que seria do tamanho padrão.

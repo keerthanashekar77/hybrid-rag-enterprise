@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0444c65949d9cea920374debbfbd723
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Torneira
+
+REVIEW COMMENT:
+Excelente produto!!!

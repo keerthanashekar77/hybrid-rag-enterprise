@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cd99cd38f3f27164941ce0ade8d2a5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto o qual comprei apresentava um conteúdo de 250gr, e o que veio 125gr. Propaganda enganosa e me sinto desrespeitada como consumidora

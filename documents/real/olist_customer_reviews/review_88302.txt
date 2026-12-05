@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 077934ed5527f66c12ae98ad498190e1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto. Porém veio na ponta um pedacinho quebrado. Acredito que tenha cida na entrega.

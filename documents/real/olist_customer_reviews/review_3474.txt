@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b0c4136f285a86a8ceed54be6f56641
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue dentro do prazo, porem, foram comprados dois cartucho de impressora e veio um separado do outro, no site só havia um código de rastreio e não consegui atendimento com a America

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbbfe6ff2cb66699ef8bd6725226c011
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Belo Quadro
+
+REVIEW COMMENT:
+Exatamente como na imagem, um belo efeito no ambiente, quem entra comenta!

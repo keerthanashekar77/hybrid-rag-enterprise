@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c23ef0b7332bb9b0b8e3ae45346a364f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Queria saber o que fazer 
+
+REVIEW COMMENT:
+Eu recebi o produto parcialmente..está faltando o jogo de lençóis

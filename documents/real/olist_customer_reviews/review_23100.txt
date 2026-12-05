@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aece6f055cbd6a3a296eef1b36047244
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade, veio embalado com muita proteção. Entrega rápida, controle funciona perfeitamente.

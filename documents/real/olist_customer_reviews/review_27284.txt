@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1dbcb501480db95626caa68680696d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Defeito produto 
+
+REVIEW COMMENT:
+Recebi o pingente com defeito, quebrado.

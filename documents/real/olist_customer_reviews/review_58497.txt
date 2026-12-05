@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 477be8918d7fc5cede601e622c0870e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Alta qualidade 
+
+REVIEW COMMENT:
+O produto é de alta qualidade. Acabamento bem feito, entregue antes do prazo. Já testei e estou muito satisfeito.

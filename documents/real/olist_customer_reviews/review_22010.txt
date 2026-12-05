@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad950ca26cf8bcb793630d2d8652a562
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+avaliação
+
+REVIEW COMMENT:
+A loja cumpriu com a parte dela,porem o produto não fi entregue pelos correios.fiquei insatisfeita

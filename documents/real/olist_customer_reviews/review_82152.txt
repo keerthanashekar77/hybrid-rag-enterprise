@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59e57d3a260d94d24e665b2c817981f1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Positiva
+
+REVIEW COMMENT:
+Ótimo produto, exatamente o que esperava, após regular a altura na primeira utilização parecia que era o meu travesseiro de sempre. Muito bom o produto. Super recomendo.

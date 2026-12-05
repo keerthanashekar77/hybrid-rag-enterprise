@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fddf57c74b8cdfa31aacc5a974885ae5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Perfume bom
+
+REVIEW COMMENT:
+Errei ao não prestar atenção que era Eau de Toillet, mas o cheiro é maravilhoso pra quem ama perfume doce

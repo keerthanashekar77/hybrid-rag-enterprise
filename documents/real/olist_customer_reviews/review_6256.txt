@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1b33721861b62138c1c0df2811607f0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto de ótima qualidade e o tamanho ideal para minha pequena de dois anos.
+Chegou antes do prazo estipulado.

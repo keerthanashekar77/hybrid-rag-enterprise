@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b53c76841e4d019129a1304df6739fe1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei na dúvida se o produto é original ? A fixação e diferente do que comprei no EUA.

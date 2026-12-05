@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d205a43c0e35aacecbf9e14c272c7d20
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto fraco
+
+REVIEW COMMENT:

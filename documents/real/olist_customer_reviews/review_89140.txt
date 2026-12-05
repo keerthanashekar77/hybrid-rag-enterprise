@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0786289d91adc4ed348d7c1d6589013
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei insatisfeito em relação ao prazo de validade estar em condições impossíveis de se ler. Vou consumi-lo confiando na loja mas ao mesmo tempo desconfiando se essa promoção não era por isso.

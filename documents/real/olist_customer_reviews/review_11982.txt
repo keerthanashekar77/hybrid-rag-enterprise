@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 272cd23bc43dd9d5716b56378b446c8b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Dez
+
+REVIEW COMMENT:
+Muito bom compra com VCS minha patroa tá impolgada

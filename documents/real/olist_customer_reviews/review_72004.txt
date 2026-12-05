@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd5343ffb012a7157ddbcf5720100c01
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto faltando 
+
+REVIEW COMMENT:
+Fiz o pedido de dois kits de progressiva e só me foi entregue um 
+O que eu faço agora para pegar o produto faltante ?

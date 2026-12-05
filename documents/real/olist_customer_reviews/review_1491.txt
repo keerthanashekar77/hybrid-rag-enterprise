@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db10e5b34779ebe39e1bc929469eb841
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na data de entrega
+
+REVIEW COMMENT:
+Já entrei em contato com a lannister pelo telefone e eles me falam q vai mandar o link direto com o parceiro pra eu saber detalhes da entrega da conta e esse link n veio. Péssimo suporte ao cliente

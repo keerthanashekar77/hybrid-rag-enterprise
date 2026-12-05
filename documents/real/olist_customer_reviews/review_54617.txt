@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4343d78149c8b9a3a1dd744e0e274bc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O sabor do produto veio errado, comprei de tangerina, recebi de frutas vermelhas.

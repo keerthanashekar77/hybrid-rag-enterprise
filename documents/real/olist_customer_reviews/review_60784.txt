@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83c0700d6e42c5b6cd1fbf3e593ea4ca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bravecto
+
+REVIEW COMMENT:
+otima loja! recomendo

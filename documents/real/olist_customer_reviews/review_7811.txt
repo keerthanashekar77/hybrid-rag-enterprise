@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64eb693e04aa8e46522872834d4dbe03
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Só que na descrição do produto, consta q vem com 3 baterias, mas veio só uma, o que aconteceu?

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59934ef5e174b490aacecbbe4f381155
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto avariado
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo. Contudo estava quebrado em duas partes.
+
+Preferi colar com superbonder ao invés de devolver e esperar o novo.

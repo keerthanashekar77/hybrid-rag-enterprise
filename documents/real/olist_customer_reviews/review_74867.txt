@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a0f8f97e0cf162aee2d786a0182b3a3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Até a data de hoje o produto não foi entregue.Pela primeira vez as lannister deixou de cumprir uma compra feita por mim nessa loja.

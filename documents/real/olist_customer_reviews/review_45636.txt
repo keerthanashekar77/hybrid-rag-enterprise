@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6574317cd3327f737e39fd9a77969ef2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega de produto
+
+REVIEW COMMENT:
+Shptime sempre 100%.

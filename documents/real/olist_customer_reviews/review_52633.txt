@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b945375051aa88d28c30fb42485897d6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sempre recomendo
+
+REVIEW COMMENT:
+Sempre recomendo as Lojas lannister , Pontualidade e respeito com os clientes.

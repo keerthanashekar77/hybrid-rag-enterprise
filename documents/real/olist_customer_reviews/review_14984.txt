@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ea7acde8dacf11a098d0b85b13cdc0e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mandei email com reclamação de que meu produto estava com a etiqueta/código na parte interior muito danificada, aparentando que o produto já foi usado por muito.Gostaria de explicação pq comprei novo.

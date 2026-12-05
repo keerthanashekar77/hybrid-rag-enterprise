@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0664199560952a51d76e1ccdadbd2cb7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei do produto, material inferior. Imaginei que pelo preço fosse um produto melhor.

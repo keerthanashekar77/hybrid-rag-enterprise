@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 336d43702a934d77766b523ef3308ba6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pontualidade
+
+REVIEW COMMENT:
+Gostei da pontualidade com a entrega, que foi realizadas bem antes do prazo. Recomendo a loja.

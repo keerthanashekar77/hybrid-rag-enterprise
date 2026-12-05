@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e2f198c10c1ac5ad206ebcdb1f18861
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Preciso que faça estorno 
+
+REVIEW COMMENT:
+Preciso que faça estorno. O produto veio cheiro de queimado e não funciona

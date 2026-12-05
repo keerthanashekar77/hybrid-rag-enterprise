@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77aecc9798d57db2f5a83579783cdec7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Frete ágil
+
+REVIEW COMMENT:
+Entrega muito mais rápida do que o indicado! Recomendo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a2055cbe4a8f77c7d7a861ca36170f4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cor recebida foi diferente da escolhida, mas combinou com a composição do quarto.

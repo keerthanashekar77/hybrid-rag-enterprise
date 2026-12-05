@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c732a870596bb86c2a75055a13eed28b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lojas americana, cumpre o que vende !!! Meu produto chegou antes do prazo.. Obrigado !!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbc12089bbd03e3a825625899c8c8f92
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+No anúncio informa ser uma toalha de veludo, mas na real tem textura de uma toalha de banho de baixa qualidade, porém ela atende para a jogatina do poker; poderia ser melhor para o preço que é cobrado

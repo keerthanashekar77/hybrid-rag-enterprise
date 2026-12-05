@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b03d26a97ac5fda045a6f88d0d88d7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dois itens comprados juntos, dois fretes pagos, porém apenas um dos itens foi entregue.
+Como apenas um número de pedido foi gerado, agora consta como se tudo tivesse sido entregue. Só que não.

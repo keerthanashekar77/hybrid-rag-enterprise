@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58fc7929e8fb79aa684a3334b80b757a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com sabor trocado
+
+REVIEW COMMENT:
+Não foi o sabor que fiz o pedido 
+Fiz pedido de sabor CHOCOLATE
+E veio sabor BAUNILHA
+Fiquei muito chateado não conferi o sabor antes de abrir pensei que pudesse confiar em vcs.

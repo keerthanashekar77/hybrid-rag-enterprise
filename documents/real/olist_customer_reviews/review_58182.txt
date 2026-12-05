@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a10dfacbf1c8bc9c9e9591f60102bdef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo
+
+REVIEW COMMENT:
+Nunca mais vou comprar pelas lojas lannister

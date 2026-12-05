@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ae5a2d65d23cd2e0d8a1ca9b0c5a3bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Produto tem um bom custo beneficio.

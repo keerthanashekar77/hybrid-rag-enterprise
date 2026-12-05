@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1abca034cc2b7c0f679e551dc63f6bd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Atraso de outra entrega
+
+REVIEW COMMENT:
+Em relação à esta entrega está tudo ok mas realizei uma outra compra autorizada no dia 26 deste mês da loja ponto do nerd e não entendo porque até agora não chegou se a loja está na minha cidade

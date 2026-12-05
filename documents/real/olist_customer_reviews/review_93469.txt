@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bcb31b6a61c7fdbcb397a502edd29a1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando a entrega de um produto que até hj não recebi. sendo que ja passou do prazo. e ja esta pago. Aguardo resposta.

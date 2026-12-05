@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9dacb231adb8fe3a8d4d452aa10bfe1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi nada
+
+REVIEW COMMENT:
+A lannister me pergunta insistentemente se recebi, não, não recebi nada ainda. Devo aguardar? Preciso de um posicionamento da lannister.

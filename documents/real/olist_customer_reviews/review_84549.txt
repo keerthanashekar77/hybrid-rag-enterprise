@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6dca57240c5cb67c2673be12f538a2fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente.
+
+REVIEW COMMENT:
+Este fornecedor, parceiro das Lojas lannister é comprometido com seus clientes. Pois demonstrou profissionalismo e competência no prazo de entrega e na qualidade de embalar o produto do consumidor.

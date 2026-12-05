@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d30c22b84ba5239f2ae0fc078be7611c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+boa noite !
+até o exato momento não recebi o meu produto
+que comprei.
+gostaria de obter uma imformação sobre o motivo
+do atrazo

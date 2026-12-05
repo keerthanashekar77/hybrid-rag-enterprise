@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cc93fd6f68e6cfcb968814de8a14296
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive problema que foi resolvido.
+Fiz a compra tentei cancelar pro várias vezes, porém o produto foi enviado, devolvi, e fizeram o estorno.
+A comunicação com o vendedor deveria ser melhorada.

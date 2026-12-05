@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9cabafe13d423fbaa722617b69188084
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ocorreu atraso devido a greve dos correios, mas o produto chegou super rápido á minha cidade. Não tenho como testar o produto, mas parece muito bom.

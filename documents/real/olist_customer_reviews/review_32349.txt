@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 997cd4e2027406aafa35d5c0e270fe1b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito
+
+REVIEW COMMENT:
+Conforme vários comentários anteriores, o produto foi impresso em uma espécie de madeira de 2 mm, mas a imagem é viva e muito linda, vale a pena ter uma dessa na minha opinião, estou satisfeito.

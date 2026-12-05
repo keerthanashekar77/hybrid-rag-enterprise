@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b652bd154e0804cb616f5e7c991e3f2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é como o da foto, chegou no prazo e a qualidade é boa. Só poderia ser melhor embalado para envio.

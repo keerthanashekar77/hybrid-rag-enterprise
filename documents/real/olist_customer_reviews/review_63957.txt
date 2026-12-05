@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdc3df0761ce26f0f930079673444a04
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estava previsto para ser entregue em 21 dias úteis , mas foi entregue em apenas 2 dias .

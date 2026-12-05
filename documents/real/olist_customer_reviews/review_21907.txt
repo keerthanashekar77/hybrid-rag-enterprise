@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a853cdd8003fb8372f09eefdb15720f8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+capinhas
+
+REVIEW COMMENT:
+a compra chegou parcialmente, as capinhas dos celulares nao vieram junto com o restante do pedido, aguardando para ver se estao vindo separadamente.

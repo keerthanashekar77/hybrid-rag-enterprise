@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4bec1a24c97bd17be18d77297a0f6a0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Faltou mercadoria 
+
+REVIEW COMMENT:
+Só veio um dos pendentes , preciso dos outros, conforme a nota

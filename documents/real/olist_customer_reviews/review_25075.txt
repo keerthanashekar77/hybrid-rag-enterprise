@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc124eec9edbb799119308d21bfaea54
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Oi produto e muito bom, porém não vem informando onde comprar o refil de cola , no restante é perfeito.

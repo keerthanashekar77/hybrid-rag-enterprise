@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e8c40945ca99090d64646771fb19a6d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Site das Lojas lannister é simplesmente o melhor, entrega na data prevista e os produtos sempre os melhores....recomendo!

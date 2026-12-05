@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b712b4e550ff93a128404e9362d7958b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei Muito Do Vinagre
+
+REVIEW COMMENT:
+Eu gotei muito do vinagre muito bom pra tomar sabe gente gostei muito desse produto tou feliz sabe por ter comprado esse vinagre de maça organico tou feliz mesmo pela compra gostei muito parabéns

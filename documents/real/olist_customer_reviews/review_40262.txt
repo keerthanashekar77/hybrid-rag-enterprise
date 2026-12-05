@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a6b619c3aff55f02ec3cabe6d746ce8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Faltante
+
+REVIEW COMMENT:
+Boa tarde,
+Os produtos foram entregues ontem em pleno domingo, no qual nao haviam pessoas responsáveis pelo recebimento de mercadorias, o qual ficaram faltando 4 cadeiras.

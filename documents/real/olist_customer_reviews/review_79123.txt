@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 384588323436f6d2ae1474b58844eccd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi o que eu pedi foi um erro mínimo ! Mas o prazo foi melhor do que eu esperava

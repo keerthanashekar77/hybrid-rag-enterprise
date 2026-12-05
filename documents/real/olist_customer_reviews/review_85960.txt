@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 198cbd4bd806061597b3f8fbdf126ad6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Praticidade
+
+REVIEW COMMENT:
+é muito pratico adquirir produtos através do stark.

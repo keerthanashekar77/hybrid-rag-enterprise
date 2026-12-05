@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f4c55439dfb0750759521284d322815
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tanque de água não tem uma trava quando é posto sobre a base do umidificador, fica solto, vem com uma alça em cima que quando vc pega, vem só a metade do aparelho e se n tomar cuidado derruba a água.

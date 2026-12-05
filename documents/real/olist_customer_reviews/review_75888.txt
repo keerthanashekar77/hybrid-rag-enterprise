@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3571bf5785e29132d318f3c5222560f7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Relogio Gato
+
+REVIEW COMMENT:
+O relógio parece aqueles vendidos na 25 de março, muito simples, vem em uma embalagem qualquer e a imagem de dentro do gato é desbotada e opaca.

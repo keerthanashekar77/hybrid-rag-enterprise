@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45acb6840b062e10dd63454b19ce5212
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+aparelho util, bom, pratico, poderia ser mais robusto e mais silencioso, na faixa de preço sem concorencia

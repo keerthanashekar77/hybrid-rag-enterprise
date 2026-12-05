@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9c2db5b32175fba946f9600ff4a9bc3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendaria
+
+REVIEW COMMENT:
+É a difunda vez que tento comprar e o produto veio errado. Vendem produtos que não possuem estoque, só dor de cabeça, não recomendo.

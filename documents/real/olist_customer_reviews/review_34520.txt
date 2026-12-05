@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7ef78c3a5df5c8ec972fec1bda6c55c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega complicada
+
+REVIEW COMMENT:
+Recomendo a loja, porém, a entrega pelo Correios está cada dia mais difícil. Ao rastrear o objeto aparece que o Correios saiu para entrega, sendo que na realidade não houve tentativa de entrega

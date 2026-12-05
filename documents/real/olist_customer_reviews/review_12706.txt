@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4dddc24327ff6d738f2a72abf2b2bc71
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atendimento perfeito!
+
+REVIEW COMMENT:
+Compra e atendimento perfeitos!
+Produto entregue no prazo de excelente qualidade, lindo. Que marca de relógios maravilhosa a OSLO! Comprarei outros.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cee7217cf66ac4e8027f60d3b105524
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Poderiam disponibilizar o tamanho das pulseiras para que pudéssemos fazer a escolha certa.

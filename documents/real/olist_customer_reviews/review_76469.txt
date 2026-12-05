@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d540bc0befa1449d8763e87cd48655c2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia! Fiz a compra de 2 peças e recebi apenas uma delas. Como devo proceder para regularização?
+at.,
+João Luiz

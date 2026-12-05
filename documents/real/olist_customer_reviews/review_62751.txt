@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc6581115f5706e74610adf4449e5899
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Razoável 
+
+REVIEW COMMENT:
+O produto foi entregue no prazo porém veio com a tampa quebrada e o produto vazando

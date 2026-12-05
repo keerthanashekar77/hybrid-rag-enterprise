@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d073530ec28aa4104bb37b6c4b1a22b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou com a caixa toda amassada!
+Muito amassada mesmo.. nenhum cuidado com o produto!

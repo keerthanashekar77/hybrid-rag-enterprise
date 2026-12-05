@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6423db30ee1e8cbd5d066f414bde1a0e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Carregador bateria 
+
+REVIEW COMMENT:
+Produto bom prazo de entrega ótimo

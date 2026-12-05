@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5b977015b27b1b086bebf07bd454df6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou esperando há mais de vinte dias e ainda não recebi meu produto e não consigo nenhuma informação.

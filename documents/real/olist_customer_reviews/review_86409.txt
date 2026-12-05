@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10fda92f9390e0b13e41ce5ce692a2cc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Previsão de entrega da mercadoria em 11/11/2017, até agora nada e status do pedido " dificuldade na entrega, produto ainda não chegou ao destino.
+
+Se não receber até terça 14, 11 tomarei providênci

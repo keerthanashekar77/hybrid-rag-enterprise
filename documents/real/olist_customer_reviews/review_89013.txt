@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55f1a7153e4d67447465073ad9490f04
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo para entrega do produto seria 02/01/2018 
+O produto consta "aguardando nota fiscal " 
+O prazo não foi cumprido e não existe uma nova data para entrega .

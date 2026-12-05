@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1488ee1c0dc7439e64d5df80ae9f6089
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente não tinha ninguém em casa para receber o produto, e o meu pedido voltou. Eu gostaria de saber quando vai ser estornado o valor? Por que eu estou sem o produto mas foi cobrado o valor.

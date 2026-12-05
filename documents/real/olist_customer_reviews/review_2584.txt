@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a6b9a764637acbc39e1624a2211f548
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito Ruim
+
+REVIEW COMMENT:
+Comprei 6 cartuchos, recebi apenas 4 unidades após o prazo de entrega, e ate hoje estou tentando entrar em contato para uma solução, mas sem sucesso.

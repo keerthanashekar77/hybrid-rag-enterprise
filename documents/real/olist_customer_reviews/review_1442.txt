@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e57e73a70eae13788da4c7fd3b96ed0b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi os dois produt
+
+REVIEW COMMENT:
+Recebi apenas 1 perfume (perfume H2O). O perfume Ototemo NÃO recebi ainda. Estou preocupada pois no pedido consta que recebi dois perfumes!!!

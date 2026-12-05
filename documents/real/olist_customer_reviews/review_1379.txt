@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2709ee9d4fc363bd22b6bc782fa3668f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Esclarecimento
+
+REVIEW COMMENT:
+Boa noite na compra diz wireless 150mbs Multilaser mais 3g não teria que vim o modem 3g que conecta no USB nele.

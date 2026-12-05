@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31328a81d4ea41d47dc777dcbd88f222
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou de entregar geralmente chega bem antes do prazo teve algo que atrapalhou a entrega!

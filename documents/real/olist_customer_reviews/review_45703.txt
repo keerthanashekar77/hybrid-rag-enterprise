@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e50d85d90ed82feaf9011470ce9e36e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito 
+
+REVIEW COMMENT:
+Recebi o produto com defeito, com marcas de uso e o carregamento precisou de mais de 2 horas para atingir 40% de carga

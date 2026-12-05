@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d482cb92e40c8f1f96da881196ddd956
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima bolsa,reforçada,tamanho excelente.Entrega rápida.Super recomendo.

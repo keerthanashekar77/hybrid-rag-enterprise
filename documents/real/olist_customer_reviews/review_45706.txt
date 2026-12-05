@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5cb47274e256db548371bc1cd39f1bae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fita gel curativo
+
+REVIEW COMMENT:
+Bom

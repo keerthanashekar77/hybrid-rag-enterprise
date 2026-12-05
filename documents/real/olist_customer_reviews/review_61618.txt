@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89eb4ed6e96d62cb0cbc6efc61f05efb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Panela inox
+
+REVIEW COMMENT:
+Veio tudo correto, mas o tamanho das panelas são pequenas demais, mesmo assim obrigado, pela atenção e rapidez

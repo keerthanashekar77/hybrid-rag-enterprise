@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b57a0c3167cad0a95b15e00b748d5ca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Pode ter ocorrido falha no sistema mas, até a presente data, meu produto não foi entregue; embora conste o contrário no sistema de rastreamento.

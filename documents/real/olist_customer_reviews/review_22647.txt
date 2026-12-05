@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f9c246060baeb33b04a02da9b66baca
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Infelizmente minha compra ocorreu na época de greve dos caminhoneiros e por isso não foi entregue no prazo correto. Mas é uma excelente loja e voltarei a realizar futuras compras.

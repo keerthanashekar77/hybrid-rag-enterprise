@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a43da589ba6d3c9eb959a36699088162
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei estojo de pinceis de maquiagem, a loja me entregou tesouras de cortar cabelo.
+Péssimo

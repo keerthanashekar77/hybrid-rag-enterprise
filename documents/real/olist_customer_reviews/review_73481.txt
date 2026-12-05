@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7a7cee8db5a07311875dd616cbad673
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação 
+
+REVIEW COMMENT:
+Comprei dois itens. E só foi entregue um. Nota fiscal consta dois produtos. 
+Entregue apenas 1.

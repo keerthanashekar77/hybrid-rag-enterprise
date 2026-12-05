@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73b1defe09cb47bd521306b506af7d3a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto mediano
+
+REVIEW COMMENT:
+Chegou no prazo e é funcional. Porém, a madeira é um pouco sensível, tinham peças mal encaixadas e buracos para parafusos desalinhados. O tampo estava arranhado.

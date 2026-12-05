@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 838411338443a817cfb4c26f0f7a9c9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tonner compativel instala ok na impressora, mas saiu falha. Comprei outro de outra empresa e saiu normal.

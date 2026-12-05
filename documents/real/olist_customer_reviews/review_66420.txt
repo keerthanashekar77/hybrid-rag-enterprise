@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d4f15503da9e2e6278f57468ca35e35
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Loja correta
+
+REVIEW COMMENT:
+Loja encaminhou o produto correto

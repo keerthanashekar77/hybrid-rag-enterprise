@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b5c913b831ba3f6eaaab61c2d7cae6d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto é uma porcaria. não vieram todos os parafusos, o produto entortou o cano com a primeira sentada na rede.

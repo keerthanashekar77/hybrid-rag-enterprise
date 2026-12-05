@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 231acde8e06eda65e8b7d6b04bc7260b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou no prazo, porém amassada! Muito amassada! Como foi enviado pelo correio, não tivemos como devolver. Chegou fora de embalagem, embalado em plástico e papel.
+Espero que me contatem!

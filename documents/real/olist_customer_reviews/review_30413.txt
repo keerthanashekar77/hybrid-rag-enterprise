@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10b26ae59835a2a63aa53e2da4ebefa9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto de uma compra que foi cancelada pelo site no dia 07/05, e estou muito chateada com isso.

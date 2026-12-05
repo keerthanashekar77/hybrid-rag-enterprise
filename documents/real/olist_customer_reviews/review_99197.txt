@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7467ae483dbe956fe9acdf0b1e6e3f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não foi entregue o pedido
+
+REVIEW COMMENT:
+Bom dia 
+Das 6 unidades compradas só recebi 4 unidades, estou aguardando as demais

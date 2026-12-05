@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d4ef7be8a0a3d0f0991bfc92e6bce32
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima cortina!! Qualidade excelente! Eu recomendo!! Amei a cortina!

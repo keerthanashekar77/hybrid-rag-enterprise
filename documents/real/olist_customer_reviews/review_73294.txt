@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 802f8e559e63150e5bec0fb62c036754
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Gostei muito da qualidade e do capeucho no acabamento. Amo os produtos baratheon.

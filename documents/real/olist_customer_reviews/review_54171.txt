@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf838b10d965c765a75c4f6f17bf645e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tenho nada a reclamar, os dois produtos que eu comprei de vocês estão entregues dentro do prazo.

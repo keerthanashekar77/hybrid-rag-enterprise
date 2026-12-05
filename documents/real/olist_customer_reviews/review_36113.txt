@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62076e9aa47cedb799ddc84812264c9e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Primeira v
+
+REVIEW COMMENT:
+Já enviei email informando que está tendo problema sério na entrega do produto. Fui na agência dos Correios e eles me disseram que a responsabilidade é das lannister. Não chegou no destino.

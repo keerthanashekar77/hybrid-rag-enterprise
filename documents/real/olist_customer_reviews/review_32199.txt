@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94fe39bee80c1c3079352b97adba095a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recebi dentro do prazo de entrega dado pela loja, no entanto ao conferir o produto constatei que o relógio é novo mas veio sem funcionar...deve ser a bateria.

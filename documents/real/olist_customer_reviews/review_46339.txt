@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0fb1f0e7d72b79458a1e6a9b8165488
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+muito bom eu tenho comercio aqui gostaria de saber se você vende em atacado.se vende qual a porcentagem obrigado.

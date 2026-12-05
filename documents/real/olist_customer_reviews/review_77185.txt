@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2d1b05f793967d7cd1700b103bf0cc7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao gostei
+
+REVIEW COMMENT:
+Nâo era o que eu esperava e o que parecia. Tentei devolver e não consegui apenas dois dias depois do recebimento

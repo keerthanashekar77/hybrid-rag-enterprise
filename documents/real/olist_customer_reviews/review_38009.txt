@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 742cbcd370fd2e637bf3f2570ac5ed2a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Sim
+
+REVIEW COMMENT:
+Acho que não recebi por causa da greve dos caminhoneiros.

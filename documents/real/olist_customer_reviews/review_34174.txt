@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e26feee700e28b2867a3e8d6f2b644b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo bem explicado, pude rastrear o pedido e recebi antes do prazo final. Gostei muito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9569e5470a944e2c8787ab08b6e26ed
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nunca mais !!!
+
+REVIEW COMMENT:
+não entregou a mercadoria !!!

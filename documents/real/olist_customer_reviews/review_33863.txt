@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fefc60b6174117cb96cd5eeaec4188b5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Cor errada 
+
+REVIEW COMMENT:
+Comprei um secador da linha Collor e veio um da linha rainbow. Tentei devolver no site e aparece a mensagem que não é possível a troca.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1cd0985b47da7ca656177c7899c101d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois, mas um veio com defeito, porém veio no prazo e bem embalado. Acho que é de fábrica.

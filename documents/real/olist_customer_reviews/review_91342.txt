@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 733fd3fbb07ad971f1570aa18efe747a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não parece com a foto
+
+REVIEW COMMENT:
+Não gostei, produto não parece com o da foto.

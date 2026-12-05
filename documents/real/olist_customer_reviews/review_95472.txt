@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c5e5f8876d71c023da34d2abd4c9f26
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda não foi entregue e o prazo, que era muito longo, já foi ultrapassado.

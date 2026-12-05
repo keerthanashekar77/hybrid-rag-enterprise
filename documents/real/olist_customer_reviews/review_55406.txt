@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bde4e874383e1817284c013ec6a2d72e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de dwntro do prazo, achei muito demorado os correios estao cada vez pior.

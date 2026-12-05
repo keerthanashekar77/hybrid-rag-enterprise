@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eba1872af76af0cd06f3a63bdef90a37
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lustre
+
+REVIEW COMMENT:
+O produto é bom é bonito, do jeito que imaginei, muito bom.

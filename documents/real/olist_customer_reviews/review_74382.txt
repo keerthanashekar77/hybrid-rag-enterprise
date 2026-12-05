@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06c5eb90406de0ba873e721e9182ecfd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+O produto é de altíssima qualidade, mas o tom é diferente, na parte bege é mais para um pérola.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cad8647b638219c1df923544cc5aa0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendadíssimo
+
+REVIEW COMMENT:
+Recebi o produto correto e bem antes do prazo. Estou satisfeito com a lannister e com a loja targaryen. Compraria novamente com certeza. Parabéns a ambas pelo excelente trabalho.

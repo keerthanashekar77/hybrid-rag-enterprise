@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab2e482aff4baa52ec6da817af85b981
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+0
+
+REVIEW COMMENT:
+Irresponsável,não tem nenhuma preocupação com o cliente pois cancela a venda na véspera da entrega após esperar 45dias.Fui Obrigada a colocar uma coroa para poder deixar aqui minha opinião

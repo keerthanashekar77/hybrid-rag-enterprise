@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1d124970fcaa7b1b9cabc82418f7fb0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+carregador de notebook
+
+REVIEW COMMENT:
+Infelizmente nenhum dos pinos serviu para o meu note

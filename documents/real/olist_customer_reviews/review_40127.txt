@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3311d98897ca2c0c66c09cb3e4c45447
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Loja boa, produto ruim
+
+REVIEW COMMENT:
+Protetor de baixa qualidade... faz barulho e esquenta... não recomendo!

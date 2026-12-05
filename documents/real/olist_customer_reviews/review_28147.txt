@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef94e1ff9bb30d81e5e8c9bf9527bc16
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Ótima cortina, pano muito bom superou minhas expectativas.vou comprar outras com certeza

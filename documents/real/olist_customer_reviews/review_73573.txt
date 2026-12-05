@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb418bb4b6115438d20b0141ed5bc9e0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega parcial do pedido
+
+REVIEW COMMENT:
+Comprei 2 HDs de 1TB ssd, porém só foi entregue uma unidade ate o momento.
+Aguardando um retorno com urgência.

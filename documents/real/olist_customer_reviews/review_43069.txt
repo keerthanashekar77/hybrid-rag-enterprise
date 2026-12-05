@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb0e37706298fb26e054a09981cf50db
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Produto simples mas eficaz no seu proposito. Entrega muito boa. Bem antes do prazo.

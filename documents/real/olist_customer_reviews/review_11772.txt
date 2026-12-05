@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a4dc88681af860f27b5e7af0cf35ecd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja é excelente, más o produto foi ruim. Pelicula de plástico. Não indico o produto para ninguém. Não vale apena.

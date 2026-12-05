@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7beb96c2b44515d5794d02d8a0626656
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+entrega no prazo, mas a apresentação do produto poderia ser melhor, pois a embalagem final vem sem nenhuma identificaçao, apenas com um codigo de barras e a qualidade do papel é razoável.

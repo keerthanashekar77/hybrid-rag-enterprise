@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 052b7ade468bbc426187ed75fbc1fb3b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto não veio conforme o descrito no anuncio e um deles veio com defeito.
+Solicito o reembolso.

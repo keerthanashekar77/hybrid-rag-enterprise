@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c8d824536e2e08f134637875b9154ba
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Atrasado
+
+REVIEW COMMENT:
+Receber com atraso é sempre ruim. O produto deveria ser entregue até 26/04/2018 e até o momento, não foi.

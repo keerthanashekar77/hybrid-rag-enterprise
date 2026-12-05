@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5851a5db9fdbecd7306fcb30f6a8e2d2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ate o momento não recebi a minha compra, e esta constando no rastreamento que foi entregue

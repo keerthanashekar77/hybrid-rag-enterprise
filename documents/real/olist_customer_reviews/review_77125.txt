@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0be013981866fa58c41c93cab57594a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto bom
+
+REVIEW COMMENT:
+produto conforme o especificado, mas a entrega via correios foi péssima, o produto levou quase um mês perdido até ser entregue...

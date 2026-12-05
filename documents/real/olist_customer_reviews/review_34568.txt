@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e02abba86c2340a09ce002e3dcff5229
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+muito demorada a entrega 
+
+REVIEW COMMENT:
+Muito demorada a entrega do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86e883b47142d3549c534112623c0de4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue sem nota fiscal do vendedor. É a segunda compra que faço na Americana que vem sem nota, e o mesmo produto. Não me lembro se a 1a vez foi desta mesma empresa.

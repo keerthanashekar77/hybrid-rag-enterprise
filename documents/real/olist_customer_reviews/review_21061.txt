@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dddb05d44cc0328777c8d87c479b3680
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super rapido
+
+REVIEW COMMENT:
+recebi o produto em 4 dias, otimo, minha gata adorou, não para de beber agua !

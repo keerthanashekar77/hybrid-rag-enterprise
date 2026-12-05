@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43b2b04bc7aba79e72acb260d116466b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problema
+
+REVIEW COMMENT:
+Vendido como tapete de yoga, sendo que não tem o tamanho mínimo para tal prática, se forem dignos e pessoas de acordo com os direitos dos consumidores vão me devolver o dinheiro!!

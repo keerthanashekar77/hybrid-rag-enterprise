@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba9a7c92052d9666424a1c3cc395a5fb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+so veio a metade
+
+REVIEW COMMENT:
+pedi duas unidades do mesmo produto e só veio uma unidade e ninguém me da um retorno

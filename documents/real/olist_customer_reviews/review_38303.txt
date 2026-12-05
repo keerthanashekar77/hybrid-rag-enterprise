@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cbf16b8242e78d602909f15aaac29eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio com defeito
+
+REVIEW COMMENT:
+Veio com defeito com cola embaixo.

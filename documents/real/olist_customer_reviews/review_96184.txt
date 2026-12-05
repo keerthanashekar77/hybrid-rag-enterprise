@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f5d83fd2c551b9eeac583644c97ad09
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação 
+
+REVIEW COMMENT:
+Fiz uma compra q foi cancelada por vcs. Tentei por diversas vezes falar com vcs contudo não fui atendido. Não sei pq minha compra foi cancelada? Ninguém entrou em contato e não consigo ser atendido

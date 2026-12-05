@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bd15305c0c5f4d4d82b85f163b53954
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+No aguardo de entrega
+
+REVIEW COMMENT:
+São dois produtos, recebi um, no aguardo do segundo.

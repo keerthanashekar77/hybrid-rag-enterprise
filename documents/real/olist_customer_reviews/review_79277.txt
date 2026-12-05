@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60c821245c90f135828d088e25c3ffb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade e filtro errad
+
+REVIEW COMMENT:
+Não recebi o produto correto. Comprei 02 filtros e só recebi apenas 01 filtro que não tem nada a ver com o produto que comprei no site das lannister. Já fiz a reclamação no site porém sem resposta.

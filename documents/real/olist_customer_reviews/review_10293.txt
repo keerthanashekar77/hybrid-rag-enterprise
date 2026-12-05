@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 660e589af9553d75506968867c922d91
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicito a troca do produto 
+Recebi o produto errado 
+Solicito a troca até dia 8/2/17,
+Pois o produto é presente de aniversário de meu filho que será dia 9/2/17

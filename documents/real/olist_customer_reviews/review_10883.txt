@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22ecef80997c71139d9679802f02e84d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prezados,
+O produto estragou na hora de conectar com o aparelho de 110 volts na rede de 220.
+Como faço para voces enviarem outro?

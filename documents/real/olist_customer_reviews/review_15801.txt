@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c04042e578878f9e172a2916e039ab1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aspirador de pó 
+
+REVIEW COMMENT:
+Funcionou perfeitamente. Leve e fácil de usar. Cabo bastante longo com ganchos para prender ao guardar. Três tipos de bicos de aspirações. Pára em pé, que facilita guardar.

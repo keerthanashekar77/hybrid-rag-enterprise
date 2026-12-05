@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e24be5a5995507b208981073d5b6820
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+???
+
+REVIEW COMMENT:
+Tamanho entregue não corresponde ao do site.

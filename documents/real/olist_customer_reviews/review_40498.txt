@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e484f4c3e8793e447052654990533c23
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+AO CONTRÁRIO da loja "LADY HAIR PROFISSIONAL" que me enviou produto com prazo de validade com menos de um mês (comprei em setembro e produto expira em outubro). 
+Esta loja eu recomendo

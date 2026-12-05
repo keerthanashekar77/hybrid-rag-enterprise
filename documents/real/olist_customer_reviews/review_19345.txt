@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6733b557402fde0eb490241ee15fb252
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega não concluída
+
+REVIEW COMMENT:
+Quando entregar eu formulo uma opinião.

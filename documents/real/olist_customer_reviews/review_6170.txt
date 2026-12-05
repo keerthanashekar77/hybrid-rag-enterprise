@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ffbf2682f6e33c8cbac96e6862a95920
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A transportadora é excelente recebi antes do prazo porém um dos meus produtos veio com cor divergente, espero que eu tenha um retorno.

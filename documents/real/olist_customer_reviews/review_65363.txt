@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe4a38f31cc342320f3aff62e8219a62
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não vieram os parafusos
+
+REVIEW COMMENT:
+ Ainda não usei, mas dou 3 estrelas porque não vieram os parafusos.

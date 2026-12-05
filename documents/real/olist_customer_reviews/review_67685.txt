@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4048279d4b6d7122d030e5487857a305
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto chegou quebrado.
+
+REVIEW COMMENT:
+Simplesmente assim, uma taca veio quebrada, tentei ver a substituição e o produto náo está mais disponível e pronto. Nao quero ficar sem 5 tacas, so quero receber uma pela quebrada.

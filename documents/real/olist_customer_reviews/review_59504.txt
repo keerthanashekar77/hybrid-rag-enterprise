@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c04c6951e6206fd810d0ea3a673d4aa8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Lindo relógio
+
+REVIEW COMMENT:
+Ótima lindo..

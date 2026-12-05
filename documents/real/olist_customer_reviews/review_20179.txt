@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ab2f2ac4c50d1a98dab6d9541a633ee
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular.
+
+REVIEW COMMENT:
+Mercadoria demorou muito para chegar! E recebi com avarias.

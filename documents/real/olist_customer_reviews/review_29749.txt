@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9626ba1be44d8a10039916f18f20abf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A luminária é bonita, tamanho certo, a única coisa foi que não veio o parafuso de ajustar altura do fio, sorte que tinha em casa.

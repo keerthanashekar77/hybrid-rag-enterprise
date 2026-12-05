@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34c378834dba3fa2b4e91a9aea8d1d70
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo-10
+
+REVIEW COMMENT:
+Sei, que não foi entregue no prazo por causa da greve dos caminhoneiros.Obrigada.

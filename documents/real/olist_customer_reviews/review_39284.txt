@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee27c5db38b1e5eba4ca12bbe0cef731
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Comprei dois produtos, o primeiro chegou certinho e o segundo, devido a greve dos caminhoneiros ainda não chegou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 082d9e610509b115a17045c97c207811
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+CEDO AINDA PARA AVALIAR
+
+REVIEW COMMENT:
+Comprei 4 kits e só recebi, por enquanto, apenas 01(um). Por isso minha avaliação de que "o produto não foi entregue". Penso que deveriam inf na compra q viria em partes e não td de uma vez. Aguardo.

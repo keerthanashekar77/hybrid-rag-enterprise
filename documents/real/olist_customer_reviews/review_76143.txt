@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bd3baa0af5fdc1f3fe70a01055c597b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom, dentro do esperado, mas achei um absurdo a loja mandar uma escada pelo correio. Sou acostumada a comprar produtos entregues por transportadora. O serviço dos correios é péssimo!

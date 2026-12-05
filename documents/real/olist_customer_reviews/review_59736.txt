@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ec58bc9d39789f8d32575cc5ce0cf0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O perfume é bom, tem uma fixação boa, mas não há uma grande expansão do cheiro!

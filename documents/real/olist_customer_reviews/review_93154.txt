@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1d539886286149eb3de077b14628918
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto entregue danifica
+
+REVIEW COMMENT:
+O produto foi entregue quebrado. nem foi preciso abrir a embalagem para perceber que o mesmo nao foi embalado corretamente

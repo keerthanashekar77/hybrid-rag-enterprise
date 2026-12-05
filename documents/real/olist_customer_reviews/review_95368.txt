@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9c8a2771f663e15460ae6ba93205354
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito barulhento e a velocidade dele ocila muito e trava tb
+Nao recomendo ou o meu veio com defeito

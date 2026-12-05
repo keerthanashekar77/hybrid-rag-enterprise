@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a96ff70398f289756fde50d1e0ed62bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega muito rápida!
+
+REVIEW COMMENT:
+O relógio é lindo e a entrega foi muito rápida, ele foi postado dia 24 e chegou dia 30, sendo que era frete comum e para o nordeste. Comprarei mais vezes!

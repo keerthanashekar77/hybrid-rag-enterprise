@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adc9f082768884dcb46b8b3d26851ca0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Procuto chegou antes do prazo e em perfeito estado. Recomendo a loja!

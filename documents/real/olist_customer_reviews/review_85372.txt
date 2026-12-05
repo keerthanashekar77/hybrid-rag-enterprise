@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bd68cb4a5f7a692f05af3eb298c4039
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue no tempo correto. Porém a embalagem estava danificada e consequentemente o lacre do produto foi aberto!

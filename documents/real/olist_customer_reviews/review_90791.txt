@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77c34615b2963e4bf4b48d59da0eb5e1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto sem detalhes. Muito bom e bonito. Alem de que a entrega foi muito rapida. Estava prevista para o dia 17 e foi entregue dia 01...
+Produto resistente e bem aderente.

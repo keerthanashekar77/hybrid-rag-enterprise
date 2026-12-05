@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e790ef1ee5dca2f0de38704d806e45d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sem problemas 
+
+REVIEW COMMENT:
+A primeira vez que eu comprei via internet e aprovei. Eu não acreditava em compra pela internet hoje eu recomendo

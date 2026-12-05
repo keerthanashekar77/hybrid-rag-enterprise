@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7514404922bc617c41f9b47f003a3350
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pontualidade 
+
+REVIEW COMMENT:
+Novamente só Tenho Q agradecer vcs. Pontualidade respeito com seus cliente.muito obrigado por vcs serem Assim.nota 1000

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 087a5caa838085de4baa54e02f8f2878
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Incompleto
+
+REVIEW COMMENT:
+Boa tarde,
+Faltaram pecinhas para a montagem das araras. Conclusão, elas não param em pé. Já abri um chamado.
+Obrigada!

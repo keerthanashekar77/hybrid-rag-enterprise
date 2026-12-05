@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 555e1afa0cf180760b7ea9f6d8ebc329
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adesivo otimo
+
+REVIEW COMMENT:
+Produto maravilhoso vendedor super rápido super indico

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cc5f7da21653de1b71a6f4ad590e5a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prestar mais atenção na solicitação do pedido dos seus clientes, para não haver transtornos!

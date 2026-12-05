@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba13f88bc48228019bdb212741534045
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Atrasou Mas chegou
+
+REVIEW COMMENT:
+Teve um atraso de alguns dias(por conta dos correios acredito) mas chegou tudo certinho o Vendedor ainda colocou uma pelicula de brinde, super bem embalado, recomendo.

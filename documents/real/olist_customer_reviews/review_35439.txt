@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5651d145b842e1a67239f35b7c6ceb18
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, meu relógio ainda não foi entregue, por isso estou aqui, com certeza ocorreu algum problema e gostaria de saber quando vou recebê-lo.

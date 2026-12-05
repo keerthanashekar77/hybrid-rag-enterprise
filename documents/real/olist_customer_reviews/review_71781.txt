@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c83ca3fc3a83bd059a1834a8ffeb917
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendedor super atencioso. Produto chegou quase 20 dias antes do prazo. Dentro das expectativas.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77265921b538b8258ca73fd168e46ab2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não foi NF
+
+REVIEW COMMENT:
+O produto fala que é felpudo e com mais de 4 cm e não é oque se fala e demorou entrega

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 099319b5b8567c490c01a857c6dbe73f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Remédio
+
+REVIEW COMMENT:
+Gostei da Compra... Infelizmente nossos Correios tao uma Brincadeira!!!! Sempre tenho que buscar minhas encomendas!!!

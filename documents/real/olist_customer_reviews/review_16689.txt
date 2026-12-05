@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 417753e7b9376497030b2f497535bf5c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bonito e de qualidade
+
+REVIEW COMMENT:
+A única questão que fez com que ele perdesse pontos, foi o fato de ele vir simplesmente embalado em um plástico. Sem caixinha ou algo do tipo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cb4af66a9f35f0578f7fe7f325bb06b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ERRADO
+
+REVIEW COMMENT:
+O conector USB que entregaram é diferente do que foi anunciado, que me interessou e por isso o comprei. O que enviaram NÃO serve em meu celular. Requeiro a troca imediata.

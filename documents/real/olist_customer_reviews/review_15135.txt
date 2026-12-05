@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e2db169ace8c7d55bc4567bdf5c4190
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quase nos dias de chegar o produto, avisar que não tinha no estoque. Se avisasse antes, teria olhado em outra loja.

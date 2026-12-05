@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39735cad3fa0e9f2ea20c536b26ac87c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Baldinho bem delicado
+
+REVIEW COMMENT:
+Adorei,ficou lindo no meu aparador bar!!

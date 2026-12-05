@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02cbfc1aa8d209d7fec3325970ca22a6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pura enganação
+
+REVIEW COMMENT:
+lannister possui parceiros que são de confiança, sendo assim , não contem mais comigo!

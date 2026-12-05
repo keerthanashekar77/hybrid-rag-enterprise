@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b0bc119ea5ac37e73e2275afc7904ee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi os puff´s. 
+
+REVIEW COMMENT:
+Comprei 2 puffs e um chromebook. A entrega foi incompleta. Os puffs nao foram entregues. Tento telefonar para reclamar e nenhum dos telefones consigo falar com um atendente. Lastimável.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8912d4202b55b07362de0e1d8ab92a1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O mesmo do OUTBACK 
+
+REVIEW COMMENT:
+Realmente o produto é IDÊNTICO ao do outback. Mesma marca. A entrega foi super rápida... antes do prazo ... gostei tanto que já encomendei outra remessa ontem e o novo produto já está em transporte.

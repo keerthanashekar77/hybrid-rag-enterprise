@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35a3d210c364e3747478f468b0547bb2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+tranca moto
+
+REVIEW COMMENT:
+produto fraco

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: beb26e1a5f2e5c3c0d0367c82b2f5849
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+excelente serviço, em tempo hábil e com uma com comunicação excelente com o consumidor.

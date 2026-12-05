@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ff205d5135b1c7763c6561d2643df51
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Permitiu concluir a compra, mas não tinha o produto em estoque. Maior canseira para receber o dinheiro de volta.

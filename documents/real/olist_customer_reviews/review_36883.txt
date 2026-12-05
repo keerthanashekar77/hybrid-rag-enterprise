@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9767781031663fd584e27336a14ee5a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+preço justo, bom produto 
+
+REVIEW COMMENT:
+Entrega a jato, vendedor correto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a01a08ca0d8cf4c03ffd23029c091210
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Falta de atenção
+
+REVIEW COMMENT:
+Os produtos da loja targaryen são de ótima qualidade e chega até antecipado de seu prazo previsto para entrega, porém, acredito que por falta de atenção o modelo do meu relógio chegou errado.

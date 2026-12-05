@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 11da60acfcd7ff313e1ef9c2f86029b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda Não Usei o Produto uma vez que comprei porque o meu cartucho anterior está no seu limite de utilização

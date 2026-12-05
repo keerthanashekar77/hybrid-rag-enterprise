@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61af896f4ec21290693a537f0671f6ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente 
+
+REVIEW COMMENT:
+O produto chegou em perfeito estado, bem antes do prazo e é maravilho deu um Tchan no meu carro. Aprovado

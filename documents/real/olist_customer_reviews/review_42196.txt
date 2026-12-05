@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bf8b5f1e3bc76dcaa6414b170ef3ae0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega 100%
+
+REVIEW COMMENT:
+Muito bom comprar mas lannister, entrega antes do prazo e produto em perfeitas condições, além do ótimo preço! Estou muito satisfeito, ótimo negócio, muito obrigado!

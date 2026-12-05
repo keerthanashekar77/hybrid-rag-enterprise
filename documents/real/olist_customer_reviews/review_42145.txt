@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b7aee2b156bb9edca9034462053c87c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+O produto tem uma péssima qualidade, foi enviado sem nenhuma embalagem desente e não foi entregue num curto prazo

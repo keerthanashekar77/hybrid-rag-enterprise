@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d29eca3633b0b60adf268cae9133cd93
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Relógio com pulseira quebrada. Já enviado para reparos em um relojoeiro para evitar perda de tempo visto ser um produto bonito. Sem embalagem, manual ou garantia.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4878c3e81ce858124e902e2ecd97e6de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não gostei muito da qualidade do produto, pelo preçi achei que tinha uma qualidade melhor.

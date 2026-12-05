@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3099fa1da8ddf6f98c8a917af87540c5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prazo de entrega muito longo, um produto q poderia ter vindo em uma semana demorou um mês

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db0d194c127a36909de3bda3edad30bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi a quantidade correta, estou aguardando posição da targaryen, mas até agora não me deram retorno

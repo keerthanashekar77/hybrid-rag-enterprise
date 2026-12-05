@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55dfff244bc5d5f81d58d4148062c9b6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive problema na entrega, pois não tinha ninguém em casa para receber a mercadoria no horário que passaram.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99a12301d30f34d260111f258570bbfc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+linda cortina
+
+REVIEW COMMENT:
+Cortina igual a da foto, ficou linda na minha sala, entrega rápida, recomendo!

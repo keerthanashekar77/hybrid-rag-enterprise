@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8328720517a06417715c52c03e52c89
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+Realizei a compra de 2 relógios só recebi um, não me foi informado que seriam entregues separados, ao entrar em contato a loja falou que ainda iriam postar o outro, preciso do rastreamento c garantia.

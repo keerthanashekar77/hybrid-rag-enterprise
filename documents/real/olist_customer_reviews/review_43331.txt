@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 176e0d39e50430555a62ad6d1bb9c25b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chegou bem antes do prazo
+
+REVIEW COMMENT:
+Comprei no site do baratheon e, no mesmo dia, a nota foi emitida e o relógio foi enviado. Recebi uns 3 dias depois, se muito tempo.

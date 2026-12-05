@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a219a9f28e900359410d7cb6329cdf39
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Só recebi metade do pedid
+
+REVIEW COMMENT:
+A loja só faturou o mosquiteiro, a garrafa térmica ainda não chegou e não consta na NF. Cadê meu produto!????

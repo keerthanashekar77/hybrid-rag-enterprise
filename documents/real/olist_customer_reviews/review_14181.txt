@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe84e8950d87d6b977d9871fd883b76f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Prazo longo e atraso
+
+REVIEW COMMENT:
+A loja pediu quase 1 mês para entregar e ainda atrasou a entrega do produto.
+E estamos sem receber o produto. . .

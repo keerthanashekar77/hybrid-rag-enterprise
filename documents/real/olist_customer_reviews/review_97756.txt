@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07b9e5abd7254b1a85eb14ad3a1117e5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei na stark achando que seria entregue via transportadora, é me enviaram por correio, e não tem correio onde moro tive que atravessar a cidade pra buscar no correio e voltar de ônibus

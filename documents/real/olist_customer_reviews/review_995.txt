@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8615aa7e6248212cab23e120279acf2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Ainda não usei em nenhuma viagem, mas parece ser muito boa.

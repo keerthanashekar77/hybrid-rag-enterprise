@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3170de33866d3923448fa787230ef7d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito legal
+
+REVIEW COMMENT:
+Meu pequeno amou ! Rendeu horas de brincadeiras a procura de fósseis

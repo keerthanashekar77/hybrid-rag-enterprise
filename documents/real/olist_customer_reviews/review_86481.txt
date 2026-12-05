@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7e0f7c5ef9b8b1ea79d697dd2259897
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PESSIMA
+
+REVIEW COMMENT:
+Esta com defeito danificou todas as imagem salvas e eu perdi 182 fotos.

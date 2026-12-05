@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd7b5df31b1135f945600a23960438aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Prazo de entrega muito lo
+
+REVIEW COMMENT:
+Tive problema em receber o produto!
+Embalagem violada, tive que ir até os Correios para retirar o produto!

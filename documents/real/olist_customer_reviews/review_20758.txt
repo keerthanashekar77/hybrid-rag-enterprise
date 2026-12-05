@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4662119a5b84b9a8bf3b4c50e8c868dd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+preciso de ajuda para devolucao do pedido,
+os produtos nao tem a qualidade esperada.
+
+at

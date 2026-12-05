@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acf165225c8558f60e21f75d7e1a3c30
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A composição do produto n
+
+REVIEW COMMENT:
+A composição do produto não corresponde ao anunciado.

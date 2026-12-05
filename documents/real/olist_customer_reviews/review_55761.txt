@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2781125ad13588f38220a6686692d314
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Travesseiro gostoso. Posso vir a comprar novamentw

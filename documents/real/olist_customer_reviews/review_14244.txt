@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c903ab037ef7aebdda6d9a9aa9d6851
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Meu relógio veio funcionando sem travar e faltou uma caixinha pra mas segurança.

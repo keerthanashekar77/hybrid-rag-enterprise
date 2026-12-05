@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b71930df17d95315e7217a05cff3c17
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Feito de material bem resistente, e tamanho conforme o anunciado. Mercadoria entregue dentro do prazo previsto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73745cfd1447d2cb71537b662d59b3b8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto não entregue após o prazo de 16 dias úteis avisaram que não vão entregar. Que não tem estoque do produto.

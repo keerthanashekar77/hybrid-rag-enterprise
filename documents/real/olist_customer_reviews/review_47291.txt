@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b65a9099b9f6617410e0f5fb0b9e1fdc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio com defeito, assim que liguei ela, ela estourou. Solicito a troca do produto

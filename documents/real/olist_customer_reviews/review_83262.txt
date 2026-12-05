@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 410d704bdcbe2893fd5ad73fe8166f43
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ponto negativo foi a venda de produto que não possui em estoque. O que frustra o consumidor.

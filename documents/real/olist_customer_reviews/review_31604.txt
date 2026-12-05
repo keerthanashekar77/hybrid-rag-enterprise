@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2edcf6adbf3719366560d6863cb28799
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ficou faltando um kit do produto, os pendente menores vieram certo os maiores ficaram faltando.

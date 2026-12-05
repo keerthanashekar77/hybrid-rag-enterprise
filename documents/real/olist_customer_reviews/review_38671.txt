@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b17d1971fecd03b2f511cbf6cfab681e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto Lindíssimo
+
+REVIEW COMMENT:
+Produto conforme a imagem ilustrativa, super lindo.

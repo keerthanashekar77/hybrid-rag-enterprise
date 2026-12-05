@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f19d5645511d4cfda32b81bf9a99d98d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja é boa, mas o produto é horrível. Um desrespeito colocar a venda um produto que se diz compatível com o Note 8 e não cobri-lo nem 80% da tela.

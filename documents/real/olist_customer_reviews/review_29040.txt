@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58b87ea5983b516a65c22435901c83a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+estou aguardando ate hoje a entrega do produto,comprado em 16 dezembro 2017.
+aguardo retorno urgente
+att alice bretanha

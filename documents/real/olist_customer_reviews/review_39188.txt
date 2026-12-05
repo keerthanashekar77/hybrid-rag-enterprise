@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03b0f1587efe1abafd2dfd0e900b1eb2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recebi mas ainda não abri
+
+REVIEW COMMENT:
+Recebi o produto, estou de férias e respondi pois não paro de receber emails da baratheon para que faça a avaliação.

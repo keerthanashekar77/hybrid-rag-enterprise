@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da98211dfdb21faaf9b5d67f11b7f50d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Perto de vencer
+
+REVIEW COMMENT:
+Perto de vencer a validade. N foi informado de forma clara no anúncio. 
+Claro objetivo de enganar consumidor.

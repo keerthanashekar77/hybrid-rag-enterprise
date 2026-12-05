@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cbe66915eba00a69bf2b3293077ff20b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom produto para enfeite.
+
+REVIEW COMMENT:
+A carteira é de ótima qualidade, bom acabamento. Se você só precisa carregar CNH e cartões ela serve (CNH sem a capinha). Porém se precisa carregar identidade, identidade funcional não cabe. kkkkkkkkk

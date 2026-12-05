@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9f23db8a1cb725df9bdb3383bd72b38
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não acho justo pagar "Entrega" e ter que me descolar até a agência do correio para retirar o produto.

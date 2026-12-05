@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e7db8e72d33cbb4d2898d27b0310c124
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Embalagem
+
+REVIEW COMMENT:
+O produto é ótimo , porém veio na caixinha de um outro produto . Um GPS.

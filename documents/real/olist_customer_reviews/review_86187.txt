@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5b0848c1878546fbebe673d1d679b83
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+O produto veio mais rápido do que esperava porém o frasco veio faltando produto pois vazou na caixa, maior cuidado ao embalar, verificar lacração do produto

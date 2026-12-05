@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2db6682455f3a6b47b5202e00c855789
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO RECOMENDO
+
+REVIEW COMMENT:
+Comprei 9 torres, chegaram 8 e nao chegaram juntas, chegou 7 em um dia e 1 no outro e ainda falta uma.

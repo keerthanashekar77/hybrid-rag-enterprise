@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8b331821864531800f736e470ad836b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto divergente
+
+REVIEW COMMENT:
+Comprei o relógio e não veio o que eu pedi e tudo indica que ê falsificado. Não gostei.

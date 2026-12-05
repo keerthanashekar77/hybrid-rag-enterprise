@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b05ccefa0dbc75b1e0307c4da1cdb772
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PEDIDO NÃO ENTREGUE
+
+REVIEW COMMENT:
+Mercadoria não foi entregue, quero que reveja com a targaryen

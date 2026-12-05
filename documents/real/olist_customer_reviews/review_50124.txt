@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 564056ed2b1aba6010b16c2dc89735b6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto de baixa qualidad
+
+REVIEW COMMENT:
+compre um relógio , no anuncio dizia q era original! mas o relógio se trata de uma replica de mau qualidade.

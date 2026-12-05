@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e31fbb2860d15276b1e38f43e9423924
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa qualidade, vale preço
+
+REVIEW COMMENT:
+A maioridade das cameras de espiã em baixo de R$100 são lixo. Raramente funcionam, e com qualidade péssima de video e som. Investi um pouco mais aqui e fiquei impressionado com imagem e som. Recomendo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 699a054a231f241e711b0ff3bdd1e250
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Por enquanto está péssimo
+
+REVIEW COMMENT:
+Não recebi o produto, vcs dizem que foi entregue dia 21 mas até agora nada, e não consigo contato com ninguém.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24e576b57793a76c299134e1c62ffa11
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produtos tem cara de falsificado. Não igual aos que tenho importados. Mais é cheiroso.

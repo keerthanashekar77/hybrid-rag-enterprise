@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4d33a3db484fba77b5f1f1990fb3445
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Deo colônia vezzo
+
+REVIEW COMMENT:

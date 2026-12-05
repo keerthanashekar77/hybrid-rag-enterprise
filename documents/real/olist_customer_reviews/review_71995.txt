@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09df42b3e78625578555d3d48cd57be5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película veio com várias marcas circulares, provavelmente provenientes da fabricação.
+Não recomendo a película.

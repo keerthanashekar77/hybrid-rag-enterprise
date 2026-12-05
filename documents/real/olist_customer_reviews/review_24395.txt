@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee07e83c0d2cc891e7ff4f5472475ffc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregaram somente uma un
+
+REVIEW COMMENT:
+Entre somente uma unidade do spray quando foi comprado é pago duas unidades. Na nota fiscal constam duas unidades. Preciso ser ressarcido do valor referente a 1 unidade do spray.

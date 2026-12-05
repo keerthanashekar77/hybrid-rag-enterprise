@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d507676f180057d8346291ab234c201a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Atende o objetivo, porém a porta hdmi 2 apresenta falha na imagem ao ligar o hdmi do notebook.

@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75d64d83a9bbe69f614a590930b789f0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde.
+
+Toda vez que compro prudutos nas lannister, e que os correios são responsáveis pela entrea, dá prblema.
+
+Preciso do produto, por favor me encaminhar novamente, ou devolver o meu dinhe

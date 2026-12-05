@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddf3bfcdef56cb027078b905d96da1e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Auto transformador 3500
+
+REVIEW COMMENT:
+Um ótimo auto transformador, serve para muitas e muitas utilidades.
+Ótimo, recomendo.
+Foi entregue tudo certo, valeu.

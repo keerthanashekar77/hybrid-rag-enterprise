@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd8a09a7fdc1232c4b96604d9bcadc98
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor errada
+
+REVIEW COMMENT:
+Comprei o produto com a cor laranja e veio com a cor amarela.

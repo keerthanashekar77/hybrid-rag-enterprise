@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ed33286490140b86ee2ac0bebe917a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+erro na entrega
+
+REVIEW COMMENT:
+a entrega nao chegou correta completa

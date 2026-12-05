@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88e06e052985636ec90e5e7337150b62
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Demora
+
+REVIEW COMMENT:
+Uma eternidade apenas para separar o produto para a entrega , aí o prazo estimado de entrega se foi faz dias.

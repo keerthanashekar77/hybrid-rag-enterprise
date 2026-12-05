@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a509a0a8522e394f8a140c7e3046731d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho q a empresa poderia colocar a temperatura na especificação do produto, algo como: atinge a temperatura X em tanto tempo, Ou pelo menos, a temperatura máxima atingida, bem como o consumo em KW/h

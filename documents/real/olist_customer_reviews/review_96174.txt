@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80856e464d96ed6573219f5d65fc7f3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quem compra pela internet quer receber o produto
+em casa,e não ir entregar produtos via correios
+quando o mesmo vem errado.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09575d6ffa589cae127ff0e6c1b974ed
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero devolve-lo
+
+REVIEW COMMENT:

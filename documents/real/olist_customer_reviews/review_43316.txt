@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c92d9519d152fad30fdcaa7bcbdbc30c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto, só não coube o notebook de 15,6'. Vou ter que devolver.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75979ee68f846e2cb2439240380d5291
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção!
+
+REVIEW COMMENT:
+Recebi os produtos no prazo, mas não foram os produtos que comprei (PRODUTOS ORIGINAIS DA HP), mas o que eu recebi foram produtos falsificados. Explico: o cartucho preto parou de imprimir mesmo cheio.

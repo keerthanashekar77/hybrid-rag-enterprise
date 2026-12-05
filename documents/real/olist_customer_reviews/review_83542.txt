@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d916aef37da586876fc49a24ecc609e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recebi o produto 
+
+REVIEW COMMENT:
+não recebi o e nem avisos dos correios etb nenhum telefonema, não sabia que teria de ficar checando email, pois foi incluso a taxa de entrega

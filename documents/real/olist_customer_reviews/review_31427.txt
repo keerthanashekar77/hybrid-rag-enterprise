@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f4713c9b445b523bc53cb7a472b7a99
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+UMA MERDA
+
+REVIEW COMMENT:
+O produto veio TOTALMENTE errado. Ainda não tive retorno da minha mensagem sobre a devolução do meu dinheiro.

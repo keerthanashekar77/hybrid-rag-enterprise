@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc03cdcda715afc2628625ea2cdaffdf
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Papel de má qualidade, veio com várias folhas amassadas e foi mal cortado.

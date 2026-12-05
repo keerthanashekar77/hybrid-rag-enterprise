@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32efd401773730f7d0d1c5ae2b841465
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendadíssimo
+
+REVIEW COMMENT:
+Fui surpreendido pela eficácia. Ótimo atentimento.

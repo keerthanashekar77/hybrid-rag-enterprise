@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d9c5817e278892b7498d90bfa28ade8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cade meu PEDIDO ???
+
+REVIEW COMMENT:
+No pedido esta como cancelado confome pedido, mas eu nao pedi. Desejo meu PRODUTO.. segunda entrarei em contato com o PROCON

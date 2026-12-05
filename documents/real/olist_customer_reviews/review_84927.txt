@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cb0462fe3de278ba58f5ae3e6bdac4d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito.
+
+REVIEW COMMENT:
+Estou solicitando a devolução do produto.

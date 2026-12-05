@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f83719808124739d1936b272a2a3750
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega antecipada
+
+REVIEW COMMENT:
+A entrega foi antecipada pela loja. Bom preços com agilidade. Vale comprar.

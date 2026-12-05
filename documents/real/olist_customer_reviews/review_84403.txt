@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80d96347e69c438801f589825dbf0d66
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+**
+
+REVIEW COMMENT:
+Os dois cartuchos preto não soltam tinta. 
+Não imprime nada . Coloquei de maneira adequada e o cartucho não libera tinta preta. O colorido está tudo OK. Coma faço para resolver este problema???
+Agu

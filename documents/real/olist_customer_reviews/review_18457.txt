@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cbc22d4690ec52283dd156e6f30ba818
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto não recebido 
+
+REVIEW COMMENT:
+O pedido foi realizado dia 18/04. O prazo de entrega era dia 10/05 e até hoje, dia 14/05 o produto não chegou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6493662503709d0182824311f551c45a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+meu produto
+
+REVIEW COMMENT:
+meu produto veio com defeito não esta funcionando

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d59391202a2a67c2e2fea6f349a67f5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Péssima 
+
+REVIEW COMMENT:
+Recebi o produto que eh falso quero meu dinheiro de volta

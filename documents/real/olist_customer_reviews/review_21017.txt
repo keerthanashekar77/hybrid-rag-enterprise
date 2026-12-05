@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05b57f5540e48c853b6235bf8ff10e20
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Bom dia, o produto que comprei, recusei-o mas até agora não me reembolsaram.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a30c919a89ae0abb92170254dcf8ff02
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+POis o material parece não ter muita durabilidade, e cor é mais escura do que a imagem de ilustração!

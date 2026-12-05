@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7387d86e09f2823f6062d8c2378ce02
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Super Recomendo
+
+REVIEW COMMENT:
+Produto de boa qualidade.

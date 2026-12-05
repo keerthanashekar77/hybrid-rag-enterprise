@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf3c027d09d7b808bb4bd79207ae6df0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeito
+
+REVIEW COMMENT:
+Fiquei super satisfeito, o produto é ÓTIMO ao contrário das últimas HP"s que comprei este realmente atende. 
+A entrega FOI SUPER RÁPIDA bem antes do prazo estipulado.Sou 1 consumidor muito satisfeito

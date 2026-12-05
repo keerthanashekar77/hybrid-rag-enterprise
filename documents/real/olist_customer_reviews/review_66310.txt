@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3334505458e0f039b5a43c32dfef2cef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente! 
+
+REVIEW COMMENT:
+Tábua excelente! Adorei o produto e indico a todos!

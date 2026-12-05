@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1ce0b73236e48ba5f0391017bcef89e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+Comprei preto e veio Prata. Já fiz a reclamação e estou aguardando contato da empresa targaryen.

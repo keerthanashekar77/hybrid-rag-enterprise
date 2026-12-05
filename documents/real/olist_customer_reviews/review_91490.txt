@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2279a1470dc48f765e758fbd6a9cdce1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi bom, a entrega aconteceu dentro do prazo, porem o produto vem de Recife/PE e da um medo enorme de extraviar pelo caminho.

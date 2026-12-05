@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad3a34aa245c0c0a12989188dfa354e0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou cada vez menos comprando na lannister após estas parcerias com outras lojas, conhecido como marketplace, pois os prazos de entrega são muito maiores do que a lannister trabalha.

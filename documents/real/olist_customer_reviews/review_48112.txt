@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d54bea5ba90238aa83323565749538a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Combo não entregue
+
+REVIEW COMMENT:
+Comprei um combo composto por carrinho + Moisés + bebê conforto + adaptador. 
+Somente foi entregue o carrinho. Os demais ítens não vieram.

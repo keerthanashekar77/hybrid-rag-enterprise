@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 551881f4a46fb5aafca0e72765c499a9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Produto bom, ótimo acabamento. Adorei. Uma das prateleiras veio um pouco solta mas só ajustei o parafuso e ficou certa.

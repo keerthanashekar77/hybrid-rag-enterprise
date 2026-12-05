@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd2c9b022c25b6279c5f61716a525c1f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto Ok mas prazo de entrega muito extenso. Foi dentro do prazo informado mas que era muito grande. Sei que culpa é dos Correios mas poderia ter uma alternativa.

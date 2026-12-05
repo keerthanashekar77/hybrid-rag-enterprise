@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0e918bb13679f116c452a05b47151e9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom acabamento recomendo
+
+REVIEW COMMENT:
+produto bem acabado de boa qualidade

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53b3e2250cde35f4d38113ae5e3b8055
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma carteira,e não recebi não mandaram o número do pedido, e nem o código de rastreio.

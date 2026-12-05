@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a903dd5e53423b47484fd2130e2b6c3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda não chegou
+
+REVIEW COMMENT:
+Estou esperando há quase um mês, uma falta de respeito ao consumidor

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92d3d3bc9e818292cc5885e18c2d3437
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Bom Vendedor, o produto chegou na dada e muito bem armazenado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e8644b6852a0e75700c764e182ddbbe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta confiabilidade
+
+REVIEW COMMENT:
+Não confiavel

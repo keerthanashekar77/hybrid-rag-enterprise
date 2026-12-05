@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74331f5076bce90829fb2bb33e9d4fc2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a cor do fivela das sacolas deveriam ser azuis e não brancas.
+O branco ficou desproporcional da sacola

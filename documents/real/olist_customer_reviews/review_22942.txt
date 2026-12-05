@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66aef8b9776b9fbfb4ccebc6f3d984bb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+pensava que os anzóis eram maiores mas ta bom !!

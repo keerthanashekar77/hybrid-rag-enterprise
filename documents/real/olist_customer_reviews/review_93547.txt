@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a24246c79463794ce357f7adc2eb5dc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não testei o produto, mas a experiência de realizar a compra foi muito boa..
+Não conheço nenhum ecommerce q forneça a mesma experiência

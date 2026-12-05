@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc3114be48739b0c6bdb03a041726812
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito Bom!
+
+REVIEW COMMENT:
+Tanto a capinha quanto a película são de boa qualidade e vieram antes do prazo estimado. Muito Satisfeito!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb5ece07af1767cf4ef1f4a8eeed991a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+poderia ter um jeito de chegar todos os produtos ao mesmo tempo.

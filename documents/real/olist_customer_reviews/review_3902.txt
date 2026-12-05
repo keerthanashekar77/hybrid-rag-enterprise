@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 179a6a5380b863ae5aae42e8eb754913
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Atedimento top, Eu confio, já comprei diversas vezes, e nunca tive nenhum problema!

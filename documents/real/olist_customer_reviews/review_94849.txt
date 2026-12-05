@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b18478bbf9b2283e3d12452f69fd9ce2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Mude a forma de entrega.
+
+REVIEW COMMENT:
+Produto correto,entregue antes do prazo.Não instalei então não sei se está perfeito.
+A loja optou por entregar pelos Correios e como ele não faz a entrega em casa em 90% do RJ eu tive q buscar e leva

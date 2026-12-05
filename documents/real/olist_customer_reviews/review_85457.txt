@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b62c1fd112c4fd97899170bfb19a43d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Marca do produto
+
+REVIEW COMMENT:
+Adquiri um fone headset da marca eastgate. Mas o que chegou foi um fone identico por marca B-Max ?extra bass?... Isso me deixou com duvidas quanto a veracidade, idoneidade e qualidade do produto.

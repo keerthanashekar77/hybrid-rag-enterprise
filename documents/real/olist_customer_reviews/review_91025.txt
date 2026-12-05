@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e92e84e557bec2d9fa0d853b3e855e1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Somente não gostei do tamanho das velas.
+As fotos mostravam uma coisa e na verdade eram bem diferentes.

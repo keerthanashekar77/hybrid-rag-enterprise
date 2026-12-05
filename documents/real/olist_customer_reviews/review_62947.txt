@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 336e923c0b5e6d95d3d0644bf4c516c4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma cadeira sem braço. Motivo. Para caber em baixo da mesa. Me entregaram com braço.

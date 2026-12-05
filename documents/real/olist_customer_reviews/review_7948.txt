@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1320973675a5fc37fab54cb22c582ab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Não veio a embalagem certa

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 618c8ae12269b2fcb1eaedac90d6ed30
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Eu não recebi o xale do sofá, porém ao ligar, consta que já recebi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01a0013ddc7cd129e350e8671b56a263
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ótimo produto, de qualidade, fácil instalação e com proteção de qualidade (IP67)

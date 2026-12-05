@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1101a911387fc42d24230c28f75f016
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Uma merda 
+
+REVIEW COMMENT:
+Eu comprei uma almofada pra neném toma banho paguei 100 agora chega uma nota fiscal de 75 reais quero sabe quem vai me devolver minha grana pois com americana vc não sabe onde reclama lixo de loja

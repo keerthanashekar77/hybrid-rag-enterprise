@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 234c056c50619f48da64f731c48242b4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega 
+
+REVIEW COMMENT:
+O produto está com a entrega em atraso.
+Até o momento não obtive nenhum retorno do meu chamado que está em aberto!

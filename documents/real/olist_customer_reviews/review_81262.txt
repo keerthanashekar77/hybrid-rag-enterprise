@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa2501ee454804c1168d1687287f880b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto top
+
+REVIEW COMMENT:
+Gostei muitoa película protege e não prejudica nada na sensibilidade do touch

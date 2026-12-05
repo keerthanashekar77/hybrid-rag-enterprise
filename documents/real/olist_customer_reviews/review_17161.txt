@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d2570454fa1bbea98db582b76abdc800
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente coqueteleira
+
+REVIEW COMMENT:
+Material muito bom, alta durabilidade (já tive uma que durou mais de um ano) e não fica com gosto dos suplementos. Recomendo!

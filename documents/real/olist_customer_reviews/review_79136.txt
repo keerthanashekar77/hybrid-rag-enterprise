@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b17faa4e2b485586a3bbe992eb96d0a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto replica 
+
+REVIEW COMMENT:
+Boa tarde.!!
+recebi o produto e o mesmo foi entregue no prazo mas veio uma replica ao invés do produto original 
+por favor quero uma solução para esse problema confiei no site anunciado por vocês

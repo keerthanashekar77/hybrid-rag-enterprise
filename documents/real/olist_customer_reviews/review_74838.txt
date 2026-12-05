@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eca1299602d0a75fa60546b5fbd28d07
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Atendeu minhas espectativas! Produto muito bom. Ficou ótimo na minha cama. Compraria novamente.

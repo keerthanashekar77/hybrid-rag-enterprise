@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f55441ba7752b1d62a6865091ed18c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deveriam ter a opção de retirar na loja, caso o consumidor assim desejasse, e sem custo de frete.
+Grato

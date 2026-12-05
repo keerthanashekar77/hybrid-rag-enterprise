@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0685863a01cc11a10508d43e2131155
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não me enviaram o produto, alegando que não o tinha no estoque. Não recebi o dinheiro de volta

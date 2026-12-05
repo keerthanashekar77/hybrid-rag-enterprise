@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f640183c8895bffdd9fbe37601bcdfdc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O termômetro foi entregue como eu pedi, mas não veio rosca para fixar o termômetro no fogão ! Deveria ser entregue completo e com as instruções para fixar no fogão !

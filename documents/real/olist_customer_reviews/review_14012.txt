@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4baf66d022680c163d31c85a42b6bbd6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto Travou. Não destrava. 6 dias da compra e agora amanhã é feriado... Como devolver?

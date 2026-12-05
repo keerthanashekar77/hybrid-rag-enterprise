@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f232ff4908be69d9a06a746be78f1390
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto em condições, no prazo coreto em ótimas condições.
+Produto de acordo com a propaganda. Estou satisfeito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8836e9da58524060994ead4403874ad3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de ter demorado mais do que o necessário, o ´produto chegou antes do prazo. Mas poderia ser mais rápido, já que o frete é pago. Do resto estava tudo ok.

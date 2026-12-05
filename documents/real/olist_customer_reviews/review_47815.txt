@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5dfa353d229de8b9a6e25cda9b03130
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado
+
+REVIEW COMMENT:
+Já solicitei a troca , pois o produto vendido pela loja não é idôneo

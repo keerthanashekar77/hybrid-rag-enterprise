@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27687629d1e64c201354bd2599e86782
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente
+
+REVIEW COMMENT:
+chegou antes do esperado, mesmo com a greve.
+embalagem perfeita para presente e nem solicitei.

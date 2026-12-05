@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c0ba0ee5bf1417ede40de0a3621f727
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei o produto, porém o vendedor não tinha o mesmo em estoque. Absurdo!

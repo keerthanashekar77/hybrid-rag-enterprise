@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81539e7eb97d9fba708603ac8f00b6c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima 
+
+REVIEW COMMENT:
+Não comprem desta loja! Tentei fazer o cancelamento da compra por 5 vezes e só fui atende depois de ter recusado a entrega do Correio.

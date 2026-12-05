@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b245dc19b0a38d68e93c0901025e08f8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou achando muito demorado há entrega, ficaram de me entregar até o dia 02/02/18 e até hoje não chegou

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26ed76d9ca565506c2d4c50fd5fc323b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa do jogo veio com um pequeno rasgado, mas eu não quis trocar. No mais, tudo ocorreu muito bem.

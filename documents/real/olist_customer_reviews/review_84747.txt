@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8de7faa920cdcbe41252449a3fd36c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue. Só quero saber se vai ser cobrado no meu cartão de credito, e se for como vou receber meu dinheiro de volta ?

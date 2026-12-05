@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06a1cb50e0911f3b04b4f43fc7beb5a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei o perfume, é muito parecido com o Si do Giorgio Armani, é mais suave Vale a pena!

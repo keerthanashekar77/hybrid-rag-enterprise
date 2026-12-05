@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9dbbd1ca9411200390b157cb42ea79a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja sempre informava sobre o status do produto, ele chegou co momento quase 1 semana de antecedência e ainda veio um brinde de decoração de aquário

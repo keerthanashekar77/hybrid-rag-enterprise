@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce4c50f30197a0330b034d27da7f5ed6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A resistência deveria vir uma 110 e outra 220.
+Vieram duas 110.
+Essa foi a razão de meu desapontamento.
+E como corrigir?

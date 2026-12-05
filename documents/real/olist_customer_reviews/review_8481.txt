@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9aa01fd658d6e6794dfc650349c61735
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou muito rápido pois comprei no domingo e chegou na quarta feira e veio tudo direitinho

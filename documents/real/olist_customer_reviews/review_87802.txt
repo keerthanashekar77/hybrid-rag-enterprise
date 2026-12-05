@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2de88b97e4bbf3a783afbdd55cb955e4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película chegou, mas o produto em se, poderia ser melhor.. 
+Não sei se todas as películas em gel sao desta forma, mas mesmo seguindo o q diz o fornecedor, é inevitável a criacao de bolhas na tela!

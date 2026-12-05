@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ee6ddd150b08bee8f6cc827e8f211de
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto quebrado
+
+REVIEW COMMENT:
+O lustre veio totalmente quebrado, o vidro chegou todo estraçalhando

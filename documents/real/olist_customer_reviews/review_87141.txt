@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d14da316939ad2245cd4bb898bc45a62
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cumpre o que promete.
+
+REVIEW COMMENT:
+Gostei...muito bom! E ainda chegou antes do prazo.

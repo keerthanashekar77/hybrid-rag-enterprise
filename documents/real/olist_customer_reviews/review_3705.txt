@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 493e8e1cbab42239778580dfb102b213
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Não gostei e não recomendo. O som é baixo e logo de início já não funcionou um dos lados do fone. Horrível

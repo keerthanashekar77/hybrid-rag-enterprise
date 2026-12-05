@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8135d95a571b0c0529ad5624a7f72ddc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomento
+
+REVIEW COMMENT:
+Minha namorado gostou demais, leve e bonito e fácil de ajustar.

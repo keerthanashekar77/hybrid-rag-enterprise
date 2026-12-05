@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0dd16fef84e1de7791dbac7e4020bad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O meu produto veio quebrado, entrei em contato com empresa e fui super bem atendida, imediatamente resolveram tudo e mandaram outro novinho. Muito obrigada pelo atendimento atenção. Atendente: Bruna

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 718216cd5a2cbb1cf695c655788c2aab
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otima
+
+REVIEW COMMENT:
+A baratheon e a melhor loja do Brasil

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f8b0c86311ec8c9e1558eff54965728
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+é uma merda 
+
+REVIEW COMMENT:
+bem comprei um produto que custava 261.00 reais o melhor que eles tinham com o cartao de 32g . e me mandarão o pior que eles tinha era de 140.00 reais que vinha com cartão de 16g resumindo safados.!!!

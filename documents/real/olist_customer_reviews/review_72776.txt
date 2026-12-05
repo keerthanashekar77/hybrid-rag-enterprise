@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5601fa41e5818b9941a6bdd21978b6ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido chegou incompleto
+
+REVIEW COMMENT:
+Pedido chegou incompleto, abri um chamado e disseram resolver em 48 horas, porém ja ultrapassou o prazo

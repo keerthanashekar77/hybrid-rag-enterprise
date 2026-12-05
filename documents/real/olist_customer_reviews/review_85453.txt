@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37db66be8ce4684e201e94e4ce19944d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega é enorme, mas o produtor ainda chegou antes do prazo. Corretamente embalado e lacrado, original.

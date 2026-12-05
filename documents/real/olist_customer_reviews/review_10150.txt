@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a445af0d83713885b6b576796191b1fa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Falta as almofadas 
+
+REVIEW COMMENT:
+Comprei a capa de sofá que já foi entregue ( que por sinal é muito bom ) porém ainda não recebi as almofadas .

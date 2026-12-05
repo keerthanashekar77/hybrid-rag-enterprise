@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6aabdc795efb588de3fc71a018cebff9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom!
+
+REVIEW COMMENT:
+Achei que o quadro seria maior, mas mesmo assim ficou mto bom!

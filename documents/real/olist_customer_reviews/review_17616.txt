@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42e8893e9d0399ef8df568bc6bc24f21
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi no prazo mas infelizemente não é melhor do que a das Lojas lannister.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c51603ecc4ee580792fb5970c88b2421
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente, o único problema foi com o correio, pois atrasaram mais de uma semana a entrega

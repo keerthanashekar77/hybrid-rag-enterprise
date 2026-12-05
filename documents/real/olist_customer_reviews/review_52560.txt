@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a083f47f545711fc05940d0be7f5ca38
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom e moderno
+
+REVIEW COMMENT:
+Ótimo chegou no tempo estimado , super moderno.

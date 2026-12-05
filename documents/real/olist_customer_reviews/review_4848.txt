@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43c37b919d77db66c82f92bb20543879
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aprovadissimo 
+
+REVIEW COMMENT:
+Entrega rápida, relógio lindo e em perfeito estado. Produto também veio muito bem embalado. Parabéns a lannister.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e24c66f40e16d38609ed026af8b4c94
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+muito boa
+
+REVIEW COMMENT:
+bem afiada, cortou bem

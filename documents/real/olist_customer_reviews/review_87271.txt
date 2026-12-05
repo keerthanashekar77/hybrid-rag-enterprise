@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ccbe923ee3f46cb221f6efd5a2fce46
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou sem as devidas peças para montagem. Faltam as peças "C", descritas no manual. Solicito o envio das mesmas ou o reembolso do valor pago.

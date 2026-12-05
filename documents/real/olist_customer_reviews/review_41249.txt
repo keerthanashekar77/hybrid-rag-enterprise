@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c70e1f41efa94eecfbeeb5f13217760
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto sem montagem 
+
+REVIEW COMMENT:
+O produto seria mais interessante caso viesse com as instalações elétricas das lâmpadas adjacentes conectadas ao centro do pendente. Como vieram todas desconectadas, terei que pagar p/ alguém instalar

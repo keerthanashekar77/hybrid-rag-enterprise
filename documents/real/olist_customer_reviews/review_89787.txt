@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80d2f4b0e0fb1b8385d270a2d585a1e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Capa de chuva/sapato
+
+REVIEW COMMENT:
+Excelente, ficou linda no meu Boris, super indico. Mercadoria de ótima qualidade, os produtos oram entregues antes do prazo marcado

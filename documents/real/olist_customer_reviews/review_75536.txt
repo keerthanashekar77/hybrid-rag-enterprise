@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95ef5243238e7b30c38c33fcdf05331e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao chegou produto
+
+REVIEW COMMENT:
+So chegou um potecde creme faltou um pote

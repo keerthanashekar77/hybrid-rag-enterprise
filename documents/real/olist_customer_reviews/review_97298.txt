@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e3a94885730f7e2aa4da0a98a4180e0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 mochilas iguais, uma verde e uma vermelha, e foi entregue apenas a mochila verde.
+Solicito o envio imediato da mochila vermelha.
+Obrigada.

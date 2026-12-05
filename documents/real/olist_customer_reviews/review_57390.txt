@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10c5eb3ea9a23055a311c44022b574eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já paguei e o produto não foi entregue
+Ainda espero receber o produto mesmo com atraso pois já está pago

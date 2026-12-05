@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84e68b5d2be9ab9146ea264fa27c9a34
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Veio com um trem estragad
+
+REVIEW COMMENT:
+Veio com um pigente estragado

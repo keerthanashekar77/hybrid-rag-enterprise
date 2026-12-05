@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5a32befe5eebcc26930e213ffdf3369
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra feita foi de 2 estantes, uma azul e outra verde.
+Recebi apenas a estante azul. Está faltando a entrega da segunda estante

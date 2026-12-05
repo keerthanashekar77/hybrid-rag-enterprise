@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63fd927963e60a8c2f1baa83431cfedc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Entrega e serviço perfeito,só o produto que não cumpriu o que prometia. Escova rotativa muito fraca e fica com cheiro forte de queimado

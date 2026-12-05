@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8900d15492ac0e3b382fd3bd53c17e81
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega exata
+
+REVIEW COMMENT:
+Dentro do combinado

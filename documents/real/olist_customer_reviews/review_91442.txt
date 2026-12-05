@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38bcb524e1c38c2c1b60600a80fc8999
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja entregou no prazo sem qualquer problema. Produto me surpreendeu, embalagem impecável.

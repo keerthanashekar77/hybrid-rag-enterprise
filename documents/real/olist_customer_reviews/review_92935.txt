@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cf04ba4ccc895b3134799f74e4c2557
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ Super Recomendo
+
+REVIEW COMMENT:
+ Nao tenho de que reclamar sempre que compro recebo sempre no praso os produtos maravilhoso so agradecer

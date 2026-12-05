@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 078095c153e500cfcdd068f00b8d2e98
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo vendedor. Chegou o produto combinado, com ótima qualidade.
+Chegou antes da data prevista.

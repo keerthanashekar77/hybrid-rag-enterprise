@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cff096b874503d795af7dbb5ac758fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+eu recomendo esta loja .
+
+REVIEW COMMENT:
+o prouto é da minha irmã.ainda não usou.

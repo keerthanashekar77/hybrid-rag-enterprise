@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a237417299073f59f68b14d3eb4c794
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto diferente da foto
+
+REVIEW COMMENT:
+Bom dia.
+O produto que recebi é diferente do que a loja mostra como foto.
+Gostaria de devolver o mesmo e estornar o valor do cartão.
+Muito obrigado.
+Att.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe1b32a1829b1ddd26415d31fbf85b78
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltando 
+
+REVIEW COMMENT:
+Olá boa noite, o produto veio como o encomendado porém não veio um certificado de garantia e muito menos o manual de instruções como já vi na caixa em vídeos deste modelo de relogio

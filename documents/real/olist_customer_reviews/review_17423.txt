@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4822b9a2b5589396deb0956b2b844afa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Otimo
+
+REVIEW COMMENT:
+Recomendaria sim

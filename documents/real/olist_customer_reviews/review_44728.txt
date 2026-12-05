@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e85ade63f3d697aa6c45970baeff0d96
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo muito!
+
+REVIEW COMMENT:
+Recebi no prazo....................recomendo a loja...................preço bom.......................entregou no prazo, só que o prazo era muito grande..................mas valeu pelo preço..........

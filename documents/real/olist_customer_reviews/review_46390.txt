@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5cb1ebf7fc3436167b8c37a78ceed6a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue no prazo estipulado no ato da compra, porém, eu acho que 20 dias é muito tempo para a distancia entre o RIO DE JANEIRO e São José dos Campos

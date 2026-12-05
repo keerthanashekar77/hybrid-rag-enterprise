@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30dbde4bdf3bc12594c469bc67159a8d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega errada
+
+REVIEW COMMENT:
+Comprei o jogo com 3 peças e me mandaram com 2 está errado to tentando entrar em contato com a lannister mais eles não respondem meus e-mail quero que seja feita a troca e não quero vale comprar

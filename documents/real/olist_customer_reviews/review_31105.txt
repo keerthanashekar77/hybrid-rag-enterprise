@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f99f378d18912c456349267972a22691
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Cor errada
+
+REVIEW COMMENT:
+Recebi o produto rápido depois de uma semana da data compra. Mas não veio na cor Rosa conforme a minha escolha e a nota fiscal emitida. Não solicitei a troca devido ser presente de aniversário.

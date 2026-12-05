@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e94463ec887705d951724d52248d7855
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Defeito do produto 
+
+REVIEW COMMENT:
+O Ilhos veio com defeito.

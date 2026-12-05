@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa2e4f22d5a4e8d2e7ddbd342245259a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu até o momento não recebi o meu produto, e o status da compra esta como produto entregue e agora quero saber como proceder.

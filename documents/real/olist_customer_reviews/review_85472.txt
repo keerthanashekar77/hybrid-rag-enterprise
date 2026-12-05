@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d8bde7325af3ab269064a609e832c91
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta uma unidade
+
+REVIEW COMMENT:
+Comprei duas unidades e só recebi uma até agora. Entrei em contato com a targaryen e disseram que está a caminho a outra unidade. Estou aguardando.

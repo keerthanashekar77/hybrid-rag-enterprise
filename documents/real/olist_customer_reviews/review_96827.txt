@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b768de519ebcf7df252618626554733
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A maquina é linda, fácil de usar, forte, silenciosa, manual bem explicado e chegou na metade do prazo de entrega.

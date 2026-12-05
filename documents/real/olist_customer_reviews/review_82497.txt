@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa69e8d77e6f9d310a77c7dd43261ce7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito tempo para entrega. Embalagem horrível. O produto chegou sujo.

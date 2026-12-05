@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd4b5585c4d7c16db3fe69d062fcafb0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto recebido não correspondeu às informações de descrições do mesmo quando do ato da pesquisa antes da compra.
+Produto ruim.

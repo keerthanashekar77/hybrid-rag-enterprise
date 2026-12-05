@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f57983ca82e3c9bb09abcdda9139de70
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns a toda equip
+
+REVIEW COMMENT:
+Equipe baratheon está de parabéns !!! Comparei mais vezes indicarei para as pessoas que conheço forte abraço a todos !

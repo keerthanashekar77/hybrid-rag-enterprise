@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c40c1fdc6c80fb91892fa1cd0b79d82
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+eu recomendo.
+
+REVIEW COMMENT:
+Faz pouco tempo que tô tomando, não dá pra falar muita coisa, más pelo menos é diurético.

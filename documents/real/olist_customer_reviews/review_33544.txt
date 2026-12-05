@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bca23b0c0c24178fcf6fb1838fadbe86
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregue antes do prazo, frete mais caro que o da lannister.
+Parece muito bom, as primeiras pedaladas deram impressão muito boa.
+Não veio manual de instrução, porém a montagem foi fácil e intuitiv

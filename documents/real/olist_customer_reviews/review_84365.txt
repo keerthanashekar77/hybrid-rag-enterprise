@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18eeebaf3c1d7f3bd775b5a8d36bb635
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei
+
+REVIEW COMMENT:
+Perfeito cores vivas eu simplismente ameei

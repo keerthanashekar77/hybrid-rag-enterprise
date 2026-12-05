@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3266d5717615919b50f2d1f62d8c0a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Avarias na prateleira 
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo porém o mesmo estava quebrado

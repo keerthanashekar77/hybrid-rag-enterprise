@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b39d154e72f232a67b97d1d2545d527
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Embalagem Danificada
+
+REVIEW COMMENT:
+Apesar da entrega dentro do prazo, a embalagem estava levemente danificada.

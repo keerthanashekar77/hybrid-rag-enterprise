@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff50784b0e66a6f83fb5eba8a54d294c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei comprar com vocês!
+Parabéns pelo trabalho...
+Beijos
+Aninha

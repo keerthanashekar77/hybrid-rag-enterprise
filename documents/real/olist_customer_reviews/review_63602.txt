@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7687ac7f841e3dfa274c20c2b7b7822
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Capa e película atenderam expectativa, gostaria que todos os parceiros fossem assim!

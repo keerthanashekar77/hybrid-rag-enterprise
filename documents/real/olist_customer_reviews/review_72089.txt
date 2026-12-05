@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0214781b6f9215eb09fb1b78de35b07e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Defeito
+
+REVIEW COMMENT:
+A peca veio com defeito.

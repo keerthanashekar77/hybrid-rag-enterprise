@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b574f97b093ad4bc022f420344327e12
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não estou entendendo porque meu pedido ainda não chegou, sempre comprei pela internet e isso nunca aconteceu

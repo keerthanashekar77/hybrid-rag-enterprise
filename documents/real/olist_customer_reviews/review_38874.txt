@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3446075ceaabd2c708b0108c2f4da282
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sem avaliação
+
+REVIEW COMMENT:
+Nem sei o que dizer!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1336e40005c591d3d84862f0e9035882
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me enviaram o produto errado.diferente do anuncio.quero a troca do produto.aguardo resposta.

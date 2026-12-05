@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56a4b8bc220c0a92f54ecb2e2ba0029e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom. Moro no Norte e sempre demora chegar as coisas por aqui. Esse foi bem Rapidão

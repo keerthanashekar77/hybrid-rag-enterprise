@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15ad076013b4586c67a8eaa4c0fa4370
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Qualidade do produto
+
+REVIEW COMMENT:
+O produto apresenta a qualidade muito baixa e defeito de fabricação do mosquiteiro.

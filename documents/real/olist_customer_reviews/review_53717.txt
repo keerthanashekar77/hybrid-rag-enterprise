@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3202d54e102ee571b92aaba84b2a7696
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ funcionou ok, mas...
+
+REVIEW COMMENT:
+PROS: leve e facil de transportar. 
+CONTRA: usar dois cabos usb. Se o notebook tiver somente 2 usb fica sem poder ligar mais nada, como um mouse sem fio por exemplo.

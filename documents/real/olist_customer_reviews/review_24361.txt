@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ced1ad511f0040ea9b8eb5008d7d1344
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cortina é perfeita, exatamente como eu queria. Tecido leve, recomendo. Sem contar que chegou em dois dias.

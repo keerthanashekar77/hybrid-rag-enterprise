@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8716d097800b4155b24097b15ff45fe3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Defeito menos de 30 Dias
+
+REVIEW COMMENT:
+O tapete em pouquíssimos dias de uso começou a soltar pelos e descosturar nas bordas!

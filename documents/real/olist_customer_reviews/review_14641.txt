@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09c06d47b8b58dbabf753646fe5b89ab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+Não recebi a mercadoria e não tive retorno do stark. Péssimo suporte.

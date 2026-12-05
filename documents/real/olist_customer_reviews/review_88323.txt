@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51f0c74a5a4bb9d033837707f629b9b9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Excelente serviço 
+
+REVIEW COMMENT:
+Falta apenas mais instruções como usar os produtos. Se separados ou juntos?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30192988070ccc8d5f5d40aad62b8ed4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+aguardando resolução
+
+REVIEW COMMENT:
+ Preciso de ajuda ! O produto chegou no prazo porém não ficamos satisfeitos com as cores oferecidas. Seria possível troca de produto?Ou devolução para uma nova compra? E a cor "escarlate" NÃO funciona

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7da11ffea33e5f6e42aeb19d45e50e31
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+As imagens pareciam de melhor qualidade, mas pelo preço está valendo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c3201ec3feaf8e884f4fbaf33d37c5a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com avaria que demostram não ter sido ocorridas pelo manuseio do meio de entrega mais sim pelo manuseio da loja pois veio com pequenas lascas e aranhões. só não trocoporcontadafalttempo

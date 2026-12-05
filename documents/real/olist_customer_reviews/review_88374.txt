@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 229f074fb0a6ffde943458174b4ada63
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fronha boa
+
+REVIEW COMMENT:
+Ótima qualidade

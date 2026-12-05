@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ac4ac576a3e3ef61ffbb64937ed1f62
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto duplicado
+
+REVIEW COMMENT:
+Conforme já informei, recebi duas remessas do produto e espero que apenas uma tenha sido lançada no cartão. 
+Gostaria de solicitar a retirada do produto extra.

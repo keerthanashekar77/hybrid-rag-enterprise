@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ee4d0544d11c277367d2df9c25ae406
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Entrega feita antes do previsto que era pra dia 25/05 e me entregaram dia 19 / 05

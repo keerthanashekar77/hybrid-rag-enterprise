@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36dfa5ee84af8da4fc7f9af242219972
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfeito
+
+REVIEW COMMENT:
+Gostei das fronhas, muito boas

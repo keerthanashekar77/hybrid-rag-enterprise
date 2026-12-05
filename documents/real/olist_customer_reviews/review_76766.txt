@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dcc07c60d0b67d006e3b736ed1c75e69
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Desde o dia 16/10 que está em transição pelos correios e o produto ainda não chegou nem na sede dos correios em Salvador/BA. Ninguém sabe informar nos correios onde se encontra a encomenda.

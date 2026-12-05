@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06f38dfd220e723c33a775d36f5d2756
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Achei muito frágio..
+
+REVIEW COMMENT:

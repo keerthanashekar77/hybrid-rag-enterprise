@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99aa8e638a0b9c72a30f52a0018c1e41
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O entregador contratado não permitiu a conferenciado produto antes da assinatura do boleto.
+Ameaçou levar a entrega embora.
+Assim q assinei, saiu correndo.
+Não entregou a NF.
+Extremamente grossei

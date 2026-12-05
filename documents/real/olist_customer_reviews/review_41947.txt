@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acfd4e73993d49708599a826d48978dd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+O produto estava pra chegar entre 8 á 11 dias e chegou em tres dias, Pois estao de parabens!

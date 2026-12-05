@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55ab9db2aba357eaf4c98300f85b2189
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Houve problema com o envio, fiz o cancelamento quando o produto estava voltando para o vendedor, e não tive o retorno ainda, voltei a cancelar e estou guardando.

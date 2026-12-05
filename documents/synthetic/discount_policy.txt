@@ -1,0 +1,34 @@
+
+DOCUMENT TITLE: Discount and Promotional Pricing Policy
+DOCUMENT TYPE: SYNTHETIC PROJECT DOCUMENT
+ORGANIZATION: Fictional Demo E-Commerce Company
+VERSION: 1.0
+EFFECTIVE DATE: 2025-01-01
+
+1. PURPOSE
+This policy describes how promotional discounts are applied to
+customer purchases in the fictional demo e-commerce company.
+
+2. STANDARD DISCOUNTS
+Customers may receive a 5% discount on eligible orders above
+$50 and a 10% discount on eligible orders above $100.
+
+3. PROMOTIONAL DISCOUNTS
+Special promotional campaigns may offer different discount rates.
+Each campaign must specify its start date, end date, eligible
+products, and maximum discount.
+
+4. COMBINING DISCOUNTS
+Unless a campaign explicitly states otherwise, customers cannot
+combine multiple promotional discount codes in one order.
+
+5. REFUNDS
+If a discounted order is refunded, the refund is calculated using
+the amount actually paid by the customer, not the original price.
+
+6. APPROVAL
+Any discount above 20% requires approval from the sales manager.
+
+7. IMPORTANT
+This document is synthetic and is provided only for academic
+project testing. It does not represent an actual company's policy.

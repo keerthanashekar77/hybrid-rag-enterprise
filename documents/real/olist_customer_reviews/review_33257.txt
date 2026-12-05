@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7b4aa00d4e97c4edffa122ab906663e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi apenas 1 dos 2 produtos encomendados. Ainda não obtive resposta da loja sobre isto. Segundo o site da stark consta como entregue, mas ainda falta uma parte da encomenda.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ffc5d47e40567b5f153d5cd17138eb89
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora entrega
+
+REVIEW COMMENT:
+Nunca fiz uma compra pela lannister que demorasse tanto a receber. Gostaria de saber o motivo!

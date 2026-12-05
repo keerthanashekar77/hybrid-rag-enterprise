@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 790a2b1cebf279ed28bf91f4fe91478c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+qualidade duvidosa
+
+REVIEW COMMENT:
+O produto na parte de cima pareceu bom, mas a parte de baixo, de borracha sai um cheiro extremamente forte. Não consegui usar no carro, fiquei sufocado. Quimica da borracha é muito forte.

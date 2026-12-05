@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd0926fd1e8031a9cf228b88589a085b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue no prazo, muito extenso ppr sinal. A capa nao ficou totalmente ajustada ao aparelho. Furos do cabo de dados, microfone e audio nao estão alinhados.

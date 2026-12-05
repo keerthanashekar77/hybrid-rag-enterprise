@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 701f27990d1bec0c6210837db886ab90
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Bom produto porém o cd para instalação no PC veio quebrado

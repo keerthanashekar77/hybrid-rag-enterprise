@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26343e0890fb597a7d91a607455a44fa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Bom dia,
+Estou no aguardo do meu produto já vai para 30 diastema nada.
+Preciso cancelar a compra

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 430bd310105f069ac72ef7758f40299b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A câmera não funcionou
+
+REVIEW COMMENT:
+Câmera não funcionou

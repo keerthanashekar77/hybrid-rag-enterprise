@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65cd98722f032097d67a7f2d9c97e503
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssima
+
+REVIEW COMMENT:
+o produto da foto ñ é o mesmo recebido, mas como investiguei a reputação da loja e é negativa justamente por propaganda enganosa, resolvi ñ encaminhar o produto por medo de ficar sem nenhum produto.

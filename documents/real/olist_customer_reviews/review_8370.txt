@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f453524ca7946b73a175299b82a66c0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ótima
+
+REVIEW COMMENT:
+Mesmo com a greve dos caminhoneiros chegou no prazo

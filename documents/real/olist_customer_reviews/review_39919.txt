@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bcb885df76e020744aa9357b997e5ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega péssima
+
+REVIEW COMMENT:
+Já comprei tem quase dois meses,ainda não chegou.. falta de respeito com o cliente..
+Mas não vou julgar..quem sou eu
+Precisa melhorar a comunicação..
+E ainda aguardo meu pedido

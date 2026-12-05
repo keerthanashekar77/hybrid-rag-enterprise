@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a77e640490c0930838454624780038b5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo solicitado é um pouco maior que o padrão, mas chegou certinho dentro desse prazo. O preço ótimo, produtos originais excelentes. 
+Compensou, recomendo e vou comprar novamente .

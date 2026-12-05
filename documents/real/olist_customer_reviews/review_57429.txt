@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 323cba2726573e077f021f421d143899
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Má qualidade
+
+REVIEW COMMENT:
+Fronha de má qualidade, costuras pareciam mal feitas.

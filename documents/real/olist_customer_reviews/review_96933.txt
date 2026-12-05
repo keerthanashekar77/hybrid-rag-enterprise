@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbcf37e35ce87b02f0707de96a6b99db
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei da demora que especificamente este produto teve na entrega. Até o momento não foi entregue.

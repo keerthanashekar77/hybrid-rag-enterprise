@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f2ca185b50a74d71d7db083f0d11b4b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não posso avaliar ainda
+
+REVIEW COMMENT:
+Meu pedido veio errado. No aguardo da correção.

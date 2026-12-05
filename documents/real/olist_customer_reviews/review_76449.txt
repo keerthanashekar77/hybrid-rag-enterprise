@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37073d851c3f30deebe598e5a586bdbd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recebi o produto
+
+REVIEW COMMENT:
+Ainda nao recebi o produto, esta parado em Passo Fundo.

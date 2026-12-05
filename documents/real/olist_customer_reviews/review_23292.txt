@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abda295410da87e6ac0742ce5abbbb9b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Pano de prato
+
+REVIEW COMMENT:
+Parece bom, preciso usar para avaliar melhor

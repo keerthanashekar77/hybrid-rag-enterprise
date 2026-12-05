@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83630f2412ec5ad7dc40991d1225e93c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo atendimento.
+
+REVIEW COMMENT:
+A mascara era para chegar dia 24 de agosto de 2018 e até agora nada. Mandei um e-mail e me pediram 48 horas para uma resposta. O tempo de entrega já é longo e ainda atrasa. Descaso total.

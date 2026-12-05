@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4d2f075fc3bf3a06d1e68e113c35cbd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não é a melhor marca
+
+REVIEW COMMENT:
+tenho outro sling de outra marca com tecido muito mais macio, maleável e agradável

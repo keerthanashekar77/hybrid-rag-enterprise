@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0670e42d70788dc30446908644d4cd74
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá. Recebi meu pedido apenas de maneira parcial. Comprei 2 unidades mas só chegou uma.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45076151b8ea416cffebd82f5013905d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Duvidoso 
+
+REVIEW COMMENT:
+Comprei 2 combos , com 12 unidades , num total de 24 caixas. Efetuei o pagamento de 633,00 à vista. Compreendi que devido à greve , ocorressem atrasos, mas infelizmente chegou um combo com 11 caixas.

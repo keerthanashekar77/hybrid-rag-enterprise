@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfdd46c3c7701671b938ca9505b6d188
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Houve um pequeno problema na entrega, mas foi resolvido e logo em seguida chegou.

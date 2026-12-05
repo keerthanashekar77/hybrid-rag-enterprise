@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f19173015566f0318e6e12ea9dc36b11
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto bem basico!
+
+REVIEW COMMENT:
+Esperava mais!

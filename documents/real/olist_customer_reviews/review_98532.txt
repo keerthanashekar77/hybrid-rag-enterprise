@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af541cbd9810aaa8b64b870516d507a6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto de qualidade. Ainda não testei, pois o celular que comprei junto ainda não foi entregue

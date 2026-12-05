@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fb9645c128ac84788798f0129496ca7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incorreto
+
+REVIEW COMMENT:
+Produto diferente do anunciado

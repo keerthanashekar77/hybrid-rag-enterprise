@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa4f63175b284248b89a46c3b7e7bc12
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto estava com a embalagem violada, porém, testei e não tinha nenhum item faltando no conteúdo.

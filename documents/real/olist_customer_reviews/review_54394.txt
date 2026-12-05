@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61fcbde43b57103de5c19b26489b46f6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega de produto
+
+REVIEW COMMENT:
+Eles até fizeram contato comigo durante a compra, pois eu já tinha efetivado o pagamento, quando perceberam que não tinha o produto no estoque, daí me consultaram e perguntaram se eu t como trocar.

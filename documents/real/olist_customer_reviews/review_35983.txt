@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89a0a77e08de8ab75948884f114d9cbf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto não veio
+
+REVIEW COMMENT:
+Peço verificar junto a empresa e transportadora, pois até o momento meu pedido não foi entregue.
+Contando com o apoio dos senhores.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 914ccbb5110ed49b96c301b5fbf8d629
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom.
+
+REVIEW COMMENT:
+O produto foi entregue antes do prazo, porém, está desmontado em caixas, como devo proceder para a solicitar a montagem. 
+Aguardo, por favor, um retorno para as devidas providencias. 
+Muito obrigado

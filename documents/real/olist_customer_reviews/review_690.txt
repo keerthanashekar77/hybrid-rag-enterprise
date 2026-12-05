@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca36cc19c0a413c8f724ae07323cd2cc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só recebi um produto. Consta que já recebi os dois. Não recebi a sapateira.

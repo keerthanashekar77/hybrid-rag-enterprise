@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 063f19fae1eadbb92dc30d00b7cc870c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto veio sem peça
+
+REVIEW COMMENT:
+Produto veio sem peça importante para prender o pendente no teto. Tive que me "virar" pra conseguir uma peça similar que não é a mesma apresentada na foto do anúncio. Considero Propaganda Enganosa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efe5d91d523dcb8acc12b56d74523979
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito Linda!
+
+REVIEW COMMENT:
+Produto de ótima qualidade, ficou perfeita na minha cama. Chegou antes do prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ef22ec79d2414ffa56518f9f631acae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Loja razuavel

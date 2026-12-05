@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb6343faebbbee8c21d59d4ae59477a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não condiz com o original
+
+REVIEW COMMENT:
+O cartucho que seria de alto rendimento, na verdade não durou mais que 100 impressões, a maioria em modo rascunho.
+Quando utilizo o cartucho 664xl original , ele dura em média o dobro.

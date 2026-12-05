@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15513623d17d4fbfb1fc871c176e9f75
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeiro
+
+REVIEW COMMENT:
+Estou aguardando e-mail para devolução, produto enviado de.plastico sendo que comprei de inox.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b1e7ecf29040bd9581a1577a522548d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto não especificplás
+
+REVIEW COMMENT:
+Quero devolver o produto e comprar outra cortina de tecido

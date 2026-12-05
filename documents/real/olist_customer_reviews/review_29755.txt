@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa85fa75418b73f193949be7cb639fce
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Único ruim é o prazo de entrega que é primordial. Não recomendaria por conta do longo prazo pra entregar uma simples pelicula.

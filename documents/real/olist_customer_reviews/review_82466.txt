@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aebed143b42af20da37583ee7e4cb7e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+parabens 
+
+REVIEW COMMENT:
+parabens pelo site facil e entrega no prazo

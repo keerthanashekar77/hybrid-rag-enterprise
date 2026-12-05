@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab3705f0d480eb14371c9b4fc007f339
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não compra
+
+REVIEW COMMENT:
+achei que o material era mais grosso e a cor que eu pedi veio diferente

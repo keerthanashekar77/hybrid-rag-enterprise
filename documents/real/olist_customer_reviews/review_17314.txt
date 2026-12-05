@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 279cc62fe9c5a9e6a7ad5a7536560944
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estranhei o fato do produto ter sido entregue por outra empresa WG de Souza no lugar de targaryen, conforme anunciado no pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abf9950af8a882a28b85426d81ea7c0f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi apenas o shampoo, está faltando o condicionador. Gostaria de saber o que aconteceu

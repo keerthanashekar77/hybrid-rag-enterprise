@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04b7738ad5fbb213eeb7a2145bea8242
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recebi só 1 de 3 itens
+
+REVIEW COMMENT:
+O site do stark consta meu pedido como totalmente entregue, mas recebi apenas 1 de 3 itens. Já comprei antes com a targaryen e gostei, a entrega foi super rápida. Mas não concordo com constar meu pedi

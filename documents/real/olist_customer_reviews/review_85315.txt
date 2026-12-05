@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d83704206184936b569352ae7f704788
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recomendo produto otimo
+
+REVIEW COMMENT:
+O simparic 40 mg não foi entregue ainda.

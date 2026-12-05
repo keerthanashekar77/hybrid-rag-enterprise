@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bdb93ca8e16e9436136b6ed68b6d507
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não dei 5 estrelas, porque a NF veio com valor abaixo do valor pago pelo produto!

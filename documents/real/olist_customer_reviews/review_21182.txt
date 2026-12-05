@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99e75261f759faecb77b7f78e8822ebc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Merecadoria errada
+
+REVIEW COMMENT:
+Comprei caixa de passagem marca durin e recebi outra caixa de marca diferente.

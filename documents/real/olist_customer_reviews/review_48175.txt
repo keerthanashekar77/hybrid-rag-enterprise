@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c958182f10d6fcbac7728c8d3a151f1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Top
+
+REVIEW COMMENT:
+Lindo do jeitinho da foto

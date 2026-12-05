@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b777b4bfa1fd6d0c466cf8fd0fe7f541
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto muito bom
+
+REVIEW COMMENT:
+O produto funcionou muito bem para ligar o meu notebook a um monitor a partir do momento em que atualizei o driver no Windows.

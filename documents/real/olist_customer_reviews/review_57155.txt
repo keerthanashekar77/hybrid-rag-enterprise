@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 612200d1732f963c7706d8da2517c04d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+100% original
+
+REVIEW COMMENT:
+Apesar de ser um prazo muito extenso q a loja fornece, mas o produto é um dos mais em contas comparado a outras lojas por ae, aprovado em todos os testes realizados nesse modelo de cartão!

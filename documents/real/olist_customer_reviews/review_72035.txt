@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ff01c6b1f838f46ff9cd5cf116f7753
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amo lannister.COM
+
+REVIEW COMMENT:
+Sempre fui muito bem atendido.Recomendo!!!

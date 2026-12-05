@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55ea12225a84c0269c9ae6604e6f9141
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto Entregue no prazo,Loja super prestativa. Recomendo a todos que comprem seus produtos. Preço , prazo , 
+confiabilidade acima de tudo..
+Obrigado

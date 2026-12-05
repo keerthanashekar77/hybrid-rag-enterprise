@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98c398503085e37d1c5da3e29980ee25
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebemos a encomenda e veio faltando.
+A encomenda são de 3 pendentes, 1 branco e 2 de alumínio escovado, porém recebemos apenas 1 branco e 1 alumínio escovado.

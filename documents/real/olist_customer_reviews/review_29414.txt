@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3d418a0887dbfd5bd41c788c87ac28b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou o produto atrasado, faltando outro. Falta chegar os demais. O cliente está zangado.

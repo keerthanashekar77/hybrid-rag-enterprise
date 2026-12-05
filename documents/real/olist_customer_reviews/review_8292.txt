@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cc43aa15f7ef36eb56f30048f967574
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do produto ter vindo corretamente, faltou uma tiara de cabelo que deveria fazer parte do conjunto.

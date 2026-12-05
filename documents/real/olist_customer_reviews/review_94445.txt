@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c760d54a108adc3592bbdb55b83f2208
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Ao contrário da Poli House entregou o produto solicitado e bem antes do prazo previsto. Estou aguardando solução da Poli House para a compra que não tiveram o produto para me entregar.

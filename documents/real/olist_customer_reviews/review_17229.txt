@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25e7a9bc97827149a1de2b94ecdc21ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos e só me entregaram 1. O primeiro levou 19 dias pra entregar. Hoje é dia 22 e o prazo é dia 27, então vemos que a loja não vai cumprir o prazo..

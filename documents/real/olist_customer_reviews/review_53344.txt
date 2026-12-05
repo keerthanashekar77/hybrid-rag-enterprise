@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96245f4488be31192a246b608e6deec4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Veio outra voltagem
+
+REVIEW COMMENT:
+Conprei um de 220v e quando chegou era 110v

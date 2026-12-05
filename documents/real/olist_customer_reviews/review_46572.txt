@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8cf03f4a08e3dc7eb2509ef520b20e2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamacao Falta de Entre
+
+REVIEW COMMENT:
+1 dos produtos (o cavalo) nao veio. Favor verificar . Consta no site que foi entregue e isso nao ocorreu

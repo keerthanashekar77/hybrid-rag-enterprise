@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a56a69de5d08abcdd997b45a40cdbeed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eu recomendo 100/
+
+REVIEW COMMENT:
+Produto original com garantia e eu já testei a panela de pressão com visor é muito boa e linda

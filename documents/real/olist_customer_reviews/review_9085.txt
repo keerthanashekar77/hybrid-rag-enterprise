@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5052e182aee58daae49fec8b9caad0c9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita
+
+REVIEW COMMENT:
+Sabonetes de ótima qualidade! Recomendo!

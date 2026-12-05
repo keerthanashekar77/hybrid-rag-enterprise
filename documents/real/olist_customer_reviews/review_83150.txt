@@ -1,0 +1,15 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b88d53a015d4f2c2ca019f846a7f523c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando meu pedido, estava com data de entrega ate 20/04/2017, hoje é 22/04/2017 e ainda recebi.
+
+Com isso continuo agurando, peço que a lannister tomes devidas providencias.
+
+Att,
+Bian

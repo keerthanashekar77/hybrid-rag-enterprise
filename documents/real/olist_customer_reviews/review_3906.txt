@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdcfac31e5f5d7565dd18cf903696ece
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+demoru um pouco mas chegou!

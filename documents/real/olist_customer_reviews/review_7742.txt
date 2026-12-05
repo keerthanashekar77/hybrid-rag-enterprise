@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4bc40a1e857b8ebe41c4ecb73594e58
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou mais coerência pois recebi um e-mail dizendo q chegaria dia 08/12
+Mas logo depois recebi outro dizendo q se eu não respondesse um questionário era considerado q tinha recebido o produto

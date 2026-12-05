@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 872b389aca385c49caa8cd43469f684f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfação pelo serviço
+
+REVIEW COMMENT:
+Estou satisfeito e agradeço pelo bom serviço prestado. Obrigado. Elton.

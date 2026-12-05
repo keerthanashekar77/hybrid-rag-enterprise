@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0803296b40e2392a6d35771832ca1d7a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é perfeito, amei a fragrancia e a forma como se espalha no ambiente. A loja é comprometida com o cliente.

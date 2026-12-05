@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a40874087359fab9b2c8a3aef56a97ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confiável
+
+REVIEW COMMENT:
+Veio tudo certinho, lacradinho, dentro do prazo, vai na fé!

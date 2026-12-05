@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 882af1e2ad3e4b132d4b23c429843dc8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo Muito
+
+REVIEW COMMENT:
+Produto entregue lacrado e em perfeito estado.

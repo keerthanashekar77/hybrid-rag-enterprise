@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01a1969ee54e7016bcc0cfeb4fa8c634
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Recebi o produto excelente condições , antes do prazo previsto, mas houve divergência na cor .
+Não solicitei a troca para evitar transtornos e demora de ter o produto.

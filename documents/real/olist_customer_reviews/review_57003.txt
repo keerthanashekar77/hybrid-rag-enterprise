@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ffbb04002876c95ff079b7b4df8eee28
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou bem embalado e no prazo. Gostei, só não ganhou 5 estrelas porque o frete é caro.

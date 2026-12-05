@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d4cbd9b923b192e7ee6c0667dc10bda
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega no prazo. 
+
+REVIEW COMMENT:
+Não abri ainda pois é para presentear. Mas parece que está tudo ok.

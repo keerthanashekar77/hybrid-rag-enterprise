@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4497ce5e801d56876bd6c9e514767e5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Td errado
+
+REVIEW COMMENT:
+Pedi um perfume hugo boss energise. Até aí td bem. Só que o perfume não tem aroma nem fixação. A tampa veio solta.

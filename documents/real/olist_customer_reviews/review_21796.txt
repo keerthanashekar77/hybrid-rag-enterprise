@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 402df52ba885529dfecfe3de3788b7a1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Gostei, mas...
+
+REVIEW COMMENT:
+Gostei do produto, lindo! Porem, mesmo com as medidas certas, ficaram bastantes justas em minhas cadeiras

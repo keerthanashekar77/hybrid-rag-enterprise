@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d74fd323d42fddd4e9a4398d5c589c6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A primeira impressão é que valeu muito a pena comprar .Material aparentemente parece ser muito bom...porém vou avaliar mesmo com o uso diário... A entrega foi rápida antes do prazo.

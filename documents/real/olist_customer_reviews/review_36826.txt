@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02f8584bbcb3aeae87d8e697737fb5b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente! 
+
+REVIEW COMMENT:
+O prazo para entrega era de 14 dias úteis, chegou em 2 dias! Muito bom!

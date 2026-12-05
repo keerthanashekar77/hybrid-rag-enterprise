@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 773ecfb47260922193611c913a702942
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do produto, mas ele fica casando muita água e tá tive outros e ñ ficava casando.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67119966e190b3d2f210b4f9117395f1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Colcha
+
+REVIEW COMMENT:
+Produto bom, mas esperava melhor

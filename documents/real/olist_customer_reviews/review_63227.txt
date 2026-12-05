@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1abe7fd5dfa459b6d9ffcf465d5e39b1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto entregue era correto, felizmente não apresentava defeitos, além de ser facilmente montavel. Portanto, considero que tenha sido prático recebe-lo em casa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d1c806cf81ca71cdd31c2079e39190b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Veio totalmente errado E o material falado no site não e5 o mesmo é uma porcaria queria trocar e não consegui

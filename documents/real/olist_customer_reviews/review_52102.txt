@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45940e007848875eb181bfcf14ea51a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Incorreto
+
+REVIEW COMMENT:
+Mesmo com todo o descritivo correto, o produto enviando estava incorreto gerando problemas de devolução e novo recebimento alem de aumentar mais ainda o prazo de entrega.

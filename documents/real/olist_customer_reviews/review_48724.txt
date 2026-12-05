@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72d242bd537df6df087634f6065d7f62
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo correto.
+
+REVIEW COMMENT:
+Recebi num prazo menor que o estimado, produto conforme anunciado, com nota fiscal.

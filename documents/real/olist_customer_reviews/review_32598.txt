@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12fb2d2b590f7359e3b473456bd1ca87
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi tudo que comprei. Já enviei reclamação para o stark, mas ainda não recebi nenhum retorno

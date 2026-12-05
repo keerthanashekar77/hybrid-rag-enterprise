@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7297f6bfea2a33ef176cff30f467aa41
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Produto de qualidade. Somente a entrega efetuada através dos Correios demorou mais de 30 dias.

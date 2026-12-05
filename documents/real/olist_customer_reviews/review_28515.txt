@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35212d87fef805b15c43b49b69d7a67f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Não recebi o espremedor

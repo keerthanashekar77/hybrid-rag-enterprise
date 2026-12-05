@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 518a29937a972f0eb47a811a8bf44642
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo e moderno
+
+REVIEW COMMENT:
+Gostei muito, minha ünica ressalva negativa é que não veio.manual de montagem, o que dificultou a instalação.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 781e1ca4fa47961d2d8aaa899b3844a9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pena que demora tanto, saudades do tempo que comprava no site das lannister e recebia na mesma semana.

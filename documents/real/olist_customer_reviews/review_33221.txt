@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01f80c40f143af17e50622fe26ca76c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fornecedor ótimo 
+
+REVIEW COMMENT:
+Lindo como na foto.
+Amei

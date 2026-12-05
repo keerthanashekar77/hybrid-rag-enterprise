@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 703c8b76142240a2a16990e449124e2b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Caiu muito no meu conceit
+
+REVIEW COMMENT:
+Produto com 15 dias de atraso do esperado.

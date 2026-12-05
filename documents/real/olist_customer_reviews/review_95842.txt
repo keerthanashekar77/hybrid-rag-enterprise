@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8f8bd78ba485b6b2cd2d751dac28eb5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto correto e antes mesmo da data limite do prazo de entrega! O único porém foi o estado de conservação: a caixa chegou um pouco amassada o que talvez tenha contribuído para um dano...

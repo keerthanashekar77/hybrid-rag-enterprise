@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e32d8d43307c4e62e42bb84c3d247ca8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega efetuada
+
+REVIEW COMMENT:
+Produto entregue após divergencias com o correio, favor desconsiderar primeira avaliação, obrigado.
+Recomendo a targaryen e lannister com certeza.

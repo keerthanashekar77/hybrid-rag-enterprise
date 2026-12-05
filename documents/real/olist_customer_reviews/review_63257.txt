@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3910f99fe841cb26a6adddc96249d3c8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto conforme descrito
+
+REVIEW COMMENT:
+Capa grossa, fácil de dobrar para guardar, material bom, conforme as fotos.

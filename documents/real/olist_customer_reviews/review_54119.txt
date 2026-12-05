@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d33a1e4f7c4426e2adf540cb219baef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+Não foi entregue a máscara reconstrutora, o selante veio mal embalado e vazou muito. O produto não tinha lacre na tampa. Não recomendo. Muito ruim.

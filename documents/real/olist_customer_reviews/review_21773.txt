@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b81dc96814c73196e795524a469a2c35
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nota 0
+
+REVIEW COMMENT:
+Comprei dia 07/08 na targaryen com prazo de entrega até 21/08 e até agora não recebi o produto.

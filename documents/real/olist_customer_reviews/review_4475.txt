@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 545c81f766ce4811ebecb78efc1a665a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pessoal da loja entrou em contato durante todo o período da compra!! Atenciosos e eficientes como nunca vi antes!! Parabéns pelo excelente parceiro!!

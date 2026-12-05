@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ff4242201726a8804ee6c6adbaa0b41
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto estava no site c/ o prazo de 8 dias úteis. Paguei num dia, no outro recebi a conf. do pgto e no dia seguinte o produto chegou. Veio com a cor manchada no pegador, mas de boa qualidade.

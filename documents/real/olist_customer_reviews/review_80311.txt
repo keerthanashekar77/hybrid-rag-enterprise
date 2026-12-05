@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acfd491b37f7671bf93d9abc2c1ba7af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomend 02-667550502 de 
+
+REVIEW COMMENT:

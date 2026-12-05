@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30524d6f42cc124d17d641b49e792b87
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+
+Comprei um produto que está com defeito e não consigo trocar da erro no site.

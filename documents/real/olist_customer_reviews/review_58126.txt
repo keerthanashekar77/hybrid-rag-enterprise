@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: deae638b4d60be5de34c13bf68b5850c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa barra 
+
+REVIEW COMMENT:
+Boa barra, porém não possui rosca inversa o que pode causar quedas caso quem utilizar não verifique

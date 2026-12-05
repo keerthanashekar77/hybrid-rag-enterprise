@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4f5e515c5b864e0f0cdea33ce83244c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+linda mochila
+
+REVIEW COMMENT:
+E a segunda mochila que eu compro, somente de cor diferente, é linda e moderna.

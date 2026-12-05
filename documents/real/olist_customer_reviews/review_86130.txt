@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec2273b08115c75a986b4ac62ef029d5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade errada
+
+REVIEW COMMENT:
+Não aguento mais preencher reclamação,e ninguém responder em 48 horas! Comprei dois gels, porém só recebi um! Eu preciso do outro, caso contrário teria comprado somente um!

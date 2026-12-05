@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5e045a63fbea3842f888a42153c61e3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+A película não serviu.
+
+REVIEW COMMENT:
+A capinha ficou certinha, mas a película é menor que o celular.

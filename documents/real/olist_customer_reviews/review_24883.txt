@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48e70325bb404002e8ab78b3cf46a5fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recomendo mais
+
+REVIEW COMMENT:
+Sempre comprei nas lojas lannister, mas desta vez meu produto veio faltando um. E quando ligo não atende, è só atravez de mensagem. E COM ISSO ESTOU AGUARDANDO E NÃO POSSO USO DO MEDICAMENTO. Que pre

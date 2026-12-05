@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c91816cad7d95fae9a51fd93671289a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom,entrega em tempo menor que o prazo pedi no fds e chegou na outra semana,menos de uma semana para entregar...recomendo

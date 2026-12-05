@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fade3e37b5640d2582de9aacb77f9758
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega feita no prazo, porém o produto entregue não foi o comprado. Estou tentando resolver a situação.

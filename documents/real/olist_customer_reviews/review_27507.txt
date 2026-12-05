@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7daca2d24a93ab9351485e0bdcbb7e6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Risco de acidente
+
+REVIEW COMMENT:
+Muitas rebarbas na hélice do produto, risco de corte/ acidente ao manusear. Se soubesse não teria feito a aquisição.

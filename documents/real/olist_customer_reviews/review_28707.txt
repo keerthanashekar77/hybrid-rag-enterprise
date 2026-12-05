@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc5287133fa7ba014e8083e381bf8270
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja não entregou o produto e nem informou sobre o andamento. Esperei pelo prazo informado e solicitei cancelamento. Recebi um vale que serei obrigada a utilizar na loja. Faltou respeito.

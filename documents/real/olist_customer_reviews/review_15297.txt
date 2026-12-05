@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fa02a6beaf631e5a3a05daaee039df6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega rapida
+
+REVIEW COMMENT:
+Na capa do produto tem um labrador sentado.
+Não cabe nem a pata do labrador! Imagem engana bem.

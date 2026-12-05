@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf912d30c6bc748c24a568e024cf1ec4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super Recomendo!!!
+
+REVIEW COMMENT:
+chegou super rápido... fiz o pedido dia 18.07 chegou dia 20.07... em perfeitas condiçoes

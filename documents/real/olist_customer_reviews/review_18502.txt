@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc12de2df2defa0f3352ae0d4bd2ffa2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+05/06/2018
+
+REVIEW COMMENT:
+nao recebi o produto nem mandaro nem uma ligaçao

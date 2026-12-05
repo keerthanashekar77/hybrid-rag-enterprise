@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ead893b6feb078f2a8f88787db56dcc7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito rapido
+
+REVIEW COMMENT:
+O prazo era de 15 dias e chegou com 3 dias.

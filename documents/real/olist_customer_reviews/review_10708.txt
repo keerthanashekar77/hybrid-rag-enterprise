@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12f3c6723ad757676360f2b5bd8ce007
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive que cancelar o pedido, pois a empresa entrou em contato e disse que não tinha como efetuar o envio do produto... Uma situação um tanto chata, você paga, espera e depois de dias tem que cancelar.

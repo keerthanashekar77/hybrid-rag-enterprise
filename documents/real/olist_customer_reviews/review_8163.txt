@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfadb548852a3f28f3beba2245ccd552
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Show de bola 
+
+REVIEW COMMENT:
+
+Minha esposa gostou fica muito legal obrigado.

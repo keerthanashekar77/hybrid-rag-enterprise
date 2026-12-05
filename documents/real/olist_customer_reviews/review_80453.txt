@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e305fbc65af17a0b60a9fcff63ebcbe8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu gostaria de saber se esta mercadoria está nos correios ou se vou receber ainda, pois o mesmo já foi pago e o prazo de entrega já passou.
+Oque eu tenho que fazer para que para obter o produto?

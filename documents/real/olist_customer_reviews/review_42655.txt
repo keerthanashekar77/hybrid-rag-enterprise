@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 033e33708df28579692a3d19492c6553
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esse produto somente será testado na prática numa tentativa real de furto. Aparentemente é funcional e deve inibir a ação dos bandidos. Tem bom acabamento e é de prático uso

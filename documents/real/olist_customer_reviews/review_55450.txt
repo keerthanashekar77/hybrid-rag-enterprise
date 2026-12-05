@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce30373e8d97c7fc959631b6224af95f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recebi a jaqueta
+
+REVIEW COMMENT:
+Eu ia fazer uma avaliação, mas é limitado os caracteres. Se não posso falar tudo que quero não faz sentido avaliar.

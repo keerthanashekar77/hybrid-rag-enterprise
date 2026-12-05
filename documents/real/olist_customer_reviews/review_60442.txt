@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 714d9fe4cfc8fdfedd10c4a30abd4f34
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+Recebi a mercadoria errada.
+Comprei o chuveiro turbo mas entregaram outra marca além de tudo um valor enferior que paguei.
+A targaryen disse que não tinha o produto certo e mandou a orientação para devo

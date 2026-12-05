@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33a3edb84b9df4cb49546859b990ac6d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Empres não confiável 
+
+REVIEW COMMENT:
+Minha opinião é que se comprei o produto ele tinha que ser entregue e não receber um notificação que seria dado como entregue o produto...então a empresa me devolva meu dinheiro!!

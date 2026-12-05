@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3becf59664a588ac335a36f2a08e2d2b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Flavia
+
+REVIEW COMMENT:
+Produto bom, entrega precisa!

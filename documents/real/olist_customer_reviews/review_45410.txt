@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82f5146f4cbd867e3dbd244cef22f2e0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pendente marcado!
+
+REVIEW COMMENT:
+O pendente veio com falhas na pintura; como o eletricista já havia instalado; optei por não trocar o produto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74be6f225276a31288092c4fe6664b42
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+E que se preocupa com todos os consumidores, Loja boa, eu Recomendo a todos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d8f12571d339e77787de3a82cedbde5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha encomenda deu um probleminha e com a ajuda do vendedor que fora do horário comercial me ajudou a resolver

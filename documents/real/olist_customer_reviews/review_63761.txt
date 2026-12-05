@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 099d60cb800db65a72d355528bb7f41e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido de troca 
+
+REVIEW COMMENT:
+Satisfeito com o fornecedor e prazo de entrega.
+Porém, quero efetuar a troca, o produto não é o que imaginava.
+Obrigado pela atenção.

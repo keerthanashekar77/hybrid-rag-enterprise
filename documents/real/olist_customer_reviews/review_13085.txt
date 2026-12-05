@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe3b7d7e6df783d622ae530f841bc87e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Quase nota 10
+
+REVIEW COMMENT:
+ Infelizmente a embalagem do meu baralho veio rasgada. Vai ser um presente. Vou ter q entregar para o aniversariante rasgado mesmo pois não da mais tempo de trocar. 
+ Mas chegou dentro do prazo.

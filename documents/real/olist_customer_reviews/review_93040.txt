@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f89e956a35c0e20d28eec0b54ed8a86c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+prazo dá entrega
+
+REVIEW COMMENT:
+No dia 04/05/2018 Comprei no site das lannister com o frete um pouco maior, porém o prazo de entrega menor entre 17 e 23 dias.
+Pois é presente que que eu entregaria no dia 01/06/2018; ainda não rece

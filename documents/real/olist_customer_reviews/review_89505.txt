@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96ddb284342cfe7ebbde748a2e2de094
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio quebrado 
+
+REVIEW COMMENT:
+Estou aguardando posicionamento da loja, pois o produto veio quebrado em 3 partes

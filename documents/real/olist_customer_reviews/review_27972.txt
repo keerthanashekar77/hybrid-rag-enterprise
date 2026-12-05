@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5a8ec0541df6eec6a1b4c5ce463f56b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Chegou antes do prazo, o material não é de tão boa qualidade na questão de acabamentos, mas no mais é ótimo

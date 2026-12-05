@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b07abc8b9acaf00e79b4657419f469f3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quando fui comprar o produto, dizia que havia em estoque.
+Quando comprei, o produto ficou pendente pq não havia mais no estoque. Porém foi descontado do meu cartão.

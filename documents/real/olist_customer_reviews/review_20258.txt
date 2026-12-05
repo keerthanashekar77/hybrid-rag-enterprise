@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fc6faedaf0973bdddea7d2672e71923
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Numeração incorreta
+
+REVIEW COMMENT:
+Pela segunda vez (já tentei comprar este mesmo produto anteriormente e tive que devolver e ficar com o crédito) o produto veio com a numeração errada (42-43). Desta vez vou negociar por aqui mesmo.

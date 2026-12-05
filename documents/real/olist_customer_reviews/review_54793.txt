@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f09f067e8ad2f131f31e6394a71b48c3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja foi perfeita, tudo certo. A colcha é fina, imaginava um pouco mais encorpada

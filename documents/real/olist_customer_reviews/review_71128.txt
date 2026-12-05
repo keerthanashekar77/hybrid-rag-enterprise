@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b068ded011750b422766fb0dbf020bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessima
+
+REVIEW COMMENT:
+ produto ja foi devolvido 1 vez por entrega com peças errad assim estornaram o valor para realizar outr compra retornei a compra do mesmo vendedor a cadeira veio correta desta vz porem n veio parafus

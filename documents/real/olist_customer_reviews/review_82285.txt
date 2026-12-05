@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4664080e3689ac85ac132f91bc753db
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Essa tesoura deve estar sendo fabricada até agora, pq a previsão de entrega era 15/3 (já era um prazo longo, comparado c/o de outro produto adquirido no mesmo dia). Hj, 19/3, nada.

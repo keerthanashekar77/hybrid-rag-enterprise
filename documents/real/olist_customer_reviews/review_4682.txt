@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceb9ba23c2692423f47bd10e0f86bcc5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pontual 
+
+REVIEW COMMENT:
+Recebi o produto, ainda não usei portanto, não posso qualificar o mesmo

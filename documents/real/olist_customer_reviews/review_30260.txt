@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86040e964f7db9d08d8e1f3b791f1871
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gosto de comprar com vcs. Mas nunca recebi cupons de desconto!!!!

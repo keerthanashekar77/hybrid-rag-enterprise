@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d55668bb11f39447c1b40421a936e403
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+cortador de garrafas vidr
+
+REVIEW COMMENT:
+para fazer um novo pedido estou aguardando, o ressarcimento do valor do produto não recebido.

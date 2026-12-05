@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 441ab430a31f0c3424c85496c65bc8f2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Celular para uso simples
+
+REVIEW COMMENT:
+Foi comprado para meu cunhado utiliza-lo no dia-a-dia. Conheço a marca ALCATEL e acho que este aparelho será o ideal.

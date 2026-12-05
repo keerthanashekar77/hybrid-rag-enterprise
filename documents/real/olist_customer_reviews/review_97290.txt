@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ef259be178f9f06c72a57add85b71cd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto é bem simples! O problema é que vem com o tampo solto e o meu apresentou uma leve diferença na altura de um cavalete e veio com ranhuras na madeira, sendo que há um pedaço quebrado.

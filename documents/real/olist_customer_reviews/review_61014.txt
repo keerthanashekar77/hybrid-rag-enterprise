@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 500c54b4910a5312b3afc7ab377b1a98
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que falta atualização no aplicativo quanto ao rastreamento do produto, porque recebi a encomenda ainda no aplicativo se encontrava dizendo, aguardando nota fiscal.

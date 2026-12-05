@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ff1875e3f8c120cfe6cef2ec1aca104
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda nao foi entregue. Encontra se em trânsito ainda. Quero saber se ainda vou receber???

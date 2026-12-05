@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 943f6c7b262e40ec0526ff87156fb401
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Só q ao pedir não sabia q o produto era grande demais para minh

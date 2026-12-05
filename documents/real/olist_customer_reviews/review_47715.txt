@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 040a4487d2c737f11caa0eafc5ba5cf5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi a metade 
+
+REVIEW COMMENT:
+Veio apenas a metade do pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b61519b912ded530fcb3fcc9103fcff2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja correta
+
+REVIEW COMMENT:
+Produto veio bem embalado, funcionando direitinho.

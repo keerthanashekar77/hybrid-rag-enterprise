@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e80bc266978655e4e9e1ef166f52885
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Prazo
+
+REVIEW COMMENT:
+Só o prazo que um pouco estenso

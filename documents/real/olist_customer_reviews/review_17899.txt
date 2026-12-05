@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a3581c4e55c2447416ca021ccfd98e1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de excelência 
+
+REVIEW COMMENT:
+Capa muito bem feita, com fecho frontal em velcro não tendo a necessidade de tirar a cada uso da máquina. Minha lavadora Samsung, e não lava e seca, 10,1 a capa ficou super adequada.

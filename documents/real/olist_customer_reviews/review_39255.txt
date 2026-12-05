@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 153d12e2d5e7765786be73cb3900a442
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+desapontada
+
+REVIEW COMMENT:
+Estava muito ansiosa pelo produto. Expectativa alta, mas quando chegou, o produto não era como esperava. Ai tudo bem, mas o pior eh q as travas das alças não fixavam, e sempre escorregava.

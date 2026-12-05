@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32032cfe80a0e36537d611ea2b9342e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo sim c/ certeza
+
+REVIEW COMMENT:
+gostei compraria novamente

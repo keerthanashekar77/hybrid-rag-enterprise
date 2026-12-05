@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bef03713fe5980450be9ff427e26b699
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Equivalente ao Original
+
+REVIEW COMMENT:
+Excelente produto, compensa MUITO mais do que comprar o original da IBBL.
+Recomendo!

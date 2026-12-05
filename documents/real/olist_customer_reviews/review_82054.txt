@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40f6e7101c9bdc9aa16832f25ee7ee2c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+De confiança.
+
+REVIEW COMMENT:
+Compra chegou rápida e conforme o combinado.

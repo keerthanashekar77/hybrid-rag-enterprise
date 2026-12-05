@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ee894e843daa29faa726a8b6a85df35
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom, mas veio com os parafusos das dobradiças soltando. Tivemos que mudar as dobradiças de lugar.

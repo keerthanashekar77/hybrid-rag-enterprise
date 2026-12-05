@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c19e256f5972c1dc427a1a1f9940a3d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO RECOMENTO
+
+REVIEW COMMENT:
+Fiz o seguinte pedido: Carregador Qi Sem Fio Base Premium Samsung Stand Wireless
+
+Chegou esse: Baseus Fino Qi Carregador Sem Fio

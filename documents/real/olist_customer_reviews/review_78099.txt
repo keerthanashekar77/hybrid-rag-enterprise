@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceb30531e11e250d849ef8e10eab9b81
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não sei falar sobre o produto pq foi presente, mas gostei do desing e valor

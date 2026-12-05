@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d67b79fea59821fda4d363d337a56c3a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vc paga e não entregam
+
+REVIEW COMMENT:
+Empresa simplesmente não entregou o produto, nao consigo cancelar a compra e foi cobrado... Exijo soluçao imediata e extorno dos valores.

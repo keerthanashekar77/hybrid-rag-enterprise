@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc40cf72430bda627804ff38c8fa6116
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O papel é lindo, chegou bem antes do prazo. Dá um trabalhinho pra por, mas ficou lindo demais!

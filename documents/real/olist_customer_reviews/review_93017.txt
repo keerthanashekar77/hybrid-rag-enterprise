@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6954eac303f94f5f51b80deb4ba7be50
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi
+
+REVIEW COMMENT:
+Não recebi ainda o produto, por não ter nota fiscal o produto não foi liberado

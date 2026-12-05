@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41dd305b35d3cac22fc8229f3179277d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja entregou o produto correto, mas demorou quase 1 mês para emitir uma nota fiscal. Sendo que desde a postagem e a entrega demorou somente 4 dias

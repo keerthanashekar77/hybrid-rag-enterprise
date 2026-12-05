@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 988f7742af86089855baaff514b6e4e0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Demora muito
+
+REVIEW COMMENT:
+Prazo orrivevel

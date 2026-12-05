@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ad674d5024f5e52836b96215eb73588
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto nao entregue
+
+REVIEW COMMENT:
+recebi um email das lannister informando que haviam problemas na distribuicao, e agora outro perguntando se recebi a compra o que ate o momento nao aconteceu, nao sei o que aconteceu ou a que atribu

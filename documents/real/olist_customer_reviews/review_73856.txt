@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4932be6399a0d89ba5396fc1ccf0a7d4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A presilha do relógio eu achei um pouco insegura. é de pressão. Por isso é fácil de sair num esbarrão.
+É bem bonito, tem um aspecto artesanal, com detalhes. Eu gostei muito.

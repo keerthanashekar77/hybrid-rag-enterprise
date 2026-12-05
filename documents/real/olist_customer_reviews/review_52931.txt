@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a1c666f27c3d419d79a79a9b1a5af11
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a questao da entrega ok! só que eu havia pedido o cancelamento da compra pois havia comprado o produto errado mesmo assim enviaram o produto e me encamihou um e-mail para nao receber o produto.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ef3a302148f7eb4741f831caaaab020
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O parceiro de vendas do stark, é excelente não tenho nada a reclamar.
+Obrigada.

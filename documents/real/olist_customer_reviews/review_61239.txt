@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c7476b2d50d3aebeed24b79cbc8fb3d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto voltou e nem sequer ligaram pra saber como proceder pra mandar novamente

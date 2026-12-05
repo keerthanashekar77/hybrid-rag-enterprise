@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee3a623a32094351b321bdbb22394aac
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto principal veio CORRETO! 
+mas a FORCE 220V não veio, mandaram um frasco de guárana no lugar.
+Sendo que não sinto efeito com estas capsulas de guarana.

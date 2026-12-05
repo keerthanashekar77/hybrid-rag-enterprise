@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0cbe4010369ff1b911352d8d99b162b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao gostei
+
+REVIEW COMMENT:
+Produto diferente do desenho da foto

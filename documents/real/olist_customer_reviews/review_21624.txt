@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1776f9cc0f976e7aa0e8372a5325c41a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Na descrição constava a medida 3,00x2,50mts, mas veio 2,80x2,50.Pedi para trocar e não tem mais o produto e sim cupons com desconto.Não tenho interesse.Queria a cortina tamanho certo. Não recomendo.

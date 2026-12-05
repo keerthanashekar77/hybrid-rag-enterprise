@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdb9cd40fa95e5b9ee433e9c1b8fa643
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima pelicula 
+
+REVIEW COMMENT:
+Produto perfeito entrega rápida... recomendo

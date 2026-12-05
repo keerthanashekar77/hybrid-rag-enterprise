@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82b5afc1133f4b14abbcb31fd3a3fa5d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo para quem deseja aprofundar no mundo de Tolkien e para quem já leu o Silmarillion e trilogia O Senhor dos Anéis. Para os fãs da terra-média é uma obra indispensável na coleção.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e389bac73e66c3aee51848446646402
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora
+
+REVIEW COMMENT:
+Já faz algum tempo que a compra ocorreu e ainda não recebi a mercadoria, trata-se de um descaso com o cliente, já havia realizado outras compras pela stark, mas essa atitude inviabiliza novas aqui

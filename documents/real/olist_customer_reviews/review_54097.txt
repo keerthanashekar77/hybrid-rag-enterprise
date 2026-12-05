@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6616fa4c89b8bf2a7e17271cdc542fca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faluana receber um produt
+
+REVIEW COMMENT:
+Não recebi a arandela, apenas os números. Gostaria de saber quando vou receber pois estou precisando urgente.

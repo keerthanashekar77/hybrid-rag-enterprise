@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19b6861ce084842fb4ec0cafc59deebe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Capa de celular 
+
+REVIEW COMMENT:
+Super rápido a entrega recomendar muito

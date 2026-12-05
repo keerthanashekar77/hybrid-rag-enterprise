@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 621eb879252e1ef32bfbe6f3eab23b57
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Material ótimo de boa qualidade, igual ao anunciado, tudo correto conforme combinado, ótimo vendedor.

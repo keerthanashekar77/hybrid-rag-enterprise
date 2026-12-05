@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9eafd3f1b3f845e19e6aa8779283d285
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeita
+
+REVIEW COMMENT:
+Chegou bem antes do prazo é impecável, embalagem bem feita, pois contém vidro. Nenhum amassai nem arranhão!! 
+Muito obrigada, lannister!!

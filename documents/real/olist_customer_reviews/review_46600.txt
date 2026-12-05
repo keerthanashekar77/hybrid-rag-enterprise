@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0b4ecd5c557f1672e88baf19be9d037
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou avaliando o fator entrega de mercadoria, ainda não instalei o produto para ter uma avaliação completa

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64544cb9a8e0aec0b80bf919d41b0c29
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com partes erradas... no caso as bolinhas do bingo não vieram completas.

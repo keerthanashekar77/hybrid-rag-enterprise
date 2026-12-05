@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a5d21f44c73693b9930d0ca33a9d0b1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não recebi o produto
+
+REVIEW COMMENT:
+Realizei a compra do kit adipômetro da Sanny e um estadiômetro de bolso da Cescorf, porém recebi apenas o adipômetro com defeito (rachadura na parte da trena) e o meu kit de adipômetro não chegou.

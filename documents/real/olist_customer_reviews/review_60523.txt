@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8682a030870edcce6a8b8299b68aa4d6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Satisteito
+
+REVIEW COMMENT:
+Qualidade atual do produto está inferior, a espessura do aluminio foi reduzida, com isso não realizar a vedação por completa da forma, ocasionando o vasamento do vapor.

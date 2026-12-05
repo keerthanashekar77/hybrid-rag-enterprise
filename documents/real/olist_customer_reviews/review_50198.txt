@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ee34237b5f6da17a68b98f9f27e4a4c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cartucho falso
+
+REVIEW COMMENT:
+Comprei dois cartuchos 662XL (1 preto/1 colorido) e após instalar em minha impressora HP Deskjet 2546 foi acusado na tela do computador como sendo falso, cortando todas as impressões pela metade.

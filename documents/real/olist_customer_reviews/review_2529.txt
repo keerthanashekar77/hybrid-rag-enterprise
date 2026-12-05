@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb9a5a9d8a6ff80eabda95e3b78f0a45
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi o produto errado
+
+REVIEW COMMENT:
+Comprei o Iso X e recebi o Nitro Hard

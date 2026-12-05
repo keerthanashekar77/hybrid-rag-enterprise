@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d92658650a56cb92f81df5c404505eb5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi rápida mas o produto é de péssima qualidade .
+Já se rasgou no primeiro soco

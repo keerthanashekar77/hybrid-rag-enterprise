@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e82d53d269948c3c4b7bdd5f15a5db0f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vou dar de presente, então ainda não sei se é saboroso. Espero que a pessoa goste.

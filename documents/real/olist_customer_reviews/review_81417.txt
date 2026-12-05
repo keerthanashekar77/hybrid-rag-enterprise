@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 675b0980a1c53e959dc721b6e608997f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra foi cancelada porque não tinha estoque do produto. Houve o estorno dos valores no cartão de crédito. Tudo foi resolvido por email mas poderiam disponibilizar um telefone de contato.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a80d0a163fe3b7a1b2b3e9a5f5453357
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram o produto errado, eu solicitei lençol sem elástico e a loja enviou com elástico, menor do que eu comprei.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 521e3a4e1c2be8a5c60f57484240f136
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Toalheiro
+
+REVIEW COMMENT:
+Toalheiro simples, mas muito bom.

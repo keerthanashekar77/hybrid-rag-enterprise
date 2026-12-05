@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b9f14d8f9da9c5626af3b152be03417
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+avarias no produto
+
+REVIEW COMMENT:
+O cesto foi recebido com uma das duas dobradiças amassada e faltando um parafuso de dois de uma lateral, que sequer teve a furação do parafuso na madeira, ou seja ele nunca foi colocado.

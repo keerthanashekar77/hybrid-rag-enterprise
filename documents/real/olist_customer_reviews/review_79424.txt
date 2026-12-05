@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec91a58a83b62633311320a62097c129
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio o produto errado
+
+REVIEW COMMENT:
+Recebi um produto totalmente diferente do pedido e a NF veio com destinatário para outra pessoa.

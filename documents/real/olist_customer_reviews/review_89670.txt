@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ec398158cb686267b1f4b102129098e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo, golpe!!!
+
+REVIEW COMMENT:
+Não me enviaram o produto, só me enviaram uma nota fiscal estou sendo roubado e ninguém resolve meu problema.

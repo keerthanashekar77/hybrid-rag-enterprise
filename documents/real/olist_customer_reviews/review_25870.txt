@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8c4fcc8e48fe5abc8a3ff717cae70f0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora vindo em pacotes separados, levando a crer que no primeiro momento houve extravio de parte da entrega, está se deu de maneira extremamente rápida.

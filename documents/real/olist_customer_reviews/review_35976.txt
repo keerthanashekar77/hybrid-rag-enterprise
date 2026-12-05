@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1f9095a10dfd9fcf032d74f71348e44
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Exatamente 
+
+REVIEW COMMENT:
+Exatamente o que eu estava procurando, deu certinho

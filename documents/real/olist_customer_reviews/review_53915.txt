@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3063d2baad6269e27b331c726fff2135
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregaram produto errado
+
+REVIEW COMMENT:
+O produto entregue vale 40% do valor do produto comprado,

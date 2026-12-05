@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ae6d4878571e9513c93413ee5ea1fe2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Sempre fui bem atendida, entregaram no prazo.
+Acredito que por causa das greves dos caminhoneiros e dos petroleiros, isso afetou o atendimento aos clientes.

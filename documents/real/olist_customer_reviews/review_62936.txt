@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2df2cf698fc8633cca4e90baa85fdf0b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo para entrega do produto era até dia 13/04, prazo que não foi comprido pelo vendedor.

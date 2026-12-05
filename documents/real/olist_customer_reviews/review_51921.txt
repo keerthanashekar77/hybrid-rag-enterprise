@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1e8643379e102eb64bc8ed6989a2ec7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo perfeito 
+
+REVIEW COMMENT:
+Tudo perfeito celular maravilhoso super recomendo tudo! Loja super correta também recomendo muito!

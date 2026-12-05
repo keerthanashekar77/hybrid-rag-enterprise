@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42e9b8d9802096afe88a27ff32fb838a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+O produto é forte e resistente,a única queixa é que paguei 60 reais a mais por ser musical, porém só tem som na buzina e mal dá pra escutar.

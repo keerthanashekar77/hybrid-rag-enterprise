@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c3da4384feb21f0def324b1b7d6f082
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou muito para enviar o produto. Conclusão ainda está no correio três dias após da data de entrega.

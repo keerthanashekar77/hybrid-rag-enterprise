@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47d142852e82970e78f1ed02c1dfce94
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi em tempo perfeito, porem o produto o fechequer naõ funciona corretamente e não fecha a pussera do relogio.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d72a592fb03726e61907b9d4c2c654a3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente aparelho, rápido e resistente...não vem com fones mas vem com película e carregador rápido. Recomendo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e96a8e16dcbfb70e75e54d34c6e832c4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto Bom
+
+REVIEW COMMENT:
+Apenas acho que poderia vir melhor embalado, ainda bem que não era nada que quebrava... mas o produto é ótimo!

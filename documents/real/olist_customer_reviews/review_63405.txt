@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 066da535b01be4b26ca70864a62d92e1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeito
+
+REVIEW COMMENT:
+Fiz a compra do carrinho de bebê do meu filho antecipadamente pensando que chegaria em tempo hábil e me encontro numa situação em que não consigo devolver meu dinheiro e não consigo receber o produto

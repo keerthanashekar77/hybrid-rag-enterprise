@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bee8e1ed5119e2f2a4bfb408ab6ab177
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo mas não é 100%
+
+REVIEW COMMENT:
+Para blackout 100%, você precisará de uma cortina de TECIDO blackout, o PVC, eu aprovo quanto a bloqueio do calor e raios de sol, mas por não ser vedada, a luz ainda passa bastante, sozinha não atende

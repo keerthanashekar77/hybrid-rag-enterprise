@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1961b98e4fd21637c3d46794c5ecd19
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recebi o produto na data 
+
+REVIEW COMMENT:
+Recebi o produtos na data porem vieram um pouco sujos os protetores

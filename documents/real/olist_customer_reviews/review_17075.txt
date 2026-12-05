@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 741fd1b80f015f170a7f458cf86769b8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao gostei do produto pois veio com detalhes no acabamento e com sinais que ja foram uzados

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33a08d5c54f24e209c3a1c2c9fc40c97
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em se tratando de avaliar a entrega não tenho o que reclamar, porém recebi o produto danificado.
+Gostaria de saber como posso solicitar a troca do mesmo ou o crédito.
+Fico no aguardo de um retorno.

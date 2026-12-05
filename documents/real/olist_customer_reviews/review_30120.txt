@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 783ead164482dd5df46e82d73ee73949
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sei se recomendo. O produto foi marcado no site para um tipo de celular mas quando chegou ele não serviu no celular .

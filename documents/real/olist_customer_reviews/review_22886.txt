@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f434b139bcee21dfbf05fdb2db58ab44
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom, porém a sacola que acompanha é muito fraca, e veio com o fecho rasgado.

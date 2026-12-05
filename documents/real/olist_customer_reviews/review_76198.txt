@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7c06c01fe6ddeff25b3c60459b5fcb4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia
+Meu pedido foi duas saias até o momento recebi uma.
+Já veio minha fatura onde já foi descontado.
+Gostaria de saber se irei receber.

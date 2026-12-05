@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ae87534d2afc8b5a768988977c8d582
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi o produto errado!
+
+REVIEW COMMENT:
+Recebi o produto errado e a central de atendimento é muito ruim, não consigo entrar em contato, respondem email quando querem e não resolvem meu problema!

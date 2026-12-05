@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3eaa38ceecb7aa8a13c72b571236041d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto confome o anúncio
+
+REVIEW COMMENT:
+Gostei muito mas achei caro... achei que viesse mais peças

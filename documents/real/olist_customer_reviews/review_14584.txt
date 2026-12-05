@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08fa939ba176d6eb8430ef2990a68245
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom o produto!
+
+REVIEW COMMENT:
+A princípio recebi um e fiquei chateada pois o pedido era de 2 suportes.Minha grata surpresa é que hoje recebi o outro.Nao entendi mto bem pq o correio fez isso mas o importante é que é mto bom.

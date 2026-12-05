@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83812118bb682267a9880ea1b261ac4b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quase tudo perfeito..
+Apesar de entregue no prazo, o prazo dado poderia ser mais curto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e912a57fb719316f2b090c4eaa1d78b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mercadoria foi entregue no prazo, o material é de excelente qualidade, fácil colocação e ajustou-se perfeitamente.

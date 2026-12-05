@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25a41191628ff8e6be3cfb655337cd75
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo a loja, sempre!
+
+REVIEW COMMENT:
+A loja eu recomendo, porque já fiz várias compras e nunca tive nenhum problema, nem antes, nem durante e nem depois da compra. Já o produto, ainda não sei... Tenho que usar antes para saber se vale.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa9807c58e870fca0fbe582723264ed8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+adorei
+
+REVIEW COMMENT:
+Adorei chegou antes da data prevista e o produto estava em ótima condição muito bem embalado.

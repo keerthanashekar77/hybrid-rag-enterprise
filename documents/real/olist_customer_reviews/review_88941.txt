@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e006d85a5a918d5695190c08c923eadb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Produto chegou com a caixa violada tanto a caixa de entrega quanto a caixa protetora do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73a366d399bf1947b6d62c2a4e648f27
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de saber da seriedade da loja, me supreendi negativamente pois meus produtos não foram entregues.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e153a0dcb8018427c43753f0e1edba6e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mesmo passando do prazo de entrega do produto, gostei do atendimento via internet via internet resolvendo o problema.

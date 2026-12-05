@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87c10d50798c3cb5476f246e91921a0b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Controle bom. Mas demora muito a entrega. 
+Poderiam entregar em menos dias ou dentro do prazo.

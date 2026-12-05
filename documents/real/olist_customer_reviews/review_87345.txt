@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5fcef5d7789fe60b872effa519c61f7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Quero cancelar a compra
+
+REVIEW COMMENT:
+Quero cancelar essa compra

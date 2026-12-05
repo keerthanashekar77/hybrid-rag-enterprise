@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb3d9e762ad9fb92971864a84c619fec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns!!!
+
+REVIEW COMMENT:
+Chegou bem antes do previsto. Foram dois dias e meio para entrega. Muito bom.

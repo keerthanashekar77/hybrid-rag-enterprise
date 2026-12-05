@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4138bbc55ffe9ddeb824f7e3068fc50
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Lol pet
+
+REVIEW COMMENT:
+Otimo produto porem caro demais !!!

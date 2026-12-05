@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29704af83588033bed1de27af569ab14
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto avariado
+
+REVIEW COMMENT:
+Recebi a máscara com trincas no acrílico frontal, como faço para reclamar?

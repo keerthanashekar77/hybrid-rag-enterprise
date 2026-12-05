@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65cf674e5955bda301bb6619ddc9d7bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo
+
+REVIEW COMMENT:
+não poço dar a minha oponião, porque ainda não recebir, deixa chegar para pode falar alguma coisa.

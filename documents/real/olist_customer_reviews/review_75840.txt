@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40cc087704cdc9456b35cb98bbd6c8fe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quero adquirir a mesmo produto em mais duas(02) unidades, é possível avisar-me .
+agradeço

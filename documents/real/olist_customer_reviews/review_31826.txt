@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 400b234a2cb11507d9c6fe2ff08b5035
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom, recebi vários dias antes do prazo determinado, tudo embalado em plástico bolha, muito seguro.

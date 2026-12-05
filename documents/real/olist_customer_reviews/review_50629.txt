@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea55dd40acfb6206bdf910b5e903ff77
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mantem anunciado no site mas não tem o produto para fornecer gerando problemas quanto a devolução do que é descontado no cartão de crédito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d69c7c969d600368c5f533b188e402eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+STATUS DE ENTREGUE
+
+REVIEW COMMENT:
+Porém não recebi e muito menos membros da minha família recebeu o produto.

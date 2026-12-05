@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd67b7acc6c65e92fd2db3c8afd56b2c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito fraca 
+
+REVIEW COMMENT:
+Acho muito fraca está loja.

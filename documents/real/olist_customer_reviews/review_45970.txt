@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 561e6fec91c4b5771dad3f613b72c699
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra que fiz poderia ter sido centralizada num único fornecedor, ao invés de 2.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13bad9a229ea7c04888ada5c6c971c28
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi meu pedido
+
+REVIEW COMMENT:
+a greve é dos caminhoneiros e não do Correios odiei

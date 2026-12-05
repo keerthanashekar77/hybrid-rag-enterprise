@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5c76d8fc7f555073aee3696c4ac51a9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lannister é nota 10!
+
+REVIEW COMMENT:

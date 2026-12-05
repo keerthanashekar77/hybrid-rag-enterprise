@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02ec4da9d03014f06d711d60eb37cc22
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está com defeito e estou aguardando a loja entrar em contato comigo este tempo todo e até hoje nada...

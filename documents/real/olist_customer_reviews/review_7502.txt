@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b14127bfb817fb9d5883aacd257bb447
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Telefone celular
+
+REVIEW COMMENT:
+Nenhum chip cabe, nem com adaptador!Estou buscando solução mais prática.Caso não consiga, terei que trocar o produto.Recebi dia 17/8.

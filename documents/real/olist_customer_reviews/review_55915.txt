@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 816c0409fb7624265037bcbadc488c2b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto alterado
+
+REVIEW COMMENT:
+A placa não é nova, foi alterada e não funciona. Estou muito insatisfeita com a loja lannister, pois o produto veio do mercado livre. 
+Quero meu dinheiro de volta.

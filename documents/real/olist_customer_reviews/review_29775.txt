@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 429a6c4124bbd33e2d57830062724194
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue!!!
+
+REVIEW COMMENT:
+Pedido entregue 7 dias antes do previsto

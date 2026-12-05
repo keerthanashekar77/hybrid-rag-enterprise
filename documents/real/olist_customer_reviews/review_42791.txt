@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45b0a3cd00a2eb44c271fdacffc8d859
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendeu um produto entregou outro totalmente diferente e inferior, e ainda gerou a nota fiscal com outro produto. Ainda aguardo solução

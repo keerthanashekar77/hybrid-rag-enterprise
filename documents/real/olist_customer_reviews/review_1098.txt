@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e7666fef7090957578fd3a4b58cf9ba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com defeito apresenta risco por não ser confiável, já eviei e-mail e efetuei ligações e sem retorno.

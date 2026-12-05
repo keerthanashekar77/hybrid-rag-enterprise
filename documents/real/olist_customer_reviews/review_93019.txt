@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c13d13f1434937c5e9539c2393e2ec87
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda na usei ..o carregador que é estranho...vou ter q procurador adaptador ....ai voltarei a falar

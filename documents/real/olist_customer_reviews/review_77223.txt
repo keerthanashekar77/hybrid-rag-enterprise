@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4087849bcc671e4fd0e10770daa7bff2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+avaliaçao
+
+REVIEW COMMENT:
+vieram os tres conjuntos de lencois com dias de diferença

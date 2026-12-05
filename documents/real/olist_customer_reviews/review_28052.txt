@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fca51312326fac3f7def0bf11016a269
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema foi que o produto veio com a caixa do box danificada. Acredito que tenha sido no transporte.

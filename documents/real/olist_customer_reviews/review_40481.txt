@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 104cba315a10ebccef0e851792083040
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em boas condições, muito bem preservado em sua embalagem. Chegou muito tempo antes do prazo. Quem dera que a minhas outras entregas fossem assim.

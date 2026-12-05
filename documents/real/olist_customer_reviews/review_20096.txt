@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9df520859ce9b45d0374814efd12f9fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo muito a loja, chegou rápido o pedido, entretanto o produto veio diferente do especificado na página.

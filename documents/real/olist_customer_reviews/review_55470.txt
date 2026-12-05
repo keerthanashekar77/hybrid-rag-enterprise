@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceb435f46d86d2fb2890334c4862315a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Avaliando
+
+REVIEW COMMENT:
+consumindo apenas a 4 dias.. ainda é cedo p ver resultados

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 864a3b3cc4c7ea1045528ea46f1848e9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do atraso da greve dos correios, meu produto foi entregue bem antes do prazo.
+Satisfeita com minha compra e qualidade do produto.

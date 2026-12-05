@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd18144a7f23df9342113fdc1f130213
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto péssimo
+
+REVIEW COMMENT:
+Produto veio com defeito, a caixa do relógio solta,sem parafusos. Quero devolução!!

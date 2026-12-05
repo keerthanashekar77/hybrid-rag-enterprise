@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c82c811a142105c1a90a09d4fb30da62
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei da falta de retorno quanto ao status da minha entrega. Os correios diziam já ter tentado entregar e busquei respostas e nada. No fim acabaram entregando tudo ok mas precisam rever os canais

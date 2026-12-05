@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 873148516ea6e3bc8c008d756a2a228f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega incompleta 
+
+REVIEW COMMENT:
+Recebi parcialmente o pedido, veio as duas luminarias pendentes. Faltou o lustre aramado, entrei em contato aguardando retorno de uma posição de entrega do produto.

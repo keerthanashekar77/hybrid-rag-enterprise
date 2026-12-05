@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44e39cef43dc4c715a13ab687ba2c081
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+100% satisfeito
+
+REVIEW COMMENT:
+Além da comodidade, celeridade, o produto foi entregue da data esperada. Obrigado !

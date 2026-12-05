@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff9150d22b184f4491b6732e1ca8d81e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto demorou a chegar, mas pela gestão do correio, mas veio o produto certinho.
+O produto é em vinil, faz um pouco de barulho, mas é conforme descreve.

@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccddd1bb47228d484521b1d3613e7b28
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recebi apenas um 
+
+REVIEW COMMENT:
+Boa tarde. Recebi apenas o livro coaching ministerial. Fico no aguardo de um retorno sobre o outro livro.
+
+Desde ja agradeço a atenção.
+
+Lincoln Santos Lopes.

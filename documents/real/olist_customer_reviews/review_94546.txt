@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04dbc8d27bc4a29787bbaf068607aa76
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo esta loja
+
+REVIEW COMMENT:
+Comprei uma caixa/suporte de madeira para máquina de costura portátil. Chegou antes do prazo e em boas condições. Recomendo esta loja!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b7d4b3e8eca5cae93f948e0d7b67406
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O mosquiteiro deveria ser tamanho unico e colocar o tamanho com a metragem. 
+Eu queria q fosse king e nao e especificamente. O produto "atende" .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 305c64156d718f215d3d7cdc8be8b39c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+nao recebi a entrega completa , so me entregaram a base faltou o carrinho e o bebe conforto

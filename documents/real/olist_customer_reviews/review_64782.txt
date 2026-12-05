@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7659908b7f0bf2c0381852a0102c54e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Faca 
+
+REVIEW COMMENT:
+Ótimo produto e chegou em pouco tempo

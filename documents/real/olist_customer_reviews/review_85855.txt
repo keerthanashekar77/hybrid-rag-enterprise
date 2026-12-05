@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccb379daf2809ecb372b357caf254c33
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Obrigado
+
+REVIEW COMMENT:
+Comprei duas e são iguais as originais! Show!

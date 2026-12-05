@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9cfa4b0f995deb2fa9758d5534e1d13
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Aparentemente promete 
+
+REVIEW COMMENT:

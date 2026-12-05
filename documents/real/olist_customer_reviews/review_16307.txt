@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b21e3162e757bdf451e3aead9be19148
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Entrega no prazo, tudo correto.
+Ressalva: consta na transportadora que não havia ninguém na casa, o vizinho ao lado que tem um lava jato estava de sobre aviso e segundo ele ninguém foi entregar nada.

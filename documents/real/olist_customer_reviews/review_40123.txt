@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e14de13248e098b9bc206b9387602eb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atendimento e entrega Dez
+
+REVIEW COMMENT:
+Gostei do produto...gostei do.prazo de entrega.muito bom.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d164bf33635284fdf3ae2ff61a2dba5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Comprei Cinta Térmica Ajustável Modeladora Abdominal Shape Now HB,porém chegou Cinta Modeladora Abdominal Emagrecedora.

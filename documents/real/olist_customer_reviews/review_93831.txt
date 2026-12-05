@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2bacfc6a86c742ba0f3a6e1f9df13dd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já realizei compras nesse site e nunca demorou tanto para entregarem um produto.

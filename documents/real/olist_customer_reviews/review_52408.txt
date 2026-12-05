@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 962b2008b2f1e396e0d30b76caa96832
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recebi o produto antes mesmo do prazo, porem o mesmo não funciona.

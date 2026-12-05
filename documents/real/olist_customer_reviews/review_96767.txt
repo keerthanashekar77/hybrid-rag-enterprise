@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3f13f75c34a679c5006108acf61e0da
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+demora
+
+REVIEW COMMENT:
+entrega demorada e pouca informação, se o produto for vendido por outro site darei a preferencia

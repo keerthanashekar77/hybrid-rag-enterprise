@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f80896ddec0878ff2475719a8784d53c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rápida!
+
+REVIEW COMMENT:
+Estou mais que impressionado com a rapidez da entrega. Só acho que poderia melhorar na embalagem, as canetas chegaram soltas dentro da caixa, o que pode ser preocupante.

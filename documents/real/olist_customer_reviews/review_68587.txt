@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 013bc77d3ca5fba084a241fdcb307393
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrei em contato com a empresa 3 vezes e não obtive resposta em nem uma das vezes.
+Uma falta de respeito com o cliente.
+O prazo já venceu e meu produto não chegou.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8eb851dc2ae7fb68b456ed19a5afcfaf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns
+
+REVIEW COMMENT:

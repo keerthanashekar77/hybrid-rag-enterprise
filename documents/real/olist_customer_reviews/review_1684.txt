@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0fcb0e64631dcf3a108b1837a69d9a5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+chegou, obrigada
+mas a caixa, a embalagem
+amassada e é um presente.

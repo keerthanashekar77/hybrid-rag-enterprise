@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcc1910aae7e17cc762603b3dbb0299d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo a loja, mas ainda não acertei a instalação. I imagem está aparecendo de cabeça para baixo,. Vou mudar a posição da câmera para ver se resolve. Ainda não posso avaliar o produto.

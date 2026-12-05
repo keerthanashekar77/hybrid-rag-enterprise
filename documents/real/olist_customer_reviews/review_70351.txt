@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 128e10d95713541c87cd1a2e48201934
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deveriam embalar melhor o produto. A caixa veio toda amassada e vou dar de presente.

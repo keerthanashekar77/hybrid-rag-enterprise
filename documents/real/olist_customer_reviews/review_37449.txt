@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71b3ddf23337fe1597d27c6af949d17a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já é o segundo produto que eu compro que informam a entrega sem o produto ter sido entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1915364b68b7df0c42012aadca4bed47
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei dessa loja o primeiro produto com 100 caps, ofereceu mais vantagem que 60 caps.

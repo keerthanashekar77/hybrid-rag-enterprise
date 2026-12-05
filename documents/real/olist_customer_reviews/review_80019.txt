@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e2dddf174cc4d2768bf39c43ab2bd7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto veio com defeitoem uma das peças . Não tem como montar e não estou conseguindo a devolução.

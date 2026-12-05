@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1ac63aca67ffb34f4c1b57391e596ce
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabéns pelo serviço,sempre compro produtos com vocês e chega antes do prazo previsto e o produto vem lacrado, sem danos e correto.

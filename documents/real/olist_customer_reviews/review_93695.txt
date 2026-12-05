@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 640f82f9967dcab29b95d5a62abf911b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deveriam diminuir o prazo de entrega pois perdem venda com ele caso a pessoa queira o produto com certa urgencia, se bem que chegou bem antes do prazo mas a data possível é assustadora.

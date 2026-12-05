@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afb41fa922afaed3105a1700fed64c35
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido foi entregue até antes do prazo determinado, chegou bem embalado sem nenhuma avaria, vendedor correto e de palavra, parabéns a equipe.

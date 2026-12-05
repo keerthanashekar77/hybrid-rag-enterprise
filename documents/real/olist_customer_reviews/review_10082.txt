@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12b3cb06983f9c76f13d142a0eccb640
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Pela foto parecia que não era mais confortável para as costas.

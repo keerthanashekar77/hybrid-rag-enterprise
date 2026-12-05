@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17b3d1031f921e564f12f09e7c4b25e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vei junto com o controle 4 pilhas AA, mas o controle usa duas pilhas maiores.

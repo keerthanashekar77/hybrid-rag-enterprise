@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90b0ca32bb968251ac0b7eeb5393b7fe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue em dias diferentes, com uma diferença de 3 dias sendo que foi comprados juntos e foi produtos iguais.

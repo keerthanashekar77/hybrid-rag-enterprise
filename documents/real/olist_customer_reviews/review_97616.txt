@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 211635839640ec89714ed4410c5d9eea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo, não recomendo
+
+REVIEW COMMENT:
+Comprei um carregador para Iphone preto, e veio o carregador na cor branca, diferente do que pedi, e demora muito para carregar o celular.

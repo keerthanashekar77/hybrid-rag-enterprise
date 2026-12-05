@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3e7c48746eba08d51acd48ea21e6c07
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cansei de cobrar não chegou o rastreio do correio diz que não chegou na minha cidade

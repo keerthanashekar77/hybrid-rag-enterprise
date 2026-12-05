@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3381b1e6c37c70f2b3c9d211b166412
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rapida como sempr
+
+REVIEW COMMENT:
+stark e a loja que entrga mais rapido.

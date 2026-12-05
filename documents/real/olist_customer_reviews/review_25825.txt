@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16292a9c0445a1d618c28b154f1a6fbe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+loja desorganizada
+
+REVIEW COMMENT:
+Comprei o papel de parede e após confirmação de envio, recebi um telefonema dizendo que não tinha mais o produto e que fariam um estorno do valor. Após 10 dias recebi o produto correto pelos correios.

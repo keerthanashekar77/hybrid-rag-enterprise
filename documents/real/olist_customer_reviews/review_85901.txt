@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a929a185ac6f55381e43e1d18e01256a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedi para cancelar o envio anted de ser enviado, porém a nota ja tinha sido emitida estou aguardando a entrega parada a quase 1 mes no correio para poder retornar o pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 048fec87f5858e3a91ce55d3a944b457
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito prática e moderna!
+
+REVIEW COMMENT:
+Muito práticas! Não uso nem sacos plásticos, pois levo os recicláveis limpos em cada lixeira p/ os carrinhos coletores de lixo do condomínio. Comprei tb branca e preta, p/ orgânicos e não recicláveis

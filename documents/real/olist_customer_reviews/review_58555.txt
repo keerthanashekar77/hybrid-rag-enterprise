@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c998e2a47c31a541308c5a5529a5984c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo certo
+
+REVIEW COMMENT:
+Preciso usar o produto por pelo menos 1 mês para avaliar melhor !

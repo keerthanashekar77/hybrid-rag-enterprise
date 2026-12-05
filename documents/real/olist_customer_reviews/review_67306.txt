@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22627a86b495dd48e529ac94687b12ff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo!
+
+REVIEW COMMENT:
+A corrente com o pingente Ponto de Luz é muito linda! Adorei

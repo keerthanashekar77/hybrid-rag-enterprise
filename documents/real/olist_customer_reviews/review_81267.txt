@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2fb804b4b295e3dbb9bbd7388946e32
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Termômetro portátil 
+
+REVIEW COMMENT:
+Produto não era o mesmo da foto, embora com características funcionais semelhantes.

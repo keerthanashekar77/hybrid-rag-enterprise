@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58955108a9a0a8b3762f903aba23099a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Acabamento
+
+REVIEW COMMENT:
+O acabamento poderia ser melhor, mas o produto não deixa de ter qualidade. Recomendo

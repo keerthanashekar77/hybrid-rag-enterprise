@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae103e0dfaa3fc6e8b8c9cf179c7a94d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Tecido fino
+
+REVIEW COMMENT:
+A foto não parece com o produto. É um tecido fino e com alguns erros nas costuras

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cd070c4e831393345297bfa86b24c39
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Linda mochila.recomendo
+
+REVIEW COMMENT:
+Produto chegou antes do prazo, muito rápido veio de acordo como no anuncio...meu filho adorou

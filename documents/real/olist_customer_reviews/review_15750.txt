@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afc2b80ab67a5a0cf0d36422cd6409eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Estou aguardando uma posição da loja em relação a disponibilidade do produto

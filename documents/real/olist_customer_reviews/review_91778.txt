@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 272f05cc2ddc6f0c478473d06a4fac76
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom atendimento.
+
+REVIEW COMMENT:
+Foi enviado com exito o produto, acho apenas que o fato de se pedir 2 produtos nao deveria ser cobrado dobrar o valor do frete.

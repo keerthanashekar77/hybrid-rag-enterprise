@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3adab61474a972a1606b0c78d64b8aee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha compra foi de dois produtos. Tinha apenas um código de rastreio. Chegou apenas um.

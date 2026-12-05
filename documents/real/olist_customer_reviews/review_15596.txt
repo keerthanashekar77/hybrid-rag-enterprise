@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d3c48c87bfb7e8b574b4d375f882841
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto tem um preço legal, mas não entregaram. Portanto não tem como avaliar além disto

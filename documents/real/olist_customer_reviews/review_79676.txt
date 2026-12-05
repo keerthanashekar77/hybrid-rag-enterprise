@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc09da6c606c28d227e63092534166fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo certo
+
+REVIEW COMMENT:
+Ainda nao deu tempo de avaliar o cha em si mas com relacao a compra e a entrega tudo tranquilo.

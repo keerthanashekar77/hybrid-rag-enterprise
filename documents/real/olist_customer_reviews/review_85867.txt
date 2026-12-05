@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dee4f20dad15577d54e207b68b96be7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+9,5
+
+REVIEW COMMENT:
+#SempreÉbomMelhorar!!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9137955f9938245295c3978ead342e06
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega antes do prazo 
+
+REVIEW COMMENT:
+Entrega antes do prazo... só a caixa que estava bastante danificada e amassada, porém não ocasionou dano ao produto.

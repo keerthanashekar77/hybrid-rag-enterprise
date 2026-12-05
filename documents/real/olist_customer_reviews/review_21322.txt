@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff54387ebb9660cb3ffc874139e4bd56
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto dentro do esperad
+
+REVIEW COMMENT:
+Adorei o canguru, conforme descrição, únicos problema é que se for mais gordinho não serve.. foi por pouco kkk e não tem nenhum manual ou folheto de instrução.. do resto tudo ok, bom material.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b468af2e7c3af5bce986f443aa69083
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Faça leve 
+
+REVIEW COMMENT:
+Gostei bastante do peso da faca uma faca leve... vou testar ainda mas pelo visto vai cumprir o que necessito...

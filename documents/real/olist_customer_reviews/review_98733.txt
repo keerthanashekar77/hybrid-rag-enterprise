@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e9c5ca232e1cdb290cb11b20d668c50
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+Só precisa entregar em menos tempo e no prazo pois minha mercadoria ainda não recebi

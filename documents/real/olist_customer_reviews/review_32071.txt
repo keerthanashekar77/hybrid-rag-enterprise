@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a993bd74c2c4827dda15f121744bcd1e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Irritante
+
+REVIEW COMMENT:
+Minha opinião é a mais triste de todas falta compromisso com cliente stark que também não fez nada. Perdeu minha familia como cliente geral.

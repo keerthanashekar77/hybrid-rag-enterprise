@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 434d158e96bdd6972ad6e6d73ddcfd22
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto novo e original
+
+REVIEW COMMENT:
+Produto veio bem lacrado, todo original.

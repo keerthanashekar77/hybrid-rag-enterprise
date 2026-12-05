@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78567659a8ac9a5615f4dd5b70fd3ed0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Estao de parabens
+
+REVIEW COMMENT:
+Muito booom recebi antes do prazo😍

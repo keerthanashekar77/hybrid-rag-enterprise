@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9f4838ea42729e0b08088b15492477b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega do produto chegou bem antes do prazo! E o produto veio todo lacrado. Parabéns a loja!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 012ea594e035047289b3e7c3f8b90cef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+luminária ok
+
+REVIEW COMMENT:
+precisa ter a descrição do tipo da lampada no anuncio. é 12v 50w filamento que esquenta

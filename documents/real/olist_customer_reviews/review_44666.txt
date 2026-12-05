@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c33046864727b932e3c4087844f091c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega rápida, porem pedi 2 unidades e recebi apenas uma unidade. Entrei em contato com a lannister e o problema foi solucionado sem maiores transtornos.

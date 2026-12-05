@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04ad8c8d81d4c6b6936947bfe41c20fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade, exatamente conforme anunciado, e o preço baixo é uma atrativo a mais.

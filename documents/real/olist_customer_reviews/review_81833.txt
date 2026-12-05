@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6297b306b33b7a9028dfaa203b9742a3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente, de boa qualidade. Na foto parece mais claro do que é. Mas gostei mesmo assim.

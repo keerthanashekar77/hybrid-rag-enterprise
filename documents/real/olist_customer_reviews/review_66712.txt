@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 979c4326cc15330dd0b1e4547e25e81c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendado
+
+REVIEW COMMENT:
+gostei de comprar nesta loja só não tenho o cartão porque a anuidade é muito cara.

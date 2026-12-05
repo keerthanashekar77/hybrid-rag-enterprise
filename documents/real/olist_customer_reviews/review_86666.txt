@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a648bc4d784434ae63666bfecf66be3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendaria sim muito.
+
+REVIEW COMMENT:

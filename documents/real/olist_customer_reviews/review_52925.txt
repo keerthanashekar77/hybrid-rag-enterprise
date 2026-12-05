@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e61fcab8b96de0335adf7fd562ebb869
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto mal embalado
+
+REVIEW COMMENT:
+O produto chegou em 2 entregas, só que bem mal embalado, sem aviso de frágil, num papel pardo. Entregaram 2 pacotes em um dia e um pacote no outro. Pacote amassado nas pontas, peças quebradas. Absurdo

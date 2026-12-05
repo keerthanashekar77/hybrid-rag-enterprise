@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6dac82bff64207fd718220d97afd6554
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Supar recomendo 5 estrel
+
+REVIEW COMMENT:
+Chegou ate muito rápido, bem, os correios também estão funcionando melhor

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a055f8239d18a2008883be78eb09cf41
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio quebrado 
+
+REVIEW COMMENT:
+Fiz a compra e chegou com a tampa quebrada, estou triste até o momento porque mandei um e-mail pra realizar a troca mas até agora não me deram retorno e já faz 4 dias que eu recebi o produto!

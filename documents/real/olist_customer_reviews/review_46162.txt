@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac17fcdce65beed9ddc7473ff8150528
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não. chegou 
+
+REVIEW COMMENT:
+foi prometido entrega até 02/08/2018 e até agora nada.

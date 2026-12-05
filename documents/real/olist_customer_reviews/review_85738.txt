@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f080f85daf0d53e2757336275292310
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+custo x benefício
+
+REVIEW COMMENT:
+Uma boa luva pra amenizar os dias de frio...

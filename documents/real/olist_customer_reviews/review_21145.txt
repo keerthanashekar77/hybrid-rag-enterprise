@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6514f4ab77bfe2791416987c6c136b84
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+O produto é de qualidade
+
+REVIEW COMMENT:
+Só não vou pedir pra trocar porque eu vo ter o trabalho de ir no correio!
+O produto veio com uma estampa de caveira mexicana que não constava na foto eu queria sem essa estampa mais infelizmente .

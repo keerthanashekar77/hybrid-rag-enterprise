@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 458fdcdd7b5c74dce496d897a5a974df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Os prazos foram respeitados, o que vem de encontro ao lema das Lojas lannister.

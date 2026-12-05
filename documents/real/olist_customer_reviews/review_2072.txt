@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44c86e534686d17733facffd8201375d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+recomendo a loa pois cumpriu o prazo certinho mas o produto é muito ruim...pessima qualidade.

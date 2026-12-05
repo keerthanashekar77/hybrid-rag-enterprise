@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f77e126a18d3f6d78bab9e393cf25a73
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou antes do prazo. Achei que seria melhor,na foto é diferente, é bonito. O que recebi é bem simples a cor é outra.

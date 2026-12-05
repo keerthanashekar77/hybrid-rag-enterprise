@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a85e7c1fbe3b6519b2f943527d21426
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido já atrasou 8 dias, e até agora não recebi nenhuma satisfação da parte da loja ( o que eu acho particularmente um absurdo com os clientes).
+Dependendo das próximas compras, mudo de opinião.

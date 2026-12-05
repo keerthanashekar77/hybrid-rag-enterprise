@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ba726c808e76426c3ed43efc7ebce96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adoramos a compra . 
+
+REVIEW COMMENT:
+Entrega bem antes do prazo. Adoramos a compra. Recomendo

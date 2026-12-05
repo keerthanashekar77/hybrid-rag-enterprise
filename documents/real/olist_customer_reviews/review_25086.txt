@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5218c57533d6d16fbff8d6b95330ad9d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendado
+
+REVIEW COMMENT:
+Prazo de entrega não cumprido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54d0bf2cd634845822e8b0c29f3834ca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo com restrições.
+
+REVIEW COMMENT:
+Bom para aplicação de defensivos e adubos diluídos. Produto reforçado, boa pressão, mas esguicho bem fraco.

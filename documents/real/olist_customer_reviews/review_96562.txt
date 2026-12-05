@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b24f4b97e574bf36072e9bd1a8fe042c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto chegou antes do prazo informado, bem acondicionado. Ainda estou testando o celular, mas aparentemente não é ruim.

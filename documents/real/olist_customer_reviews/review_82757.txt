@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5781a5976dad5a78067d528713ef47e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Extremamente satisfeita! Recebi meu pedido duas semanas antes do prazo previsto !!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 701784c754c8ac2e2a73dbbe7dc3a363
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Muito bom o processo de compra, sem imprevistos, com destaque para entrega que ocorreu antes do prazo e o brinde que incluíram.

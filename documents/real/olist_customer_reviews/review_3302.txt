@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a721e26ff7bd0e11f75933623f5eb2d5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto...
+
+REVIEW COMMENT:
+Comprei há muito tempo já! Comprei dois ao mesmo tempo, sei lá porque eles enviaram os dois filtros separados. Chegou apenas um, o outro não chegou até hoje e ainda não obtive nenhuma resposta da loja

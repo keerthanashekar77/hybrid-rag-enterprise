@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8adee5f27ae7551113fc26ce21202576
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois de um longo e árduo tempo, o produto foi entregue. Acho que ele veio de carroça.

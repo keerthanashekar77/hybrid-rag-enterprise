@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c07afe1eb3c803b21074cff6735d7c26
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+So nao gostamos do tamanho,mas reconhecemos o nosso erro em nao reparar o tamanho na descricao do produto.

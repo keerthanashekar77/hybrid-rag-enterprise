@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91eef134a9dc65e566fde368f1772b93
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfeita
+
+REVIEW COMMENT:
+Recebi antes do prazo de entrega.

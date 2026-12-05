@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56703a55199f4784c80fe5e5de71c532
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Realizei um pedido com dois itens e apenas 1 deles foi entregue. Fiz algumas reclamações e até agora ninguém entrou em contato comigo pra entregar o outro produto ou para devolver o dinheiro.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c844ad892548aa3024f6fbd7cb7211f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu produto e só atualizaram o rastreio depois do prazo de entrega acabar. Correio mentiu dizendo que me neguei à receber.
+Quero meu dinheiro de volta, inclusive o frete.

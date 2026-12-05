@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40bf40ed29a5bbdb73aaeb5eb134168f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Troca do produto
+
+REVIEW COMMENT:
+Solicito a troca do produto pois ele veio amassado e não encaixa no relógio

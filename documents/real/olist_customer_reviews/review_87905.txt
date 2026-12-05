@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27a0c2a00aa85ff8202e8bd9c7dbd829
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+eles enviam o produto para der retirado no correio, e o correio só nos avisa após o produto ser devolvido

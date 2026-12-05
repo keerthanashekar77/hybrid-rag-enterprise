@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1790eea0b567cf50911c057cf20f90f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Enganadores
+
+REVIEW COMMENT:
+Foi entregue um produto divergente do que eu havia comprado, além de não vir com todos os acessórios constantes na descrição do anuncio. Solicito providências urgentes.

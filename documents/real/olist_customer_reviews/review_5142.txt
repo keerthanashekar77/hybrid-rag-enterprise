@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4af2fb154881f350d8696f7f7a7f80d3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PESSIMO
+
+REVIEW COMMENT:
+Paguei por um frete onde os prazos não foram seguidos,nas informações de rastreio aparecia apenas a ocorrência de um imprevisto,a falta de informações demonstra o descaso da empresa com o cliente.

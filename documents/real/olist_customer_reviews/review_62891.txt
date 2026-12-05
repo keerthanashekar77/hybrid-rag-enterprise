@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba21f24f06b977e43ce37b317a6974f6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Acabamento das fronhas não é o mesmo da foto do produto no site! Deixou a desejar!

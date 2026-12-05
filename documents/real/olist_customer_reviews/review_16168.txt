@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8c5b9c0a36fb5d42f41d29dc808c0a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Defeito 
+
+REVIEW COMMENT:
+A torneira sai pouca água bem pouca aí o jeito foi colocar novamente a minha torneira antiga

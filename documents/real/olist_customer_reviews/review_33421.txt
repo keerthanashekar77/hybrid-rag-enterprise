@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 495f56726168b6a736cc1220b7d49be1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente 
+
+REVIEW COMMENT:
+Produto que comprei é totalmente diferente das fotos e da discrição, é apenas uma réplica fratura de má qualidade.

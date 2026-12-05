@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e54493dea108e0cb48f3571e1249d418
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capa é bem simples, mas pelo preço vale a pena. recebi bem antes do prazo.

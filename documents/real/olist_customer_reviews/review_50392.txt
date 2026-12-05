@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e7a8ad4c0e5f135b0e6502878f493e2d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto com problema, passei um Email com detalhes problema, até agora não tive respostas.

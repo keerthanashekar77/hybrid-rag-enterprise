@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69ffbfbfbabf0d4360c4deb0632b6f1a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de saber quando chegará meu produto?
+Pois já se passou a data prevista para entrega , gostaria de uma resposta estou aguardando!

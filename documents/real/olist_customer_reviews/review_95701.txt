@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a98ad89f447011bd6ed7b90a5cc2b4a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto Excelente! E ainda mandaram brinde dentro da caixa.. Amamos.

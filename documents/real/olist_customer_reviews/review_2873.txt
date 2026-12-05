@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5347a7f07b3387d2dd23be64b9ceea32
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+parcial
+
+REVIEW COMMENT:
+Entregas separadas...ainda não chegou todo o pedido

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb260abf14e47c95a0b19acb1ab3ed43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Paguei frete e tive que buscar o produto. Sem falar q o frete foi caro. Demorou para chegar.
+Só acho que o frete tinha que ser mas barato. O frete acaba saindo no valor do produto ou mas caro.

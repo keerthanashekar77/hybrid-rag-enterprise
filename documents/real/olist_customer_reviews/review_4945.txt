@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6718a9b577ce4d3dfbdbdc7d3ec97cb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei este produto veio certinho e muito fácil de montar...
+Obrigada.....

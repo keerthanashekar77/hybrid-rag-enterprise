@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba02d5b151d67c38d57577ab9a934828
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo.
+
+REVIEW COMMENT:
+demorou um pouco pra chegar .. a embalagem é precária para o produto e ainda não o testei. no mais, correto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56f1d06ce4c0cf8a60c9d1af768f39de
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+o meu pedido estava para ser entregue até 15/08/2018, mas até agora não recebi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4be5aacc6848e44f045dfeb0e005447
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria que o produto fosse mais específico quando e original ou paralelo so isso mais a entrega foi rapida obrigado

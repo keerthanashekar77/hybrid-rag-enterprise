@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f060da7770c69e820eb3a1765915c4b2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue no prazo mas eles não atualizam o rastreamento. Constava que estava no mesmo lugar durante dias e os correios sequer sabiam dizer qdo poderia ser entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f584984f781a737f7a40522e1e8db52
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Minha compra venho faltan
+
+REVIEW COMMENT:
+Minha compra venho incompleta. Tá faltando o chicote. Tento liga e só tem gravação não consigo falar com atendente.

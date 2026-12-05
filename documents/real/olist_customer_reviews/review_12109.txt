@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2aa3c8ad14a870e32ae9718c84e0567
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fazem entrega em horário comercial. Nesse período, estamos trabalhando para pagar o que encomendamos

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 926f5e1e6faac24526c88890d6cd84ac
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega
+
+REVIEW COMMENT:
+Tudo perfeito más entrega muito demorada mesmo com o tempo da greve de caminhoneiros foi demorado de mais.

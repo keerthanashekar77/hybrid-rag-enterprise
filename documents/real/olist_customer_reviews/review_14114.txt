@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05a971ae7a83a0b371ae1b5bfc45514e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz uma compra em janeiro e ainda não recebi. Nenhuma explicação sobre o atraso.

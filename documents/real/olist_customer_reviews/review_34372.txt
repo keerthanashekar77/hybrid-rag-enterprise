@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d5ff38bbe8e85dd2a181ff339eb11bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio faltando
+
+REVIEW COMMENT:
+Comprei 5 unidades, porém veio apenas 1, sendo que a nota fiscal que acompanhou veio descrito 5 unidades. Já entrei em contato com a lannister e estou esperando uma solução e entrega dos demais itens

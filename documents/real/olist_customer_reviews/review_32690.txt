@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 389a9ea0a3b847e32aafa6fc297e2a9d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Foi cancelado 
+
+REVIEW COMMENT:
+Foi cancelado o pedido no mesmo dia da compra recebi um email confirmado o cancelamento mais o produto foi entregue mesmo assim. Não aceitei o produto mais ainda está descontando em minha fatura

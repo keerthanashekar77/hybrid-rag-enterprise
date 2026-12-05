@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49df96b5d7690592c9cfc2c3c10e9a5a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Chegou muito rápido!
+
+REVIEW COMMENT:
+Chegou em 2 dias, foi super rápida a entrega!

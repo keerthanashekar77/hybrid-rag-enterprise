@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51f927ef3f53e0caa0684589414f9626
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio incompleto.
+
+REVIEW COMMENT:
+Comprei duas luminárias mas na embalagem só havia uma unidade. Estou aguardando retorno da empresa para resolver este problema

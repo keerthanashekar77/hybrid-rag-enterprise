@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3beebf1efa956ba70cf01a80c483367
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não fui comunicado do motivo da demora da entrega, nem fui informado se irei receber o produto

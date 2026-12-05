@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20d82c386747fe65c4190d75f15c9a6d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Realizei a compra de dois cartuchos de tinta preto e, apesar da entrega correta, no tempo correto, não veio acompanhado de nota fiscal tampouco me foi enviada por email. Vou tentar novamente contato.

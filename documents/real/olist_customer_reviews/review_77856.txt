@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 643efaf4eddc8f0b4f71b1674c882fa4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Foi entregue só uma cortina e eu comprei duas,tô aguardando a segunda e um feedback do vendedor se vai enviar....

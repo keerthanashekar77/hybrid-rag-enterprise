@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54ba74414bed49a8b13864b3e8666f57
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+chegou bem rapido
+
+REVIEW COMMENT:
+meu filho amou otimo produto

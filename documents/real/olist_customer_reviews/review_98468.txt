@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d48eebefd9e752c709a4acef8c588a40
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto perfeito
+
+REVIEW COMMENT:
+Produto perfeito, descrição corresponde exatamente as apresentadas no site, cores bem vivas! Parabéns, vale a pena comprar! Super recomendo!

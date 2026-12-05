@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90ab3e7d52544ec7bc3363c82689965f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora o produto estivesse em falta a empresa fez o contato para avisar e cancelou o pedido.

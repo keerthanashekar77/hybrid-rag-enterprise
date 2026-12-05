@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88083e8f64d95b932164187484d90212
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O serviço do site dessa vez foi otimo. 
+Em relação ao produto + o frete = não tem uma boa relação custo benefício, pelo preço poderia ser melhor acabado, sporte tem apenas dois níveis de inclinação.

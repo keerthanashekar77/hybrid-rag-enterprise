@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 128eab471caa0f101433f172ca9041bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+recmento não o produto
+
+REVIEW COMMENT:
+não fiquei satisfeita com a qualidade do produto, a panela vaza muito vapor e agua durante o cozimento.

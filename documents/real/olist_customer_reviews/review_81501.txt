@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4b91a4e2130d850b29e9a6cf4fd9eed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cortina chegou dentro do prazo e o produto chegou do geito como eu esperava que fosse...

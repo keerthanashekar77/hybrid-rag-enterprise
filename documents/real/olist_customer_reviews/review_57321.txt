@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c89421a3099d6b66cb2df1d2f1d3dab
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O app das lojas lannister não informou corretamente o status do produto, ficou o tempo todo como NF emitida e não informou que já havia saído para transporte

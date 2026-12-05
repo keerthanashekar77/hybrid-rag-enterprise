@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 308b7e21ad330aa50c1c7a9987437a53
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não serve para a Side by Side SS77X, conforme anunciado.
+Já solicitei a devolução.

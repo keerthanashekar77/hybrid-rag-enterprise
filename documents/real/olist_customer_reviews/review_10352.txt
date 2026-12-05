@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 034fe9142b806fe19c1cbc1c752ab08d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só foi feita uma tentativa de entrega, tive que retirar no correio e em um prazo também bem apertado

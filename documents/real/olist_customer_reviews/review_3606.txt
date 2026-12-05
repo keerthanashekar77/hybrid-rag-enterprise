@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 070162e1ae6ad420c0766af516a31a5b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade errada
+
+REVIEW COMMENT:
+Comprei 2 e só veio 1. Espero uma resposta pois só esse pedido que veio errado. Aguardo o outro ah eu.

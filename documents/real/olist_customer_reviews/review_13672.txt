@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6b9d9f3b3e711c1cceadb55a9e02db9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+escelente 
+
+REVIEW COMMENT:
+gostei muito de comprar pelo sate

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9cb72ea4aed538b235a9936b84656974
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi a Nota Fiscal do produto junto a embalagem com um valor bem inferior ao pago. Por que?

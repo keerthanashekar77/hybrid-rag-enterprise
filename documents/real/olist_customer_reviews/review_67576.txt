@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0e47ed3fd9f5ef10eb00f8b5843578b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá assim foi me vendido um frasco com 120 cápsulas e é foi entregue um frasco com 60 cápsulas. ..

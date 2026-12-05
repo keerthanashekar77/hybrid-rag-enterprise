@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e41e7842fa15d821ce598a8b80915cd8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Otimo
+
+REVIEW COMMENT:
+Chegou bem antes da data, satisfeita

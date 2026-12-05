@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f94b0a3a81bf5b4de22a8c2a90df7263
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+òtima qualidade
+
+REVIEW COMMENT:
+excelente qualidade, a capa vem dentro de uma embalagem do mesmo tecido

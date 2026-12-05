@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a98b1e22983a801f5fdd3deef0cd4b1c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom o preço e ótimo prazo de entrega. Parabens e Recomendo.
+Já instalei na Moto.

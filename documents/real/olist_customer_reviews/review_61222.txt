@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a146f011803fde4127315fd933cc48a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O calor do frete saiu quase a metade do preço do produto. Acho q precisa avaliar esse valor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ac8109e735f29d8982f4503586fe59f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+NÃO PUDE IR BUSCAR
+
+REVIEW COMMENT:
+Então eu não conseguir buscar o pacote no Correios, como eu faço agora? Pra pegá-lo de volta

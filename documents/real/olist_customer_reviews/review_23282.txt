@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dd4ba32ddd49be56001b6436d8ef44c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Faltaram 2 parafusos do encosto da cadeira

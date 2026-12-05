@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d9e993faed56b20fe3f762fd8bbf24f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entendo que devido a greve dos caminhoneiros tenha atrapalhado as operações, porém, a empresa já teve o tempo hábil para entregar todos os pedidos pendentes.

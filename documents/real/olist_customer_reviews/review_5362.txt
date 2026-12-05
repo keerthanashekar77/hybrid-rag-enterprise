@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c45f7f1c4d9122d148c823d6e660c375
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue somente um dos transformadores, entregue o de 3500 va e falta o transformafor de 5000va

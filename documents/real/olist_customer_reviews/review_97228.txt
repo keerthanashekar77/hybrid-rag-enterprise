@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e724a9bb565d4ccd9078fec28d4fdc8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lojas lannister A MELHOR
+
+REVIEW COMMENT:
+Junto com a Netshoes, as Melhores Lojas On-Line

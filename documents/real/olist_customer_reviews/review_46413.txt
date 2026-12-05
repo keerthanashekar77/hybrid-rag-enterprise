@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbb320039cf47fdcb45445cfb453689d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu não entendi o que houve, pedi 2 cadeiras e só veio 1. Estou no aguardo da segunda cadeira, espero não ter problemas com isso...

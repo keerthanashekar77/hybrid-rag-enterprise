@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 125065dcda5fb5549b43a1ce085bec63
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não pude acompanhar meu pedido pelo site. Site muito ruim, não atualiza. Até hoje não aparece. Fiz 02 pedidos iguais, e não aparecia meu pedido. E ele chega de surpresa, fiquei com estoque de produto.

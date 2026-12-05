@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f53691b758958dca780dbbe19dad2ab
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Mais ou menos 
+
+REVIEW COMMENT:
+Quando fui colocar a lâmpada quebrou o parafuso dai colei .

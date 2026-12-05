@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5daa600c317dd1854619b456f89fc1b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Vou avaliar na instalação
+
+REVIEW COMMENT:
+O produto ainda não foi instalado

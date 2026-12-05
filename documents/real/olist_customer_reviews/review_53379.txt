@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc74153e0ac39bb68c8f8f9e4758f001
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega e Atendimento
+
+REVIEW COMMENT:
+Péssimo atendimento!

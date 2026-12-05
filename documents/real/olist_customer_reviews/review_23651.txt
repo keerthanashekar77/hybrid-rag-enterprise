@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cba3b35a00b76f3a83d1cd84bd9becd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+Não recebi o produto conforme a foto do anúncio, já solicitei a devolução e ainda aguardo resposta.
+Não fiquei satisfeita com esse produto que é inferior ao dá foto do anúncio

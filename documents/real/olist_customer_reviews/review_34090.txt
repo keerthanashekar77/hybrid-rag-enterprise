@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f0a2d3f0fcb51ca2468a29cf29bdf8e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+En omenda entregue bem antes do prazo. Recomendo compras na anericanas.com

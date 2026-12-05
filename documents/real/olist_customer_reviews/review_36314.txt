@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd71e966fa4f37c813b3c56fb077971a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom relógio 
+
+REVIEW COMMENT:
+Bom relógio! Chegou antes da data prevista

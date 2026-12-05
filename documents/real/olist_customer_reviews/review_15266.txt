@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2d728d25671b9cc26c08107fad09654
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tapete
+
+REVIEW COMMENT:
+Muito bom e bonito

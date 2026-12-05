@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79c4bd6c466a226de3a2b9ee556a0116
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do frete não ser grátis, a entrega é demorada. Demorou 16 dias para ser entregue.
+O meu pedido veio correto e sem problemas aparentes.

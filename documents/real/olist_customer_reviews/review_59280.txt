@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbe2d1c6c34f5c31bb6736e1720c9b7e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recebi o prpduto
+
+REVIEW COMMENT:
+Nao recebi o meu produto. Mandaram um outro produto em nome de Vinicius Silva pela loja Techno Gadget (Mega TG) uma barra de exercicios. Gostaria de saber onde esta o produto que comprei

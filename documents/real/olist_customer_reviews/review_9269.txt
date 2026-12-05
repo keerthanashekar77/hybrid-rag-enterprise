@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81a57f43681d0997118092af56f37ce5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nao funcionou, parece que
+
+REVIEW COMMENT:
+Nao funcionou, parece queimado

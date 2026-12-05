@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bd39e6a06371941eb585cbe79b41efc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto veio diferente
+
+REVIEW COMMENT:
+O produto que pedi veio numa numeração diferente da que havia pedido

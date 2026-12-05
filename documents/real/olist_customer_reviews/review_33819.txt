@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19b458c5801e5fc6d67e6cf0d61b98c4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Publicação induzia que o preço era pelo par e foi entregue por unidade e a qualidade deixa a desejar.

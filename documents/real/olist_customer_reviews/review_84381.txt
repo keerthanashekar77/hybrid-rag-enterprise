@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccb48770165d34335e1d156d6d2c6ec7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até o presente momento n foi entregue, na verdade nem a nota fiscal foi entregue...cancelei o pedido

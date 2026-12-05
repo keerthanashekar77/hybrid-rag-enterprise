@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ed68fe5074b5593e90e3bc341f2d718
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom.
+
+REVIEW COMMENT:
+Recomendo, gostei da toalha, e a entrega foi feita antes do prazo.

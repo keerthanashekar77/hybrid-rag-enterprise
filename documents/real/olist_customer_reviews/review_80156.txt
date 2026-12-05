@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9843bbe46c6789de67e9b2ca521d5d2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Duvidosa
+
+REVIEW COMMENT:
+Gostaria de receber meu produto, que segundo o correios o carteiro não foi recebido, a inconsistência dessa afirmação é que estive presente e alerta em casa esse tempo todo.

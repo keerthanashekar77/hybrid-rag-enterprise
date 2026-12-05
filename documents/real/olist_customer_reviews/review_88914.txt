@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f2f7e210f5079ed1f797cb4aed6dfbc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Poderia ser mais fácil colocar os fios na base, pois é necessário muito "jeitinho" e força, no entanto, o produto atende.

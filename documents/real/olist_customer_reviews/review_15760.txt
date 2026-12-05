@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3890fcf8a1670d214325e87baaa8c526
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+ÓTIMA LOJA
+
+REVIEW COMMENT:
+Recebido 14 dias antes do prazo.

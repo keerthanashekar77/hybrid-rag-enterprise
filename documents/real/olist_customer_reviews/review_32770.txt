@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: affeacf7cc639bfc67240a58cd12e3e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente trabalho
+
+REVIEW COMMENT:
+Meu marido compro pensando que era o par mas ele viu que Ele estava errado

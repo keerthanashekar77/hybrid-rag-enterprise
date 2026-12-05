@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b53182a21556b268f4379515546be86e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto! Produto de ótima qualidade, material bom, bem feito e cor muito bonita! E a entrega como sempre dentro do prazo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b77e196ee314322dcec6124fa3e38b6b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A boneca
+
+REVIEW COMMENT:
+A boneca não é igual a imagem que está no site, por isso fiquei bem desapontado, pois sempre que comprei algumas coisas por esse site eram bem atendidas

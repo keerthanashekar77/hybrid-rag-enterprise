@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 323c0a5365ebdafdd12959475e60b057
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto é mt bom mas so chegou um cubo o 2x2x2, o outro cubo maior o 4x4x4 nao chegou

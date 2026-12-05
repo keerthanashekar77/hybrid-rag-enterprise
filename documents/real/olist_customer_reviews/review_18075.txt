@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2b896edca19480850fe442818d0b666
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto. Veio bem embalado. Chegou muito rápido. É maior do que eu esperava. Tem um tamanho muito bom. Bem bonita a lixeira.

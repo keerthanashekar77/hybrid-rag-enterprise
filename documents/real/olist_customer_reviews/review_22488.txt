@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17bb28a9cd402cfee5ff64208ba89ade
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei o produto
+
+REVIEW COMMENT:
+Gostei muito da minha capa de poltrona, e estou muito satisfeita com a agilidade, foi entregue bem antes do prazo previsto. Recomendo.

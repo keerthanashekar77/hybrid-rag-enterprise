@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c11daae957ee4447f2aa894fcdf28cac
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora tenha recebido corretamente acho que deveria ser mais rápido entre o pedido e entrega

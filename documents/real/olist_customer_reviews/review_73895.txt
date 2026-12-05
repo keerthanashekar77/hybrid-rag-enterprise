@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91663d2b599bc34de8a6c4993c5ffd0b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendar aos correios mais cuidado com os produtos pois o teclado chegou com um problema na parte superior direita .

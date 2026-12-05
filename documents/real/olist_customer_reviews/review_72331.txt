@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4f0e735d23a1ec6a012fb7769cb909f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loção Muito boa
+
+REVIEW COMMENT:
+Ótima loção para o corpo!

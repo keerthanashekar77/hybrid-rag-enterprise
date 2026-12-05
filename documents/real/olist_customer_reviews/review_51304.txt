@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdab66293e2e4ea2b956d8016c5ad97d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Site claro e objetivo, comprometimento com o cliente, prazo de entrega superou a data proposta.

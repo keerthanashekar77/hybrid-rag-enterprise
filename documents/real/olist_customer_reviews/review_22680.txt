@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9ad04772c6cf0d63efb9444ea80bbaa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa do relógio que comprei se desintegrou na minha mão ao abri-la.
+Enviei por correio hoje para a loja fazer a troca.

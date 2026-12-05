@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef759931a1e239c554b2d2a25957e7cd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega em dia diferente
+
+REVIEW COMMENT:
+Fiz o pedido de duas caixas de lente, sendo que recebi em dia diferente, causando um estresse desnecessário. Apesar disso os produtos chegaram corretos e dentro do prazo.

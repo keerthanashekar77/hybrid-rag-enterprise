@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6499996b16da6981a7bb82d562d6c4b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+produto chegou antes do prazo, e é excelente para quem tem pouco espaço pois ele da para guardar enrolado

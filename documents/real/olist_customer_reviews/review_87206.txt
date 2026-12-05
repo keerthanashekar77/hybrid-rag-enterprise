@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa1bc00c5ff3bb7e0f2de96d76e2ee05
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não é igual a foto e a entrega não foi feita conforme combinado, tendo eu que retirar em uma agência. O mais está tudo bem.

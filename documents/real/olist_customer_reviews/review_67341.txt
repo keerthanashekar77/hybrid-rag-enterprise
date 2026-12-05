@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dd157f9e9b6d962be4a88d78a5c1d45
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima compra, apesar de que, se a Brastemp fizesse uma máquina boa, não haveria necessidade de comprar outra tampa...

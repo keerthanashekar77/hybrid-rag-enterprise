@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36108669803b643f152340b95c2220bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Chegou faltando 
+
+REVIEW COMMENT:
+Comprei dois, paguei por dois e só recebi um

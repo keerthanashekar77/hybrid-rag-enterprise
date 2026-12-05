@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc8a41c3b06bd915d57fcd0e89973744
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregue antes do previsto, produto conforme o anuncio, a unica coisa que deixou a desejar foi a forma de embalagem para envio. Pois veio dentro de um envelope, sem nenhuma proteção.

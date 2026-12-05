@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 776ad95dfcf33ceaf3651251cc75e020
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+sempre cumprindo prazos
+
+REVIEW COMMENT:
+Entrega sempre rápida e certa.

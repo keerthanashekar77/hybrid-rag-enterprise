@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f265f016642c24f79e490f7d201b7e36
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito rapido
+
+REVIEW COMMENT:
+Esta loja é muito boa nota 1000

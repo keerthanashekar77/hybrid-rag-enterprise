@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76b3916173a86a399841b62399174b10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noite! Quero que vocês entrem em contato comigo.Chegou uma cadeira num dia e ontem chegou outra .Deve ter algum erro

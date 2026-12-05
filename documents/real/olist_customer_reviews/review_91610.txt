@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 11156cbbd16c21d0f876588915098a28
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tentativa de golpe.
+
+REVIEW COMMENT:
+Fiz a compra de dois rolos de filamentos 3D e me enviaram apenas um. A mercadoria foi paga e não recebi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acbd43df296646b7b242d1e25b18a646
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou produto
+
+REVIEW COMMENT:
+Em meu pedido constam 02 itens, porém recebemos apenas 01 item. Preciso da posição de entrega do item: Toner Hp Cf283a 83a Preto Original.

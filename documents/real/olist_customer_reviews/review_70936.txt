@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe81190c131e3502197b1a4445343380
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo a loja 
+
+REVIEW COMMENT:
+Preço muito convidativo, entrega no prazo,produto bem embalado, mas deveria haver mais cuidado na embalagem, produto veio solto na caixa, poderia vir com protetores para evitar danos, que não houveram

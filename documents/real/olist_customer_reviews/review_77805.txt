@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c69e7e591d11462c6a11215e52c4329b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+supriu as expectativas 
+
+REVIEW COMMENT:
+as aves responderam muito bem com o produto.

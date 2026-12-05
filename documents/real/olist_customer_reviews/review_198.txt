@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22613579f7d11cc59c4347526fc3c79e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que rastreando o produto devia ser melhor e mais preciso, mas no geral foi uma ótima experiência

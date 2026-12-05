@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b62f3ef255e276bf8564f8061361886
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A bolsa de cozimento rápido não foi entregue e no site consta q foi enviado os dois produtos!

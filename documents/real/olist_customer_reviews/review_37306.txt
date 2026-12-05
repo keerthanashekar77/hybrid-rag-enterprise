@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ddce686be2661872d8a63788bd96cbe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cadeira veio faltando peças, parafusos do acento e tampinhas dos tubos laterais.

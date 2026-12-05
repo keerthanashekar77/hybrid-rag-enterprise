@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c0fd29e6a54b2331357d1cdc6ccc375
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cadeira
+
+REVIEW COMMENT:
+Excelente qualidade do serviço e produto

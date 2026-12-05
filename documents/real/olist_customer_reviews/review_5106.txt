@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ccac061be472c84db514aca9acd26e0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora eu tenha comprado o produto errado, ele foi entregue antes do prazo e em perfeito estado

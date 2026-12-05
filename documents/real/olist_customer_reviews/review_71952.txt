@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82b2afa9de6b8380c015e7281c3af763
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+sandalia hurkus
+
+REVIEW COMMENT:

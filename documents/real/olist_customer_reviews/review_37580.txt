@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d7d60b10ba4b43cf6f6d5df2e933f67
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+muito caro, e mesmo comprando mais itens, vai ficando mais caro...

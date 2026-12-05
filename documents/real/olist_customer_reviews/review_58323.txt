@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a46c264be2fad6d10c5a7362d8cc2ff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo e rápido 
+
+REVIEW COMMENT:
+Produto de ótima qualidade e entrega super rápido. #AquiÉGaloPorra

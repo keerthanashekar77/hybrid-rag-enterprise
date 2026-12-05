@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 687c2552711e443577a0960e9dd5cb4d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Todas as vezes que comprei no baratheon fui surpreendida pela rapidez na entrega, sempre chega antes do prazo. Isso sem falar na qualidade dos produtos... Me sinto super feliz em ser cliente de vcs.

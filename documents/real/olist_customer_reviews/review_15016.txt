@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c2fa2bcaa76535eee600e20477b4abf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sim!
+
+REVIEW COMMENT:
+Muito bom.

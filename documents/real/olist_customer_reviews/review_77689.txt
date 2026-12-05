@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d5b9f995250ca7846c437a641ed99aa
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Aguardando a entrega...
+
+REVIEW COMMENT:
+Compra realizada pela internet via Lojas lannister em 03/07/2018. A própria LA enviou-me mensagem hoje, 09/07/2018 perguntando-me se já recebi a compra. Estranha pergunta, não monitoram a entrega?

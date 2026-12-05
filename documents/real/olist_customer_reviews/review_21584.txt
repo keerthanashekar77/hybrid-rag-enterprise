@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 999b6fc072d02a9342c9e2d8ec687ab2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achava que poderia ser um produto com uma certa qualidade melhor, mas é muito instável, não passando muita confiança para deixa o notebook .

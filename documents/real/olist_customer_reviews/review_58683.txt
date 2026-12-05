@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03b936f126145f2bb36600400aedb13a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto comprado e não entregue no prazo. O fornecedor não deu satisfação a respeito do atraso.

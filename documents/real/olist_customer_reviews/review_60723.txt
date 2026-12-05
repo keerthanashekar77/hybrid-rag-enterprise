@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89c88883c8357590eb4ba9775221fa85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi a mercadoria dentro do prazo estipulado e em perfeitas condições. Feita a troca com sucesso.

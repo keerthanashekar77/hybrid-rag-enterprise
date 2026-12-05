@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f9c0ca2b7837ae6d1c8fa78e9b8e139
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Preciso de retorno 
+
+REVIEW COMMENT:
+Preciso fazer o cancelamento dessa compra pois até agora nada foi entregue

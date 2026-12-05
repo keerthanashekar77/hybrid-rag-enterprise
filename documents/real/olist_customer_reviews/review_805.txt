@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa31e416f67318939922854f9af2b087
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo a todos.otima.
+
+REVIEW COMMENT:

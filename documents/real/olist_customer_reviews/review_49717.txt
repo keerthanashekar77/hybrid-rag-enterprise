@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7db4fb166f6ce2f0c77657c4c78683d9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+onde eu moro os Correios sempre fala que zona de risco,isso atrapalha muito a entrega de qq produto. 
+o prazo era pro dia 27/12,se não fosse por isso tinha chegado bem antes.

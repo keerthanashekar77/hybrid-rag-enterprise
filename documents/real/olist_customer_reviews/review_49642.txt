@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b1c6eb00f599c2ea1d21e446cd60efa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com detalhes no inox, arranhado, solda mal feita e sinais de ferrigem

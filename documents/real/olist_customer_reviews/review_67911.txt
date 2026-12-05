@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c734449f0a8246894a537f0d4355dc8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto , divisórias
+
+REVIEW COMMENT:
+O produto é bom, mas no anúncio não constam as medidas o que é muito importante pra se fazer um investimento dessa ordem! Arrisquei e é comprei mesmo sem ter as medidas mas foi um risco desnecessário

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d53a5c7f5b9c8a011c50a20c35cf7e9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A arara é de qualidade ruim, fragil o que fez com que o mesmo ja chegasse quebrada

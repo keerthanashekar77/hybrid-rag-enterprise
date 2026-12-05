@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1b97f7eccbf23999b9ab8845ea122ca
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cartuchos HP
+
+REVIEW COMMENT:
+Os produtos chegaram no prazo previsto, na embalagem original e bem acondicionados.

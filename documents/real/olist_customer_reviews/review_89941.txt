@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23d5d28c2bf332ea0034ec9ec17437f9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto em fase de teste
+
+REVIEW COMMENT:
+Comprei este produto para dar um gás a mais nos treinos. Ainda estou testando mas o sabor é agradável e não é muito doce. Ele dissolve bem. Não use anabolizantes. Preserve sua saúde com inteligência!

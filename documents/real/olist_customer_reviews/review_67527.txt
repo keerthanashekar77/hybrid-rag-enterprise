@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 427d0f687214f83a79eb0b0d33d32d28
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota mil 
+
+REVIEW COMMENT:
+Eu sempre admirei a empresa de vocês sempre compro aí o caro é só o frete.
+Um abraço

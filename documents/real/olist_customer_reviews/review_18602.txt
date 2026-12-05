@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8784fd2fe0b3a9135334c0e4cc81b1f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Toalhas de má qualidade 
+
+REVIEW COMMENT:
+Bom dia , as toalhas são de ma qualidade super finas , parece ate mais pano de chão.

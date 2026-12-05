@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eed7032833c20585a8c215c9e45e6362
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei desse modelo. Tem a vantagem de usar pilhas ao invés de bateria interna, o que facilita a troca quando necessário. As baterias internas custam 1/3 do valor do aparelho.

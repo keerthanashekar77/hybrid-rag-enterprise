@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b664e80ddc573f779bc4b33c7a457ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Paguei frete em vão
+
+REVIEW COMMENT:
+Paguei frete para que o produto fosse entregue e tive que retirar na agência do Correio!

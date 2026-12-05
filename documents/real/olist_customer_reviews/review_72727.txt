@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c57edd0a24c02e38a5f007804662589b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei duas e so foi entregue uma.
+Ainda estou aguardando a solução do problema pq eu paguei por duas e so recebi uma.

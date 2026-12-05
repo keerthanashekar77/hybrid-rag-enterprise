@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fbf5baa345604aa56a1e8a510eafd49
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A previsão seria para o dia 5, mas temos que dar um desconto por causa dos correios.

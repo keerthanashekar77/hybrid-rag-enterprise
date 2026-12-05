@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a29e1c93ee597410428699bb1e339edb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não entregaram o produto que comprei. Entregaram outro de outro modelo, o que não me serve

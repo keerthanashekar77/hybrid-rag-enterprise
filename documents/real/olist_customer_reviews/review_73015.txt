@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f38a6dc0f541c9dff3f0c72009f2976d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Nao recebi o produto, recebi um e mail informando que foi roubado o produto.

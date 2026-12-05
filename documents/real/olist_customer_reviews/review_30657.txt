@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb589c751e6f002a96214f3a5c9284d4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O forro interno é frágil e todo manchado de tinta o suporte de controle tem grandes falhas na pintura interna

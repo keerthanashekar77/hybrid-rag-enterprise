@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a8ff2c8a82c73abed3c70e90953f0b2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega no prazo, mas não serviu para o meu Carro uma Zafira Expression automática, não lê praticamente nada.

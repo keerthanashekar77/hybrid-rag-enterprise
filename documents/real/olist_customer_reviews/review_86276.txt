@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a23fc2b3af4f1a48e6105fb5dd8d1348
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único detalhe é que a etiqueta que deveria marcar o meio do tecido está no lugar errado. Mas o produto atende às expectativas

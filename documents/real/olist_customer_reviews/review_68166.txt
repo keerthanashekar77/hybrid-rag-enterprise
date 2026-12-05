@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 612369de035e9ef7674cb2af64987979
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+exelente
+
+REVIEW COMMENT:
+chegou antes da data prevista adorei. iraci

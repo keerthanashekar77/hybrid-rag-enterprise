@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2660e4e0c99dc944d9935e3b8781d81b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema foi que me cobraram um frete absurdo, para não entregarem na minha residência.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ea599036acba8c4d180c9e2bedc6e9f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+questionamento
+
+REVIEW COMMENT:
+Achei o material muito fraquinho... Precisava caprichar mais!

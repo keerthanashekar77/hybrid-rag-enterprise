@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca29aec188eb04a764fce98c6f69232c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bons produtos, preços razoáveis, contudo o rastreamento do pedido é completamente ineficiente.

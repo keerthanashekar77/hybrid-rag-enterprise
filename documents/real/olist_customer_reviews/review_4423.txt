@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ed6d545d159bc1c0786d83a66c1cd03
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otmo vendor
+
+REVIEW COMMENT:
+Vou comprar mais melhor daqui eu esperava

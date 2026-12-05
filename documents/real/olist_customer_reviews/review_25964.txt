@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d34e2eec4245acada65a41a949f2568
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi apenas 1
+
+REVIEW COMMENT:
+Comprei 2 e recebi apenas 1 unidade do produto. Não veio nenhum comunicado ou justificativa. Aguardo regularização da situação.

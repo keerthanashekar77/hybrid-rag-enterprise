@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43e99f3020b420b8aff15449ff4f7561
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular 
+
+REVIEW COMMENT:
+O prazo não foi cumprido

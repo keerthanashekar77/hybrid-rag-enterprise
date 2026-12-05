@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8f1e6bc58ce50eb224d5ea7408a88c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demoro, esta aida na estr
+
+REVIEW COMMENT:
+demora, paguei um absurdo no frete ainda não chego, eu reclamei para correio para a lojas amiricanas, o correio falo q não pode faser bada q eu tenho q esperar, ja passo do prazo de entrega

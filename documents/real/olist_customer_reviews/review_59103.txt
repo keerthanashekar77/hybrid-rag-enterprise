@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74fd22110fce99b893b31cada7e2c3e8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue dentro do prazo, mas o produto que recebi não foi da cor que pedi. Como veio preto, nem me incomodei em reclamar, ia dar muito trabalho. Acabei ficando.

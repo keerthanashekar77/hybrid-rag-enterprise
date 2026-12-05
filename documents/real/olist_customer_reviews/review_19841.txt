@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf17fd8b07b3f141a06b72954410e285
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto em falta
+
+REVIEW COMMENT:
+Produto estava em falta no estoque e a empresa não checou.

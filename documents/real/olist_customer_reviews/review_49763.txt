@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28fef81ab1df2696fb04a5353d4ad79b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega parcial
+
+REVIEW COMMENT:
+A entrega do suporte foi ótima, muito rápida, pena que a TV ainda não foi entregue e eu não tenho o que fazer com o suporte sem a TV. Espero que nas próximas compras entreguem tudo junto

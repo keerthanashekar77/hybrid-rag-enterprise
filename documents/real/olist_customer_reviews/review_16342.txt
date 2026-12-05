@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43bf8ef114cb9b805735d15447abbc94
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Super recomendo 
+
+REVIEW COMMENT:
+Ótimo produto! Atendeu as minhas expectativas! Os tamanhos excelentes! Gostei da vedação!

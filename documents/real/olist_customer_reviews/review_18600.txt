@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7a6299376c602638dba07921850c6b8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Utilizei no capacete e eliminou o cheiro de suor.
+Compra entregue em 2 dias - muito eficiente quando não utilizado os correios!!!

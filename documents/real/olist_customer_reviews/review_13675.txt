@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bbd319ae8e4b461016cbc0387ff87649
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atende as maiorias das configurações originais, sendo que a função memória não funciona como deveria.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2ac7b0754b724547abf07a172a45bf4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não chegou 
+
+REVIEW COMMENT:
+Eu pedi dois kit e só chegou apenas um o outro não chegou

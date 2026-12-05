@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cecd9c6ae9fe969cdedf8c252eeaac73
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de compromisso em todos os sentidos, que não pode ocorrer numa venda.

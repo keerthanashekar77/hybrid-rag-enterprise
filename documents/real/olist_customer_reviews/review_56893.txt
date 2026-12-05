@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06a02b60d897c8f12fb3287e9de120e3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O produto tem um pequeno defeito e eu solicitei a troca. Estou aguardando instruções.

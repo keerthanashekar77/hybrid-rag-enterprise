@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af9c76f5f4f218b688c4e235dc38723d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfação parcial
+
+REVIEW COMMENT:
+Por enquanto recebi apenas um dos produtos, o soquete. O pendente aramado duplo diamante não chegou e consta como entregue.

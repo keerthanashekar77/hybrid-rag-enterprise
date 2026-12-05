@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a3aa58325fd4e7edf1cc7f07edc063a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de saber se o produto que está escrito anti frizz é o mesmo que reduz o volume ou seja a química de alisamento?
+Aguardo breve retorno

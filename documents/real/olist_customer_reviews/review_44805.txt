@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ab0be5175c93d7e68f1d91459183a87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O controle é paralelo. Não vem com a marca da SEMP-TOSHIBA, mais o importante é que funciona.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c17c523dc7daa9cfdfb327f119179a4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+Os frascos do produto vieram com manchas escuras, com uma apresentação de falta de cuidado no armazenamento.

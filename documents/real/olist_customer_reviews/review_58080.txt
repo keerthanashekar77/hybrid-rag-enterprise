@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a33eef69ed2fbfe4d2ef90f288fb9c8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um Playstation 2 em 2018! Sinceramente não acreditava que receberia o aparelho novo, mas para minha surpresa é zero! A unica coisa que não gostei foi o controle que veio, não é original.

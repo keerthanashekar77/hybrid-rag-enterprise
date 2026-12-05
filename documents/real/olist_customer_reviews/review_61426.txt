@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68abcdb32d1d556523e070ecf312b7d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregue
+
+REVIEW COMMENT:
+não recebi...paguei o frete p chegar em casa e nao pra eu ir no correio retirar ...

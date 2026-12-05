@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4e6c7d5fa7585017ea3c7bdaa32a956
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Execente atendimento 
+
+REVIEW COMMENT:
+Pedido chegou antes do previsto. A postagem foi imediata. E o produto de ótima qualidade. Parabéns pelo atendimento!!

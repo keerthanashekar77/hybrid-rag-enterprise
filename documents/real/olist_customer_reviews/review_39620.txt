@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d0ef3c8cc6b6399e18942b77559dceb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto
+
+REVIEW COMMENT:
+Não entendi, o pedido foi de três unidades, e veio apenas uma. Gostaria de uma explicação, ou o dinheiro de volta. Ainda recomento a loja porque foi a primeira vez que isso aconteceu. Obrigado.

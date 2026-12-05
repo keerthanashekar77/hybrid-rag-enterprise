@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df81dcb40098fb783a6525fa2f868bc9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao posso avaliar ainda 
+
+REVIEW COMMENT:
+Ate agora nao chegou nada , nao posso avaliar

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a5f3655d1d2c0a31d9ad1eee421ce81
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sou cliente e essa é a primeira vez que houve problemas, até o momento não recebi a mercadoria.
+Aguardo retorno urgente!!

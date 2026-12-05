@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0487b772aa23074a39079a6967041b72
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parece estar tudo correto
+
+REVIEW COMMENT:
+Não usei o machado ainda, mas parece em ordem e a entrega foi rápida.

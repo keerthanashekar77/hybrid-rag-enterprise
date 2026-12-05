@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed4116f3f55e67e9a26b9f1891ba2497
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Recebi com 1 dia de atraso, mas fiquei satisfeita com o produto.

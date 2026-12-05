@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e68452f95dc9b23ff16c3ed8ca0275ac
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido foi entregue parcialmente. Veio a Castanha da índia, mas faltou a Moringa.

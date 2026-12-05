@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 986dae5bc78169ebbf74f5d5f79924ff
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Por favor preciso que resolva meu problema pq gosto muito dessa loja mais meu pedido veio errado

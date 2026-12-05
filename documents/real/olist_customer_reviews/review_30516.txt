@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1d16d2238787555fb7bed98f8fbd99d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Muito bom, mesmo com a greve, produto foi entregue antes do prazo.

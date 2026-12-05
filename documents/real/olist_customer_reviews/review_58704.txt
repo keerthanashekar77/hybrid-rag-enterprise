@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53e2d02e35bbcf2deb23911e2d791dbb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Está faltando uma cadeira
+
+REVIEW COMMENT:
+Não recomendo, além da demora para entregar, chegou apenas uma cadeira, sendo que foi paga 2. 
+Gostaria de saber, se posso abrir um processo, ou irão enviar a outra cadeira?

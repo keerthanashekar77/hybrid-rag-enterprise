@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f6a5335ecf1406eea5f2cccc0c5946f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O mosquiteiro é diferente do que eu comprei. A ilustração mostra a peça com aro de diâmetro maior e com o tecido bem franzido. O que recebi é como um funil. Detestei.

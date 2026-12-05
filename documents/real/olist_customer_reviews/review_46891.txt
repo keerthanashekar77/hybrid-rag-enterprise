@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4841e5f06a8d3ab2f2bea2ad95c38e7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nada eficiente.
+
+REVIEW COMMENT:
+Olha talvez vcs precisem de um chat pois émuito dificil fazer troca site e também por tel esperei mais de 25 minutos e desisti . nao gostei seus canais de comunicação nao é eficiente. Na compra sem pr

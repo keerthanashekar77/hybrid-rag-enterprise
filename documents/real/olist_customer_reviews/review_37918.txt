@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba4c51e2b3f76361019f66b1295f2593
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo.
+
+REVIEW COMMENT:
+Produto de qualidade conforme o anunciado. O pedido foi entregue 15 dias antes da data inicial, uma maravilha.

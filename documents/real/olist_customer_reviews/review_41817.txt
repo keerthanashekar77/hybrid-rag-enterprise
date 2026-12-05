@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79ec7fcffa4121dbb55b945aee306e12
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu cancelei o pedido por me avisarem que nao tinha o produto que eu queria, dizendo ter saido de linha apesar de o produto estar disponivel no site! Ja se passou 1 mes a ainda nao estornaram o valor .

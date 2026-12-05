@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95781e5f0d6c976b1d32e609be9c4acb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega não realizada
+
+REVIEW COMMENT:
+Comprei três unidades do extensor VGA e só me foi entregue uma. Não recebo resposta dos meus questionamentos e não recebi a nota fiscal

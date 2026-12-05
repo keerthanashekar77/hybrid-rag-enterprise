@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9aef39ca580c8bf9b2bc2e2927ee47f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Queria meu pedido conforme ilustrado na figura para mim viria a torneira elétrica conforme a ilustração......

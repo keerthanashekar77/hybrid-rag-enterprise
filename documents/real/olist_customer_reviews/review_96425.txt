@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b86cadfb9d8fe2a3eba84001de30fec2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Agradeço a atenção e o cuidado com minha compra. Produto muito bem embalado.

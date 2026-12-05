@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fc0077c7ba092d24743a55d05cad3fa
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou avaliando com 2 estrelas pois o produto veio com problema na palmilha.
+Estou aguardando contato do fornecedor para efetuar a troca.

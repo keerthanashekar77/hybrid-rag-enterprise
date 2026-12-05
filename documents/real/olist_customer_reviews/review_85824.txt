@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68e4d20e5dcfc99ff04c7fc1ddc60c65
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi bem rápida, recomendo a loja, já o produto, apesar de já ter visto alguns do tipo nas lojas, pelo menos o meu não inclina muito bem o puxador, não achei tão bom.

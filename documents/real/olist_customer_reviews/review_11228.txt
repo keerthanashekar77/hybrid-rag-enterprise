@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81c53fd7fc60655da24e455974b880ce
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Arrependimento 
+
+REVIEW COMMENT:
+Não deveria ter comprado

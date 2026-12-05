@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7954d26fa0d387724ccb30d846ebbd9f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Bom dia!
+Adquiri 2 cartões e só recebi 1.
+Como devo proceder para receber o outro?
+Lembrando que solicitei dois de 2 gigas e veio 1 de 4 gigas, não foi o que pedi.

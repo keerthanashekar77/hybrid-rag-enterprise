@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcb6134869795ad066027719f33af2d7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto que eu havia vizualizado e pedido ele não tinha elástico na barra e o que recebi tm elastico na barra

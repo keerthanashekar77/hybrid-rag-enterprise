@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d6127ca58b32bb6c99618d9a034d216
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não consegui rastrear o produto pelo link dos correios. Mas chegou no prazo, tudo ok

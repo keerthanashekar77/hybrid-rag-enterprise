@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66fda4a54fb43b9ec8ef4e032eaa7e54
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Diferentemente das Lojas lannister, essa empresa, mesmo entregando exatamente no dia estipulado, demora na entrega.

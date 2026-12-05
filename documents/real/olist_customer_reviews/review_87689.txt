@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0231f6b89e5798ff6c0dfb1e18a94da9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhosa a qualidade
+
+REVIEW COMMENT:
+Muito boa a cadeira, ótima qualidade,e clara a explicação pra montagem.

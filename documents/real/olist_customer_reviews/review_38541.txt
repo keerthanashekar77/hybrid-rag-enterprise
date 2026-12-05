@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a49703fda0b42ab0a87e062624ea2f43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado
+
+REVIEW COMMENT:
+A embalagem do perfume é original, mas a essência não. Uso o Vezzo a mais de 10 anos. O produto que recebi é pirata. Vou atrás dos meus direitos de consumidora. Quero o perfume certo ou meu dinheiro.

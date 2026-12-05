@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ecd7af8497c9aeba11b9f0c79c0b466
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu rastreei o produto e esta dando que tá com "dificuldade na entrega". eu queria saber se eu vou ter que buscar o produto em alguma agência de correios ou o produto será entregue na minha residência?

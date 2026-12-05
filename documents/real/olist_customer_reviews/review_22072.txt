@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf08f889cfc7f4e20d52cf7c6828eeee
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto diferente do anun
+
+REVIEW COMMENT:
+Efetuei a compra de um relógio Cássio, de acordo com a descrição do produto e a foto, porem o relógio que chegou é completamente diferente do que eu efetuei a compra. Achei falta de respeito comigo.

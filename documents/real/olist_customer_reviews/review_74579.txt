@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0f7769c320fd4c1900add6490eab094
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recebi produto diverso 
+
+REVIEW COMMENT:
+Comprei um relógio e veio o modelo diferente do qual solicitei

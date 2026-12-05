@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33dea0203a24cd38fb9a7f8ee4bbe0ee
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto divergente 
+
+REVIEW COMMENT:
+Comprei por um capacete no tamanho G, claramente especificado no anúncio. No entanto me enviaram o tamanho M, sem ao menos ser questionado se atenderia às minhas necessidades.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57c432fd96e9d52639f048eb1b2a5b10
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+atraso
+
+REVIEW COMMENT:
+comprei kit de berco a mais de um mes e ainda nao foi entregue

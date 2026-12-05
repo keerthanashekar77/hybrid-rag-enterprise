@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9aefa5d4ccd369c783f5121e069a470
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+produto fraco 
+
+REVIEW COMMENT:
+quanto ao site não tenho o que questionar! sempre cumprem super o combinado ... recomendo sempre! mas o produto é fraco..

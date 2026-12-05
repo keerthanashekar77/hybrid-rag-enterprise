@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9292f2ff747a4f8c6580fc8377bb1c8b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Apesar da demora na entrega. No mais foi tudo bem.

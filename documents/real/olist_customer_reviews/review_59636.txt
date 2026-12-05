@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae0913baa54f18027667d8049c36fde2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A barraca veio com falhas na costura. Dei uma estrela porque não envia se não der nenhuma

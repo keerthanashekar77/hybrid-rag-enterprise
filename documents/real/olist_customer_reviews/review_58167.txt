@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f1e6c8280634faf3e57ac93f781b98b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lâmpada com iluminação correspondente a mais ou menos uma lâmpada de 50W e qualidade do som razoável.Ponto muito negativo-controle remoto não funcionou,precisei por bateria nova e mesmo assim falha

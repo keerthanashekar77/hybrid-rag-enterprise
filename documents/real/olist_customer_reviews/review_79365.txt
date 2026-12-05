@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1a9a4e68f9e918e0b27952d64dc51f8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou como o esperado mais no decorrer da entrega meu produto veio amassado e caixa rasgada... sei que a culpa fio dos correios.

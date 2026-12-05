@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c87d7e874618030c19e7e58d04556a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Devolução 
+
+REVIEW COMMENT:
+Quero devolver, pedi branco com rosas vermelhas, venho bege e é diferente da foto.

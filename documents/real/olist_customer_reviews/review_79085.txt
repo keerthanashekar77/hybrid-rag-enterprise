@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ed2e5fe2d054f1c4ee480ecc657f995
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quero parabenizar a loja inclusive por ter entregue o produto muito antes do prazo informado. Obrigada.

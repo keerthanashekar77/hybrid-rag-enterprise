@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60dc36170c9cc8c0215fafa26627670f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ultrabook muito bom, rápido e bonito... E lannister como sempre entregando antes do prazo!

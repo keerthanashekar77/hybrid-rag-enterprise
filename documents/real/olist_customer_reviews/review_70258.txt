@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e68e57b1d59b0b5e5f9c13701af153e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Recebimento rápido porém a embalagem chegou toda amassada esse foi o unico problema e nao veio especificando a garantia do é equipamento

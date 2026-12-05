@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8df707012e98bba020753efdaca3fef4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+eu tinha aberto a reclamação solicitando o reenvio ontem e durante a tarde aconteceu
+
+grato

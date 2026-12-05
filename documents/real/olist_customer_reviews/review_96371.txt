@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b8745ddd6a7e93533359bb9e6bc91f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O CD que acompanha o produto contém um driver desatualizado apenas para sistema 32 bits. Gastei horas procurando na internet um driver compatível para sistema 64 bits. Um absurdo.

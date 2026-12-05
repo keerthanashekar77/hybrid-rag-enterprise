@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6cd41298d06413e39c491540baf2745
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Passado o prazo para recebimento contratado, ainda não recebi meu produto.
+Sei que estamos passando por uma greve dos Correios, mas outras compras chegaram com atraso e esta NÃO CHEGOU!

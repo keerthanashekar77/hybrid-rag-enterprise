@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a56858987ef5c87519d953a5b32ba118
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Devolução
+
+REVIEW COMMENT:
+Quero devolver e ter meu reembolso

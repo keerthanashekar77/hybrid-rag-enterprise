@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b46cf2034656db4fdaa0cb0c403edf04
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O meu produto veio com uma marca diferente!! Mas vou avaliar as características pra ver se supre o outro!!

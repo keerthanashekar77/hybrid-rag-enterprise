@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72ee4a26e767e55282ac10e63c7b1227
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa compra!
+
+REVIEW COMMENT:
+Comprei a cada de pneu. Chegou conforme combinado, no prazo. Tudo certo. Recomendo.

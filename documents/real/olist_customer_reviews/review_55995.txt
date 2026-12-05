@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 499798fd04e5748ac54b4456d1b7995c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+entrega no prazo tudo ok ,meu filho amou ,o único problema foi que paguei frete e tive que buscar na agência do correio ,uma dica contratem outra transportadora ,pq o correio só quer ficar com ofrete

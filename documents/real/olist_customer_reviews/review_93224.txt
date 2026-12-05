@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e71c6639efc622b22bea76bc198841e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o pedido todo
+
+REVIEW COMMENT:
+Boa noite
+Recebi duas das três luminárias que adquiri.
+Favor responder urgente aonde está a terceira. Recebi dois pacotes dos Correios.
+Grata

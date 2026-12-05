@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79c243f8bca755a9f830a8ad0dc780ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O mause recebido não chegou na caixa original do fabricante e em um plástico aberto.
+Demorou para chegar e não obtivemos resposta.
+Está em funcionamento e espero que seja original e não dê problema.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4729db51fa0b1eb9738b7bcbb3379d8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+em teste
+
+REVIEW COMMENT:
+Em relação à entrega ocorreu tudo certo, porém ainda preciso de alguns dias para dizer se realmente o efeito será positivo.

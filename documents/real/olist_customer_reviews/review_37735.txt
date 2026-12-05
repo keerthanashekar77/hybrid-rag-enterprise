@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b3283bced42ff1c70f94eb1736fdabc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+omprei 2 paguei 2 receb1 
+
+REVIEW COMMENT:
+boa tarde, efetuada a compra de 2 cartuchos, porém só recebemos 1. Já efetuei uma reclamação e nada foi feito.
+Favor verificar urgente, para que o pagamento não seja cancelado.

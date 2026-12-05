@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e497e633dd1b677fbebaaf15c973e903
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não foi melhor pois uma peça chegou avariada, o que muito provavelmente ocorreu durante o transporte...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2d12dd37eaef72ed7b1186b2edefbcd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Foto enganosa 
+
+REVIEW COMMENT:
+Foto muito diferente principalmente a graninha sintética muito rala...diferente da foto

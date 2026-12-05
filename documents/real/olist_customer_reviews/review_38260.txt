@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69051fe25e4f0ea3d9526680434bb1e9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+Produto muito bom, exatamente como imaginei. Prazo de entrega cumprido com antecipação. Problema de quantidade resolvido em prazo recorde. Parabéns lannister e Parceiros.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b522474ba0639dd0385e4918d46ddcba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Duas semanas após o prazo, o produto não foi entregue e nem o reembolso feito.

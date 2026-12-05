@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eea28d6b80e09bfb00dc1f0640d2de47
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Reclamação 
+
+REVIEW COMMENT:
+Este produto veio certo, mas comprei uma coifa e quero devolver e não estou conseguindo. Não estou tendo assistência

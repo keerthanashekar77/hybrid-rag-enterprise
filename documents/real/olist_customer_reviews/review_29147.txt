@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d70fd017aef831ae5be08b4a58ad57ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tenho comprado algumas vezes neste site e tenho recebido em perfeito estado e antes do tempo previsto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a125641d07db9def010cf07e54913fe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do produto ter chegado no prazo, as medidas não se adequaram ao que foi informado no site em "Dados Técnicos". O que era para decorar, simplesmente deixou o móvel ridículo. Vou devolver!

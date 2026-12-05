@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74df7f96ed0e23d9290b02f3534eb597
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Passou do prazo de entreg
+
+REVIEW COMMENT:
+Inrresponsabiliade, estou esperando um produto que o prazo era dia até dia 14, estou insatisfeita.

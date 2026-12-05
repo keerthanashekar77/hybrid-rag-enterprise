@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a5bab5fc9814b7cc524a323bd4e80b4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Razoavel
+
+REVIEW COMMENT:
+comprei tres produtos, paguei pelo frete de cada um deles e recebi apenas um em casa, os demais fui obrigada a buscar nos correios. Qual a lógica, mesmo vendedor e entregador, fretes individuais e um

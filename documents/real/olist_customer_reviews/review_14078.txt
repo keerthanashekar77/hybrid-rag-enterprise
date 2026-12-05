@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70ee39a40074e0c39dda6d286a77d5c5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+MÉDIO
+
+REVIEW COMMENT:
+Fiz a compra de 2 toner e foi entregue um de cada vez, porém na nota fiscal do 1° produto constava a entrega de 2 produtos, fiz até uma reclamação referente a produto não entregue. Favor pedir atenção

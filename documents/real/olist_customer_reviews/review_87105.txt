@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a062c240bb299fa3f0ce55cf05ec8390
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Bons produtos até hoje todos os meus pedidos recebi dentro do prazo e atenderam as expectativas

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b1e6b2fd50454ea70f9e8f9b437d24d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao consigo contato com ninguem pra saber do meu produto. Também nao é real a informacao sobre o motivo da nao entrega do produto,mas nao consigo fazer a reclamacao.

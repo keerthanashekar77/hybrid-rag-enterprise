@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a00e73405373c561c9df18fa53fb1af2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O entregador dos Correios foi 2 X em casa no mesmo horário (horário do almoço do porteiro). Quando a pessoa não é encontrada num determinado horário, o ideal é fazer a segunda tentativa em outra hora.

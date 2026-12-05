@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43879d5f6ffdb1c8f3a9c4a4f2ffe548
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Faltando as peças Ripas
+
+REVIEW COMMENT:
+Prezados, veio tudo certo e bem rápido. Porém estão faltando as peças Ripas. Com quem eu posso entrar em contato para ser enviado à peça. No aguardo.

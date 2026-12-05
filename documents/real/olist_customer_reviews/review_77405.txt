@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29c5a7f7a7e0947fa6d28f355cd28c5f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendaria
+
+REVIEW COMMENT:
+O site é de confiança, por isso a compra. Mas imaginei pela imagem no site que o produto que comprei era maior, o que não é. Por isso solicitei a troca/vale. A entrega não foi no prazo devido a greve.

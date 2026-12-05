@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcb07b4577d1cb52bafc1b1b0c51c47e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+baixa qualidade
+
+REVIEW COMMENT:
+A parte da capa onde fica os botões de volume e liga/desliga acionam mais de um botão ao mesmo tempo.

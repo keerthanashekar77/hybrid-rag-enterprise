@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 234e664f4418bb97ea8f387244a9538f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Super recomendo. Fácil de usar, vem a bateria, é só plugar e usar. Recomemdo a todos!

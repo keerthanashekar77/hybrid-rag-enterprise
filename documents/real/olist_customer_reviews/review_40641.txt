@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd46ac8cf8a385a883f38119228c584e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Gostei bastante da película. Não é fácil achar película fosca hoje em dia. Geralmente só se encontra película de vidro.

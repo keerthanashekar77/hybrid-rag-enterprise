@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9272ebd4d3ac6aa5a0c21a6ea630574f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não foi entregado
+
+REVIEW COMMENT:
+A capa de colchão azul marinho não foi entregue e consta no site que foi entregue!!!
+Aguardo a capa de colchão solteiro azul marinho pois não veio e está constando que me entregaram!!!!!

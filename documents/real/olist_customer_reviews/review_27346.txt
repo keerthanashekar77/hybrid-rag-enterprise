@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9201f7a169a49789138b5f56b5190362
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+- mp3 player ok (entregue)
+- blend barba de respeito (Não foi entregue)

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bbcd5aaa84b5c7ef86c0a723182d7a3a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega eficiente....
+
+REVIEW COMMENT:
+muito eficiente...

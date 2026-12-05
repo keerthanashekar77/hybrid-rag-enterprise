@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05c852fbe20c108caf9f479633cbe088
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregaram
+
+REVIEW COMMENT:
+Comprei no dia 12/07 com previsão de entrega até 25/07.
+Estão querendo cancelar a compra agora e me informaram somente porque entrei em contato no dia 25, senão estaria esperando até agora. Lamentáve

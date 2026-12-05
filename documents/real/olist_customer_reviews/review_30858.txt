@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2b9d8d0e06e619181a4436475ca7943
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, peço que me ajude, pois na hora da entrega só entregaram 1 aparelho, e comprei 2, ja liguei varias vezes para o correio, mas eles nao atendem, por favor peço que me ajude.

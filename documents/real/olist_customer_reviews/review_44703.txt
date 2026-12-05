@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b38c1ea8a0202a0c367fa61b498b1749
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto que desejava. Estou no aguardo do reembolso. 
+O atendimento foi tão ruim, quem nem emitiram not

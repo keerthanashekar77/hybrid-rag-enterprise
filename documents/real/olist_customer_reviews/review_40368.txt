@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56069689ce24a3bafc1bcc3333744b24
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Errado
+
+REVIEW COMMENT:
+Olá, o meu produto chegou dia 31/08, mas ele veio errado, pedi um HD Externo da Western Digital Passport X 2tb e veio um inferior da Seagate, gostaria de saber como faço para trocar ou devolver, grata

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93bed0379e664bd3651c25c95358787b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi dentro do prazo, o carreador quando está em carga lenta dá somente 11,2v em vez de 13,8v conforme o produto informa, vou fazer mais testes.

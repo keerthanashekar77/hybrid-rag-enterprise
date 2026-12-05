@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c47b001496a3dc2f5a48534c4816adb8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Aguardando desfecho. 
+
+REVIEW COMMENT:
+Entendo que pode haver um lapso na hora da remessa, pois o produto veio na cor errada. Entretanto prefiro aguardar as providências para uma avaliação, pelo critério de comprometimento com o cliente.

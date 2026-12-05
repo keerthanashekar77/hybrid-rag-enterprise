@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 178d4631e2d802e398e7ad53d76744db
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A primeira data te entrega nao foi cumprida devido a um imprevisto no transporte. Mas isso acontece. A segunda data foi direitinho.

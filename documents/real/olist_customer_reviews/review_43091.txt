@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e662f080948818831b03ae9386ddab42
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu super recomendo baratheon é realmente um sait de confiança produtos em geral ótimo de boa qualidade o preço melhor ainda a entrega super rápido parabéns sou uma consumidora muito satisfeita.

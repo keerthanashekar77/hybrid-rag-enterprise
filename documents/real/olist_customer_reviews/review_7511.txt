@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca2bf936bb1f3bc31d83dd119beb1efc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor incorreta
+
+REVIEW COMMENT:
+Recebi o produto, mas com a cor incorreta da q pedi na hora da compra. Comprei cinza, recebi azul marinho.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba6f6f90eeff8fa9dd5b4ec6ed8196af
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima opção 
+
+REVIEW COMMENT:
+Ótima rede para levar ao parque, pena que não aguenta um casal, mas dá para tirar um lazer.

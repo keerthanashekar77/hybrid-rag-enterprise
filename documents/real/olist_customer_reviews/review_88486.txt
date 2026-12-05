@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f3094cb22de642bf0c70a450cdffbf3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom custo benefício 
+
+REVIEW COMMENT:
+Produto Bom,porém por falha minha não confirmei as medidas necessárias ;O tamanho menor seria melhor para as minhas necessidades (iluminação da bancada da pia)

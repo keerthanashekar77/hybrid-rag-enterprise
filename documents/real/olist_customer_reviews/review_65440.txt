@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 943f2c6249d63bbe967734f5ebaf0a07
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos vendidos através do stark são muito bons e sempre de qualidade.

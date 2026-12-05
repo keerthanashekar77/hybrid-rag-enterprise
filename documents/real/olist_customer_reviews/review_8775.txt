@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eda3cb37479a52de9848bfba4b805cdf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Odiei
+
+REVIEW COMMENT:
+O produto retornou para o vendedor e até hj n me deram satisfação... N consigo entrar em.contato com eles... Liguei nas lannister e me falaram q iam solicitar o reenvio do produto... Até hj nada...:(

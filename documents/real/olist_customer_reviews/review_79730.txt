@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d630523e4ead4d29e7dd497f1a47b90e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto nao foi entregue ainda. Por isso nao é possivel fazer uma avaliaçao adequada

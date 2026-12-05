@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 062682155c454b125c630e1deebff4ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Negativo
+
+REVIEW COMMENT:
+O produto realmente foi entregue no prazo, entretanto chegou todo quebrado creio que por causa do acondicionamento

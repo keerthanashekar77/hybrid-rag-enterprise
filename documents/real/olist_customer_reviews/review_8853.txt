@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63a2b4d7eada51b13286108f3dc29b3d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Panos de copa
+
+REVIEW COMMENT:

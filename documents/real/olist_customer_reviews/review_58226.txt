@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96ed1598c0605903e3a112a907f54700
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A vendedora foi super atenciosa, ligou para confirmar as medidas e enviou um email falando sobre o atraso na entrega pelos correios.
+Capa e galochas ótimas. Recomendo.

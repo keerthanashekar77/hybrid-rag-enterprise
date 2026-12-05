@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d27d803d3a838c539ffe76e3b74a5f41
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto que eu comprei não foi entregue, já reclamei e ainda não obtive resposta.

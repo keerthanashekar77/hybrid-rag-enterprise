@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dd8a69d1eb8ea62bdddc073c4e80ab1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+gostei
+
+REVIEW COMMENT:
+Gostei do produto apesar de que o tapete de grama é muito fraco

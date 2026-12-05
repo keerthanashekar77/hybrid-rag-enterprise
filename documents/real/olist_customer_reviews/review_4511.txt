@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2668da32aacf500cc535a4915f6efd91
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ocorre vazamento no encaixe da pistola de regulagem do jato, fator que causa desconforto.

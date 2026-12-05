@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 531694ee49280f6c3d2febd2c0f5334d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um dos produtos comprados não foi entregue mas consta no site como se houvesse sido entregue há dois dias.

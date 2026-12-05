@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 793353e9c611a9aab6769fecbc7c65fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo, bom material, funciona o "fast charge sem fio" quando usamos um adaptador próprio pra isso (a parte que liga na tomada precisa ter essa função). Prático p/levar na bolsa por ser pequeno e leve.

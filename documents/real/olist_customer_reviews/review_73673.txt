@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9750313e19b56a20442e1be8e9e9cf78
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os panos de pratos são lindos, só achei um pouco pequeno, mas é de qualidade.

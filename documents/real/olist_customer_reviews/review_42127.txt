@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4aa4c6a8e7b2646986b65117bf36e67f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só deveria cumprir com o que está no anuncio...
+Veio uma cor bem diferente do anuncio...

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 091c34308e51d6dff47fe839b7aebbd5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo a loja
+
+REVIEW COMMENT:

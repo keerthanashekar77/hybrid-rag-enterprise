@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 655e65fc77c14d8f715cf7f9684182b2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+veio conforme o pedido mais o pós venda não respondeu nenhuma das minhas perguntas

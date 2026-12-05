@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd292af3ab66211a8d6e0e7a1ca5b03e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que deveria emitir a NF de acordo com a loja fornecedora, toda vez que compramos no site da lannister vem o fornecedor e a NF veio com outro fornecedor, informar o fornecedor que ira faturar aNF

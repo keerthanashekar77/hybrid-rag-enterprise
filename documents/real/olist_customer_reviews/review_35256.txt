@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f039c377ad805f38658f64f2102c992
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente compra
+
+REVIEW COMMENT:
+As folhas da planta de ótima qualidade e o caule também perfeito. Excelente produto. Bem embalado e chegou bem antes do prazo. Compra super recomendada!

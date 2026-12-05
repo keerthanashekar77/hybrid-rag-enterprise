@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8938715999abb88950de2d1aa4b8f74d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido incompleto 
+
+REVIEW COMMENT:
+Comprei 2 unidades. Chegou 1 em um dia, e a outra no outro

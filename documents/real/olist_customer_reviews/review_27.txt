@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ca73e2ff9e3a186ad1e1ffb9b1d9c10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra foi realizada facilmente.
+A entrega foi efetuada muito antes do prazo dado.
+O produto já começou a ser usado e até o presente,
+sem problemas.

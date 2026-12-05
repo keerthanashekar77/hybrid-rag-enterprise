@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b1506319e933481532aba2b6de29d12
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não foi entregue
+
+REVIEW COMMENT:
+Estou aguardando a entrega em minha casa em Paraibuna

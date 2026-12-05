@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 887c5d8c7e26394fd67b1ba6f1c72c7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda não recebi.
+
+REVIEW COMMENT:
+Recebi o e-mail perguntando se eu recebi meu produto, porem já passou do prazo de entrega e ainda NÃO recebi meu produto, e diz que se eu não responder o e-mail seria dado como produto entregue.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a96d3bc5d1e3315554ccd38f27ff5ef3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto nao e original
+
+REVIEW COMMENT:

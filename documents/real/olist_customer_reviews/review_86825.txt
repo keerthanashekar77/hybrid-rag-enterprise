@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bb460f1a118ffc0218e3c7e61a59029
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Metade do pedido 
+
+REVIEW COMMENT:
+Pedi 2 unidades, recebi 1 unidade e na NF estava escrito 2 unidades. 
+Precisei reclamar para tentar receber o produto, que segundo a loja, está na transportadora.

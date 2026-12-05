@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30a461491fa262d5d6321e3194bbb452
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+material não foi entregue
+
+REVIEW COMMENT:
+entrega deficiente.

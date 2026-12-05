@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7dccfff8a209f34ea09e32b844a0c4e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto com lacre violado
+
+REVIEW COMMENT:
+Um dos produtos veio com o lacre violado, vazado, as embalagens muito toda suja. 
+
+Não recomendo...

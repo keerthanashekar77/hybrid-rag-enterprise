@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 973d0da651ae6607b18859b36ed1d6ad
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega já foi melhor, nesta última compra pediram mais de um mês para efetuar a entrega. Acredito que isso possa ser melhorado e muito

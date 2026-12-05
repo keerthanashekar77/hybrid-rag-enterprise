@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce574e7ebf3b82a5cfc8140a5f3145e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Obrigado
+
+REVIEW COMMENT:
+Apesar da demora apresentada ao validar o pagamento o restante do processo correu muito rápido.

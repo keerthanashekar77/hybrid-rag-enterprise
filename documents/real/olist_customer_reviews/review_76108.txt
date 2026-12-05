@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24a79b2260e2a5084dfe1a16ce5e6b3a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio tudo certinho conforme descrito o ruim foi apenas o prazo de entrega, mas tudo certo.

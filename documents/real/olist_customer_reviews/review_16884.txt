@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 476a432306780038e2403c30235817e7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomento
+
+REVIEW COMMENT:
+O produto é inferior ao que imaginei estar comprando

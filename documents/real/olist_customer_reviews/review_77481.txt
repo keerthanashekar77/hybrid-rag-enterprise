@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00e32e413e017e64ff93a9e800b8e1be
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parece ok
+
+REVIEW COMMENT:
+Estou em obras e não abri os rolos para conferir, mas aparentemente está tudo certinho.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17db3c7c3dc64b6f036bbe554a3520b1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+O produto eh bom..e atendeu minhas expectativas de forma parcial devido a grama sintética ser d má qualidade..

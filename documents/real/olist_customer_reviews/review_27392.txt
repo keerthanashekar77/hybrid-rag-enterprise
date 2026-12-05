@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbcb9c1c272d20d294b3d5cc25ccc417
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+O produto chegou no prazo e veio conforme anúncio, mas tem uma pequena parte que veio com um pouco de ferrugem. Como não é nada que fica visível e o produto é bonito, gostei.

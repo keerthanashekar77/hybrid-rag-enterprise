@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee55499a08fd5913d6231b4702964354
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Falto Intem na entrega
+
+REVIEW COMMENT:
+Boa tarde,
+só foi entregue 1 produto, falto a Kit Colcha Patchwork Bouti Inter Home Solteiro Rozac.
+Espero entregue, pois já foi pago.

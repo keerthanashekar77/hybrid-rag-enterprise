@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2e5669825f172e1d2dfa79abba36ff5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto nao entregue
+
+REVIEW COMMENT:
+Péssimo parceiro da lannister!
+Nem satisfação ele dá.
+Quero meu dinheiro de volta.
+Estou aguardando.

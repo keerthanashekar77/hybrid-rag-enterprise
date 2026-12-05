@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b2b0edb95053b55efeb09177b6510c3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Somente tive problema na entrega. Quando o produto chegava em minha residência, eu não estava em casa. Houve desencontro. Sugiro que vocês liguem antes da entrega para evitar desen-
+contros.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eafdf1e146bde4f014a36fe9312495c2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto incorreto
+
+REVIEW COMMENT:

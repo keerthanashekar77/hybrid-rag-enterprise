@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13ac325ed34b96835f8fed6e4db77a69
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Estou mt satisfeito cm o produto chegou um dia atrasado ms fora esso saiu td cm eu esperava mt obgd e vou comprar novamente e pr qm quer comprar eu surper recomendo.

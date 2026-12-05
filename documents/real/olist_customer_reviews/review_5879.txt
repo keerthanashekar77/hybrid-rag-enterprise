@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebba0f0e2ffae0bde1401c8cc343eed7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não entendi o que houve. No site consta que meu pedido foi entregue, porém, não chegou a minha casa.

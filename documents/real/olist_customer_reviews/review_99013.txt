@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88d95fe1b916ad9ae117e52dd078e0fb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cobrança de frete indevid
+
+REVIEW COMMENT:
+Sou cliente prime é mesmo assim me cobraram o frete.

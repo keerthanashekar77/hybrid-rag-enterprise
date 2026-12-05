@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dba786faebc1f0b354571debd40bda8e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindoo
+
+REVIEW COMMENT:
+Produto chegou muito rapido... E eh lindoooo... Ainda vou instalar... Mas aparentemente tah em otimo estado...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7b2b75e4013ba825f8617a06936a014
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mercadoria veio muito bem embalada, por se tratar de um filtro de barrro. Parabéns pelo bom trabalho. E pela rapidez da entrega.

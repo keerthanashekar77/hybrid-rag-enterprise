@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14d64059935405be1dc46f30f7a123ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só estou esperando a outra mercadoria que ainda não chegou foi comprada primeiro do que a que chegou.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f18c6aa6a5d583e8ec36beaabb81d9a0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto nao é o que mostra, diz que tem 50watz de potencia mas é mentira..
+Eu medi ...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b868eea4222da7b3b56036ba3412cdc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue no prazo
+
+REVIEW COMMENT:
+Estou em viagem. Portanto, fora do lugar do recebimento da mercadoria. Sei que foi entregue e que caixa do produto corresponde ao produto solicitado. Ainda preciso checar a qualidade.

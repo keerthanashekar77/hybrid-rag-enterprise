@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4efe78f6ef58eecff2dee027fca3a31f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com defeito na lâmina dourada e o mesmo não corta nada. 
+Esperando a troca do produto para uma nova avaliação.

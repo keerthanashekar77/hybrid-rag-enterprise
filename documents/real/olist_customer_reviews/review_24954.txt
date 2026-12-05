@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d66b3a9d12facad48a3b23cc9fe7898
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em perfeito estado e antes do prazo. Não tive nenhuma dor de cabeça!

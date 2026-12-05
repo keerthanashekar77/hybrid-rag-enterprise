@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2451d3b73d97bb4483eedd2472a822a7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O conjunto de Potes chegou certo e no prazo, mas o produto em si deixou a desejar.
+Pintura lascada, peças com pequemos amassados. Em alguns o acabamento ficou todo enrugado

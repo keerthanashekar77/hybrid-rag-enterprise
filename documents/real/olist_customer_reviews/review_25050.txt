@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebcefe69d0a823b45706b43bde0e0d77
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O problema foi do site. Pois chegou dois pedidos iguais. Mas tá de boas

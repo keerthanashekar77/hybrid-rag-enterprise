@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ede6615bc35ab422df675c8a25de420
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto veio diferente 
+
+REVIEW COMMENT:
+O produto veio com o rótulo colado e não impresso igual o original.

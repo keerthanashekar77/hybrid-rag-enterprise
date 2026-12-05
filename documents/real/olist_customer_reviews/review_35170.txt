@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 504b7cb87442ebd376fbcab13b114a3f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do produto, mas achei que era maior.. deveria informar o tamanho do produto para na hora que comprar nos clientes ja sabermos o tamanho, fiquei surpresa no tamanho, so nao gostei disso.

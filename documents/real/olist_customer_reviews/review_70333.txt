@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c09477fe82b2b17f5f35d61a5237ba39
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com ótimo acabamento, encaixe correto e preço acessível. Fiquei muito satisfeito, recomendo!

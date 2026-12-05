@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa28c489b6e2a232b8d4512a06ac44f0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega do produto
+
+REVIEW COMMENT:
+A bicicleta veio totalmente desmontada sendo que no site dizia claramente que o produto somente viria sem a roda dianteira e o guidão mas não foi o que aconteceu, revejam seus conceitos e não mintam.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e95f655fc4bb105e8915ab28d7bd0ec6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nome incompleto 
+
+REVIEW COMMENT:
+Não recebi o produto pois a loja não colocou meu sobrenome na identificação da entrega e o correios não entregaria para qualquer cristiane

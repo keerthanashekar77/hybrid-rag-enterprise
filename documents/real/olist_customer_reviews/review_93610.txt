@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 312a57661e067d44df1a3aa93b583a36
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto incorreto... A capa que comprei é de couro, mas recebi outro modelo de "plastico"!

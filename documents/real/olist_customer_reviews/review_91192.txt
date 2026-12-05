@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 095234196e1f3c4feadc4dca677b3971
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi enviado apenas um produto e pedi 3... Estou no aguardo da loja informar o que houve

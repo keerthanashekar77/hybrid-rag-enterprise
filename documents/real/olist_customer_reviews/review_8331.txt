@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de001e88a16cecc089b911816d0cc818
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Acabamento Ruim
+
+REVIEW COMMENT:
+Produto com acabamento ruim, case do equipamento desalinhado e com brechas nas laterais.

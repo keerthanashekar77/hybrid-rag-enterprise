@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6947f41d3ea19023c3e4e3a63887745
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chegou antes da data 
+
+REVIEW COMMENT:
+Chegou antes do previsto tudo certinho

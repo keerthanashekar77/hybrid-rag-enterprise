@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afa610ea863dee3d85954aa87a22ba6f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu recebi um produto mas eu não comprei somente um produto ou o outro produto que comprei é de outra loja?

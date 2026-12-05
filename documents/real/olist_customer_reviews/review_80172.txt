@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e49a3d8325755bd3e9d84d84bd8dbf2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso grande
+
+REVIEW COMMENT:
+O vendedor não entregou o produto. Pedi à lannister que fizesse as devidas cobranças.

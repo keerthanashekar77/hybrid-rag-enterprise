@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54745af3cd64e980bb671452c9b01d15
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Estou muito satisfeita.
+
+REVIEW COMMENT:
+O produto é ótimo, mas infelizmente não veio um manual de uso em português.

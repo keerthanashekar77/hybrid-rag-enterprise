@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4974295376c45fc743638ffad01b8959
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Loja que cumpre
+
+REVIEW COMMENT:
+Até hoje tenho recebido o que a loja prometeu, que é importante para continuar no mercado

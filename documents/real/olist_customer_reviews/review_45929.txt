@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a84a0bd528e053f6b266e21bb1111e3f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom !!
+
+REVIEW COMMENT:
+Recomendo tanto o site lannister quanto a loja parceira targaryen .

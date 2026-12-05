@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e1b074e37ffb5219c44ca05f75ab8a5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já tinha um desses. Muito bom 
+Pode até colocar controle remoto que funciona perfeitamente.

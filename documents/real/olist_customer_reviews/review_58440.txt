@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d245c97223bf9ad03cb5568dba7ea7f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Sem problemas
+
+REVIEW COMMENT:
+Sem problemas com a entrega e com a compatibilidade do produto. Em relação ao uso o controle não possui teclas ao apertar ?macias? como um original.

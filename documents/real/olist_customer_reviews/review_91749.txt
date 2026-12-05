@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ef4a11b6e24fdfbb43b92cb5f95edff
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+A FOLHA NAO FRISA
+
+REVIEW COMMENT:
+Um dos frisadores que comprei, especificamente a FOLHA NAO FRISA! NAO REALIZA SUA FUNÇAO. Nao molda o eva, Testei com varios materiais diferentes e infelizmente nao funciona.

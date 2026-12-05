@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1263bf7619d0024e7a8b211924e1bbe6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomendo
+
+REVIEW COMMENT:
+mau atendimento. ate agora nao resolveram meu problema.

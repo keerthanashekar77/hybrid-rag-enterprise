@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0724f5287d69b7a3fbcf9ab02054ca4a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a loja cumpre o prazo. o produto serviu pra o que foi adquirido.

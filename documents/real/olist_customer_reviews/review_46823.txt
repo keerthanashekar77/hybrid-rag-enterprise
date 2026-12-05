@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cfec583bec70f00c3a46676a88937f22
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+O Produto é muito diferente da foto, a cor é bem clara, escolhi o escuro para combinar com o resto da sala.

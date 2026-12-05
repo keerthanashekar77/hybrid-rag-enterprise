@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1e90bdf367334af6138b4bd29ab5f45
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Adequado 
+
+REVIEW COMMENT:
+Levou 15 dias pra chegar .. chegou tudo certo nada quebrado.

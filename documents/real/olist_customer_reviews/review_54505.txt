@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 845686dd9137013d73ed42078be18809
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+dúvida sobre luminária
+
+REVIEW COMMENT:
+Não recebi o Kit ainda das tres luminárias. Sabem me informar, por favor, o status. Obrigada,

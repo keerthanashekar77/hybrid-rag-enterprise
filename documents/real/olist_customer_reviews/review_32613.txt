@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c2d06820f2b145be3fb53b858618eb7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu sempre recomendo aos meus amigos para que comprem no baratheon,devido à pontualidade na entrega dos produtos adquiridos e perfeitos.

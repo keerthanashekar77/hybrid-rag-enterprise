@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55529dc7cb99d0befad66b19ad9adc8d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mercadoria recebida 
+
+REVIEW COMMENT:
+Mercadoria entregue dentro do prazo. Poderá ser mais rápido e frete mais barato.

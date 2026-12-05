@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68b4e818c05f12bec3a76417829c2846
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Positiva 
+
+REVIEW COMMENT:
+A cadeira é linda e confortável,mas não compraria novamente.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc6dbce689351adc115bf0cc85884892
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente travesseiro
+
+REVIEW COMMENT:
+Produto entregue no prazo e de excelente qualidade. Para quem dorme de lado, o correto é esse travesseiro, para quem dorme de barriga para cima, o correto é um travesseiro um pouco mais baixo.

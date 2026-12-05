@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 353c2d85938ff4228ec749b7b461561b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Porem veio faltando uma unidade, gostaria que me exclarece-se este ocorrido. Gostaria de receber a outra unidade.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d47e5fbb24cade152dd968c93b0f0c66
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aparador de livros abraço
+
+REVIEW COMMENT:
+Recomendo, excelente!

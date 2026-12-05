@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfd392778e7a38df71de5abb039ed533
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+inconclusiva
+
+REVIEW COMMENT:
+Não recebi ainda os produtos por incompetência dos correios, não tem como avaliar da maneira que vocês pediram. Acho que vocês deveriam mudar a pesquisa. Tipo: se não, Porque?

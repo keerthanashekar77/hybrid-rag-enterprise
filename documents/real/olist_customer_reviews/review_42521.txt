@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f685e08cef9cb9c0d7dfff90ece93d9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega parcial
+
+REVIEW COMMENT:
+Recebi apenas um item do pedido. Entregaram o relógio, mas o porta cápsulas ainda não foi entregue.

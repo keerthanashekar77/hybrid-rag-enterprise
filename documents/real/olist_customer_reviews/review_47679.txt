@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b69fe6557f0b4574967a8ccf31628f5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive que buscar a encomenda na agencia dos correios tive despesas não previstas. Não entraram em contato por telefone como os outros sistemas de entregas o fazem.

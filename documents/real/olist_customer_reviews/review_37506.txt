@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94f6265a57323f7ddf9795f2d46a50e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com medidas erradas. Lá informava que era Tapete pro Jimny, parece mais tapete de Scania de tão grande.

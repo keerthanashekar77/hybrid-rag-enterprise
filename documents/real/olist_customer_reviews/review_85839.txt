@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddce482cc1785da2ee00c010675508d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo! Amei!
+
+REVIEW COMMENT:
+Do jeito que eu queria.

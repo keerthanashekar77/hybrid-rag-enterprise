@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 937ca79de438593867663c25fd34ea4b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto incorreto
+
+REVIEW COMMENT:
+Mandei e-mail para lannister, mas ainda não respondeu, deram prazo de dois dias úteis que irá encerrar hoje.

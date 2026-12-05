@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e809c167a9cfd31aee1293abe8995065
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu recebi o seguinte email e preciso saber como recuperar o dinheiro ou comprar outro produto
+Bom diaa!! Eu realizei no dia 04 de janeiro de 2018 uma compra na Loja lannister e a previsão de entrega

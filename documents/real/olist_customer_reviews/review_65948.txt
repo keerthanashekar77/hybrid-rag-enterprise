@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40a601b71bfefbc0f6a7566b0d201fad
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Rápido.
+
+REVIEW COMMENT:
+Correto e rápido!

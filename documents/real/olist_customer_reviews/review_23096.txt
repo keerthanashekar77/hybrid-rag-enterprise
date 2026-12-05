@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae2fb0f5aec36b2a6b058602dc941fb1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Carregador LG com defeito
+
+REVIEW COMMENT:
+Boa noite,
+Recebi ontem o produto que, infelizmente, não funciona (não carrega a bateria do meu celular LG).
+Tentei acessar o canal de reclamações de lannister.com, mas não consegui. Fiz mau negóci

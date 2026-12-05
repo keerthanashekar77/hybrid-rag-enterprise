@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c12dc1b88c47c377eecc9384a4b1c7bb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pequeno
+
+REVIEW COMMENT:
+Veio menor do que o anúncio.
+0.90x1.40m

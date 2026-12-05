@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9797613eed6fac4314c4d5c9132c7ff4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tenho algumas dúvidas 
+
+REVIEW COMMENT:
+Pois essa compra chegou no tempo certo. Mas existe uma bem mais velha que ainda não chegou. Por isso ainda não posso avaliar muito bem.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa3b5273908399cce287019297580550
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo, meu produto chegou bem antes do prazo informado pelo sistema, o mesmo estava ( Ok), de acordo com o esperado.

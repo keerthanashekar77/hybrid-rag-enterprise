@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74962a666c603a2f294a4f3846ae3b40
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega de apenas uma cap
+
+REVIEW COMMENT:
+Comprei duas unidades, mas na embalagem veio apenas uma, quero saber o que houve, pois paguei dois e recebi apenas um.

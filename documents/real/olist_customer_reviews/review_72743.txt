@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ee4b8462b9a39ac1fa86e28bcc22ad3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+Comprei na cor amarelo, entregaram na cor rosa.

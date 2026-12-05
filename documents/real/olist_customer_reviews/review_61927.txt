@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a209e12ca9ee385ad1ce1510ecfd6fc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadê meu reembolso?
+
+REVIEW COMMENT:
+Gostaria de saber porque ainda não foi feito o reembolso. O produto não foi entregue e solicitei o cancelamento no site.

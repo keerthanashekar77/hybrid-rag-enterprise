@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 899b8d92e1bdaece69745ffcc3c47d08
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+CANCELADO_AGUARD._ESTORNO
+
+REVIEW COMMENT:
+CAROS,
+
+Solicitei o cancelamento deste pedido no mesmo dia em que a Nota Fiscal foi emitida. Liguei no fornecedor informado na NF e cancelei o envio da mercadoria. Aguardo forma de estorno Americana

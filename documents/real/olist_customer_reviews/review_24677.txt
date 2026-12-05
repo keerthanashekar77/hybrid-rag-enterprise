@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f56dddd5a49e282a2747a25d6d7d1bf2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue conforme descrito, ótima qualidade. Porém não atendeu minhas necessidade primarias, que era usa-lo na TV LG 55", não pareou, nem mesmo localizou. No celular funcionou perfeito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3d42c4d02c4f04fd1787dda7d49ea99
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor entregou o produto correto e mais de uma semana antes do prazo. Muito satisfeita.

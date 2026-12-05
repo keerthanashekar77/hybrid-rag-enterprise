@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 115a21a6b20efa52b4f92b81bfe0ef62
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de informar que recebi o produto danificado e solicitar a devolução até o momento não recebi qualquer contato de orientação do vendedor.

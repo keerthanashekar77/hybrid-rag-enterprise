@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cc8ea41e721d4a32913da4bb2179069
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Produto de boa qualidade porém a água não fica com um gosto bom. Talvez pq ainda seja novo ela sai com gosto da vela.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b165078f2983467c970fe55fe99967a3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito o produto... Apenas veio um trincado na parte plástica aonde emenda ... Mas tudo bem

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6eb4132d1d991320ff5f03a7cd28561c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o headphone é bem apertado, comparado com outros modelos ele tem a estrutura diferenciada, sendo ruim

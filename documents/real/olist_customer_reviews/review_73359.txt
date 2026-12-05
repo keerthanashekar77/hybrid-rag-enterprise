@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21a00b08cbeb5716bbb66105e3dbd850
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto trocado
+
+REVIEW COMMENT:
+Trocaram meu produto, me enviaram o produto de outra pessoa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eca71337cf21604694b68488edfa6d86
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Preciso devolver
+
+REVIEW COMMENT:
+O produto veio errado preciso devolver já entrei em contato mas até agora obtive nenhum retorno

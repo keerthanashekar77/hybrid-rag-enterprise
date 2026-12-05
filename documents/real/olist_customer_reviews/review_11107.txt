@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f45b5e1773ed29430665b04170dce4e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei
+
+REVIEW COMMENT:
+Muito bom tecido macio grande como queria.

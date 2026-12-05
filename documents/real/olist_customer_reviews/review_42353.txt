@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99021b49ffd0cada43b75ff6410b7220
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+chegou antes do tempo muito bom....porém o frete é ridículo ter de pagar por um produto deste tamanho!!!

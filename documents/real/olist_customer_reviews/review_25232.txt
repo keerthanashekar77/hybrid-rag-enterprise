@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a673d797cc8f5076e53e3b08a5512bb2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelenet
+
+REVIEW COMMENT:
+Produto bonito e o fornecedor entregou na data estabelecida.

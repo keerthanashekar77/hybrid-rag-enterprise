@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c99bf9bf2c26094ff4786e6bf919d14c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mercadoria nao entregue
+
+REVIEW COMMENT:
+Queria um telefone pra contato, comprei dois cofres só chegou um e sem nota fiscal

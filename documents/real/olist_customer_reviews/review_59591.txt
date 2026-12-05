@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c8b4e99b0bc55e61bda13d020efb26d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo essa loja
+
+REVIEW COMMENT:
+o produto entregue é de péssima qualidade. ontem, quando recebi, imediatamente solicitei o cancelamento e devolução dos produtos, bem como o imediato estorno do cartão de crédito. aguardo retorno.

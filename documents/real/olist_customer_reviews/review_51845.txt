@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10c5f977f4a6040c985ff432dbc1e08e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora para entrega
+
+REVIEW COMMENT:
+Muita demora para a entrega, fora do prazo que foi discriminado no ato da compra, fui rastrear o pedido e consta como entregue as 23:15 do dia 11/05, não recebi nada até o momento! End hor comercial.

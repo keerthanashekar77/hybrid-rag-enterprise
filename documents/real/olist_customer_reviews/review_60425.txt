@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0308fbee05263aa1eb0b932e2dc7b4fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+ótima loja, só está em atraso comigo na entrega do sofá de canto. Que espero receber em breve.

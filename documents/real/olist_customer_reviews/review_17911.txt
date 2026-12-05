@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7aee6dc90a20749566f77e5c34a9c8e9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo certo conforme combinado, produto bom recomendo a todos houve uma demora na entrega por motivo dos correios em greve..

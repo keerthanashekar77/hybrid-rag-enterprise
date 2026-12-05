@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13d5066bb747cafa23f1bb6d1838eee4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto é melhor do que esperado, mas demorou demais, era um presente e acabei dando o mesmo atrasado. :(

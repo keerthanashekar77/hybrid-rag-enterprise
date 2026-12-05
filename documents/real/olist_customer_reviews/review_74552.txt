@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f3ff139356a16e68632efe0a4606f17
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto que comprei é muito bom. A empresa demonstrou muito zelo na proteção da embalagem para ser transportada pelos correios.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0a5b7c94819c69d12a1c0458ec74756
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+cancelamento compra
+
+REVIEW COMMENT:
+Foi cancelado a compra antes da emissão de nota fiscal e mesmo assim entregaram o produto sem efetivar o cancelamento solicitado.

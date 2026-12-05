@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0876d2ad6e38376443f17b3f1f7a716
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre comprei no site. Excelente. O unico problema foi que não entregaram dentro do prazo. Mas no geral todos os produtos são de excelente qualidade.

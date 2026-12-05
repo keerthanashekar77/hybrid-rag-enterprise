@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 652ae40b48d62a6682c9f4a674f83621
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Solicitei a devolução 
+
+REVIEW COMMENT:
+Recebi um produto diferente do que foi requisitado. A imagem do anúncio não condiz com o produto recebido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1657d073874b59831bbf61d290efb44a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ENTREGA MUITO RAPIDO
+
+REVIEW COMMENT:
+Produto conforme anunciado, a entrega foi feita em menos de 48 horas.

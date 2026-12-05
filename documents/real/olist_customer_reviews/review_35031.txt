@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61f4d740ca1d5469d7aeb49f65719f3f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rede azul 
+
+REVIEW COMMENT:
+Rede linda, não vem os parafusos mas o material é ótimo.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 588650778ae3d824e5ff92a2bc391b9e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cancelou o meu pedido sem eu mesma saber.
+Estava ansiosa para chegar produto e o mesmo foi cancelado ela loja.

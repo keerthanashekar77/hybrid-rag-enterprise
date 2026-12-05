@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b7620f0a3652abfdf6bc1b145b9117c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o pedido de dois HUB USB 10 PORTAS, no entanto só recebi um, e na fatura mostram dois e no pedido também.

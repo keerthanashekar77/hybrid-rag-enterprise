@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c442abd5622d3602e7e1951edacfd007
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega foi super rápido, é o produto mas não com infravermelho como eu queria não vou trocar pq é uma burocracia.

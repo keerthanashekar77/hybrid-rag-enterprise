@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e54bd3e9a482630f9d68d9624b9b5f6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto 
+
+REVIEW COMMENT:
+Gostei muito do produto.
+Ideal pra pequenos espaços.

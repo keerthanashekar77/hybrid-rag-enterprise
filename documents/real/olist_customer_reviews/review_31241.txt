@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b30d3d26fa80138cf0eeaedf8a3a1a5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei 5 frascos e foi entregue apenas 1 frasco
+Feita a reclamação por telefone e ficaram de enviar

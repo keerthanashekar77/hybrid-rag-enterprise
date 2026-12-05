@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 443a73a22cd4e0078a47c275b358b786
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue
+
+REVIEW COMMENT:
+O pruto deveria vim especificados a metragem correta

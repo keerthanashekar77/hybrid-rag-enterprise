@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5c654c2a0126153f98af71a65a159de
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Dentro da normalidade
+
+REVIEW COMMENT:
+Produto não corresponde ao previsto!

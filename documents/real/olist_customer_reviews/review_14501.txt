@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 859baae7fe80b6ffdc2904cc16e16431
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ voltagem errada
+
+REVIEW COMMENT:
+Realizei a compra de um secador na voltagem de 220v. Recebi um na voltagem de 127v.No momento da troca n havia disponível no 220.Por este motivo quero meu dinheiro de volta.

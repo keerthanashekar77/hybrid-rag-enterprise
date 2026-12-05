@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2662c10f76b66a3a807be48f94dfd66
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Achei que seria melhor 
+
+REVIEW COMMENT:
+Recebi o produto 4 dias antes do prazo, quando abri a caixa notei que os fios vieram na cor preta e eu fiz o pedido na cor branca... varios arames da luminaria estão tortos, deixou a desejar pra mim.

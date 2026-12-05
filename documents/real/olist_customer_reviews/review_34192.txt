@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb8372ec4562008e6648acf4fa8b81c7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+nao recomendo
+
+REVIEW COMMENT:
+Fiz minha compra dia 17/08/2018 agora e dia 27/08/ e ainda nao recebi o produto

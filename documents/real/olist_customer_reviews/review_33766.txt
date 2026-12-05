@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bd1c66907b2334cfdb5bc612d980f0d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto parece ser simila
+
+REVIEW COMMENT:
+A entrega foi rápida. Excelente!!
+O produto deixou a desejar, não parca ser original e sim uma marca similar, não tem a mesma eficacia de um original

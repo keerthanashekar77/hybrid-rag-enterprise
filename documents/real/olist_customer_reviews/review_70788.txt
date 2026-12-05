@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 630740e03f6373612399c5e8cca3c3c3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao entregRam o produto
+
+REVIEW COMMENT:
+Gostaria de saber se vao devolver o meu dinheiro

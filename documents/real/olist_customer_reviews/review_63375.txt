@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 938b81c296794bf21f608257efd9aae9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto maravilhoso, entrega super rápida. Pincéis fofinhos e de boa qualidade.

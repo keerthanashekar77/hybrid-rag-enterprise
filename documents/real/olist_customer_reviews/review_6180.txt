@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e3aafa608957bdc2ddb74b7d9a7a559
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto excelente
+
+REVIEW COMMENT:
+Cadiveu é maravilhoso!!!

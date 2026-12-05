@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6282b84d6c369e1b6058285f860f4da4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Luvas
+
+REVIEW COMMENT:
+Comprei mas nao veio entrega ainda queria dabe onde esta o produto

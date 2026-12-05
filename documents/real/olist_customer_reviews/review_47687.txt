@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d23ac3ba9442ed723a59fa3f89b516c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto conforme enunciado, só a caixa que poderia ser mais resistente, estava meio amassada, mas tudo Ok!

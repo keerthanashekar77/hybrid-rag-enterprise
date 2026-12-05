@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e680cdc973a1bda4710a1fc19e990a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto!
+
+REVIEW COMMENT:
+Bom produto, chegou no tempo certo!

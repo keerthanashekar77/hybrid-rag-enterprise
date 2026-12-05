@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 855e755c4e5146e0db241ffade6b94b2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A pelicula nao chegou
+
+REVIEW COMMENT:

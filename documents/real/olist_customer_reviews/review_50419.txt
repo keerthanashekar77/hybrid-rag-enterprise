@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b837d07aca063bfa379766bb6740fdf9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento do pedido 
+
+REVIEW COMMENT:
+O produto foi comprado no começo do mês, estava quase completando a data de entrega e a empresa não tinha nem gerado a NF quanto mais entregar o produto. Por isso cancelei o pedido e quero a devolução

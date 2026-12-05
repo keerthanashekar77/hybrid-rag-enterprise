@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4817db123f2751c4c12805d5715a51c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto inferior 
+
+REVIEW COMMENT:
+Produto bem inferior as imagens, a grama veio toda desfiada e soltando as fibras !!!
+Só não devolvi pelo urgência em usar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 742d862c30615984a57a26626cd1b40f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cortina corta luz
+
+REVIEW COMMENT:
+Produto entregue antes do prazo, porém encomendei uma estampa e foi enviada outra.

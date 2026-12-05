@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9151302a710db6b3fd4aa4d140bd264
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+produto veio correto,talvez avaliarem melhor o frete, pois, foi mais caro que pra trazer o próprio telefone

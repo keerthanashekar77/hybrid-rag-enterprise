@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eab958e760e3a29d059399d02b913fb4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto entregue fora do praso, devido a falhas do correio, entregue em 18/03
+obrigado

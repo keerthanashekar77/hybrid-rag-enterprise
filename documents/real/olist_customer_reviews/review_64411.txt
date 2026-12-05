@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9878f33f592676d910a779d534fe5024
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de ótima qualidade, mas veio faltando o suporte , aquele que utilizamos para transferir ou transportar ventilador de um lugar para outro.

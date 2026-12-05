@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8318f40d6ce7e1367863809d56a63c3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou rápido e bem embalado. Eu só imaginei que o silicone seria mais firme, achei ele bem líquido. 
+Vou usar e analisar se irá me atender, caso sim, compraria novamente com esse vendedor.

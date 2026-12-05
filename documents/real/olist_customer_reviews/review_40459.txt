@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4dac5a355ca2b9da23d60ed243be5673
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Estou aguardando.
+
+REVIEW COMMENT:
+Comprei 5 cadeiras e recebi 3. 
+Estou aguardando as 2 cadeiras restantes do pedido.

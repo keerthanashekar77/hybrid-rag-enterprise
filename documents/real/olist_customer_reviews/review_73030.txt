@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20659f110925368e86835f912f0507ac
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Controle é bom, levando em conta que não é original.
+
+Teclado mole, a única coisa que achei ruim.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19bb130ea3cc2dab25b3bcf2097aa462
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o pedido e após vários dias já próximo a data de entrega informaram que o produto não estava disponível.

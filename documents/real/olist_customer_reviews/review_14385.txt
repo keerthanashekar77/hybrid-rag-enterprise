@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 915cfc1bb5564cda804c1e544780f701
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom material no geral 
+
+REVIEW COMMENT:
+Único ponto negativo é que achei o tamanho pequeno e o tabuleiro não fica fixamente reto.

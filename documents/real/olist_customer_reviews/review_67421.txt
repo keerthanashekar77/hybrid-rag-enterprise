@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b70007824303eaad6d7736673b76b17d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O email avisando que a minha encomenda manda está disponível na agência chegou tarde de mais pois está disponível no Rio de Janeiro ou seja agência proximo ao remetente.

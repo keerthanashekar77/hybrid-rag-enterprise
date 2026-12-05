@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7da4f8ec54a78572fcce6797f62cf1cd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não confie nesta loja
+
+REVIEW COMMENT:
+Venderam um produto que não tinha no estoque. Não estornaram o dinheiro.
+A avaliação é zero.

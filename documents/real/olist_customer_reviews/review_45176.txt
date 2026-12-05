@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 869997fbe01f39d184956b5c6bccfdbe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Razoavel
+
+REVIEW COMMENT:
+Peço um produto por um código e vem outro totalmente diferente.

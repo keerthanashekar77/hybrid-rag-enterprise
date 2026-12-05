@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 442a41b00a8a8bda35511fdf1eb65cc5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega
+
+REVIEW COMMENT:
+O pedido do produto foi realizado no dia 11/07 com previsão de entrega para o dia 21. A nota fiscal só foi emitida no dia 22; já estamos no dia 24 e o produto sequer saiu para entrega.

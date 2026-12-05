@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 754edc03c66f1bd22203c465db885cbf
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia
+Eu comprei duas capinhas mas so recebi uma ate o momento
+Peço por favor para vocês da uma olhada qual foi o problema
+Muito obrigado.

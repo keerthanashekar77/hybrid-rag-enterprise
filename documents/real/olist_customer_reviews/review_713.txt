@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e8e751584b3e3141e3e3c39f71408c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Ótimo perfume. Fragrância maravilhosa. Recomendo

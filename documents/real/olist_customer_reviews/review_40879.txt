@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb3def506468a28e922792bce17156b0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra segura 
+
+REVIEW COMMENT:
+Compra segura, bom preço e entrega antes do prazo. Muito bom

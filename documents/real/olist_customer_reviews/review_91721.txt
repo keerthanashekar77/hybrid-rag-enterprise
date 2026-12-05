@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9a4431b06162517b2bc2fbaf8f9645a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não vou avaliar o que não
+
+REVIEW COMMENT:
+Não recebi a panela

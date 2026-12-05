@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d778bedecb77b234aeb18dc79ff59194
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pedido
+
+REVIEW COMMENT:
+No meu pedido aparece que ja foi entregue, mas não recebi nada ainda

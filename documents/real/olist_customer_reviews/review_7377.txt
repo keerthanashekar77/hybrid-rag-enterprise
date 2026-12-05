@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3d481d6ef4fe95f82baa8d0689de1bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega no prazo
+
+REVIEW COMMENT:
+Produto entregue no prazo mesmo com a crise na semana passada da greve dos caminhoneiros

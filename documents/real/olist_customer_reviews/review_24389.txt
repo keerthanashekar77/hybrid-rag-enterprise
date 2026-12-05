@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7251baaf7027ca152af5e7ce2b7e5d9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Encomendado na loja, muito bem tratado.
+Entregue em casa em perfeitas condições.
+😊

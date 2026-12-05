@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c8a24bf308761df290a5503106a8ae3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cautela
+
+REVIEW COMMENT:
+Não é possível falar com a loja para tirar dúvidas sobre o produto.

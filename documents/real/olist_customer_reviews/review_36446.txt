@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22a6648d2137a11e2a8f0073763adb71
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pesssima
+
+REVIEW COMMENT:
+lannister e targaryen nao se comlrometeem com a entrega o correio fez diz ter feito dhas tentativas mesmo que tenha feito as duas e a terceira munca aconteceu.

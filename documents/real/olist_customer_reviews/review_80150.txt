@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df7beb79297f04677c62ceae377ba8b2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi meu produto
+
+REVIEW COMMENT:
+Recebi a nota fiscal sem o meu produto, o status da entrega diz que já foi entregue. Mas me entregaram apenas a nota fiscal.

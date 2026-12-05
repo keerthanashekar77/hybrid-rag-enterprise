@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a73d909b08c8058d8c1f42cdb2ada6ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendavel
+
+REVIEW COMMENT:
+lannister nota dez

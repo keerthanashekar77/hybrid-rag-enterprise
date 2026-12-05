@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1235029ff825a6ee63ea5c87797cd82
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O item em si é bom porem o suporte para a colocação do mesmo não passa muita confiança.

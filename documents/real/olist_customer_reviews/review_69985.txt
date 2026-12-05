@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4adb4da068a3bd12d93a6e1d2deabee2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito Bom Ta De Parabens
+
+REVIEW COMMENT:
+Parabens targaryen

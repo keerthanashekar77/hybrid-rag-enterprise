@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9edb7bc5d1bba89d462a4f94c79c078
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade 
+
+REVIEW COMMENT:
+Quero aqui dizer que sou cliente de muito tempo da stark e compro muito...Mais nunca tinha comprado um produto de tão péssima qualidade como esse...Quero aqui dizer que o produto vai pra lixo...

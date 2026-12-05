@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7d991e51703014752000a5a1dabc152
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo
+
+REVIEW COMMENT:
+Tive que pegar nos correios, e na caixa só havia uma cadeira sendo que eu comprei duas!!! Vou processar!

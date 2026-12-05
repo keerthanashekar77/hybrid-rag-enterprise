@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: accc1fd1e3c84881e0a9b27f8b611386
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi somente 1 produto apesar de ter pedido e pago 2 e não gostei da qualidade. Quero devolver

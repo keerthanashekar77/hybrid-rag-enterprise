@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88cc318193d85451e28059b4b52b7477
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Não costumo fazer compras pelo site, já fiz compras pelas lojas lannister por ser uma loja idônea, deu super certo e eu fico feliz com isso.

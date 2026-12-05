@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a20d02245abb1a63e3ab97e32ea2274
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Com defeito
+
+REVIEW COMMENT:
+Tampa da garrafa espanada, não fecha corretamente

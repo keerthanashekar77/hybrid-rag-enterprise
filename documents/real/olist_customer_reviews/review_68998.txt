@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a373ffc34c4613f5136ec29b5af247e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez e seriedade
+
+REVIEW COMMENT:
+Já comprei vários produtos, rapidez, seriedade e qualidade.
+Vou continuar comprando.

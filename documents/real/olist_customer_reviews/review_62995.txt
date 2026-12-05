@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e439ced3d48f1a77f6ecc029cc946a6f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto artesanal, eu mesmo deveria ter feito. nao era o mesmo da foto no site

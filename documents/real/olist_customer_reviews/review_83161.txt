@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 571397819bd6b9fb6c481779d2159854
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois que fiz a compra, passou 30 dias para a loja me informar que não tem mais a mercadoria

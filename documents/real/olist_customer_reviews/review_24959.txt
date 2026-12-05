@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d918918294b33a1d1b10f26bd71d3d5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+chegou mt rapido ! mt bom
+
+REVIEW COMMENT:

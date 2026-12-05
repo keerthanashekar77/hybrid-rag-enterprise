@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55298973d17a0c1dfb2281ae969a65d8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue porém, apenas 1 unidade e não as 6 como consta no pedido e na nota fiscal.

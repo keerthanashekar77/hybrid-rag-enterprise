@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2e99a88e70a8ad5a4cf5dd2c13aff8f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O meu pedido foi entregue pela metade!!
+Absurdo! Fora que já tive outro pedido de outra loja como entregue e até agora não recebi!!!
+E não tenho posição nenhuma!! Alguém ficou com meu produto!

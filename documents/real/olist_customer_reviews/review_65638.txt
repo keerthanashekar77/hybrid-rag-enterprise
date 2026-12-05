@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f7e72019fe94655c9b15feae3c2b2b5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo com certeza
+
+REVIEW COMMENT:
+A forma de pagamento super fácil, e o produto chegou bem antes da data prevista. Fiquei muito satisfeita com o serviço prestado.

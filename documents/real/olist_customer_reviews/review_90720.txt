@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c1eb4e6d52d42048614e4c46f3c5f9e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+Infelizmente n fiquei feliz passou o prazo ainda não recebi a mercadoria

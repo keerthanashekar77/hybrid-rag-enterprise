@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87df9743b232127b4f035bdd0a472850
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+insatisfeita
+
+REVIEW COMMENT:
+Não considero que recebi o produto exatamente como imaginei, pois na imagem ilustrativa constava uma capa para a garrafa térmica, a qual não acompanhou o produto, não comprei em outra loja mais barata

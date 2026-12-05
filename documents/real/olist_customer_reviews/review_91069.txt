@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a954cee8e5a8a5e41db8a2bf64e5c181
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto e recebi outro. Estou tentando contato com o fornecedor, porém até o momento não tive retorno.

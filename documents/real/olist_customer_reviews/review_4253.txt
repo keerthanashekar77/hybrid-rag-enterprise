@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d974607c57ca915767ed00355b0a7bcb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nao veio caixa
+
+REVIEW COMMENT:
+Nao veio em uma caixa bonita como vem os relogios da champion

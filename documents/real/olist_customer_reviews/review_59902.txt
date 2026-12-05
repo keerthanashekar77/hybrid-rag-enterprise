@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 682332c2474e425ea23c40848faa25e2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os precos nao acompanham as promocoes de outros revendedores,
+o que tira baratheon da 1a opcao.

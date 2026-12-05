@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd429f272e71ed50b0adf8defc8d24e1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção
+
+REVIEW COMMENT:
+Infelizmente, virou regra no Brasil, o consumidor comprar, pagar e não receber o produto. Prazo tem que ser cumprido e, a responsabilidade é do vendedor.

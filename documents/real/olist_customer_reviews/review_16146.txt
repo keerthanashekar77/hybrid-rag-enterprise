@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32a4cb38a96677e6bbab3a8ea1c2aa87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente custo 
+
+REVIEW COMMENT:
+Comprei o mesmo produto que achei em uma loja física 50% mais barato!

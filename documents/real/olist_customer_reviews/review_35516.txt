@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e05956862c333308733e2155ca16950
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregue pela metade
+
+REVIEW COMMENT:
+O produto pedido foi entregue pela metade. Faltou a trava. Chegou só o porteiro eletrônico.

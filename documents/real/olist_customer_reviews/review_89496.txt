@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21df4877f402eea02a4c1aab13411b1f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+papel parede
+
+REVIEW COMMENT:
+lindo!

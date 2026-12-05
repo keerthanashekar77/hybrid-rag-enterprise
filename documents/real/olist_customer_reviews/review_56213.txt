@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 942818fe0196e1b31017bffb40c048ba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Capa Boa, porém não tem velcro inteiro na parte da frente do casaco, somente no início e término do zíper.

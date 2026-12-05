@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90bf73869f0ae6e4ea3731dcf7e2e620
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto
+
+REVIEW COMMENT:
+Ao abrir a embalagem somente constava os cestos e os pés da fruteira NÃO VINDO toda a estrutura de madeira. Gostaria que verificasse o ocorrido.

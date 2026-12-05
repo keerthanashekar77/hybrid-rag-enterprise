@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d40fda96f0b038987f7fcfe84a83c56
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu só acho que deveria ter data certa para entrega do produto, não ficar esperando dias para receber o produto. 
+Ex. O meu produto chegou dia 8 de março, Mas a informação era até o dia 19 de março

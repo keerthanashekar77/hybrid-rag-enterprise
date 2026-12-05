@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43f6604e77ce6433e7d68dd86db73b45
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregue 
+
+REVIEW COMMENT:
+Comprei um relógio e não entregou , era previsto pro dia 06/06 , e voltou pra São Paulo

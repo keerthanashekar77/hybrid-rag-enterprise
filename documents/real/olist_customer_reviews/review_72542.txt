@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf8a286791ca34ae16989098a84abc35
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tranquilo
+
+REVIEW COMMENT:
+Negociação dentro da ornalidade.

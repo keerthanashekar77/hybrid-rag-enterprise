@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a34db9935aad747acfecadbba0bf451f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quero saber qual o procedimento pois ainda não recebi o produto. Terei um novo prazo ou o dinheiro de volta?

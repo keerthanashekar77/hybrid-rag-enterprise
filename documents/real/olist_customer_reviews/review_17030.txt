@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d25b49ec255fb0bffe632d77a6345ec
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei duas cadeiras com o pé cromado, porém vieram 2 com os pés de plásticos..

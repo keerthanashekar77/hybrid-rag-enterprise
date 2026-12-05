@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6087c740ddca7b0c465bda072107a1a9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não funciona, já solicitei a devolução do dinheiro com vocês e ainda não tive retorno

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2437dfd68fb453ad27e1898c8b1fe868
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Rápido porém não bom
+
+REVIEW COMMENT:
+Eu recebi o produto no prazo porém já veio ligado e sem faltando a chave para desligar o aparelho

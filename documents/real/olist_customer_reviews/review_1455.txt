@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37975a7ef83d81d3c78d1920bb923f8b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo ok
+
+REVIEW COMMENT:
+Ainda falta a capa

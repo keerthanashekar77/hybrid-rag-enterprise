@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7423b365e39a6b080541c58ce5978e0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto maravilhoso
+
+REVIEW COMMENT:
+Atendimento espetacular. Tive problemas com o correio local, não com a empresa do produto.... A empresa se desdobrou e recebi meu produto 4 dias depois da devolução do correio.., nota dez pra vcs.

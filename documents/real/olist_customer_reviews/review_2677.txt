@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65c103df35abbe57462ae508a41fe3a3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima loja 
+
+REVIEW COMMENT:

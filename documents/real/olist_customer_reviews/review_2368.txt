@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7af34335adbe8e29fa3ef500f9f2c270
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Produto muito ruim não da nem para ver a hora direito porque o numero são tao pequeno quase não da para enxegar direit

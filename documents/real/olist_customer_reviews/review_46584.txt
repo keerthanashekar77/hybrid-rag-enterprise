@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd2827ebf0110d1e9a7495cb028c14af
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo nos conformes
+
+REVIEW COMMENT:
+Recebi o relógio que comprei da Cássio no prazo estabelecido, tudo perfeito! Recomendo a stark

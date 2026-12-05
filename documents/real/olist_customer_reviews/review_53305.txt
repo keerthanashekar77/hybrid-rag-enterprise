@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f82bf77eee094dd4e9b9e44b9f7bc246
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relógio masculino Sanda
+
+REVIEW COMMENT:
+Entrega ok, mas, estranhei porque o relógio foi entregue numa caixa padrão dos Correios, só com a proteção de pedaços de plástico dentro da caixa e mais nada.

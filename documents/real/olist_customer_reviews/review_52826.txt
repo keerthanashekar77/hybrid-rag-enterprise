@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7948985f993a3dba42989d5ffef9435d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+mec
+
+REVIEW COMMENT:
+achei a entrega relativamente rápida segura, com o estado do objeto intacto

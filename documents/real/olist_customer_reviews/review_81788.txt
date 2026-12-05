@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 382bd2a77ebdc4326381e5abe788a6e0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa Loja
+
+REVIEW COMMENT:
+Produtos com bom preço, enviam o pedido dentro de um tempo legal.

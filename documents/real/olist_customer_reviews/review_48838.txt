@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a952f9ea7fad0c8238967a2c4df72b8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando minha mercadoria.
+Não recebi nenhum contato sobre o atraso na entrega minha mercadoria

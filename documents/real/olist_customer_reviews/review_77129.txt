@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7c2948fe630c10cac337822b08f5dc5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei dia 5 de agosto e estávamos previsto a entrega dia 25 mas até agora não chegou.

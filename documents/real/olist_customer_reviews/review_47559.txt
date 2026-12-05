@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcd3f65a42c31d80afe51626263a8644
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não funcionou
+
+REVIEW COMMENT:
+O cartão sd apresentou problemas e não consigo contato, nem com o stark nem com o vendedor, tentei trocá-lo e nada! Recebi dia 08/06/2018 e no dia 11 tentei a troca e não consegui!

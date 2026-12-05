@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36f3f1d96022b41043bf6db3266453cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+bonito mas...
+
+REVIEW COMMENT:
+Bonito, porem bem pequeno

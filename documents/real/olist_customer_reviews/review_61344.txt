@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3fd2328e67f3fa7eefe3738b5eccc86c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto de pessima qualid
+
+REVIEW COMMENT:
+material ruim. sem garantia

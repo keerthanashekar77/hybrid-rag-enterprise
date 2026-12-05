@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ff4c20b2df8bf57ff19a6914f21340f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Mercadoria diferentes da original

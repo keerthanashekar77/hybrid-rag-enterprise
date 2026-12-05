@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff359d1c749b2f33549ec323a0736175
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+1ª compra gostei
+
+REVIEW COMMENT:
+Sendo a primeira vez que compra, gostei muito da compra e do prazo de entrega.

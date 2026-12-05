@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4cab646fdec6d36f60c2febb8a595b8e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A nota fiscal foi emitida no dia que deram de prazo para entrega. Até agora o produto não chegou!

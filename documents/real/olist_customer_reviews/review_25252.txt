@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 455fa9dc182a1003b2d78824f8aaf8d5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi apenas um produto 
+
+REVIEW COMMENT:
+Faltou o produto coberdron de solteiro.

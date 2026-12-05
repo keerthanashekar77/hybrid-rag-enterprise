@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21fbb7ffe47d9cc3a504f6ac4ee24c9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta 
+
+REVIEW COMMENT:
+Fiz a compra de 2 aparelhos de mp3 e só chegou 1.
+Mandei e-mail reclamando para que me enviasse o produto faltante ou a devolução do dinheiro mais não obtive resposta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96f5be02bc9ffc589f3274500a64a7e2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Devolução complicada.
+
+REVIEW COMMENT:
+Além do produto chegar errado, a devolução é feita pelo cliente, que tem de ir até uma agência dos Correios que aceite aquele tamanho de encomenda. Muito trabalhoso! Nunca mais.

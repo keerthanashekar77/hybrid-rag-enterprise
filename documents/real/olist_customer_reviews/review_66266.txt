@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d541e7454eb298f2548f6c161741ddb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só precisam melhorar a logística de entrega, para que a encomenda possa ser entregue mais rápido.

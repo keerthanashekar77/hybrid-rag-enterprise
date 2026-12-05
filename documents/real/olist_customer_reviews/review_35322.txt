@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44336b642856c33f94a6ba4b8a7dd6d5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Total desrespeito
+
+REVIEW COMMENT:
+Não recomendo uns loja online que descumpre prazos e não fornece um atendimento ao consumidor satisfatório

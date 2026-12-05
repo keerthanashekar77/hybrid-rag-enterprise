@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 209892dc297e6b541a2251e5af9cb07b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Modelo diferente
+
+REVIEW COMMENT:
+Infelizmente, me entregaram um modelo diferente do que comprei. Inferior é mais barato. Lamentável.

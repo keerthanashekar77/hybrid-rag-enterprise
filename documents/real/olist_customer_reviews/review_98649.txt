@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 947e9c6bfd83a06953c420ef92d3da6e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo sim
+
+REVIEW COMMENT:
+o produto apresentou defeito, mas assistência esta me dando o devido suporte.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6ee9db107e8fd0fc14d99be85503396
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Meu produto veio errado
+
+REVIEW COMMENT:
+Meu produto veio errado outro modelo fui trocar não tem mais

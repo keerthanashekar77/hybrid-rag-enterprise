@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 083715659baf44018ac67f7914b85cdb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super maximo recomendo
+
+REVIEW COMMENT:
+linda carteira do jeito que queria

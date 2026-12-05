@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34f3d7a06bd0a5c40afb874d68bb5cd5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do porta lápis. Muito bonito.
+Entrega rápida. Loja confiável.

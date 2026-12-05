@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 728e61b2b527529e10ce6ec9b04afaf8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo,muito bem atend
+
+REVIEW COMMENT:
+Compro sempre na lannister, recebo tudo nas datas previstas, teve uma vez que comprei um liquidificador e este veio quebrado, devolvi o mesmo e a loja me mandou outro em apenas uma semana., recomendo

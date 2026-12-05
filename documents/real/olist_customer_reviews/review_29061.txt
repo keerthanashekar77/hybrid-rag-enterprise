@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 475884ab4a0fd44c36d533ce24ba64c7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto entregue
+
+REVIEW COMMENT:
+Vendedor honesto, entrega ok. Sem queixas!

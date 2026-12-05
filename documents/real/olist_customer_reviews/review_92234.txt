@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed78b29fa4c1255d275df5d4e464503b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preciso trocar meu produto. Eu quero latas de mantimentos e não latas de condimentos.

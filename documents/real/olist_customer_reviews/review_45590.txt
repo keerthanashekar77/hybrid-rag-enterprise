@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b1a244fd71d5bc234197998cd5bc59a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei so injusto cobra a racha de entrega se o produto nem chegou a vir na minha casa fui buscar no correio e o mesmo me disse que nem vieram na minha casa entregaram a notificação pra busca direto no

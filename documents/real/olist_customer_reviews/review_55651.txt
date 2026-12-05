@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f43e673034eb90d4d548dcbc3f64b6db
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não chegou ate minha casa
+
+REVIEW COMMENT:
+Tive que ir buscar

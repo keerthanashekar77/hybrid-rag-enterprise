@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d1b89c754a150dde1beea6f7577dcd4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima.
+
+REVIEW COMMENT:
+Já paguei duas parcelas de três e até hoje não recebi a mercadoria.

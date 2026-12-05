@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da8996a9d4001412806283a4996baf7e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+É muito difícil o contato com vocês pois às vezes o problema não se enquadra nas opções disponíveis no site.

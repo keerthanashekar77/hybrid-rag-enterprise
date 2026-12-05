@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14f737727f2b0000ca63eb288357c13c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o cancelamento do pedido antes de ser enviado, mas mesmo assim fizeram o envio do produto.
+Estou com o produto e tenho que devolver.

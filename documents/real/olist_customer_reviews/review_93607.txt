@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a531f18d52ebc430be165b4ea5a7bf5b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+As bolsas são lindas!!! E o prazo de entrega,foi mais de um mês de antecedência,super rápido! Só estou aguardando os outros produtos que são de fornecedores diferentes,mas espero que cheguem logo!

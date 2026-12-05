@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 228df0c2e8c23cc26e2a14eeb701fba7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Demorou para chega, porém no último dia do prazo.
+Gostei da gualidade do produto

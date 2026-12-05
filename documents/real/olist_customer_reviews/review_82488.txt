@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4236cd9c71d25ffcca42552d55db6f3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não foi entregue!
+
+REVIEW COMMENT:
+Comprei 3 cabos RCA + 1 suporte de celular.
+Só me foi entregue 1 cabo RCA.

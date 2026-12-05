@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69840aae60642aee7093192b37961c08
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram a NF com as 06 unidades compradas,mas entregaram apenas 04!
+Aguardando resposta da empresa a respeito do ocorrido.

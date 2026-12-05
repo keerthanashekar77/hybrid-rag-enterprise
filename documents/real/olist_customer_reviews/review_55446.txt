@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cad8ab3b1083311bd57b8ea9aa7c1c85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito 
+
+REVIEW COMMENT:
+A fechadura é de ótima qualidade, veio dentro do prazo e é de fácil instalação. Já instalei e está funcionando perfeitamente, muito satisfeito e recomendo a todos. Obs: na foto estava com chave tetra!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b26536936ae16f2e91301cb742fce1bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Meu produto ainda foi ent
+
+REVIEW COMMENT:
+Não tem como avaliar e nem recomendar a loja sendo que eu ainda não recebi meu produto.

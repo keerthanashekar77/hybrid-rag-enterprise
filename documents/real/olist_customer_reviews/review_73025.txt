@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 262b62b8ed582cfe9cc79c93627adb8f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único ponto negativo foi a demora na entrega. Apesar de estar dentro do prazo, foi quase um mês para receber. No mais, tudo em ordem.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b0beeb414c4c929b10570f53441db17
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei uma capa pra guitarra e veio errado ela veio pequena demais a guitarra nem cabia

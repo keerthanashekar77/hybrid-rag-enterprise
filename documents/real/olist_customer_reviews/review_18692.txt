@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28fca12474d528012be6d7def6e7bc20
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Totalmente ultrapassado
+
+REVIEW COMMENT:
+A configuração estava 3.4 ghz e me entregaram 3.1 driver antigos 2015, processador segunda geração antigo e ultrapassado, lento e não suporta o windows 10.

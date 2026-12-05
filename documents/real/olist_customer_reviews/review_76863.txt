@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56ba89857b4e6eb192108f310a81163b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O produto é bom mas fragi
+
+REVIEW COMMENT:
+O frete deveria ser mais barato.

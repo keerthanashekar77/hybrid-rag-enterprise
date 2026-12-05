@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3eec01b486a4d08de50a38ef2fb87b79
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Sombrite
+
+REVIEW COMMENT:
+Ainda não recebi meu produto

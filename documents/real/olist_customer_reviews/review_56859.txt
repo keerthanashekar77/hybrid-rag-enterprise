@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5750176b86face010c6348ba78fb4a99
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+meu produto não veio com nota fiscal e a devolução está impossível. Isso é um descaso com o consumidor

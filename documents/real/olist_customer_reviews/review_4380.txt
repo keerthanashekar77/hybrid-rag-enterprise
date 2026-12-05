@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7eec39760bfb41ecc9d7fd0ad9d6dd09
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo, com certeza
+
+REVIEW COMMENT:
+Só não dei 5 estrelas porque, pelo que tinha visto no site, tinha uma estampa na fronha/cada.
+Mas a qualidade do produto é excelente.

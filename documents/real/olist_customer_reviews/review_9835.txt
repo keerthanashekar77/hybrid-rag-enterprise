@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a881a4cd12decbfb14a30bd1f76e9a8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mercadoria veio parcial, mas um dia após chegou o restante.Fora isso estão de parabéns...

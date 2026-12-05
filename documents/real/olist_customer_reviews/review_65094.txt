@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0c1b0545665f839199e53177bc639f7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto comprado, por falta de disponibilidade. Inclusive estou no aguardo no ressarcimento do valor pago que já foi solicitado através de depósito.

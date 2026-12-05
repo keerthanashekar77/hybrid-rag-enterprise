@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22b1eef278d4416c1e867a55d1c39fea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega antes do previsto
+
+REVIEW COMMENT:

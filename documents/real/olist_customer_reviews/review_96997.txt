@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b5058499c412c6cf8d013de40e4f9d2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo com segurança
+
+REVIEW COMMENT:
+o prazo de entrega é até 18/05/2018

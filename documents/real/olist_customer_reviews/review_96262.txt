@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9eaa15eedf8382166c4796542bb0d302
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Foi uma boa compra
+
+REVIEW COMMENT:
+A mochila é muito boa por fora, entretanto dentro, no bolso de separação interna, já rasgou no segundo dia de uso e sem peso em excesso!

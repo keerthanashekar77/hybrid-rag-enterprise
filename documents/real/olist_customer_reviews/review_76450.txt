@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5a9ab54271581abdd06955ba59d7684
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega foi super rápido, mais tive problemas com a portaria para receber. Como posso solicitar nova entregar ..

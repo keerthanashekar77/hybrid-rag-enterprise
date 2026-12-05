@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cd86c0a1fa24bd440af2866ae16995d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Estrelinha
+
+REVIEW COMMENT:
+Muito bom o produto
+Minha filha adorou

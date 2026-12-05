@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d825a962a725110b2647050cc636b3f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tamanho da carteira não estava devidamente descrito. Acabou que não era o produto que eu imaginava.

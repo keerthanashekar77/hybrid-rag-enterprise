@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 352a453381020ddaabdb65237a187e9c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito maneiro
+
+REVIEW COMMENT:
+O produto superou minhas expectativas.
+Parabéns pela qualidade do produto.

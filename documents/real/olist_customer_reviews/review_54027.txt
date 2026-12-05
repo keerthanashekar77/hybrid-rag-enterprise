@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d66cdd2dee90bc354ba79f909e9dfda4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ventilador Excelente...10
+
+REVIEW COMMENT:
+Chegou antes do previsto

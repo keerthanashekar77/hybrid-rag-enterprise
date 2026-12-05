@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf18f775a1b2dfec83732a8679b66ec2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo conforme anunciado
+
+REVIEW COMMENT:
+Correu tudo conforme combinado e sendo entregue antes do prazo máximo. Recomendo

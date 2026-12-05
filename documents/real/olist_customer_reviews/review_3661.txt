@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba8fd3090bb649c9047a949d0dce6870
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio é lindo, correspondeu as expectativas. Só na hora de fazer os ajustes que achei bem difícil. Precisei ir numa relojoaria para ajustarem para mim. Hehehehehe

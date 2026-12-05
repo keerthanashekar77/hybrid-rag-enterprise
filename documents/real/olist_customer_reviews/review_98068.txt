@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64e0ed97e04ee5c08429934ecab18de9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto nao entregue conforme a previsão de entrega. 
+Enviado pelos Correios, onde sabemos que o serviço prestado é precário. 
+Deveriam reavaliar o tipo de transportadora a enviar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57d153da23520b86eca3cf063cc3838a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Perfeito tudo de bom 
+
+REVIEW COMMENT:
+Chegou bem antes da data prevista a minha mulher amou o relógio e perfeito e sem falar na embalagem q e linda

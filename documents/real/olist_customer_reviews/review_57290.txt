@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d22cef32310bb1950b78612b7c15ae9a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+As botinhas que foram entregues não é da marca Guai Guai, conforme foto constante no site das lannister, porém de outra marca.

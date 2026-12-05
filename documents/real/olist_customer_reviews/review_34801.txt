@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b3fb492ac13baaabfe1ef6b4e541955
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de ótima qualidade. Não estava disponível na cor do anúncio, mas o vendedor entrou em contato prontamente. Parabéns pelo excelente atendimento!

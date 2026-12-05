@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab85e3c92c828eb802fd91345e45d92e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+Poderia ser mais reforçado.

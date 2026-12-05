@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b4d22bcdc311314f200a33d155c6223
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+O produto aparentemente é bom, um pouco fino. Porém ainda não coloquei. É igual as imagens postadas.

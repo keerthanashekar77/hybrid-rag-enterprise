@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73eca783c104f3d48b1e5c8d5b63be6b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+sensor de ré 
+
+REVIEW COMMENT:
+o sensor não tem a letra up em dois sensores com ligo

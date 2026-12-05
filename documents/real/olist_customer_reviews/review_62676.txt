@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 304e8cf62306a897106fd54ccfcc88bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi mercadoria
+
+REVIEW COMMENT:
+Já foi bom comprar lannister. Agora tô repessando

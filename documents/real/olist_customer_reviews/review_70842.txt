@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2efe3d3b0ddc295d2ce1c43f021078cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomendo 
+
+REVIEW COMMENT:
+ainda não obtive resposta do porquê do atraso

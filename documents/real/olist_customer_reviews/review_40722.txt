@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 556a840ca8df33d08ff39fed4a28792b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto
+
+REVIEW COMMENT:
+Recebi o produto incompleto!! Realizei a compra de.2 portas-retratos e no entanto só veio 1 porta retrato no pacote. Estou tentando entrar em contato com lannister . com e não consigo resolver.

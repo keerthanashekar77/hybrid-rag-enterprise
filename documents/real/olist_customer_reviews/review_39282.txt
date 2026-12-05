@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e32049d31df0d952f7a6f6d8243b554a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Produto chegou em perfeito estado antes do prazo! 
+A impressão do painel é um pouco fraca, diferente da foto. 
+Os displays são iguais da foto. 
+Tirando o painel um pouco embaçado eu indico.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b857ab4fe30b0d1e9eaa0922b8a8d364
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+A loja é confiável 
+
+REVIEW COMMENT:
+Apesar do produto vir errado, a loja foi super bacana no atendimento da troca.

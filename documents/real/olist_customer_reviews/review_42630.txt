@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5c2bce79ee362cbd630af6c3ab8f841
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+loja parceira perfeita!!!
+
+REVIEW COMMENT:
+parabens pela rapidez na entrega e produto com qualidade

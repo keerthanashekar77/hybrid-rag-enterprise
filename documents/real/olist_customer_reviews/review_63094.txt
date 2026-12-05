@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdf746aa8492ace4e8785a606adf00f4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vieram peças incompatíveis com o tamanho do acabamento do teto para a instalação. Tive que me virar para conseguir instalar.

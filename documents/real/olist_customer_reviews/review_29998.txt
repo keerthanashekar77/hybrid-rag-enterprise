@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdeb08f89f720090a01797f553cc8fcc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto falsificado
+
+REVIEW COMMENT:
+comprei achando que o kit de tintas fosse original como está no anúncio! no entanto, vi que fui enganado! a tampa ja estava virada para baixo, o selo foi colado, a embalagem é bem mais fina que a orig

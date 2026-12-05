@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aabd0a7ecf741520be60dc59fc6002ee
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Prazo atendido.
+
+REVIEW COMMENT:
+Tudo Ok, loja de confiança.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa501c06e7a60e98b43e678fd5205c37
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto de qualidade ruim
+
+REVIEW COMMENT:
+Produto diferente do que foi anunciado.

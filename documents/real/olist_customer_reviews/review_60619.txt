@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e45cd17d2a71cf962914a543d8cca5b6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Frete
+
+REVIEW COMMENT:
+Pagar frete comprando tudo através de um único site é simplesmente horrível. Eu sei que está é outra loja, porém não pretendo voltar a comprar na lannister.com

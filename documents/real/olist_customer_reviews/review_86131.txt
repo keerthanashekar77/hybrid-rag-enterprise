@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 727ff4968b521aca37f5ac012eb0c9ad
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto foi roubado nos correios, mas ate o momento a loja não deu nenhuma posição sobre o caso.

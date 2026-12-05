@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d50719e017b64d66a6e1a52e765ecfca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Loja honrou seu compromisso com o cliente de maneira muito satisfatória. Portanto a recomendo.

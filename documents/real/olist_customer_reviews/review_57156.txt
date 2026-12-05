@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f138b65dbccee43e2a1720d752d78897
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não concordo com a política de cobrança de frete. 
+Pagamos e temos que ir retirar.
+Fiquei umas duas horas na fila do correio pra poder receber meus pedidos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23878b3366bb97c4877f944c685fc546
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Está faltando o carregado
+
+REVIEW COMMENT:
+O carregador não veio

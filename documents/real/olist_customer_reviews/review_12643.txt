@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0afd81117f1c67a42890fb705304cb8d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+faltou produto na caixa
+
+REVIEW COMMENT:
+foi entregue uma caixa lacrada, mas somente 1 produto estava dentro da caixa.

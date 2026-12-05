@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8d281c1a1398a1e835fdc4adfb81e2a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Serviço de baixa qualidad
+
+REVIEW COMMENT:
+Recebi o produto errado.
+Comprei um Soprador para Pet e recebi um bebedouro para Pet com a NF em nome de outra pessoa

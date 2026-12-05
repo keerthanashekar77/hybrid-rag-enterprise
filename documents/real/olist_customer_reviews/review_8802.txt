@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70d6a585155b39ed84fc4cab834764ee
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do produto as toalhas são muito boas mas achei q ia receber toalhas azuis e n verde e caqui

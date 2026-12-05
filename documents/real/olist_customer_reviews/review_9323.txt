@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb8b33cf13619f7da613f72bb3bbc849
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Só após receber orestante
+
+REVIEW COMMENT:
+Foi comprado duas unidades do produto e foi entregue apenas uma. Desejaria saber se o vendedor enviará a segunda compra. Um abraço,

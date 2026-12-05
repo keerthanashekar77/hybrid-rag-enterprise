@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f733e2c200f38406f8a21125a05a5670
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria entregue em ordem, antes do prazo final estabelecido. Considero o fornecedor ÓTIMO.

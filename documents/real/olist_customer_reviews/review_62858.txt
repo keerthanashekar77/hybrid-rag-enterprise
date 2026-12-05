@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2db1e25288f9a89e2ed181d8b6216f4a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendadíssimo
+
+REVIEW COMMENT:
+Mesa linda, chegou no prazo, estou super satisfeito. Ficou excelente no meu escritório.

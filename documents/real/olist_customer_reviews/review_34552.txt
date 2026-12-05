@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aeb5c78d2d8968b2a53ac5d6a554cdb4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A embalagem chegou toda danificada. Tanto embrulho quanto a caixa do produto.

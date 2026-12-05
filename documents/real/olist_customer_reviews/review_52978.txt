@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c8cf4a64088009cadc132d10d0ae7f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou um produto
+
+REVIEW COMMENT:
+Comprei duas pelúcias e só chegou uma unidade. Está faltando a pelúcia do emoji diabinho.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b228e6b7a06468abcf8c203f8e86689c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou um relógio 
+
+REVIEW COMMENT:
+Comprei dois, e só foi e entregue um.

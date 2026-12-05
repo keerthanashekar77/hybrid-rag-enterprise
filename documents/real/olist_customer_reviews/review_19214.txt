@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcc1d095fad4806c94b96c7bbe51188d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade errada
+
+REVIEW COMMENT:
+Comprei 10 e recebi somente 5.

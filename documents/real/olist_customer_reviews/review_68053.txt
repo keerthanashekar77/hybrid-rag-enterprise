@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 254fcbb680005c7c48a119e4a4ac5b98
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido foi entregue dentro do prazo, extremamente rápido, 1/3 do tempo previsto e sem nenhum problema ou algo afim.

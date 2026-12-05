@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b464ee1388a53045be479da40e2ac03b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+muito pequeno
+
+REVIEW COMMENT:
+Muito bom, porém muitooo pequeninho ... mas tem dois lados e um lado com aumento.

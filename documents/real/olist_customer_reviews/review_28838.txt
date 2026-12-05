@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f53a7c846aa70472520bd18b081ebbb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto apresentado na foto não condiz com o produto entregue. O arco não é tão grande e o babado só fica virado para cima, não tem caimento e não tem acabamento em renda.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2305a735f5b64c8b4e0e7e3d64b5a39f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda.
+
+REVIEW COMMENT:
+Muito linda e bem grande.

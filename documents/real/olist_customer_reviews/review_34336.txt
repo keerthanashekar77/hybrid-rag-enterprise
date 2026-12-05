@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97cf031e8c5bf37a0b310c07800e323a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssima impressão, comprei uma placa eletrônica para a minha maquina de lavar, finalizei a compra falei com atendente, ela garantiu que o produto que em 3 dia uteis chegaria em minha casa, não chegou.

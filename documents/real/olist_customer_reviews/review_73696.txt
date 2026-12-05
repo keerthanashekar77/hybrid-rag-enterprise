@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8e75378d45ac6daae73b7ff2d236798
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo custo/beneficio. 
+
+REVIEW COMMENT:
+Mala com ótima qualidade, muitas divisões e mantém o notebook bem protegido, pois fica na divisória central. O meu é um de 15.7 polegadas e coube bem. importante: quando carregado com o equipamento e

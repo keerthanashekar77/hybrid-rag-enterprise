@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65fdcb432cb9cfa970e3a3817b39040d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Carteira de couro marrom 
+
+REVIEW COMMENT:
+O produto veio com defeito! Espero que não demore muito a troca pois foi comprada para presentear!

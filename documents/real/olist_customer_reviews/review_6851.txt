@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e093cfcd0f2a3b150e15125356fc4d3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado.
+
+REVIEW COMMENT:
+Pedi um cesto marfim e recebi um verde.

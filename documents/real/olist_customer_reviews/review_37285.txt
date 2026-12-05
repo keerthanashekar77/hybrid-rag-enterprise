@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2f01d619b5557f295317bca57f07471
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio com defeito na pintura e a qualidade do produto tb não é 100%, mas pelo preço já imaginava.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f051c48f79c5d8bd789e2f51f24700e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O Produto é bom 
+
+REVIEW COMMENT:
+O único defeito na minha opinião é o material q reveste o interior q deixa a roupa cheia fiapinhos se for uma roupa preta nem pensar!! Vai ficar cheio d fiapinhos brancos. Mas o produto em sim é bom

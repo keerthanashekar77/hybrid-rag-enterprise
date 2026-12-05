@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 439463f7eec083713e8a0d347a8f4e0f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO RECOMENDO
+
+REVIEW COMMENT:
+Além do produto não ter chegado, não me respondem

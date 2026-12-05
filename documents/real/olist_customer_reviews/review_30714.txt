@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebadd982d8263f974539943515e541d2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não parece original. 
+
+REVIEW COMMENT:
+O produto que recebi é totalmente diferente a capa do que vende diretamente em um loja de livraria. A capa é bem fraca. Porem o impresso é bom.

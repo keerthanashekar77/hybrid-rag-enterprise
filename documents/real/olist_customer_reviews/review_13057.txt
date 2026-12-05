@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 043ba86e4e3f73fe5cb856f225fd8aa4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+nao gostei 
+porque demou muito para se entregua tive que compra outro produto
+mais chegou tudo certinho na proxima talvez chega ante do ´prazo

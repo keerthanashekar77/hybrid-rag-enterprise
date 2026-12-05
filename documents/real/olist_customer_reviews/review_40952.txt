@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d56f831faff17de02fb49d2155fb2e5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+PERFEITO 
+
+REVIEW COMMENT:
+Produto chegou antes do prazo e o pedido veio certo. 
+Só um pequeno detalhe que não veio (o laço que aparece na ilustração), tirando isso , tudo ok.

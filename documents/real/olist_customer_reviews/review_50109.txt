@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98f5ba265609a7205ee3467ccfdd96c4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A única coisa errada foi dizer que o Manual viria em Português, e ele veio em Inglês e estou com dificuldade de manusear o aparelho devido a isso. Peço que me envie um MANUAL EM PORTUGUÊS.

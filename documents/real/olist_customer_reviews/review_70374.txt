@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c427f6cd09c9ae0f09153ab8e8f55a53
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Problemas na comunicação
+
+REVIEW COMMENT:
+Bom dia. Não veio manual de instrução, estou com dúvidas de como usar. Já enviei email, whatsapp e telefonemas e ninguém responde. Como podemos resolver isso?

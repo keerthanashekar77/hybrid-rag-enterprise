@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95dc0bd3155ab8bbe4d5076ea9658805
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi todos os produ
+
+REVIEW COMMENT:

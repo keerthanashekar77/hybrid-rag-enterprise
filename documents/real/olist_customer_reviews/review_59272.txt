@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7b1b205f635a07e904e5c4069b6859d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente...
+
+REVIEW COMMENT:
+Se pré compro são muitos sério no que fazem...

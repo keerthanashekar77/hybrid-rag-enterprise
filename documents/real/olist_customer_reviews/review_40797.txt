@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b7cb1c7ea62d95ba39702f4ae850108
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Não recebi o produto, pois não recomendo esta loja, mais a responsabilidade é das lojas lannister

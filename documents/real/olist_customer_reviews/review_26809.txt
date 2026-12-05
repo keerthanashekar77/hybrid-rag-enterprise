@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 711e7d3df4f235b658144c3723903c6a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto em voltagem 
+
+REVIEW COMMENT:
+Produto de excelente qualidade mas a voltagem veio diferente ! Informei a lannister .com antes do embarque Enesio assim me enviaram 110 ao inves de 220v

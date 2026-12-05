@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9094084d8327200637ee690adb247b4e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não recebi o produto e ontem se encerrou o prazo! Acho que quando se paga quase 30,00 de frete, o mínimo que deveriam fazer era entregar a tempo.

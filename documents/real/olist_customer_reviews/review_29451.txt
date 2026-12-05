@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a733b21b193138d300d317f855e1d102
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pacote estava aberto e o regador da mangueira danificado com a alavanca saindo do lugar

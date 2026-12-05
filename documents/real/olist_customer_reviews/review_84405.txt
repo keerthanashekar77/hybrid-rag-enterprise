@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bee560781d45bb4b18efd58fef1901e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os correios falaram que o pedido foi devolvido dia 2, mas no site, dia 3.
+Dia 1 foi feriado, então o prazo de entrega não foi atendido

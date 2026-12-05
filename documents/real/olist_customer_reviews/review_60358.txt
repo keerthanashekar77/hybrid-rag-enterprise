@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42b0798ccc52aa08aab4693a33960eae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bela cortina
+
+REVIEW COMMENT:
+Linda cortina gostei muito.

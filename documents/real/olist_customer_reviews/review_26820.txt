@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7701ecd93e987006334fba168c936f20
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega 🚚 
+
+REVIEW COMMENT:
+Infelizmente entrega ainda não efetuada, ainda aguardando para que eu possa testar então dar minha opinião.

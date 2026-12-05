@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a795486f112df15565463862960aa40
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na Entrega
+
+REVIEW COMMENT:
+Acredito que a entrega não foi realizada devido a greve dos caminhoneiros. Vou aguardar mais alguns dias.

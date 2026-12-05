@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e803d4e56a315a38eb3a6d339b02278d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO DIFERENTE DA FOTO
+
+REVIEW COMMENT:
+Produto não é o mesmo da foto, muito diferente, odiei.

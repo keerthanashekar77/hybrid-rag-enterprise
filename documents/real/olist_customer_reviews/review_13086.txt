@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39eb0a2c097fa14b378cc8a8005f4121
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+ Só acho o frete aqui pra minha cidade caro, algumas coisas desisto de comprar por causa do valor do frete. Mas fora isso tudo beleza

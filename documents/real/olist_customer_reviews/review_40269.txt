@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 984b33682c48ca8bfd773ebdfd0161fe
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Item nao entregue
+
+REVIEW COMMENT:
+Consta na NF 2 itens orem apenas 1 foi entregue. Ja solicitei informaçao sobre o item faltante.

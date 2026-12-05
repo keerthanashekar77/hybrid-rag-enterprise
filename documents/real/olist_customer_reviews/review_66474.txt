@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 460e04c3cfd044ed625de3225dd24d4b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Veio faltando mercadoria
+
+REVIEW COMMENT:
+Veio somente um relógio.

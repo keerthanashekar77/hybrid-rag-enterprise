@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f149be0602ecbdd2222b8fdfa075a73f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+O produto que recebi é diferente e inferior ao anunciado. Quero devolver.

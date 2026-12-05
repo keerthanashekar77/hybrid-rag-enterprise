@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88fc6bd429f0b065b3c80ec1e323c890
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+refil tinta caneta shaffe
+
+REVIEW COMMENT:

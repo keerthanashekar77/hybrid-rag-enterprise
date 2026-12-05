@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7bf010be3a0b710cdefe0091b13ddc6f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendado
+
+REVIEW COMMENT:
+Pode comprar que veio td certinho

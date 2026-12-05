@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 394706e9971fea983907cd09aa349ed8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi pedido um kit com 10 unidades e foi entregue 1 unidade , faltando 9 peças.

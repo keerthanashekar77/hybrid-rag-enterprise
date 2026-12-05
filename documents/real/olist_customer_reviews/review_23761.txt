@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1cd362ad264b0da57a669fa27c8f5cc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo perfeito, ficaria melhor se tivesse parcelamento. Pelo menos em 3 vzs. 
+Mesmo assim agradeço pelo produto. Era do jeito que estava pensando.

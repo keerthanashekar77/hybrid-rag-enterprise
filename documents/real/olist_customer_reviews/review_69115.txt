@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7059e298ca1c44f113a32fe9719bc4a4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+produto bom
+
+REVIEW COMMENT:
+ótima ferramenta para serviços caseiros

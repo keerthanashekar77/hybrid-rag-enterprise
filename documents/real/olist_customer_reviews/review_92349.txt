@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 039ec885e36627ae6353cfd42a41c5da
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+estou pagando pelo produto e ate exato momento ele não chegou a minha residencia.

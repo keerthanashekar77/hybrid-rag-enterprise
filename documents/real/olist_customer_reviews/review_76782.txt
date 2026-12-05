@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23f99f3d6a5974cd50c00ebb3d6540a1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+No prazo
+
+REVIEW COMMENT:
+Frete grátis para clientes compras realizadas no mesmo ano.

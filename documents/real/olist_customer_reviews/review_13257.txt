@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9de58a725e435fc7ff5d41e6d8691788
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi a cadeira correta, porém veio com um pequeno rasgo no parte superior do encosto.

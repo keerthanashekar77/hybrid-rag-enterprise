@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4dad201936ed30eef3c94fafa59ed6e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo
+
+REVIEW COMMENT:
+indico a loja
+prático e rápido
+mesmo com o problema da greve dos caminhões

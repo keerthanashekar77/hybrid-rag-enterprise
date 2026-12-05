@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3a38cd51c4d299f206bc73c6daaf2b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mto lindo
+
+REVIEW COMMENT:
+Boa qualidade,tdo mto bem feito embalado
+Delicado e fora q o preço super compensa
+Para a quantidade de coisas e material ..

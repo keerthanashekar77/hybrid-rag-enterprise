@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a69ba794cc7deb415c3e15a0a3877e69
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra do produto para presentear uma pessoa. Após alguns dias da compra o produto passou a ser informado como indisponível. O valor já foi descontado do cartão e o produto não entregue!

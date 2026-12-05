@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d91588bf6ce83db4198f80c56776af6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebo as mercadorias, não recebo informação sobre o rastreamento do produto e não é a primeira vez que tem atraso.

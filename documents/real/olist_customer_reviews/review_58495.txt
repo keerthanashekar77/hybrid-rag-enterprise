@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 930ccbe985fc2c6b79b03acc9bcd5a4e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendeu as expectativas. A chapa para colocar o apagador veio um pouco torta, mas não é nada demais. O quadro em si se encontra em perfeito estado.

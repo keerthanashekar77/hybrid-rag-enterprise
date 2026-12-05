@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 803ae00f21f22b053d07d2dff0cd1101
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Pena que não vi as medidas do produto. 
+Não atendeu as expectativas. Produto muito pequeno.

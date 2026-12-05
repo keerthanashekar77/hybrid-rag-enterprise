@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dcb4a1d21593a108db61f12a4b3d61db
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+PRODUTO COM MEDIDA INCORR
+
+REVIEW COMMENT:
+Produto chegou no prazo,porem, nao veio na medida correta.
+Tentei entrar em contato para troca ou devolucao e nao obtive nenhuma resposta.

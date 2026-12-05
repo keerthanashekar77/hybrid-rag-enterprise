@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8032632cbd7944f63573ccb8e2f5558
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+SAC não existe
+
+REVIEW COMMENT:
+Não existe forma de solução do problema. O telefone do SAC é uma piada. Não comprarei mais pelas lannister.com e nem outros sites parceiros do grupo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a79d1506c2e0249c9aff8723bcf51e9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demora na entrega 
+
+REVIEW COMMENT:
+atér o momento não recebi meu quadro!

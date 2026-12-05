@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d368a43ab595c909b1be8fa55d9fe9e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto errado 
+
+REVIEW COMMENT:
+Eu comprei um relógio e me mandaram outro

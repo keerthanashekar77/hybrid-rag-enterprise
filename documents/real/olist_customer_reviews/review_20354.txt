@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a0ebef87017257e3f6c7f10e82b20b6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adorei
+
+REVIEW COMMENT:
+Tecido muito bom

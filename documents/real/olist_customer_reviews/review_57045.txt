@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 121191d52387cd00dc63011edaeb8af2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde, o correio retornou com o meu produto para o fornecedor. Como faço para que seja enviado novamente?

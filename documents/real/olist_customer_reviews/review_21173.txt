@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6956fd0c7b151f0441f43f7bc6eab81
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Atraso na entrega, ainda não recebi e não sou informado o por que do atraso..
+Se não receber logo vou cancelar o pedido

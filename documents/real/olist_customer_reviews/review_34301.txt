@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 622997993a84db3955ea0b62e26dbbe0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendooo!!!
+
+REVIEW COMMENT:
+Gosteiii! Prático e modernoo!!

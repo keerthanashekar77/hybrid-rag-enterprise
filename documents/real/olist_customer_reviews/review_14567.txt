@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef5c29cd9f6ba37c0363b4d739709b70
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue e ate o momento não foi resolvido, enviaram somente um e-mail solicitando se tenho interesse em cancelar a compra ou receber um produto similar não sei qual é.

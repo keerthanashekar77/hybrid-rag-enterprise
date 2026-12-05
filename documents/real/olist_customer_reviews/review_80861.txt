@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a3aa033270279686dadf45ab96929e3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Foi bom
+
+REVIEW COMMENT:
+Estranho porque foi entregue de 01 em 01

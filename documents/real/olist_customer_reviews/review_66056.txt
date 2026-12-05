@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 859ebef8753883ec6f703f60ebba766c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não chegou no prazo porém a culpa não foi do vendedor,sim dos correios. Então tudo certo, recomendo!

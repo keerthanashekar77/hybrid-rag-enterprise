@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fb184d57598bf4e6e126258d3cca7cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A embalagem apresenta um CNPJ de fabricante inexistente, a embalagem diz ser sem açúcar, porém ao bater fica uma camada espessa de açúcar no fundo e a qualidade é muito duvidosa, parece ser falso.

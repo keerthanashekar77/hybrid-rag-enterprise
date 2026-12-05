@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b26281af4e5c3a50b10887f626ee883f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega Parcial.
+
+REVIEW COMMENT:
+Efetuei a compra e pagamento de duas unidades e recebi apenas uma unidade. Aguardando tratativa.

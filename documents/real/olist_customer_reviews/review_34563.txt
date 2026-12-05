@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d74791c08aaa52d2224fb2486e311413
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não chegou 
+
+REVIEW COMMENT:
+Ainda não recebi meu produto. O prazo já passou em dois dias e nada.

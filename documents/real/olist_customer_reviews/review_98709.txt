@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4097cef4d604217aad3f625bf6105066
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja apresentou um produto para venda embalado em caixa dizendo ser original e, veio um produto embalado a vácuo deixando dúvida ser original...

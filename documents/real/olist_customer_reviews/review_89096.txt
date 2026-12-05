@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ca57f2b32c00588cab243b2115441f5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio errado
+
+REVIEW COMMENT:
+Gostaria de saber sobre a devolução do produto,pois informaram que seria 48 horas pra confirmar a devolução e até o momento nada.

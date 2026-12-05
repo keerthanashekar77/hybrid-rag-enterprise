@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 001d8f0e34a38c37f7dba2a37d4eba8b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega prometida 24/05/17. Dia 26/05/17 não havia recebido ainda.

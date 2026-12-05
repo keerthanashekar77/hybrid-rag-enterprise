@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 714fb133a6730ab81fa1d3c1b2007291
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Holá!
+Não recebi o produto é nem um telefonema referente ao que comprei.

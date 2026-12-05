@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9a8490e7b2c76d2f9b22369314a9391
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Falta de um produto
+
+REVIEW COMMENT:
+Boa noite, conforme informei anteriormente, a espátula inox nao foi entregue, gostaria de saber sobre.? Grato Jean

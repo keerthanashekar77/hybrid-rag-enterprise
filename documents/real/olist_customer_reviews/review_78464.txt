@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6cb10ee1e2b8d61f857c29323efa291
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kit de rodas aro 29 
+
+REVIEW COMMENT:
+Muito boa a qualidade do produto gostei recomendo

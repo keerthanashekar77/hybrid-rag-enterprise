@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8b293a9c747dbce4a60f6c0bca37dd7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda aguardo posicionamento sobre o produto, pois o mesmo encontra-se sob o status "Aguardando nota fiscal" desde o dia 09/02, e sua entrega estava prevista para 23/02.

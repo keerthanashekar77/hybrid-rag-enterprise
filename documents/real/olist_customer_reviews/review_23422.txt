@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3b019b69082303782e91f315a23491c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o forno avariado, com o puxador da porta quebrado, provavelmente no transporte.
+
+Tentei inumeras vezes solicitar a troca, que ainda não ocorreu.
+
+Estou aguardando a substituição

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6dc214828640155295589cf7c2ed4e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+São muitos enrolados para fazer a entrega do produto, até agora não recebi o produto.

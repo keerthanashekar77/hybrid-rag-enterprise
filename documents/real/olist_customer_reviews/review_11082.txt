@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6525d9ab0bff6133c63e9c0cfa55bfbd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou quase 15 dias pra falar que não tinha o produto no estoque... muita falta de responsabilidade da empresa.

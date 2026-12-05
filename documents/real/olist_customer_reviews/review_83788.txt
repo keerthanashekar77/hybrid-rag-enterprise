@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92758826a22a6b5a7f78b076a3c7f164
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade 
+
+REVIEW COMMENT:
+Comprei pensando q seria igual a foto quando chegou totalmente diferente

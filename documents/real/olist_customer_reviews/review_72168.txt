@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2008d42068c636c1f2dfc2679457e8c9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+6
+
+REVIEW COMMENT:
+O produto descreve que a caixa do relogio é metal e o vidro cristal mineral e não é a caixa é resina cromada e o vidro é acrílico.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f0bbdaf91746e96253d10fe7e374f7d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sem nota fiscal
+
+REVIEW COMMENT:
+Não consigo nem emitir a nota fiscal, o produto era pra ser entregue até o dia 09/08, até agora não foi nem para transportadora. Indignada com as parcerias que a lannister anda fazendo!

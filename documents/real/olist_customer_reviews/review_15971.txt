@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c25b60f499ad0bad3d9bd3fd3e82b089
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Desde o pedido até a entrega foi tudo tranquilo e correto.Material entregue perfeitamente.

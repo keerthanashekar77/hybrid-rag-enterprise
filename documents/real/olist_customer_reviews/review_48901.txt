@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 249ec92a8757d3abe81210827a19f08f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ausência de informação 
+
+REVIEW COMMENT:
+Ausência de informação sobre o produto induz à compra incorreta. Com a ausência de informação sobre tamanho da camiseta induz a pensar que seja tamanho único. O produto recebido no entanto, era P.

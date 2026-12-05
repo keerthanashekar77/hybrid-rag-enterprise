@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8717b95453a85a457f3f3cbe1aaa118a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Saquinho Multiuso 
+
+REVIEW COMMENT:
+Material de excelente qualidade!

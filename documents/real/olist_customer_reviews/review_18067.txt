@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4c87e038db78ef275deab58f19e5bd2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo.
+
+REVIEW COMMENT:
+Empresa parceira do baratheon de confiança.

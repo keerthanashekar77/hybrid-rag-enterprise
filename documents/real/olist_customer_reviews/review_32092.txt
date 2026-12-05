@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5770aa15c9085d967ec2a3ffe34b64f9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+gerou duvida
+
+REVIEW COMMENT:
+A entrega veio dividida, sendo a primeira com nf do total, gerando dúvida, nos casos de dividir a entrega o ideal é avisar ao cliente

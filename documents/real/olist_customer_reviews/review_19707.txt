@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c5498d2fc63858d7ce6ba37c49bbbb4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Linda a rede de dormir e estou satisfeita pq a entrega foi antes do prazo.

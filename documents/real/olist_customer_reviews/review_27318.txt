@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5164933efe0cd14f31424b9badf81f19
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei do produto 
+
+REVIEW COMMENT:
+Produto não corresponde às expectativas

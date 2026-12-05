@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecd6e336e4e791c637319f60de98bef2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente produto.
+
+REVIEW COMMENT:

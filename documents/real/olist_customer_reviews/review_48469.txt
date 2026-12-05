@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9953a7ab74d92e52a8be42b9f3fc2e38
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei mais gostaria de ter pagado com
+Boleto na internet e não consegui tive de ir a loja pagar

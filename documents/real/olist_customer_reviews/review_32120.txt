@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c124ca6c2e3c84647f8694c95abec68b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Provavelmente que tenha sido falha dos correios, mas paguei pelo produto e não recebi.

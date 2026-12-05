@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc386d88850ca6f0931002051ac835d8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomento
+
+REVIEW COMMENT:
+Produto chegou antes do prazo, muito bonita. Atende minhas necessidades.

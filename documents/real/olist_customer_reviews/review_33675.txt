@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94b6d26a3b28fbbd1581ef1a4d3ba80d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou atenção da loja em enviar o produto na cor correta ou entrar em contato caso não tivesse em estoque. Pedi amarelo e veio vermelho. Agora segurei com a devolução.

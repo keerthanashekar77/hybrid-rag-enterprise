@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 589afae8e1396e2a2dc24a1c68223809
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tinta para canet
+
+REVIEW COMMENT:
+Ótimo

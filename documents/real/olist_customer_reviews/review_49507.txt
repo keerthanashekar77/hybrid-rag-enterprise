@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1143f20f5408741a0c7d79bfa56efa6b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chuveiro
+
+REVIEW COMMENT:
+Goso muito de comprar nas Américas nota dez.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91fbfca0bd7fd5a76315a897d61f0f8f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfeita
+
+REVIEW COMMENT:
+Pelo preço a qualidade está de bom tamanho. Cor igual da foto. Gostei muito.

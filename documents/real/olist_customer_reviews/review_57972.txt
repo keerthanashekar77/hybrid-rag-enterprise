@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5380e1df2075d96eee6f72be7d0a0b7e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+lannister esta de parabé
+
+REVIEW COMMENT:
+produto chegou bem antes do prazo esperado eu recomendo.

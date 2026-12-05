@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 767e4a48d385494c5c662f61f9145530
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capinha é um pouco diferente da foto, ela é toda de bolinhas, não tem a parte preta como aparece na foto

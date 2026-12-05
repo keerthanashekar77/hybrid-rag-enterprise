@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 831e2035989f1b9cb217e1093e2992d3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Uma pequena frustração. 
+
+REVIEW COMMENT:
+Na especificação dizia caixa e pulseira do relógio em aço inox, no entanto a caixa veio em resina. Por isso dei 4 estrelas.

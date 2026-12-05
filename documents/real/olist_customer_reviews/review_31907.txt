@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0ef007a9f33ffd24dcfba02178afed5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O celular Nokia (que deveria ser novo) chegou sem lacre e sem a película de proteção na tela, o que indica já ter sido usado. Além disso, o produto não funciona, pois não reconhece nenhum chip.

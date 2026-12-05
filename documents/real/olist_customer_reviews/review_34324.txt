@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9645ec392b0691767c5d0e2fabca23d7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns
+
+REVIEW COMMENT:
+Excelente aquisição, minha filha ficou muito feliz, excelente produto, de qualidade e muito bonito.

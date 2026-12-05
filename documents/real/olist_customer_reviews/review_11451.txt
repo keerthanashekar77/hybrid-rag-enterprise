@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 731739da258b5bf19d913f4c7dc53a3f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssimo
+
+REVIEW COMMENT:
+além de ter sido muito mal embalado sem nenhuma proteção e por isso chegou completamente danificado, a mesa é bamba e o apoio para o tampo é ruim e fica escorregando, tive que improvisar.

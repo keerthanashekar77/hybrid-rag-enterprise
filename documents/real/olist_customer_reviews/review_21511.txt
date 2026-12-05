@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bea1ab5c0fe7913f170dd7e82e53dac4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Torneira com filtro 
+
+REVIEW COMMENT:
+Excelente produto, por ser Forusi já era de se esperar qualidade.
+Empresa vendedora e intermediadora que respeitam o cliente chegou bem antes do prazo !

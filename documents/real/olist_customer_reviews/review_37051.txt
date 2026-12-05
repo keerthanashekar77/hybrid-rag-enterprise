@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2868122766fb8490193dc08920622c8b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+negativa
+
+REVIEW COMMENT:
+utilizo o site das amaericanas a muitos anos, sempre tive um bom retorno, as vezes demora,mas os produtos chegam sempre embalados. mas dessa vez não recebi, por isso a avaliação negativa.

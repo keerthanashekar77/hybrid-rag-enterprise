@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afed0d88ec7753e7be8744bb66e860d1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nota zero. Produto falso!
+
+REVIEW COMMENT:
+Falso e com arranhões na tela

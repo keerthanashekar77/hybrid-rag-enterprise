@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3dd5b90145b576a279167630eef9def
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomento
+
+REVIEW COMMENT:
+Aparentemente o produto parece ser muito bom. Não abri ainda, pois é para presente.

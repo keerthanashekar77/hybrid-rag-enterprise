@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98464a5096e400810b94bb93f38924c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Loja recusou a entregar
+
+REVIEW COMMENT:
+Loja disse que não tinha mercadoria em estoque, após 3 semanas do pedido, e simplesmente cancelou o pedido!

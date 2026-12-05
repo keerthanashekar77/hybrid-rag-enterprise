@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9dd0af9909bd6872aaf792aeabad0d8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+O espelho fica embaçado
+
+REVIEW COMMENT:
+comprei um espelho de box anti-embaçante, porém o espelho embaça. Senti que ele embaça menos que os demais espelho, mas ainda sim embaça.

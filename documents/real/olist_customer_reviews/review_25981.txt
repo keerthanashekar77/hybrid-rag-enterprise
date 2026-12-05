@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d79454599de55e5f2f3bbf01e51f6cd5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Otimo produto so demorou chegar por causa da greve dos caminhoneiros mas os produtos sao otimos

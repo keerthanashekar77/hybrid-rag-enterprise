@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 704ee0cb53db0aa5d0912298dd0e0c16
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gostei de tudo e a entrega foi bem antes da data falada. otimo. e o frete nao foi tao caro.

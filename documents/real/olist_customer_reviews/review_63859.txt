@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0123098b96f3d4014545642be53d891c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apenas havia lido na descrição que o produto vinha com vidro e não veio, ma é lindo de qualquer forma.

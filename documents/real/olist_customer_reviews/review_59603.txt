@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dd735edc2d172d0d4124014f509258c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entrege rápido mas a embalagem veio toda danificada produto solto batendo em todos os lados da embalagem não sei se foi culpa da loja ou do Correios.

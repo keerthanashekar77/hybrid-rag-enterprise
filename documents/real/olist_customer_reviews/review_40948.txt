@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0eb7be028002e3ece83dc67396d6568b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O jogo só é bonitinho, pois é extremamente fino e frágil. A entrega foi antes do prazo.

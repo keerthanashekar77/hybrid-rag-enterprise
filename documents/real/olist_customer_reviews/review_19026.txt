@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 839b7051ec3965f51479de677b695b59
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Luminárias
+
+REVIEW COMMENT:
+Uma das luminárias chegou amassada, mesmo protegida na caixa. O material de alumínio é táo fininho (quase uma casquinha). Quando se le que o material é ^alumínio^ imagina-se de melhor qualidade.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74d59459f88ddcdcda3e557af55ec4bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou no prazo, gostei do produto, muito bom. Um material anti derrapante.
+A única queixa que tenho foi com transportadora, a caixa veio muuuuito amassada.

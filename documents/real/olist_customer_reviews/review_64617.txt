@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2107484004fafd3fa95b3ddefb066aed
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei duas memoria iguais (KVR16LS11/8), porem foram entregues memorias diferentes (uma delas foi entregue errado (KVR16S11/8).

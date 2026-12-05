@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a6a52cd14ff4ed808a62999c78f2226
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendado
+
+REVIEW COMMENT:
+Comprei na quinta final da tarde e chegou no sábado pela manhã! Produto melhor do que nas fotos

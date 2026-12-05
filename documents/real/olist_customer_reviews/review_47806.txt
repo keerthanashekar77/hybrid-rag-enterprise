@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88ed58abfdfae2aeba565453608e8e07
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Saia para cama box king
+
+REVIEW COMMENT:

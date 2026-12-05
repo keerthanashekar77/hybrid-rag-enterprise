@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5625e0deb904fd1ae3c6c4a3a4a55d5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+show de bolissimo
+
+REVIEW COMMENT:
+pó comprar

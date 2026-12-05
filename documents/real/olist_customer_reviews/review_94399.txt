@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 414b227d34e12d2c95093f0bdb4c44bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não chegou uma das minhas mercadorias e estar contando no site que chegou só que não chegou

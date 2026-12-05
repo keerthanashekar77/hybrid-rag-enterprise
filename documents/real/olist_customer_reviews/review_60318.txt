@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4af4d191d7e83818829a9af9ea7fcdfc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Consegui fazer a compra, mas quando era pra entregarem, falou que não tinha estoque, tive que pegar estorno. O produto parecia bom, mas se a loja não tinha estoque então não devia permitir comprar.

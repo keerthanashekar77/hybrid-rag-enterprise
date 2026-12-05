@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95090e36b7613cf8e45f25317cae256a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+lannister é tudo de bom
+
+REVIEW COMMENT:
+Recomendo sempre, devido ao atendimento pós compra

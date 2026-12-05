@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63b70949bbcc27f05bdf0c0da367cab7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu havia pedido o cancelamento,no entanto o pedido foi entregue assim mesmo!

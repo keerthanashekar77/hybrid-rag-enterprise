@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10a00d04ca3504e6a7804ccc87050e81
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Indico a todos
+
+REVIEW COMMENT:
+Bolsa de muita qualidade, tamanho perfeito. Indico a todos

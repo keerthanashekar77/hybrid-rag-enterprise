@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de27f484a71645943ecc7e3d7f7af5a8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Quadros entregues errado 
+
+REVIEW COMMENT:
+Kit quadros vieram com medidas erradas
+Comprei com medidas 52x33
+Vieram com mefidas: 32x24

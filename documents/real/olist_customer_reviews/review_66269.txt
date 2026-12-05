@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1399bbf348818a01b01e16f166f660a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ficou parado nos correios por mais de 20 dias e até agora não foi entregue, bem como a empresa não entrou em contato comigo após a reclamação. Por isso desisti da compra.

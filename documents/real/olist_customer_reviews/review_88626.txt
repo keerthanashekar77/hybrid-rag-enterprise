@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3df5b35afbdc0b5adb218570cc635139
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+quando a entrega se da através dos correios, é satisfatória. Ja com a DIRECT não foi positiva sua entrega;

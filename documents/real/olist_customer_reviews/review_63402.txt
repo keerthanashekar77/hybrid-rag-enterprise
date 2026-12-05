@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9b03f7a6e5788ffb6cb6b4cd0d01892
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto. Boa empresa: entregou no prazo combinado e sem problemas. Compraria novamente.

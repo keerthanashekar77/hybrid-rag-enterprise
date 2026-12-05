@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7edcde7bb586c1b9465d46632f4e45f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bonito mas não serve.
+
+REVIEW COMMENT:
+Não é verde....é um azul esverdeado.....
+Ou verde azulado de mais!! É bonito. Mas não irá me servir.

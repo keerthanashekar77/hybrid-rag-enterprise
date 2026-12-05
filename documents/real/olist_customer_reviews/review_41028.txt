@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e36869cebed0b0d8f600f719ec0b0478
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto demorou um pouco para chegar, mas chegou dentro do prazo estabelecido!
+Chegou de acordo com o contratado.

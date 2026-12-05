@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 194f1c2a129a89001a71ac255d239fff
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Minha prima que indicou o produto, ela gostou, estou usando agora, vou vê se gosto

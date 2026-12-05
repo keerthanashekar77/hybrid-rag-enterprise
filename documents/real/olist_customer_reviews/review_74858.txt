@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8c288d0fed5e08752d14664f564075a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema é que a tesoura veio sem afiação, mastiga o cabelo do cliente. Ainda não mandei afiar para saber se é boa...

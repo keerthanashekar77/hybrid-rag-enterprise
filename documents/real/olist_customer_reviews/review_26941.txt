@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f0f01a6b1970e8f3c336a6b93b96d9c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produtos ruins
+
+REVIEW COMMENT:
+essa baratheon é ruim não tem atendente para não receber reclamações

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d897972f7c8ca3878faa6d297a0173e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até agora não recebir meu produto na minha residência. 
+Fico muito triste pois essa é minha primeira compra pelo baratheon e fiquei insatisfeita.

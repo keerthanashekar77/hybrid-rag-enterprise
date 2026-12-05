@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92dae1db0e45a5e5b08be2406e81eea3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Faltando produto
+
+REVIEW COMMENT:
+Comprei um jogo com 4 pneus e só enviaram dois. Estou aguardando o chamado que abri nas lannister para solução do problema

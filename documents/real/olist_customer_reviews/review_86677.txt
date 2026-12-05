@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88e3babdb4772c2fc14b52cee9cf7da7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Propaganda enganosa!
+
+REVIEW COMMENT:
+A nota veio com o nome de outra empresa ?gaste pouco? a qual já havia cancelado um pedido por não terem o produto que anunciaram, a targaryen mandou outro produto sem nem consultar minha opinião

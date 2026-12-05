@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35ba49bc8738a496558fdc62d9303342
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos ao mesmo tempo e só recebi um, o mesmo fornecedor, na mesma loja .

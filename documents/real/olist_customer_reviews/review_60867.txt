@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c745c678c9834e0c537732afa099248a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto entregue errado
+
+REVIEW COMMENT:
+Produto entregue errado, ainda não recebi o que comprei.

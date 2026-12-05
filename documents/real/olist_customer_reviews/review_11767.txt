@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6df0e5a8b0965f06d2e1219c846e1ad8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito Bom
+
+REVIEW COMMENT:
+Produto de qualidade.
+Entrega 7dias antes do prazo.
+Tablet muito rápido.
+Parabéns a toda a equipe.

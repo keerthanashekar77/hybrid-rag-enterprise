@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2aa77318ccfe5fea754a5d1c2ff1544
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi efetuada, porém veio faltando o item " kit 2 pinças"

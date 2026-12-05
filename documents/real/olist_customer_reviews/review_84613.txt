@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 912ee91a09a8aa31ebaea1dd72a03338
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não recomendo 
+
+REVIEW COMMENT:
+Gostaria de ter falado com atendente para esclarecer uma duvida . só dava a secretaria eletrônica, enviei e-mail mas nada o objeto chegou e nem resposta tive.

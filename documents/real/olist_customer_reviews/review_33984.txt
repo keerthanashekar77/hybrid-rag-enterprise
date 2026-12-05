@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bafbef1334adc6aa02affd8fd62ec0ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me entregaram somente uma touca!
+Encomendei duas
+E ainda os entregadores não largam em minha residência!

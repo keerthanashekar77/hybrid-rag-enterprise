@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80a4a10c7eb09d49ba31fc55d4efa53c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja demora muito tempo para gerar a nota e enviar. E mais ainda para fazer o extorno. Efetuei o cancelamento o praduto ainda estava na loja. Poderia ter ficado lá mesmo e ja teria resolvido tudo.

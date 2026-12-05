@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0c08274d7ff03824cbf0377b2a9db63
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pó banana Luisance 
+
+REVIEW COMMENT:
+Chegou em perfeita condições e muito ágil a entrega recomendo a todos parabéns. Obrigada

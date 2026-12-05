@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc9760bf7b5d5b74c4d1eb1ab6405b50
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ainda não chegou
+
+REVIEW COMMENT:
+Recebi um pacote com apenas um item do que comprei, estou com o recibo. O outro item não foi enviado e não consigo uma resposta do vendedor

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 141d3bf5aa7128f40bf2a60cef620b93
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+zero estrela
+
+REVIEW COMMENT:
+o produto é incompativel com a impresso deskjet 2050, apesar da numeração do cartucho estar correto, é produto de origem duvidosa.

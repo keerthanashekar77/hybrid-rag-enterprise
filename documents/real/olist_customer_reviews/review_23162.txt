@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06a05e46d787299f6277bfcb590f2ef5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei no dia 10/01. O prazo de entrega no momento da compra era de até 12 dias e até agora não chegou.

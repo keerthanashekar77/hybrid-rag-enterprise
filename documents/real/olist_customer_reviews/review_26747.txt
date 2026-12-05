@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eee612addb28b4837f3a8d9ce54e31f8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Empresa targaryen, vende o produto e não entende nada sobre ele.Manda procurar uma fonoaudióloga.

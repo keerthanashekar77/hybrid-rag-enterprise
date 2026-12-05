@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b45e33527c11959b80ea6d7c471a34cf
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Tapetes vieram dobrados
+
+REVIEW COMMENT:
+Comprei 2 tapete grandes e eles vieram dobrados. Junto veio uma carta pedindo desculpas porque os correios não aceitam embalagens com mais de 1 metro. Penso que deveria ter vindo por transportadora.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af84f0b808d076913403b036e34b12fa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Qualidade do produto.
+
+REVIEW COMMENT:
+A qualidade do produto deixa a desejar, muito frágil.

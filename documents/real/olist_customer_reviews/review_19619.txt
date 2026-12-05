@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5d6fb800f654ebb36a1fc03bed3fcc7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou antes do esperado (mesmo com greve nos correios e feriado). Tudo muito bem embalado e de ótima qualidade. Ainda veio brinde. Ótima compra!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cacf6d8c088e18ca96ee6d5a138461b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cancelei a compra e a parcela aparece na fatura do meu cartão sendo que não recebi a mochila

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48152543286e71de6452df5ae4bd069c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Tamanho da capa
+
+REVIEW COMMENT:
+A capa ficou enorme no colchão de berço tamanho padrão, não gostei

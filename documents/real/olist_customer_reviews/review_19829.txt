@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 709b96657091eec897b90173afb0b84d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Chegou rapido
+
+REVIEW COMMENT:
+adorei a minha pasta multi-uso,chegou rapido

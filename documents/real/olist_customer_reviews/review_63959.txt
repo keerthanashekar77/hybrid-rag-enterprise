@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a9ba7770cd43147a6d152187d05be65
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega faltando produto!
+
+REVIEW COMMENT:
+A compra realizada foi de 6 caixas organizadoras marfim e 6 Caixas organizadoras malancia. Infelizmente só foram entregues 6 caixas organizadoras marfim!Quero os produtos ou o dinheiro de volta!!!

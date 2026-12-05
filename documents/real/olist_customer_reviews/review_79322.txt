@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7889e9a569a5488a0c9d93381a13d5ba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+MEU PRODUTO NAO CHEGOU
+
+REVIEW COMMENT:
+Gostaria de uma posição porque meu produto nao chegou

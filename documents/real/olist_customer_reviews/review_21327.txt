@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d67ba8aafdc70b372ea99f74795a039d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+compromisso
+
+REVIEW COMMENT:
+tratamento com honestidade

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a3c41e07ed9a435a6fe2749311f2b04
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na minha opinião não tem que cobrar frete porque somos nós que temos que retirar a mercadoria no ponto de distribuição dos correios

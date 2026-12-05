@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6ed38386107802a72ec8197195f79a7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz um pedido de dois itens nessa loja e so me entragaram um até o momento. Algo que não faz sentido pois são itens complementares e que segundo o site foram expedidos juntos.

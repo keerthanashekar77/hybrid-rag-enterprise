@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a014ab9c0e9c112b791293dc9ec38320
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Capa veio na cor errada
+
+REVIEW COMMENT:
+Comprei a capa de cor preta, porém recebi em 23/07/2018 na cor branca, gostaria de trocar, visto que o produto veio na cor errada.

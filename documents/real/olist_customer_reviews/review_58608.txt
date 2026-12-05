@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 937b8c2c23c033f63b1b46e876b2c385
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+pessima qualidade
+
+REVIEW COMMENT:
+pedido com 02 itens, recebi apena 01 item. item recebido refere-se a 01 jogo com 05 toalhas, que vou usar como pano de chão.
+o outro jogo solicitados não recebi, então não poderei avaliar.

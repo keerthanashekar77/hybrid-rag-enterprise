@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e471815e7114cdb474064f7dbb1a8b67
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssimo! Além de não entregarem o produto comprado em dezembro, não se dão o trabalho de passarem qualqer tipo de informação ou atualização.

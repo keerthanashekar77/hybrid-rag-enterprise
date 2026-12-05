@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17cc6728043d53cc948551dfbf0a338b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A minha compra ainda não chegou. E nada de a loja entrar em contato para explicar o motivo...

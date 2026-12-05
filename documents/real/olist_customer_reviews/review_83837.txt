@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ae2acea50ce1f7fcb16485ec6b4d028
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cobre leito é muito bonito, mas depois que lavei ele encolheu um pouco.

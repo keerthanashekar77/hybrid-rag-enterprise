@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71dc9d3a6d378bbde8b7629eaae7c3a0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto fraco
+
+REVIEW COMMENT:
+A entrega foi um pouco demorada. Nada a reclamar das lannister. O produto, no entanto, é fraco, metal muito leve, não dando firmeza como porta-toalha.

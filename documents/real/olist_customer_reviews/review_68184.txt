@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35990049382e07dba1a9ef3550cad655
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Não foi como o esperado o produto foi parcialmente entregue,comprei 6 baldes de 15 kilos de impermeabilizante e recebi 5 falta 1 fiz uma reclamação porém não obtive resposta ainda,no aguardo

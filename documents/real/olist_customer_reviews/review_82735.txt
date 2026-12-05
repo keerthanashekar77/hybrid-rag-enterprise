@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b5a25c6c507c850755e92c42bc30359
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Luminárias
+
+REVIEW COMMENT:
+gostei do produto

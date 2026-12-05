@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44978a07c53273143a18ff837c2dd68d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+De acordo com o anunciado
+
+REVIEW COMMENT:
+tudo certo como deve ser uma empresa que zela pelo nome

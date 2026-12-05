@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50aee6309ac7a0d4fd5c78ac0d4e5404
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O Produto foi Roubado
+
+REVIEW COMMENT:
+Não é possível avaliar o produto pois o produto foi roubado nos correios e até o presente momento eu não recebi a reposição.

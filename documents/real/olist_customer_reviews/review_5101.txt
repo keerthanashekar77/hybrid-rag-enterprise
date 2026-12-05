@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c91ab67852b71357615925883e88cb8f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor entregue errada
+
+REVIEW COMMENT:
+Comprei uma manta lilás e me enviaram uma cor goiaba,odiei a compra,era um presente e acabei nao dando o presente,e joguei no lixo.Que falta de profissionalismo, pelo jeito o vendedor e bem amador.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c78a9434dea28ba5f0dc29840509e67
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Loja excelente
+
+REVIEW COMMENT:
+A Lojas Americana sempre é perfeita, porém, o produto é muito frágil e o pino de ajuste de hora cai sempre, além disso, o horário do relógio atrasa.

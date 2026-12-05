@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b3c4e25e8edee43a664159df5afa3ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adorei 
+
+REVIEW COMMENT:
+Lindo!!!

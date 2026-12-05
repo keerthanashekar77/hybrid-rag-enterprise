@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3683a64548d4008fcbcd5e9188803b86
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto conforme anunciado, porém entrega muito demorada, comprei para o dia das mães e chegou depois.

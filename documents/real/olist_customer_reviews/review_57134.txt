@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ee9cf1702011ef8cb10312b07124ec7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Já conheço a empresa
+
+REVIEW COMMENT:
+Sempre entrega o produto comprado e dentro das especificações. Cumpre o prazo. Confiavel

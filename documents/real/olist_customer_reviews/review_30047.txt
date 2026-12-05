@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1955e6384cd6fc6cb02799b1e458b2d7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima compra
+
+REVIEW COMMENT:
+Ótima compra relógio mto lindo.

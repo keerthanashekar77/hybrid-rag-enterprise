@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 368df49737936bddc9d47a700a1920b9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi produto da mesma linha comprada, porém a gramatura e descrição não conferem com produto comprado.

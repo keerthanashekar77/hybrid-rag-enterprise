@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e9d429736ca906b27567eceda90f4b6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+a pensar recomendação
+
+REVIEW COMMENT:
+Comprei um produto e me enviaram outro similar sem me perguntar se eu queria a troca

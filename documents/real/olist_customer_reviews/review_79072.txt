@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 998c57ab2d55eb30d6de8d103034384b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssimo negócio
+
+REVIEW COMMENT:
+Recebi um produto completamente diferente do que foi pago, já enviei mensagem por email, pelo site da lannister e ninguém se manifestou. Quem entregou o produto não foi a targaryen conforme comprado.

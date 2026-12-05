@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b149455fa7496682b0416179a74cb8bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou solicitando uma troca e não obtive resposta no prazo de 48 hs.
+Estou insatisfeita.

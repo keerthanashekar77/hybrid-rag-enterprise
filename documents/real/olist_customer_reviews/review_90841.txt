@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff16d15a9ee89f3b65af595178308532
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja foi muito atenciosa, veio muito bem embrulhado, fiquei assustado com a rapidez na entrega, muito bom.

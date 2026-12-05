@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 743277e5089af7df0cbd543c93e5d852
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Compra
+
+REVIEW COMMENT:
+Um demora pra entrega

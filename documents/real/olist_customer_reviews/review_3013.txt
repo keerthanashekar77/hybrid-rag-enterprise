@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aeb656e39cc0a83dd545f079f099d7e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Parceiro não confiável 
+
+REVIEW COMMENT:
+Estou com problemas de pedido. O parceiro não responde, envia pedido errado e não retorna.

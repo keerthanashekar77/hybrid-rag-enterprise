@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efcecbba5f4753891d53ad200a60e81f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionado!!!!
+
+REVIEW COMMENT:
+A ficha técnica do produto não condiz com a mercadoria entregue.
+Propaganda enganosa!!!!!!

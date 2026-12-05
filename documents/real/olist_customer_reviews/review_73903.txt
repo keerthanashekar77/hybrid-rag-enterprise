@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f4fa11d9dacb1139e8e79ea0cefef86
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Um dos pneus não deu alinhamento a bandagem está fora de centro só poderei usá-lo como estepe

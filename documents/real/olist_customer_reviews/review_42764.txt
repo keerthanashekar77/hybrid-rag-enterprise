@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4df371955120c03af473cf4160cb6c65
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima empresa 
+
+REVIEW COMMENT:
+Compra garantida.

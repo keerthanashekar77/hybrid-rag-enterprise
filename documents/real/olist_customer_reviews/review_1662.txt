@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f9db6b2900040157d27f21ae0f3d86d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+targaryen
+
+REVIEW COMMENT:
+A capa é muito boa para o celular mas e película inclusa é de muita péssima qualidade.

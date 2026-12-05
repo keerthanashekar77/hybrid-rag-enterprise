@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2ccb6c2af36d8492e83ecf528f2755c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Dentro da estatística 
+
+REVIEW COMMENT:
+Primeira vez que tenho problemas com a lannister. Acredito que não seja comum, dado meu histórico de compras. Espero que não se repita ;)

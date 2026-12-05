@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8aa7100127932a65507b2cb5ffdd901
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto danificado e fals
+
+REVIEW COMMENT:
+A loja me enviou um produto falso, danificado e que sequer condiz com o mesmo modelo da publicidade. Impressionante! Isso pq havia cancelado antes do envio, e ainda assim eviaram contra minha vontade

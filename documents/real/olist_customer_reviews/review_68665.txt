@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a40eb8e0891c4523a545f31388c2ebe5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O desenho que veio no skate e as cores do capacete vieram diferente e havia comprado pelas cores e desenho do skate.

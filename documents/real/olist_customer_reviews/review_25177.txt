@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b8ad11294a3f23e9695000ab5f07a42
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda não entregou
+
+REVIEW COMMENT:
+simplesmente não entregaram e sequer deram alguma satisfação

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d67fdefdd78c824692a1f0cab56e71c5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Lindo porém frágil.
+
+REVIEW COMMENT:
+O pendente é lindo, vermelho super brilhante igual na foto mesmo, porém o alumínio é muito fino e frágil, se tivesse visto o material antes provavelmente não teria optado por ele

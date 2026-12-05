@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 876ac30251a0518e1fd87b6ec049df00
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+pedi o cancelamento da compra,após informada que não havia deste produto no estoque.

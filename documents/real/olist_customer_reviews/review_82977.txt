@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e412969c1f2644860cf80035bffa2b5e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na discrição do produto vocês poderiam ter dito que era plástico; há tecidos impermeáveis também (achei que fosse tecido e não plástico).

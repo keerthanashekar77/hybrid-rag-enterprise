@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad0fdf82adbac10e4f1161e52433fed4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recebi um produto com def
+
+REVIEW COMMENT:
+Comprei uma lanterna holofote,que foi entregue com defeito, e quando tentei acionar a troca de produto não consegui falar com ninguém da loja então eu não recomendo esse sait pra ninguém,

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a13ffce1e0ef24cc710957be4cb9054
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Escova progressiva 
+
+REVIEW COMMENT:
+Entregaram dentro do prazo eu , recomendo

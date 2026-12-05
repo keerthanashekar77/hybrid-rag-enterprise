@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f1159c14b23fc83c21b4c3af15c092a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+rebotec
+
+REVIEW COMMENT:
+o produto chegou antes do prazo. muito bom.

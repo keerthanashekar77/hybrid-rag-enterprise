@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 309d93b13e288fdf8b2f10db048f0f69
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+zero
+
+REVIEW COMMENT:
+Produto com defeito, não funciona, sem qualidade, já é a terceira vez que reclamo e nada foi feito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3d651007ef1548b71b4285ca0f484e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+A pasta é exatamente como esperava. Apesar de nao haver fotos da parte interna. Há espaço pra vários objetos de desenho, esquadros, compasso, régua, lapiseiras, etc. Gostei muito. Recomendo.

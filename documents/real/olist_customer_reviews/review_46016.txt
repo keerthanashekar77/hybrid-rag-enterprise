@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ae6d828f4cf351ecb662a1f2c30aa93
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Apesar da paralisação dos caminhoneiros no final de maio, o produto chegou no final do prazo sugerido no sistema. Foram bem atenciosos no sistema de SAC quando perguntei com relação ao envio.

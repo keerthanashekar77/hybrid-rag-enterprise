@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 583ad689dbd7bd2d996f11aa82865ae5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+O produto que recebi é di
+
+REVIEW COMMENT:
+Comprei um celular CAT S30 e recebi um aparelho inferior no preço e na qualidade, recebi um CAT B30.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00c8bfbb0a1224dcdb0180a544247159
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Loja é ótima
+
+REVIEW COMMENT:
+Eu comprei umas cestas de vime, comprei 6, só que veio faltando uma tampa. Então não fiquei totalmente satisfeita! Mas o produto é muito bom!

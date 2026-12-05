@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f16558dfebe7951628f0f25e6155dcb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+....
+
+REVIEW COMMENT:
+Comprei o matizador e quando chegou era de outra marca... só acho que deveriam mandar o que realmente o cliente comprou....

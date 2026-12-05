@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed3b18e876bbc16bfe330cd934aa0f68
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+faz um mes que comprei a ate o momento nao recebi toda a mercadoria comprada.

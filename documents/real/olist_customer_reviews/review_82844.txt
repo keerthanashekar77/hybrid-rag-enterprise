@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcc69f39fe215a8ad61a1d1b1868d88d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto 
+
+REVIEW COMMENT:
+O produto anunciado nao era exatamente o que eu recebi....no anunciado o esfigmomanometro viria com a escrita tycos ...e nao veio....

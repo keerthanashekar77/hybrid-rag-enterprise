@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ccbbab8f710965493ad65dc986dd9c2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+minha opinião é que vocês deviam acompanhar semanalmente ou quinzenalmente a entrega

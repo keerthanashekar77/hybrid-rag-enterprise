@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50aac4af5f330951d508c0c255fde322
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+A previsão para a entrega era para o dia 19/09/18 e me foi entregue no dia 26/08/18 em perfeito estado. Parabéns a todos!

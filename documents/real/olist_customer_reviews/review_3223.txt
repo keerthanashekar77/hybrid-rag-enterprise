@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 318abae1b1ee9847e237ac1501e1d0e1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto cumpre o que promete, mas achei a qualidade inferior a outra capa que comprei em outra loja. As alças para prender no encosto do banco poderiam ser mais resistentes.

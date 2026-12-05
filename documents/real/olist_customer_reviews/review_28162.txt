@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 746de2565dea8d35a273e6b7db1764b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa muito boa, superou minhas expectativas, valeu apena acreditar.se todas fossem assim, estaríamos numa boa.

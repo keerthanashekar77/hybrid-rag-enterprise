@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89d6544684b9cbacd492feb38abe4fe7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Melhor loja não há!
+
+REVIEW COMMENT:
+Recibi o meu pedido antes do prazo, poucas lojas tem a eficiência do baratheon loja nota 1000.

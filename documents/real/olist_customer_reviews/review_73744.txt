@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1ec04b3b8679de55776bea7e3ad436f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Carga roubada.
+
+REVIEW COMMENT:
+O site dos correios diz que a carga foi roubada. Esperando resolução.

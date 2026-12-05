@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce1ff35e9ab20defb53717b8d56643cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Valeu a pena comprar chegou o que foi comprado e antes da data prevista 
+Recomendo a que mais precisar

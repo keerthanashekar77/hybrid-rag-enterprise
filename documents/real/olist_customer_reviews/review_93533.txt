@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43b54e069a51acaaf7d8b494ad04b96d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao foi entregue
+
+REVIEW COMMENT:
+Gostaria de saber como fazer ? Pois não foi entregue .

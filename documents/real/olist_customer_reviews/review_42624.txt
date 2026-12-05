@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad1aa8b8efedf5f8fc4712a4e380cc4d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+talvez recomendaria
+
+REVIEW COMMENT:
+Frustração

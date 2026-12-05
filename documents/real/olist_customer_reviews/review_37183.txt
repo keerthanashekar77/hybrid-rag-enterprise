@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a42e31c24c15dfa40b3b5179c811f43b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor cumpriu o que prometeu, Além disso, o produto adquirido é bonito e tem.boa qualidade

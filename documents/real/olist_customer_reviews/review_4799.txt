@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4abace28e7ad35184649078401530a5c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo esse produto! A cortina realmente bloqueia o sol... É muito bonita, tecido de qualidade...

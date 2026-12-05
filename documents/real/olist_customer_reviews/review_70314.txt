@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 853f25989cabd6fc09d7e1ce0efd0f50
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+1 é bastante desconfortável machuca a orelha e não segura
+2 os celulares não consegue se conectam com o aparelho
+3 ele carregou por 4h e a bateria só durou mais hora

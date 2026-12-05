@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 933f646b0564df1cdc8c8b7427d7c116
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei o produto 
+
+REVIEW COMMENT:
+Produto original, de excelente qualidade. Uma cor bonita bem viva e bem grosso. Eu recomendo.

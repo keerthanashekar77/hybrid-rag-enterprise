@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d610bfa1439fc579a96c5eef81284f05
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto proximo de vencer
+
+REVIEW COMMENT:
+Produto com menos de dois meses para vencer.

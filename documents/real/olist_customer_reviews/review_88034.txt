@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc7e40b95bc62e9b4fe7c419038b37f3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadê meu produto ?
+
+REVIEW COMMENT:
+Quero devolução

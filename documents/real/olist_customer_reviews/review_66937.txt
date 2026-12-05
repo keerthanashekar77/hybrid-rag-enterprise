@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2850436e0937a8f3408d9b9929a455dc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega Incompleta
+
+REVIEW COMMENT:
+Prezados,
+Compramos duas placas de sinalização e apenas uma foi entregue, e ainda, no site está informando que as duas foram entregues.
+Por favor, verificar o que ocorreu

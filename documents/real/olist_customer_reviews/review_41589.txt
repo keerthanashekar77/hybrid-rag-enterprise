@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42ec328ff647d401412f3531462b0b96
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Chegou tudo certo mas...
+
+REVIEW COMMENT:
+Poderia chegar mais rápido como os outros produtos adquiridos pela lannister.

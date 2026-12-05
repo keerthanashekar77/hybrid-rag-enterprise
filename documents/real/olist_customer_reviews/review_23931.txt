@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be55f985440dddd650b389a55db8e49c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+tudo tranquilo
+
+REVIEW COMMENT:
+tudo dentro da normalidade de venda, compra e entrega.

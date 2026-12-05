@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dade660d65ac835c39909f69a15baeab
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Loja Séria Entregador 👎
+
+REVIEW COMMENT:
+Loja correta, séria. Entregador não respeitou prazo por causa da greve, mais não somente...precisei reclamar para acelerar a entrega. Loja = ok, produto = ok, entrega...👎👎👎👎

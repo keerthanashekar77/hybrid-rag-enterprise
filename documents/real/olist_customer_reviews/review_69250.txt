@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a5c6f8c338d3e4804bd969ba46d5d0c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega de produtos de parceiros deveria ser baratheon . Correios é complicado, detona um nome bem construído.

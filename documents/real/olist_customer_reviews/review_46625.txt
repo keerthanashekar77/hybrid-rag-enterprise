@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8b5366d0c46b7a7f33831b486b0af9b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja poderia especificar que a entrega seria feita pelos correios e nao pela própria loja. Pois o frete esta caro e o tempo de entrega é longa.

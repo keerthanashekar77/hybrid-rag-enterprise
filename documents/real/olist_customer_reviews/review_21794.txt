@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fe00e9962846aa199d29a3c3d086afd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Final tudo certo 
+
+REVIEW COMMENT:
+Havia pedido duas unidades , e chegaram em dias diferentes . 
+Achei q nao viria a outra , mas hoje chegou . Td certo 
+Obrigada

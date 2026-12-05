@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ada8b30eb972328779ee8f9ffe37d6d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima loja
+
+REVIEW COMMENT:
+Produto excelente com entrega rápida, chegou primeiro que o próprio celular.

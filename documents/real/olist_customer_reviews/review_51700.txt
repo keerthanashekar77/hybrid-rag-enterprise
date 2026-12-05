@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a1b533ffb0d462fbbd28037d3540a13
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cafeteira PRESSCA + GetUp
+
+REVIEW COMMENT:
+Fantástica cafeteira e excelente café! Chegou dentro do prazo, sem avarias. Ótimos produtos!

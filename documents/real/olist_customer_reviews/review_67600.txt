@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c46c54fce26cfc332abf6dc199edb7d0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue trocado eu comprei erva de São João e recebi outro remédio chamado Moringa Oleifeira
+Tentei contatar o vendedor por telefone, número que estava na nota fiscal, não atende

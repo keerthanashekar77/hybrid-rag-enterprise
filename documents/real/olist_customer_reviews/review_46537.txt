@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61433627bdda467b4c2e9c3f4c17854d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+Comprei kit do lustre de diamante veio danificado e amassado , deveriam pensar mais nos clientes em vez de vender produto Danificado

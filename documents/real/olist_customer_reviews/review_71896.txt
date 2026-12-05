@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88bba3891566a6e0b16cee8135792e1b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso
+
+REVIEW COMMENT:
+Quero saber se vão entregar o produto ou não. Faz mais de 1 mês que eu comprei.

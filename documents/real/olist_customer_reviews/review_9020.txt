@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00b1cb0320190ca0daa2c88b35206009
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregaram produto errado
+
+REVIEW COMMENT:
+Comprei dois fones de ouvido com valor de R$ 50, 32 e entregaram o cabo para para iPhone no valor de r$ 10

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 983878e0dee08c5570f8ec3162ac5927
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto ótimo 
+
+REVIEW COMMENT:
+Produto ótima qualidade, tudo certinho , não veio faltando nada e chegou antes do prazo de entrega ! Super Recomendo! não vejo a hora da minha princesa nascer para usar ele!

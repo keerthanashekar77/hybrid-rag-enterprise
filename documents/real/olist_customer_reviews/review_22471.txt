@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d71ddeb3600f197986283a88b7d360ca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido
+
+REVIEW COMMENT:
+Olá!
+Ainda não recebi o produto e o prazo informa para entrega seria para dia 04.06.2018, mais até o momento nada......

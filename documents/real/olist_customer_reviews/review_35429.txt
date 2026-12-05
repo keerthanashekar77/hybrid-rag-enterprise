@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d026317579e25a9dc30205ba3dfe5b96
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Meu produto voltou 
+
+REVIEW COMMENT:
+Meu produto voltou sem ao menos terem me contactado. Estou aguardando respostas.

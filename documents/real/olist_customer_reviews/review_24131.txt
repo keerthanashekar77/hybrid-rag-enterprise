@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bafb7839993d401fc28cbd78488ea03a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Minha compra.
+
+REVIEW COMMENT:
+Essa mochila é muito boa conforme estava escrito e tudo. Esse produto é muito bom! Porém a caixa veio meia aberta e estava rasgada tbm. Só aceitei pq eu conferi se a mochila estava dentro MSM.

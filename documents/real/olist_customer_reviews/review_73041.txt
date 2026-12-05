@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 883de4458b9920e4ec5ce2d4fb663473
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto chegou, mas veio solto dentro da caixa e com amassamento na tampa do espremedor

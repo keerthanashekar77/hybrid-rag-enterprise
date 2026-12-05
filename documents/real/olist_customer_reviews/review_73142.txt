@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04b7f4eff7b30fc23df0be1f249113a5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto estranho
+
+REVIEW COMMENT:
+ele deixa um aspecto um tanto quanto oleoso no cabelo mesmo passando pouco, mas depois da chapinha some um pouco e deixa macio, tem um cheirinho gostoso, mas o produto em si é estranho...

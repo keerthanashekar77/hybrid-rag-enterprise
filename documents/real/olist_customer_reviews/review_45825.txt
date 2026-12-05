@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f1e49888948febad9d7dc3ce8ec85c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto vendido sem estoque, cancelei a venda, solicitei a devolução e mesmo assim mesmo

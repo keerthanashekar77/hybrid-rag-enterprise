@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36a55da00696783d804dcef6c490cbf9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto é bom, chegou antes do prazo... só não gostei porque não veio com um manual de como montar... sofri um bocado pra montar... e também, veio faltando alguns parafusos, fora isso recomendo

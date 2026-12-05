@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20f96d395d08faf685dfd963c91f0563
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não recebi
+
+REVIEW COMMENT:
+Provável motivo - paralisação dos transportes

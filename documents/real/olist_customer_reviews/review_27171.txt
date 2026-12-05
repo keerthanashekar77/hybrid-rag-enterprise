@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3d641d9bf49ba992b999d270bef052b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Meu produtor n foi entreg
+
+REVIEW COMMENT:
+Meu produto não foi entregue ainda. E o vendedor não me dar nenhuma satisfação eu já mandamei vários email msg de reclamação é até agora nada foi feito

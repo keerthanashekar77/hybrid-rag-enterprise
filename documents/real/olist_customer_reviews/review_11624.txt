@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a733dd756bea706319508beaf3873a3c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto perfeito
+
+REVIEW COMMENT:
+Relógio muito bonito..gostei muito 
+Chegou antes do prazo em perfeito estado tudo funcionado recomendo

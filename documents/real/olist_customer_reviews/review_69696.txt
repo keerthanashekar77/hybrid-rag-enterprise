@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ea3c6eaf3dc15ad857675322bfb6bd0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Atenção
+
+REVIEW COMMENT:
+Ao comprar a panela elétric grill as fotos nos levam a crer que a profundidade dela é a mesma que a parte externa da panela, não é, é muito rasa, me levou a acreditar que era funda como outras que vi.

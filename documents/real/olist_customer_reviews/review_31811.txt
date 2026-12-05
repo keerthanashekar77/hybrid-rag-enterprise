@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8d4190f8951914e3d79e7b6b7871470
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sujoer recomendo!
+
+REVIEW COMMENT:
+Produto dentro do que eu esperava.

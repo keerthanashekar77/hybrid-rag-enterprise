@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0690b2d9b983cf580f407531575622c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda não recebi 
+
+REVIEW COMMENT:
+não chegou ainda a encomenda, o motivo deve ser o correio!

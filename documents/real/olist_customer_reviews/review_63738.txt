@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41d047e77cc83775301117a02c15b4ca
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A encomenda chegou no prazo, entretanto veio com marcas de uso, sem os acessórios e isso não é correto. Já entrei em contato imediatamente e não fui respondido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2aa0f43175b887d8c74e0c15811e9c5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+não entrega
+
+REVIEW COMMENT:
+vc paga e não recebe

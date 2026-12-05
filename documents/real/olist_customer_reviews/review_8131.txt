@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b469d27d92d32ac0ddb615a295f2e9c4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Para o bebê
+
+REVIEW COMMENT:
+Meu bebê ainda não nasceu, mas o produto parece muito bom. Vem com um manual de como amarrar, deixando bem fácil entendimento.

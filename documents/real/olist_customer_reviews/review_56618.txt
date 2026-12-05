@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1636b85eb28fe7afdeedc55ec96536cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente vendedor
+
+REVIEW COMMENT:
+O produdo chegou muito bem embalado e protegido e de ótima qualidade e chegou bem rápido.

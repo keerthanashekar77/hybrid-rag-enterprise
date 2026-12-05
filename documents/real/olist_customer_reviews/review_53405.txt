@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c9519dbd0554cfc5c787fdc7fa8ff42
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só recebi um dos dois produtos, mas até agora tudo ocorreu bem

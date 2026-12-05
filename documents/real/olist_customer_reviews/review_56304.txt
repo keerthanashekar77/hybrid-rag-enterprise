@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f29a57242152dd7973de7bec76001aac
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi meu fone corretamente, só que demorou para chegar por conta dos Correios, mas tudo dentro do prazo .

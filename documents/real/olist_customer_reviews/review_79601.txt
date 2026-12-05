@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70f0b4dfaf32a6a528f14215e154792b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Gato por lebre 
+
+REVIEW COMMENT:
+Pedi uma coisa e veio outra ,era para ser um chip micro sd xc e veio um micro sd hc ,versão ultrapassada dos micros sd

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44184b5a59894faa452860c36d439ff4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ola,
+
+Acabei adquirindo o produto incorretamente. Estou tentando contato com o revendedor para realizar a troca por creditos.

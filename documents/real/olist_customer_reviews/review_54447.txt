@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 819834742179a50790827926997ca8dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o vendedor anuncia que o toner é compatível com minha impressora, porém não é, ao colocar o toner na impressora não se consegue fechar a tampa. o que impossibilita o uso dela.

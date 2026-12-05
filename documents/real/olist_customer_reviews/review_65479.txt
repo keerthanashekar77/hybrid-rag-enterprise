@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25e08e5a23ab24f86595aadbe50bc739
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto nas fotos parece ser um tecido grosso e quando abri é bem fininho fiquei um pouco chateada quanto a qualidade.

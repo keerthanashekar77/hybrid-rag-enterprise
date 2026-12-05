@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7950da660ed653b5a9b6ee668da63857
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o Vertical, porém entregue o Horizontal.
+Entrei em contato com a loja, e estão realizando a troca.
+
+Ponto positivo: o atendimento é bom. Quando realizarem a troca vou alterar a avaliação ge

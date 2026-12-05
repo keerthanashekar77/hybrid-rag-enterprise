@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25eb0761e1e9fbcf056d8d92a88caef8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do site dizer que o produto possuía enrolador automático do fio, o produto que recebi possui fio fixo.

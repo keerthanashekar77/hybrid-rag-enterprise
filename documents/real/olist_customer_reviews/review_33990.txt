@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d5be7c8d0ffed4ce5f1b92cefbc35e1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+apesar de ter sido entregue no prazo informado, acho que levou muito tempo.
+Os demais sites informam um tempo muito inferior e entregam em menos tempo ainda!

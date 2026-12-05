@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3c99890a23a7a4c9998c133ab700a10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Topeer
+
+REVIEW COMMENT:
+Muito bom, compromisso e pontualidade com o cliente.

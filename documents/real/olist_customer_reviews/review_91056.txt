@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd40f3722deb0b1b640cdac8e3afd293
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Telescopio
+
+REVIEW COMMENT:

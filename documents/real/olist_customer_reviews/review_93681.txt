@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70b35acffdf851e782ebf6fbc35eb620
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nâo sabia da entrega aos domingos pelo correio e nem que isso acontecia antes das 8 horas da manhâ ( foi a minha entrega ).

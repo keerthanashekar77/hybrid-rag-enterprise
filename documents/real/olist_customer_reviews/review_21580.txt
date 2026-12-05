@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4cb1c0045dd65ebfe15e14c4d083281
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Lindo
+
+REVIEW COMMENT:
+Lindo, chegou muito antes do prazo. Só não tem nenhum tipo de certificado de garantia. Acho q não é a prova d'água, pois não tem nada dizendo.

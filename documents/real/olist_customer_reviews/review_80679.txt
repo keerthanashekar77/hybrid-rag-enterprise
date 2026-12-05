@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 024a19cc498cc1a9efcf675d1ca465c3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Loja Americana É Culpada
+
+REVIEW COMMENT:
+eu comprei no site da americana e pensei que a entrega seria feita igual foi da minha compra anterior (hot wheels) mas foi um engano, vão os senhores olhar o dia de despacho e verifiquem a data de hj.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf2c702bc3b60b945e5efb11e99c97ce
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+cancelado
+
+REVIEW COMMENT:
+depois de quase 2 meses vou cancelar essa compra , que não foi entregue

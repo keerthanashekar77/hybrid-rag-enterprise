@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bda68469cce9437d05014ddb8d915fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O atendimento do stark é sempre muito bom. Já fiz várias compras, inclusive por telefone. Prazo muito bom também, recebi o meu produto ontem. Continuem com essa excelência de serviço.

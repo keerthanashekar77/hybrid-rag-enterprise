@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24090634aff3af5ea0cbdbffc4a3e143
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Qualidade
+
+REVIEW COMMENT:
+Pensei que o tecido tinha uma qualidade superior. É muito inferior ao que eu pensei em comprar

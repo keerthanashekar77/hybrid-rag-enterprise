@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e9d1406a904f8e28018211f22403b69
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei muito
+
+REVIEW COMMENT:
+Rapido prático excelente ,foi minha prineira compra na internete e sinceramente tinha medo de ser lesado mas recomendo correu td de acordo com o combinado to muito satisfeito.

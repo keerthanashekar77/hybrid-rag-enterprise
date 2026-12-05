@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d73d05fe1d2142179985e04712e8485
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nunca recebi
+
+REVIEW COMMENT:
+Comprei há quase 2 meses e até o momento não recebi o produto.

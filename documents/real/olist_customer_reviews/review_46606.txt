@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 922acd93e452539fe6833fd485296ffe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Maior do que eu esperava! Gostei, porém não vai da para minha cozinha! Muito grande!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1f93f3729018caa75319804a59481db
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confiabilidade 
+
+REVIEW COMMENT:
+Qualidade, ótimo preço, rapidez na entrega! Nota 1000000

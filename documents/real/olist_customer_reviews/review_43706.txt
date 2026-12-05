@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f9e345bd69028860ff1b6a72c26dc45
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre sou muito bem atendida e recebo os produtos sempre no prazo,já sou cliente a muito tempo e só tenho a agradecer.

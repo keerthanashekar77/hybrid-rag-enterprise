@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d264421b887f4e405264ade6f808e63f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bonito
+
+REVIEW COMMENT:
+Autofalante muito bonito, roprodução de ótima qualidade, nem coloquei mais a tampa de grade para deixar eles a mostra. Diz ser original do Logan, porém a conexão é deferente, tem que adaptar.

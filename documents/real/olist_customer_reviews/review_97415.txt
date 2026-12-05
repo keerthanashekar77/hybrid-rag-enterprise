@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f53e1db0b2a17564ef12fe69d65a9df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Robô de brinquedo
+
+REVIEW COMMENT:
+Ótimo produto eu recomendo

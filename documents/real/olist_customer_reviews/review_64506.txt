@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 590ab3344f70c64950c4108f56f56280
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+demorou um pouco demais a entrega, já estava apreensiva pq o prazo estava esgotando, no mais adorei o produto

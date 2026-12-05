@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56d41d6576e901ff789906da40878acb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, comprei o produto justamente por ser térmico e para minha surpresa não é.
+
+Coloquei água bem gelada e não durou 1h... Recomendo a loja mas não o produto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebd7301e0367440d3ea0fbe1ff784639
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Produto de boa qualidade, mas a pelicula nao pega a tela toda e isso me incomodou um pouco. Mas no geral muito bom o Kit.

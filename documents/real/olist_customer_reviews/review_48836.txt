@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97c5a4acc0915c5bd17e5a3256693ef6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio com defeito
+
+REVIEW COMMENT:
+Produto veio com defeito não funciona, bem vou pedir troca, o preço não vale a dor de cabeça, fui em uma elétrica e comprei um prestasse.

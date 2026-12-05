@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6bfbeea1b933b34c91ec0b216a50347
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou antes do prazo e é idêntico a descrição feita no anuncio... Sem contar que estava com o menor preço anunciado na internet na época que comprei.

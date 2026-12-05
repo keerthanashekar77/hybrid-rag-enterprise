@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88378ffe8de3a4e0d7ef03e71010d618
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falso
+
+REVIEW COMMENT:
+Me arrependi amargamente . Uma bosta

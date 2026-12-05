@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c039eca196d1a548fd739e82713a1b1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Eu quero meu produto
+
+REVIEW COMMENT:
+ Comprei a Garrafa térmica,E um kit de toalhas de 10 toalhas,porém só chegou a Garrafa,Até agora nada Das toalhas.......quero muito um retorno por favor

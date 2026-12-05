@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89d5f92a293efac0b96497f3c0ad19e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto ok
+
+REVIEW COMMENT:
+Poderia vir com as borrachas que amortecem na parte de baixo, mas tranquilo. Produto atende tão bem quanto um original de fábrica

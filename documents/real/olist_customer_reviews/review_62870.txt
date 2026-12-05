@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13c275bb0585b060da0d45973177dc80
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Relógio lindo, apenas menor que o esperado.
+Mas veio tudo certinho, na caixa com garantia etc. Comprei pela mega Mix.

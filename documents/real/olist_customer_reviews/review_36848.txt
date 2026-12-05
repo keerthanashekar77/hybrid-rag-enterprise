@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc98cb8e1e7301ff6ae37a80c1bb020f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Batutinha
+
+REVIEW COMMENT:
+Foi objetivo, prático e eficaz.

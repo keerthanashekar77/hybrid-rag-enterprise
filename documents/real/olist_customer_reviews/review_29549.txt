@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e968d83d3fafa00e86e4468cd4b49bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Produto de ótima qualidade. ... econômico. ..
+Superou a expectativa. .. ilumina bem o espaço. ..

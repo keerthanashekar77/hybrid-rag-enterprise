@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ef8671acf9060d60ac3eb8616a99627
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recorrendo
+
+REVIEW COMMENT:
+Vendeu um produto que não tinhas e demorou muito pra entrar em contato para cancelar o pedido.

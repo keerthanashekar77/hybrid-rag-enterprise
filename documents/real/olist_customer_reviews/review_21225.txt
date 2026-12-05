@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ef8f0f9c9d95604cd61fd97ab176835
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apenas uma resalva, comprei quatro unidades foram entregues 3 juntas e quarta entregue separadamente

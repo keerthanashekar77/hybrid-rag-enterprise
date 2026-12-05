@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9c8ac0c26c178f0ad33618f96225a01
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+descaso com o cliente
+
+REVIEW COMMENT:
+muito ruim, atendimento somente eletronico, vc é obrigado a esperar pele boa vontade da loja para entrar em contato.

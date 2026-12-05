@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbda8a43cc60a915d11e2e4839ea10a4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei
+
+REVIEW COMMENT:
+O produto não era bem o que eu esperava. Nas fotos parecia ser maior. Sem contar que caiu um detalhe da testeira do cabideiro na hora que tirei da caixa. Realmente o produto não vale o que custou.

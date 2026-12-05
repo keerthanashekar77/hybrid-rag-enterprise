@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6076a8694fc911c2ed0a2bac1c30a9c5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sei 5 estrelas pq não testei ainda. Mas me parece tudo certo

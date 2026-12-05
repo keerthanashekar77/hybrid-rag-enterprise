@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b360e877916b9d6b03877df56551e4dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Diferente
+
+REVIEW COMMENT:
+O produto que recebi é diferente do produto anunciado.

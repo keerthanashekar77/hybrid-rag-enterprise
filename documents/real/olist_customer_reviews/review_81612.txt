@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10ccb4dc0cc0d605b71afdcf4584128e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue um dia apos o prazo. A entrega levou em media um prazo de 3 semanas quase. Muito longo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31f2497110f1ac4723c65060cd81dd92
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto chinês 
+
+REVIEW COMMENT:
+Propaganda enganosa de produto chinês. Não vale 50%do valor cobrado. Não é impermeável, não tem couro na composição.

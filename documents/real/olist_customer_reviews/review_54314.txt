@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc8e3dc6a8e29fdc96bb539516a4a175
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto apresenta claros sinais de uso, com algumas partes desgastadas. Definitivamente não é novo.

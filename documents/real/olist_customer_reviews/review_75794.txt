@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd2e209a7ec50b29ea0f6f39891e5c5a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Relógio muito bonito. Estiloso, é um modelo moderno. E clássico e esportivo ao mesmo tempo. Eu recomendo.

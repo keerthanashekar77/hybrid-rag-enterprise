@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c77310ef232ed3cc83889e26f3b5159
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto vei errado nao esta de acordo com a descriçao de venda e nao consigo falar no numero de sac para reclamaçao e troca do produto

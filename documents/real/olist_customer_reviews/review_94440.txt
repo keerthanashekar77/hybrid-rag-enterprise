@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45ed6e85398a87c253db47c2d9f48216
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto demorou a chegar e veio diferente do que foi pedido... pedi X veio Y, nada haver...

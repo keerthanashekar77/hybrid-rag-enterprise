@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e0f40bbfe787796d0c56e3795dc94d8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Relogio de pulso
+
+REVIEW COMMENT:
+Prazo de 3 dias úteis para entrega. Foi Comprado para presente do dia dos pais 06/08, 4 dias para entregar e não foi entregue!
+Se não consegue entregar no prazo aumente os dias !!!

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3cf7465747be7d711f6fd7f08a7ec65
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive que ir até o Correio retirar meu produto.
+Só não fiquei satisfeita com o motivo que alegaram no não recebimento: destinatário ausente!
+Moro em apartamento, sempre tem alguém para receber!

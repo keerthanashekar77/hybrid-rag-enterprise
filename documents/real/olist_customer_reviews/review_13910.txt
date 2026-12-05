@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48568f2508e7bb655a607258e5b7a941
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma loja muito Segura, chegou correto e dentro do prazo, pode comprar sem medo.

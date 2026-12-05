@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb49153a4f9a8b019b1a7a058ba8f3e7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+A Empresa responsável já está enviando o 
+produto correto. 
+Foram muito atenciosos

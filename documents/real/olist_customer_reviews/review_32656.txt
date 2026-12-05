@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8291f4bc553c5ac2a42ee7737836480
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só achamos estranho que a loja entrega a encomenda e não informa quem é o remetente.
+Nos tempos atuais fica meio estranho, receber e não saber de onde ou de quem veio.

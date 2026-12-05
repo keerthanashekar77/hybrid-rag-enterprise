@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b033cb628034cf26d21edbccd4f1350
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido chegou mas,nao foi o que eu tinha pedido.Mas gostei desse outro modelo também.

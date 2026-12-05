@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc141e2a2a7e6369a1cf7acf24d54068
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Zero
+
+REVIEW COMMENT:
+Atendimento péssimo

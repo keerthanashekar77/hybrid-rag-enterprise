@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e4c3ad24632f5a0a597858f3d008967
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi na data esperada, porem veio na cor rosa e nao na cor azul como tinha comprado.

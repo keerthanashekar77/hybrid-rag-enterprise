@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 961f2f24951560987b91c89816b10cae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou mais ou menos em dois meses. Gostei do produto, mas estava precisando logo e demorou demais.
+Não recomendo porque demora muito pra chegar. A loja precisa ter mais responsabilidade.

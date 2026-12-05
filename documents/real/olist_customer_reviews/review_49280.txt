@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e434f79ea884de16e5a8bf32afee5333
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Material com problema.
+
+REVIEW COMMENT:
+01 kit foi entregue. Falta o outro.
+A tinta preta do kit não funciona. Gostaria de trocá-la. Obrigado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a456a91c540561a48650b2954977017
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo a loja! O produto veio super bem protegido para não quebrar! E a entrega foi rápida! Aprovei!

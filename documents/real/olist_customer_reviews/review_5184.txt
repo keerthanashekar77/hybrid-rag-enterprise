@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90da6c29892f7992fba135aae37af2eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+O produto chegou antes do prazo estipulado mas não veio conforme anuncio e não funcionou.

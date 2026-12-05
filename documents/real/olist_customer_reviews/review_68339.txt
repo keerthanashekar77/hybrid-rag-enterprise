@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d4fff6b3a70a427fcd88a848c3b6050
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Informaram q o produto não chegou nos correios em Porto Alegre, enviei mensagem e estou aguardando o retorno.

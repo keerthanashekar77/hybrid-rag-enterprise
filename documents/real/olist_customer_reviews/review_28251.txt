@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6fbe92e0f9d5a728e3fd2be036b5ab05
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pela segunda vesz que eu compro um produto e voces não cumprem como esta no site.

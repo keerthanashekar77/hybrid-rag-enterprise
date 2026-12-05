@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b68bb35779189904b0cd730eaba3d1d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ressalva
+
+REVIEW COMMENT:
+Houve um erro com o pedido e o dinheiro foi devolvido

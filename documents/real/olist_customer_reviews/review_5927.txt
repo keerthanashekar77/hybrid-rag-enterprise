@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ea7c4f19490b13285f00729f7f9b276
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi a colcha Fanta
+
+REVIEW COMMENT:
+Foi me enviado apenas um dos itens. A colcha Fantasy roxa não foi enviada.

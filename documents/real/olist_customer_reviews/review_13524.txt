@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c2f555edfc445e72867c301b68ac512
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ótimo
+
+REVIEW COMMENT:
+Questionamento: o Relogio é a corda?

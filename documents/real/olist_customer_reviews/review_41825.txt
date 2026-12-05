@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fc0482d016611a60b65ca297e61fb1f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto aindanao entregue
+
+REVIEW COMMENT:
+Não posso dizer nada a respeito da demora devido a greve, mas ainda acredito que chegará, pois ja comprei uma vez nessa loja e deu tudo certo.

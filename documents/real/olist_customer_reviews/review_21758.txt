@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b3e2b3c7117a01d7d57b74ed6b6272f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação
+
+REVIEW COMMENT:
+Não foi entregue a mercadoria comprada pelo site. Foi entregue um produto divergente do comprado.

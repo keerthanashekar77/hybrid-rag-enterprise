@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a9e7a4311dfd6488a1501266a1cdf9f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Desta vez deu certo
+
+REVIEW COMMENT:
+Amercicanas precisa ter cuidado com essa estratégia de vender por parceiros. Estou com uma pendência há 3 meses no SAC de vocês e amercicanas não consegue resolver

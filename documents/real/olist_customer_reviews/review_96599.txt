@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d2ce95144e1dac8886fa0b3d498baf2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto no dia 13/02 à noite e chegou em 16/02. Bem antes do previsto. Agora minha esposa não precisará me pedir para ajustar a temperatura do chuveiro.(risos)

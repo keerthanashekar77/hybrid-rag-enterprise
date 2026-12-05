@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 852fab0ef8986c549194d5959498f160
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Péssimo
+
+REVIEW COMMENT:
+Não condiz com a foto, não veio com as 4 pilhas conforme o anúncio e simplesmente não funcionou em nenhuma das 3 televisões Smart que eu tenho da Marca Samsung.
+Muito descaso com consumidor!!!

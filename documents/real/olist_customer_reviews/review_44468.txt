@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4e6269506ecfa4a94ac0188f2aa387c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tenho uma reclamação 
+
+REVIEW COMMENT:
+O site da americana não avisa quando sai para entrega .
+Chegou o produto e no site consta como estivesse na transportadora .

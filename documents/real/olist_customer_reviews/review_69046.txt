@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a494062b68a8ed99ba9171cb9c9aef5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria apenas que a empresa que me enviou o produto cuidasse mais com a embalagem, pois recebi o aromatizador numa caixa de sapatos com imagens de pantufas rosas e pantufas de estampa de tigre.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03c939fd7fd3b38f8485a0f95798f1f6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Seria ótimo se tivesem entregue os 3 (três) pedidos de uma única vez.

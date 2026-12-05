@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00e6bc6b166eb28b4502c1cad4457248
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto lindo, delicado..
+
+REVIEW COMMENT:
+Lindo relógio, não é muito grande, ótimo pra quem tem o pulso fino como o meu.
+A loja está de parabéns.. produto chegou bem antes do prazo.. e com uma surpresa!
+Obrigada!!

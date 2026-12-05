@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e55ec3322465b5b6dc07d7f5ef45f99
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já faz mais de 30 dias que o produto foi comprado e ainda não o recebi.

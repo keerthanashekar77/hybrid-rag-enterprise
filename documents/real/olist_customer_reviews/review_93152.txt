@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4cc15026eee314f397bdfe9767a0a9e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei foi muito correta é eficiente. Se todos trabalhace desta forma seria perfeito pois não haveria tantas reclamações até porque se procuramos estes meios é porque esta maneira se torna visível sim

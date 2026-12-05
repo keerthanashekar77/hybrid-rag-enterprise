@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4198d0f2bb36652e0d18c1f7bbf3b6af
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Primeira Falha
+
+REVIEW COMMENT:
+Infelizmente aconteceu... em nenhuma outra compra de várias que já fiz na lannister.com, deixei de receber o produto, mas dessa vez, não recebi.... uma pena....

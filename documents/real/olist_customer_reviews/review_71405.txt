@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d20ab6ddd8baabe785ac1209528fab7c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja muito atenciosa com o pedido, mandou mensagem no Watts avisando que estaria postando no outro dia.

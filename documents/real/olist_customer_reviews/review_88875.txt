@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7be3a5089c1dc43a6943bfb89a249b8c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra via site americana
+
+REVIEW COMMENT:
+Foi ótimo....ok...

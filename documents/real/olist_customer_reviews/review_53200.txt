@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ce1d0a0c2f36c2ba5f02094119bbebd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo certo,mas na foto do site submario o fone aparecia com um cabo p2 auxiliar que não venho com o produto.

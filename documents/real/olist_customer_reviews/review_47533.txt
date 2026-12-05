@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28cd3c544253ce946b65fbba1e51b05c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Tive que retirar no correio, não achei certo,pois paguei o frete.
+ Gostaria de saber se vou receber o dinheiro do frete de volta?

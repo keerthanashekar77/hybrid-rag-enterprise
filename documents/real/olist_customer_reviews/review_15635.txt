@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2d61723f3e69b1e2bb9cc9c638c0b5e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+Cobre-leito sem forro, ficando com um pouco de transparência, pintura com aspecto desbotado. Porta-travesseiros sem costura, totalmente lisos. Muito abaixo da expectativa. Não vale a compra.

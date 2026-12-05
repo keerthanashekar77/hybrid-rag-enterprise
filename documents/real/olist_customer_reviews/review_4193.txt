@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07c09839b4951ac37863cf9f0f79dedf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gosto de comprar nesta Loja, só acho o preço dos fretes bastante elevados.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ce8d14cbfa55d85f3009438ecbd792b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito com o produto.
+
+REVIEW COMMENT:
+Perfume de um aroma muito agradável, ideal para os dias e noites quentes de verão.

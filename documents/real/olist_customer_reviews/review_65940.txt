@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45d529cd3cced900c59bb90bd0a19ea1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+Comprei 2 produtos e só foi entregue 1. Achei que o correio tivesse perdido meu pedido, porém me mostraram que apenas um foi postado no código que consta no site!

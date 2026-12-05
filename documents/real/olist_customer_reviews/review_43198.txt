@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd1272ba40a94a5fbc6e9548a8486867
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido entregue incompleto.
+Solicitado 2 faixas.
+Recebido somente 1.
+Como proceder?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e388ba23a7be5ab887a1ee138de9e8d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega toppppp
+
+REVIEW COMMENT:
+Entrega em apenas dois dias, lannister sempre...

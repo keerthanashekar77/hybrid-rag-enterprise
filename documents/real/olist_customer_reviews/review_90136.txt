@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ee84e2bfcbb0e4aa06217c6ecbab36e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fui informado que o pedido foi cancelado na véspera do vencimento da entrega, sem maiores explicações.

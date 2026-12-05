@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8198b1933966d7baf7a7d758bdde142
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em 24/8 recebi email do marketplace stark informando que "o lojista não poderá atender ao pedido pois não há estoque disponível e realizariam o cancelamento e reembolso", o que ainda não ocorreu.

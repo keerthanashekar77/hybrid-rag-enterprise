@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 578edeaef53420e1e319b2485b95be30
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+CABO HDMI DIVISOR
+
+REVIEW COMMENT:
+Recebi o produto conforme o pedido, me entregaram no prazo correto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2695c625c0969a576dfa8a6888fd04cd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Gostei do produto, vai ajudar no adestramento do meu cão.

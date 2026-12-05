@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf14f34423154c055c6677b22cbfbf68
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Veio so um
+
+REVIEW COMMENT:
+Eu comprei 2unidade veio só uma estou aguardando o outro!

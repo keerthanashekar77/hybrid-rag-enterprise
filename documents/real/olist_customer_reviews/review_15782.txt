@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 688052146432ef8253587b930b01a06d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto entregue em parte
+
+REVIEW COMMENT:
+Somente a Mala Pequena Bordo Avião 360º Viagem Seanite Preta 12771 foi entregue.
+O Auto Transformador Automático Bivolt 5000va Até 12.000 Btus ainda não foi entregue.

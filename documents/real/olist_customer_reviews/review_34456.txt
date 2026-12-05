@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4cf039bb3ac612eaf93de354f5da9cbe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Fui roubada
+
+REVIEW COMMENT:
+Veio apenas um tablet eram dois agr tento contatar a loja pra abrir a reclamacao e nada!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f45bdf2f89997a72c2f4c9cb37c284cd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foram pedidos 2 suportes, porém só 1 foi entregue até o momento.

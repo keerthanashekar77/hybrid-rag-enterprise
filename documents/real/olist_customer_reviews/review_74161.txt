@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a47100118f6775bec039a3b87ddedf5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou muito mal embalado. S mochila não cabia na caixa que foi entregue. Mas de toda forma a mochila chegou sem nenhum defeito

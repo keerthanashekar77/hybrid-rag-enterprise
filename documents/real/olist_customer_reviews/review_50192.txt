@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f34c3736b33b7d0c9eaaac33ac7b1ba5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+Eu pensei q a cor azul,era mais intenso.
+Bem rápida a entrega.Obrigada!

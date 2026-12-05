@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c455e9a6d56d30c1652aea99d744e5c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Comprei 2 produtos
+
+REVIEW COMMENT:
+O case para HD, chegou corretamente, mas a capa para notebook não foi entregue, só havia 1 encomenda no pacote.

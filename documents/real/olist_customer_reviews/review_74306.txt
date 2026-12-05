@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cfac0d6ffa23400c25da017e69a17370
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Muito boa a cortina, superou minhas expectativas. Deixou o quarto bem escuro.

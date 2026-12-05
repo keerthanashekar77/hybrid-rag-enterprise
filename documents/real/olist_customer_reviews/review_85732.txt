@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61ce184c1c73abf33b18c98b0dff1229
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adorei
+
+REVIEW COMMENT:
+Produto lindo e de excelente qualidade super recomendo a compra os utensílios são maravilhosos.

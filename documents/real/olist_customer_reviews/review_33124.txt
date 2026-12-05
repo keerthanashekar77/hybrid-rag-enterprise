@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00a250dbdb3153cc6ecf4d3f07ef6a17
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz um pedido de 4 itens, ele foi separado em 2 entregas. Só recebi 3 itens!!!

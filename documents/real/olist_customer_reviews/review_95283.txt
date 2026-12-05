@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c6b9c17b42386d2ebd32f39c03104ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em perfeitas condições, dentro do prazo! E é o que esperava em relação a qualidade! Indico a compra para organizar pequenos espaços!

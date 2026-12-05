@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd787ad9c97e5504d6ea0bd294906902
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção
+
+REVIEW COMMENT:
+Estava esperando o produto para festa de aniversário do meu filho no fim de semana. Sempre comprei no baratheon, nunca mais compro... Estamos chateados e não sei como montarei a festa do meu pequeno.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3c8037bfac88b34744bb96cfed9c7f7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom!
+
+REVIEW COMMENT:
+Gostei da rapidez do atendimento e o envio do número para rastreamento.

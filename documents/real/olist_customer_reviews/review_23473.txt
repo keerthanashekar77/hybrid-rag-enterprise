@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22e36c3e04ec75fdbe5ba6540fe0e649
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Recebi o produto errado, gostaria de devolver, e quero meu dinheiro de volta.

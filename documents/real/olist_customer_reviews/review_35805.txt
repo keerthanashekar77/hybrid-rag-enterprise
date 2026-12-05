@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 227881fdf69e55ab7906b7a818dd5e39
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo loja recomendo 
+
+REVIEW COMMENT:
+Olá, a loja me entregou o fone em um tempo muito rápido dentro de 6 dias, ótimo fone lindo acabamento super satisfeito com a compra e com a loja

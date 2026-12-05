@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54f035e8fe3aed77e2f08fe415f0fc11
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Muito satisfeita com a compra,apesar de pensar que fosse tecido.

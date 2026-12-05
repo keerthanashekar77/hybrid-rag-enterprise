@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4e86d12ddc6d795b86817623a9de164
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na decisão do produto,diz que pode colocar em ar condicionado de até 12,000 BTU,mas não é verdade,por que ele tem pluges de 10 amperes, que não é indicado pra ar condicionado,deveria ser de 20 amperes

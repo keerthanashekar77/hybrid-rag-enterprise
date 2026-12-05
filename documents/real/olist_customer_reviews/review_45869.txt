@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8b709b4de5c0e1cb70a49d194ebfdb5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de excelente qualidade, pelo menor preço do mercado e a entrega super rápida. Chegou antes da previsão. Nota 10!

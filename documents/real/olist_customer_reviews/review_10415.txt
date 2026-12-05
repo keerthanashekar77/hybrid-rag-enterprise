@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4b6f56ce9547b22c5e8e3e58e56ea08
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só acho que tem que ser mais fácil de acompanhar o produto durante o transporte

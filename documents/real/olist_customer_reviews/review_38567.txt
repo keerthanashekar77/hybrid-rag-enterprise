@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c14178abafd6865eecec624f9dcc8e4d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega errada
+
+REVIEW COMMENT:
+Veio o copo errado. A lannister vendeu como
+Copo de 470ml e veio copos de 400ml

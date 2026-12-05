@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5c83b9d7049d45d07109c42cb808281
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Divergência de cor
+
+REVIEW COMMENT:
+Informo que comprei o produto na cor azul eescuro e cinza conforme a foto do produto e foi entregue o produto na cor azul claro.

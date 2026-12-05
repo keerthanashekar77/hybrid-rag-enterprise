@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 011c899816ea29773525bd3322dbb6aa
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Achei estranha a embalage
+
+REVIEW COMMENT:
+Recebi o produto numa embalagem de papel, geralmente esses relógios vem numa embalagem de materiais duro etc, fiquei com medo de ser falsificado.

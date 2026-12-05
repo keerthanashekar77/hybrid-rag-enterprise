@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 752829804c0080d1b395f5c9e8801e39
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei do produto
+
+REVIEW COMMENT:
+Produto bom e barato, não fiquem esperando milagre do produto de menos de 20 reais.
+
+Porém muito bom mesmo !!

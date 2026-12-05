@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2483fa0e74034abf26bb7843b1848564
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Dificuldade na troca
+
+REVIEW COMMENT:
+Logo após a compra tentei cancelar o pedido porque queria todas as cores mas não achei onde fazer isso no site. Fora isso, tudo conforme o combinado

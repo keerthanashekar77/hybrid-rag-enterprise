@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31c8528678f80f4491b0e2634ae8940e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não chegou o produto
+
+REVIEW COMMENT:
+Atraso na entrega(a qual já possuía um prazo mais do que suficiente), logo não consigo avaliá-lo positivamente, muito menos opinar a favor da transportadora.

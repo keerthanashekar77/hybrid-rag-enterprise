@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe6579729423e95a06cb0fc5664185f1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rápida entrega
+
+REVIEW COMMENT:
+Gostei muito, é linda essa bíblia e de facil entendimento.

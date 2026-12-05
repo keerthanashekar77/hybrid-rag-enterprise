@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ded777e28f1667b9bdaf988fea71c2fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+10 
+
+REVIEW COMMENT:
+Só veio ameaçado um pouco em cima mais não vou trocar não

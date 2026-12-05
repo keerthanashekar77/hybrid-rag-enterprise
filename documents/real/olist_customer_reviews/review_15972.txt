@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e41af71933a120d6d0fcf9249f19a85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom vendedor
+
+REVIEW COMMENT:
+Recomendo a todos que fazem compra pela internet

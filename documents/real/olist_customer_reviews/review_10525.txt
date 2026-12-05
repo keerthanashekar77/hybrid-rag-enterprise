@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04eafa8a91ba0d51dc0c193bb67afc87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não enchemos a boia mas a princípio veio tudo certo e no prazo de entrega!!

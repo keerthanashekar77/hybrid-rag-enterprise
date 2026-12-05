@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bad08b56f16face64a87351f339d728
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Óculos e um pouco 
+
+REVIEW COMMENT:
+Óculos e um pouco fino a armação.
+Mais o mesmo na loja onde fui ver estava R$380,00
+Então estou no lucro a empresa entregou no prazo.

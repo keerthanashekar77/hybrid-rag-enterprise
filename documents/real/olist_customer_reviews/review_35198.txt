@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d02832494d9e665c9647bc990b1c24ee
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo!
+
+p.s. Aos que tiverem problemas técnicos (placa sem dar vídeo ou boot), como eu, basta atualizar a BIOS da placa-mãe.

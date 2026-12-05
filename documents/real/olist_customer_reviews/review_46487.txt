@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eef98923f3fe58345e2aa0ff71f97bd7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom custo benefício!!
+
+REVIEW COMMENT:
+Chegou dentro do prazo e conforme especificado. Comprei 2 unidades e infelizmente uma delas veio toda amassada o que com certeza foi problema da Transportadora mas não tem mais em estoque para troca!!

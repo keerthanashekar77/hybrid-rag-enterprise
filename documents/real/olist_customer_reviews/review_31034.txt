@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d890e83adf9bc9532d53b2227e92c7b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Correu tudo bem, contudo o produto veio danificado. Vamos ver como a loja se saí agora.

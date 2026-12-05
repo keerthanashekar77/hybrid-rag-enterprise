@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90855e99e15fa22aff68cdb4323b27c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Qualidade.
+
+REVIEW COMMENT:
+Recebi, mas porém, não é original.
+Deveriam ser mais transparente, pq no site está constando que é uma peça original.

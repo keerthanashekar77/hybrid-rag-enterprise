@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6db57e68ebbac1c6281a7baf178df17
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pequeno'
+
+REVIEW COMMENT:
+Só achei muito pequeno e a grama MUITO ruim

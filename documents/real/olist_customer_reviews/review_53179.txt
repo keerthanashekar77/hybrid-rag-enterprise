@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe58b25c8ebdc65c3d4cb34070bf9e5d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que por comprar em loja parceira dentro do site da lannister, o procedimento seria mais correto.
+
+Parece uma daquelas compras frustrantes no MercadoLivre

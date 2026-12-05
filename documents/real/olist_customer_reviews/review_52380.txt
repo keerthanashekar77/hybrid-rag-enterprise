@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2922d9dd6672241cb658a40bf507e4b1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionado
+
+REVIEW COMMENT:
+Recebi um e-mail de que não enviariam pois não tem o produto em estoque, mas estornariam o dinheiro.. porém veio a cobrança no meu cartão da primeira parcela, como vamos resolver?

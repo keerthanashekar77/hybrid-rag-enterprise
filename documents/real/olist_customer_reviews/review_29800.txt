@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca7a8803c5feb9da44e133b9f9626dc3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apenas deixa a desejar o correio, pq na falta de alguém em casa para receber não deixaram aviso da tentativa.

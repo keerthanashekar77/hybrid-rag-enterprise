@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62527ffb0a777fcc82e4796cb9cc3583
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não Funciona
+
+REVIEW COMMENT:
+Recebi tudo no prazo certo, mas o controle simplesmente não funciona!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abb7c138395463396390ee722de3f80b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Além de ser um belo copo, chegou bem rápido, mas poderiam mandar para um correio mais proximo.

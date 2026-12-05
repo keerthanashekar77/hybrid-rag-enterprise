@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cfc25c768542047dde9549da3f65fa8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja me enviou a película azul e eu tinha adquirido a transparente. portanto não vou usar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d3da55bc185ccdbeccac8824c7330ae
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Tive que ir buscar no cor
+
+REVIEW COMMENT:
+Comprei na comodidade de internet porém não entregaram na minha casa.tive que buscar no correio,odiei isso,não recomendo pq não tive a comodidade de receber em casa.apesar de pagar frete.😣

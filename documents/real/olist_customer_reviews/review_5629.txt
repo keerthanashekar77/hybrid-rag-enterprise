@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d395487acc00973147547457dc3af3f9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou tentando entrar em contato há dias com o stark e a targaryen para resolução do problema.
+Veio somente metade do pedido.

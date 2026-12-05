@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77ae79f517b55536c4be2d6953ef30af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O produto veio bem antes 
+
+REVIEW COMMENT:

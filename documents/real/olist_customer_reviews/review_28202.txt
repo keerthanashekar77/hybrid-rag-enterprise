@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf14ed9ce2e247684574f4acb873d39e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom já compro produtos há alguns anos, sempre me senti bem atendida e antes do tempo previsto,produtos de boa qualidade e preço justo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a7e2fda18922ba60aba4f140aead4dd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Produto indisponível após aprovação da compra não recomendaria parceiro, fiquei muito insatisfeita.

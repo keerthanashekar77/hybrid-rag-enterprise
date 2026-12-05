@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d34609f0a5940b1e6055d239899b8932
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade. Poderia ser um pouquinho mais alta a parte lateral, no geral é bom.

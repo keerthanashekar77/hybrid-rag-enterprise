@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e886c6890329e3b34b75f755974c4349
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo produto 
+
+REVIEW COMMENT:
+Produto de baixa qualidade, tamanho ridiculamente pequeno.
+Me arrependi da compra

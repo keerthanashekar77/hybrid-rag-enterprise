@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f93b3cb75ff8589459a1280b46c3b6b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhosa
+
+REVIEW COMMENT:
+Amei o tapete veio antes do prazo, maravilhoso eu recomendo e vou comprar outro

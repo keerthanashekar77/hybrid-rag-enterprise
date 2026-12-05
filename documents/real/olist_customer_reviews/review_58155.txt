@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4bed70dad1c8ff6bfb51ce87e9df866
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei pelo preço baixo,mas além disso o prazo e o produto foi correspondente ao anuncio

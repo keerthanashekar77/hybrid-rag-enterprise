@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6fcd9bd1d3dfdfc1490067e83d7bb63d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bonita
+
+REVIEW COMMENT:
+Mais bonita do que eu estava esperando.

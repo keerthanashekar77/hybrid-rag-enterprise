@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d66296945273987f899b24ce13f32f81
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+paguei o valor pedido, mas após um tempo, recebi um e-mail dizendo que o produto tinha se esgotado. se acabou o produto, deveriam pausar o anuncio no exato momento, me senti lesado com isso.

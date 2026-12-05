@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4a95c672918cd518a26dd7426ddd817
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja de extrema confiança, produto original de qualidade, entrega garantida, ótimo preço, estão de parabéns!!!

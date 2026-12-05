@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 328ae377ef041759aacefa4eee149cdc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Espera!
+
+REVIEW COMMENT:
+Produto ainda nao foi entregue. Ainda continuo no aguardo.

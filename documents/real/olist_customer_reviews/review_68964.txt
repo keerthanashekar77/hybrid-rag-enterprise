@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c78fd57b912d62acf68d11da7a7c500b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mais uma vez a empresa falida "correios" falhou na entrega, prejudicando assim a loja e o cliente. Precisamos escolher outras formas de envio urgente.

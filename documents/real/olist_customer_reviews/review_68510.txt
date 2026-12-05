@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80b8546dc40a96e03d6be3b166ceb025
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 transformadores iguais, porém na entrega veio apenas um. Como proceder agora?

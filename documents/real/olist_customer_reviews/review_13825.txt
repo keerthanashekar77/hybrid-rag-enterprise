@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4e68ccc93701454c492e5c54e86c9a2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Continuar atendendo o cliente de todas as maneiras, deixando_os totalmente satisfeitos!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecdec61b6acfa5ba6f5050cb64d166aa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cheiro de satisfação 
+
+REVIEW COMMENT:
+Excelente produto. Otima apresentacao. Exatamente o que procurava.

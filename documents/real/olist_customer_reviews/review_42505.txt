@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27c9fc42d3018c63a19f1c85d55f4939
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Achei apenas que o tecido fosse mais confortavel pela foto... Achei ele nao tao "elastico".

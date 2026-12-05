@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a914054902523db41cb44dd114ef17ae
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+qualidade ruim do produto
+
+REVIEW COMMENT:

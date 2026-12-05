@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0025c5d1a8ca53a240ec2634bb4492ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+sensacional
+
+REVIEW COMMENT:
+ótimo produto, bom acabamento. Para quem está começando nesse estudo sobre o universo, principalmente estudantes é uma ótima ferramenta. Tenho feito vários estudos com o auxilio do telescópio.

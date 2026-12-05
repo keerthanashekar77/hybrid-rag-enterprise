@@ -1,0 +1,34 @@
+
+DOCUMENT TITLE: Product Return and Refund Policy
+DOCUMENT TYPE: SYNTHETIC PROJECT DOCUMENT
+ORGANIZATION: Fictional Demo E-Commerce Company
+VERSION: 1.0
+EFFECTIVE DATE: 2025-01-01
+
+1. RETURN PERIOD
+Customers may request a return within 30 calendar days of
+receiving an eligible product.
+
+2. ELIGIBILITY
+Products must be unused and returned in their original packaging,
+unless the product is defective or damaged.
+
+3. DAMAGED PRODUCTS
+Customers who receive damaged or incorrect products should
+submit a complaint with supporting photographs.
+
+4. REFUND PROCESS
+Approved refunds are processed to the original payment method.
+Processing time depends on the payment provider.
+
+5. NON-RETURNABLE ITEMS
+Personalized products and items marked as final sale are not
+eligible for standard returns.
+
+6. ESCALATION
+Disputed return requests must be referred to the customer
+service supervisor.
+
+7. IMPORTANT
+This document is synthetic and is provided only for academic
+project testing. It does not represent an actual company's policy.

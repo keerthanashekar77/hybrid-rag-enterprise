@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fddd8f5e5947098f75c2967d7cb2c3de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou bem antes do prazo estipulado, só uma queixa e em relação ao cabo que mandam como carregador ele não conecta ao aparelho o conector é muito curto, mas isso cabe ao fabricante...

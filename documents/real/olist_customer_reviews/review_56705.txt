@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 628111ec0fcace16f3112336b1138aef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de compromisso
+
+REVIEW COMMENT:
+Solicito o estorno do pagamento no cartão de crédito,pela falta de entrega do produto.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1030193a05167a7f359eac22342727c7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 02 recebi 01 lona
+
+REVIEW COMMENT:
+Comprei 02 produtos (lonas para esteiras LX 150 da MOVEMENT) faturados no meu cartão de crédito e apenas 01 chegou na minha residência.
+Tenho a nota fiscal. Se quiser envio.

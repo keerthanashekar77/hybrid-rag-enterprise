@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5d0829757e3f168a603b3c272d96fff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei muito do meu produto só acho que
+os panos poderiam ser maiores, mais está
+Tudo certo....super recomendo este sitie,
+entrega muito antes do prazo...com certeza irei comprar outras vezes.

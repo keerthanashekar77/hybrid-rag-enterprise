@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 763ff34638f08b1e6b6135c197e3a937
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Pelo preço vale a pena!

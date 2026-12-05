@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b571f972f69a2f91ebd89ed09a6ebf42
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Devolução de produto
+
+REVIEW COMMENT:
+No momento da compra digitei o produto errado e não consigo trocar pelo produto correto pelo site, por isso quero devolver para utilizar o vale para efetuar a compra do produto correto.

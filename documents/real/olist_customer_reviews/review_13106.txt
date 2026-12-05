@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 501938daca40dd78b00d458bed7f28d2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue no prazo mesmo considerando que no período houve greve dos Correios. Em adição, o produto foi exatamente aquele que tínhamos solicitado, o que sugere ser uma empresa idônea.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d199e989bbb5f7b410c1a717d589499e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Um dos produtos que foi solicitado nao foi entregue!
+A solicitação feita foi: oculos e o controle, apenas entregaram o controle!
+Aguardo resposta

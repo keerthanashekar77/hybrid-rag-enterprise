@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6a55340021ebcaf3b321d5a34c6c31e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PIOR COMPRA
+
+REVIEW COMMENT:
+Além de demorar, não chegou.

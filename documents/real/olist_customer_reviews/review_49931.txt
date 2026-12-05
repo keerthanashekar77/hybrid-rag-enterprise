@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61f989e43fcc207e2e77b9378c3f0f2a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos foram entregues em dias diferentes, o que gerou reclamação na entrega do primeiro pacote.

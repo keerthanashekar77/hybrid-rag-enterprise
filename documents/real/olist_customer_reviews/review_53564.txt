@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42ccc07cc09ff8b0c392b43f125ae1d7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega bem rápida antes do prazo, mochila igual da foto , bem bonita venho tudo certinho

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb81db8b34483bc0d7852c6d862fcff4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compra cancelada e mesmo assim lançada indevidamente no meu cartão de crédito.

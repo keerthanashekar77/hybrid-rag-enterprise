@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e2751c3d3ccebf99f0de90d7fd2b279
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Insatisfeita,pois a capa celular veio amassada e produto muito fragil.

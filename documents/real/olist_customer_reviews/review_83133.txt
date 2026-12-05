@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f697d75c89c805baa9e171a20f34a58b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+GENY Souza 
+
+REVIEW COMMENT:
+Lindo maravilhoso 💋?💚

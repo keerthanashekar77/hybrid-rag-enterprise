@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29167b624a7980a896eefbf16c7c3974
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O Produto veio com avaria
+
+REVIEW COMMENT:
+O Produto veio danificado, já entrei em contato solicitando a troca. Não consigo avaliar pois ainda não me retornaram a solicitação!

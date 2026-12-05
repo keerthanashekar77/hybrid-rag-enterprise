@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adb029a9e8ea33a3451d05c43f495905
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns
+
+REVIEW COMMENT:
+Comprei na segunda-feira a tarde. Terça-feira foi feriado e na quarta-feira o produto chegou em minha casa. Parabéns pela rapidez.

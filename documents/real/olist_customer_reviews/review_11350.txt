@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 433a9459ece4c6083b2aa89b2480a1a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não foi entregue
+
+REVIEW COMMENT:
+O prazo encerrou no dia 10/11/2018 e até presente data não foi entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f7fcba7792c39066e8479dea103be91
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi metade do produto
+
+REVIEW COMMENT:
+Fiz a compra de duas mangueiras expansíveis, e somente recebi uma delas. Como o pagamento do produto adquirido foi feito com cartão de crédito, quero saber quem vai me restituir o valor ?

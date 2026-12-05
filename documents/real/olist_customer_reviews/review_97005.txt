@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 029b1d3a355dec12cfed60927f076a9d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito Bom
+
+REVIEW COMMENT:
+Correu todo como esperado. O que foi ridículo, foi entregue os 4 produtos ( caixinhas 5x7) em 4 caixas grandes de 15x10. Todos da mesma loja.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b509531faa45e6f3dbaa09e3f3eb839
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recebi o produto incomple
+
+REVIEW COMMENT:
+Comprei duas capas para chave e só foi entregue uma

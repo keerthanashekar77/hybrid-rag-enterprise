@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9ecb640dff0357ce506afbcb9dcb76b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Porém o Correios abriram a caixa ou por algum peso em cima acabou abrindo a ,mas foi tranquilo e tudo como no anúncio de venda ! Apenas a loja caprichar mas na embalagem

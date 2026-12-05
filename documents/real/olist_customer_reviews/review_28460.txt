@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 566fe59dc8f089f27c0e739a3891581a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi rápida porém o produto chegou com defeito ao ligar na Centro de Atendimento das lannister percebi que não tem atendente para esclarecer dúvidas apenas secretária eletrônica...
+.......

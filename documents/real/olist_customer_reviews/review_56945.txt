@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 099be5827a2f9692b1c1ad111affc9d1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Produto não foi entregue.
+Foi necessário retirar em uma agência dos correios.
+Aliás, o produto é de baixa qualidade.
+Sem embalagem...apenas um saco plástico para envolver esse "pseudo relógio"

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b68a09aef174135ac2b4a138c3a1eda
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tranquilo
+
+REVIEW COMMENT:
+Sem problemas.

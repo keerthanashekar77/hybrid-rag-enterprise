@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13cde3630a835cffb389eee14cbc0e1a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi outro produto pois oque comprei nao consta em estoque. Mas mesmo assim nao tiraram do site.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 347a523a41b9c5ff0194b0cbdff11fc7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pedido pela metade
+
+REVIEW COMMENT:
+Comprei 2 travesseiros foi entregue apenas 1. Tive que entrar em contato com a empresa para receber o segundo item do meu pedido.

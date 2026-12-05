@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d51e1fe1c50aa8ab4844281efd36b6d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Película bem tecnológica, aparentemente mito boa para proteger a tela do smartphone, mas parte das bordas não ficaram bem aderentes à tela do smartphone.

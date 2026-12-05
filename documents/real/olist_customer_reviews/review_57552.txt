@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df7e288b85ef0dd4db4c94c910b31057
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi a primeira vez que comprei nas lannister e gostei muito... espero sempre ter resultados satisfatórias nas demais compras 
+Parabéns

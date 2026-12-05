@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38fe76b8f86dd618f6647bb4f23d57de
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não é igual ao da foto
+
+REVIEW COMMENT:
+Recebi o tapete mas a estampa não é a mesma da foto de descrição. Esperava uma única tonalidade, no entanto, ele é composto por dois tons (forte e claro) bem diferente ao prometido no anúncio.

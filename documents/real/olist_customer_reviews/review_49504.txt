@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 537716eaf03b0a1904be0663cbcdafa9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não posso opinar
+
+REVIEW COMMENT:
+Não posso opinar não usei ainda!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 130ad13d352ea9a42e192286ce0bb54f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega Parcial
+
+REVIEW COMMENT:
+Recebi apenas um item do pedido! A nota-fiscal está correta(também tem apenas um item)!
+Mas e o outro item? O que aconteceu? Não sei de nada!

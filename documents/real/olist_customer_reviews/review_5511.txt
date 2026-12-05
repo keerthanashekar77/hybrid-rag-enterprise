@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57f49d7a95cd831411b2ccf01fb36b67
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto pendente
+
+REVIEW COMMENT:
+Boa noite, 
+Fui verificar o andamento do produto e visualizei no email que o produto havia sido entregue, sendo que não recebi nada.
+Aguardo resposta.
+O que está havendo afinal ?

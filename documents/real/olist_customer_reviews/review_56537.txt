@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db6b63568221b91ede8c733e175bcb0f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi incompleto
+
+REVIEW COMMENT:
+Recebi apenas uma garrafa do produto Limoncello Italiano Premium Coppo 700 ml

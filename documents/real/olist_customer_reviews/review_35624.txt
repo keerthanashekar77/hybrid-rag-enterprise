@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2c72ea40cb81ddf115a20b5e8fd1618
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue na minha casa, e sim num posto dos Correios.
+Eu não consegui retirá-lo em tempo hábil. E não consigo falar com atendente.Qual será o procedimento?

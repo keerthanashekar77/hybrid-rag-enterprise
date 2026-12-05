@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90b4fba45ca7518e9d3bf07e7d4fcd9d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom o atendimento. Extremamente célere e cômodo. Recomendo esse vendedor.

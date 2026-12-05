@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 202effd51a18d9717266ec1935672741
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mais o menos 
+
+REVIEW COMMENT:
+Achei fraco

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e119c2064983e3218e5a34c5b54b2a3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Porta Retratos
+
+REVIEW COMMENT:
+Ótimo produto!!! Chegou muito antes da data prevista!!!

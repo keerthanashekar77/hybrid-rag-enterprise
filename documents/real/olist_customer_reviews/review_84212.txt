@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: faf590b30d6a5dd0430cf8713a6455c2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 3 unidades e só foi entregue 1 unidade!!
+O problema não é do vendedor e sim da empresa que efetua a entrega.
+Estou aguardando alguma providência por parte da lannister!

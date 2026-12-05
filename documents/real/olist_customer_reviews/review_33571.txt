@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53ec23d3e71b749fd840c22675065007
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+QUERO MEU PRODUTO
+
+REVIEW COMMENT:
+Ainda estou aguardando o produto, aceito justificativas, há muito tempo que compro nas lojas lannister e essa façanha ainda não tinha acontecido. Aguardo solução.

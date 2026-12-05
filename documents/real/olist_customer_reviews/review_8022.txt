@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfaa65d09b9fd34aa36a23ad90fa7db3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Última compra
+
+REVIEW COMMENT:
+Apesar do produto não vir ao identico da compra realizada pq tenho o print da balança eu recomendo a loja mais agora com um pé atras

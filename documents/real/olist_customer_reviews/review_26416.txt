@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbc0a83e6165e4eed41ed8ad3007194a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito Serviço 
+
+REVIEW COMMENT:
+Não tenho o que reclamar, foi minha primeira compra na loja online da lannister e foi muito, muito tranquilo, acompanhei tudo pelo APP (que por sinal super indico.) Ótimo serviço.

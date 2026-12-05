@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72aae4d8091260674fd5abd94479abc3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda não chegou'
+
+REVIEW COMMENT:
+Até hoje, 17/05/2018 ainda não recebi o produto, não consta nem a chegada a minha cidade. O pedido foi feito em 02/04/2018

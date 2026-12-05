@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7a6067a1669a4d0b6a58e933098da0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Gostei muito! Entrega rápida, dentro do prazo e produto bem embalado. Recomendo a todos baratheon e targaryen

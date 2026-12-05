@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55ecd90110224e06df49c5cd8a6d3901
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou enviarem o código de rastreio, chegou o código pra mim uns 15 dias depois q o produto já tava em casa...

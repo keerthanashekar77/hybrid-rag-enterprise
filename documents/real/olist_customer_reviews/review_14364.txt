@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 665d84d48d4c7c497117465e6f02f92f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+insatisfeita
+
+REVIEW COMMENT:
+ja passou o prazo de entrega e ainda nao recebi o pedido

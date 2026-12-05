@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a99025f5af0af1eb1b6602980ae4a82
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+********recomendo
+
+REVIEW COMMENT:
+Após chegar, realizei o uso nos pontos de indicação, a paciente teve qualidade de sono que não tinha antes.

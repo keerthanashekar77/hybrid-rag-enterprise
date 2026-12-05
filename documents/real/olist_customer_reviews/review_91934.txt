@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1ecc1e54515cde540ca84bb519839b1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de atenção com o cl
+
+REVIEW COMMENT:
+Não recebi o produto, solicitei devolucao do valor pago no meu cartão de crédito e não obtive be nenhum retorno

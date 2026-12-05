@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 065d4f458013cd9c9e716f8be1ca00d1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+No acompanhamento de pedidos o status está como entregue, contudo o produto nunca chegou na minha casa.

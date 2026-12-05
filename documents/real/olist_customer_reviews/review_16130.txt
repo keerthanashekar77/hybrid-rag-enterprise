@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d4ec8ac8110edc00c3f378607191877
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito prático, desde a escolha do produto pelo cliente ,na pagina da loja , e ágio, a entrega do produto......

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e56ad5aa7b82470ecf52af83edbe7cd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+o produto veio certo 
+
+REVIEW COMMENT:
+o produto veio certo mais com defeito

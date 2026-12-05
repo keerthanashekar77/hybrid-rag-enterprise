@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e80b7d9d6ca2b46da0d5abe9c1d47548
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+9
+
+REVIEW COMMENT:
+Adiruuu comprar com às lojas lannister ... entrega sempre antes do prazo ...

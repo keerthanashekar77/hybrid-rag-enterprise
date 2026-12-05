@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 753901c05b6f62cc4505e75b67628629
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Obrigada!!!
+
+REVIEW COMMENT:
+Eu adorei as minhas luminária chegaram perfeitas obrigada até aproxima.

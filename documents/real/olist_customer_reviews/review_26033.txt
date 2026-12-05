@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80603ff81081f5b1afa87c01e8cf490e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prá variar, a lannister entrega no prazo, com valor na média de mercado e com a simplicidade e praticidade que esperamos.

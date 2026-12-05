@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a246d78fa3f7c563a0b27ea0b1639bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Chego muito antes do dia previsto. E é maior do que eu esperava meu filho amou

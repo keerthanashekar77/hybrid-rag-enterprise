@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e857ba066536e2879870375314953dac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Lente errada
+
+REVIEW COMMENT:
+O mesmo fornecedor comprei 4 caixas de lente. Além de não cobrar um único frete para cada uma (ou seja, paguei 4x o frete) todas chegaram juntas em pacotes semelhantes mas uma veio o produto errado

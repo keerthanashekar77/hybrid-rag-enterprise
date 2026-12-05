@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c13ece9c2af7270ebcba9ee8a33afc1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto pirata
+
+REVIEW COMMENT:
+Comprei esse celular na targaryen.mas não é produto nacional e sim da china.quero o cancelamento aguardo o número de postagem é o estorno no cartão.targaryen nunca mais compro nada.

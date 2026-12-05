@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d813b7b5de30d5f15d1d9dd5df3d296
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+mediano
+
+REVIEW COMMENT:
+Estou aguardando contato para saber o que aconteceu com o produto. Pois pedi dois e chegou apenas um.

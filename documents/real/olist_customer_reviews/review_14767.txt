@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 696f3d1ca8c81318d2b46200ddf3023b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me cobraram taxa de entrega e tive que retirar a mercadoria no correio..

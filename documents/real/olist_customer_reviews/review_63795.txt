@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b94ed56e7cf14b4a7e4b2deb37eb7344
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima opção
+
+REVIEW COMMENT:
+lannister é um prazer negociar com vocês. Obrigado.

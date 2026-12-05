@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab5ff8523a162735e1d5ce37a2e4be76
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei do produto.
+
+REVIEW COMMENT:
+A informação está clara, mas é sempre bom lembrar que se trata de um produto compacto, ideal para viagens!

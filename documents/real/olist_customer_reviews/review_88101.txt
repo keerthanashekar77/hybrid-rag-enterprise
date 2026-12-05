@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcfd2d9dca1b759a8838eac01a9ce2eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível 
+
+REVIEW COMMENT:
+Eu não recebi o meu produto e também não consigo entrar em contato com a loja. Absurdo!!!

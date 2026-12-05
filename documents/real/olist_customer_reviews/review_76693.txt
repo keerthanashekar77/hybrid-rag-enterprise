@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4a291980c5b03cc5d41ced6b0407be3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não gostei do produto, a qualidade é muito ruim, ja veio descascando a camada, não gostei

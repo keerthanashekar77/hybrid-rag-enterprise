@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a743fc30067036b7910663ced5a0b7b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto incorreto
+
+REVIEW COMMENT:
+O produto não está nas medidas corretas indicadas na oferta. Terei q ligar para vcs para troca

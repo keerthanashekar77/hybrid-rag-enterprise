@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78e2e121092766f1dd16d8570944bca0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+T
+
+REVIEW COMMENT:
+Única coisa ruim e q tive q buscar nos correios

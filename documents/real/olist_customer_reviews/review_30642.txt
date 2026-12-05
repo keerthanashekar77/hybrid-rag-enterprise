@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0735913c4b3a961b5988041799a7543e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu recebi o produto pelo metade paguei por dois e recebi um
+Eu queria saber como faço para poder resolver isso?

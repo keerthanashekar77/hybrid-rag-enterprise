@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 421cb85104521fab3df800fa355c6402
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+100% confiável 
+
+REVIEW COMMENT:
+São bem pontuais.

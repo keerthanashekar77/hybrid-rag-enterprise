@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 333d563479f452dc29b0a94c9c1be6c6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Testando o produto! Tudo em ordem por enquanto! recomendo! Muito obrigado, lannister

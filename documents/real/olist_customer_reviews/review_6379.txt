@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5461b16bc5220279efdefe1dba3db81e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Por ser uma encomenda pela internet, já ficamos com medo que o produto não chegue. Até o momento o produto não foi entregue sendo que o prazo limite era dia 03/04.

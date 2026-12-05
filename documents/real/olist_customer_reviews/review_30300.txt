@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 035d66b23a4bba74f8119f9ebe3458ee
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+A greve geral prejudicou 
+
+REVIEW COMMENT:
+Mas tudo ocorreu dentro do esperado

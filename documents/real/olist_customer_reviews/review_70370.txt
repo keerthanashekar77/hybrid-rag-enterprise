@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a460ca3ed9ce9c3fe56e879d74050865
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa séria, todas as compras feitas até hoje, nunca tive problemas.

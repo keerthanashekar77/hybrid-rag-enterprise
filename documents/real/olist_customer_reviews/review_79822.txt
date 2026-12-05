@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 854d6cba56286c80ffabfa9883d35006
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto véi faltando 
+
+REVIEW COMMENT:
+Não recebi o produto corretamente!

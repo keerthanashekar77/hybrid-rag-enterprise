@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef442e129f56ec1234a402fc824686df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito rápida a entrega!!
+
+REVIEW COMMENT:
+Computador muito rápido, ótimo custo benefício. Recomendo.

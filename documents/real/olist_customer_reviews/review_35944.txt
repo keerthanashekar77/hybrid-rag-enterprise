@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9ca78db37320d8b51acd2e6eacc3f22
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Serviço Ruim
+
+REVIEW COMMENT:
+Fiquei muito insatisfeito com o produto comprado. A torneira entregue não é a comprada e a cuba ao invés de ser de porcelana é na verdade pintada. Quero devolução do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c23c4164a5456caf473aa274df8b8b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima qualidade
+
+REVIEW COMMENT:
+Produto de ótima qualidade, fácil instalação e entrega rápida!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceeba269d5bac0789567137ac2e6d57f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+O produto chegou na data correta, porém chegou avariado, já pedi a troca com um pouco de dificuldade pois foi feita através de um site de reclamações, e o prazo para troca é um prazo alto.

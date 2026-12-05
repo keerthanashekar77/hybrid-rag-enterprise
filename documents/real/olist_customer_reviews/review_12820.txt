@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3668a28064ef9032629644a5a53e0bf9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+nao recomendo
+
+REVIEW COMMENT:
+comprei um modelo de relogio e veio outro totalmente diferente

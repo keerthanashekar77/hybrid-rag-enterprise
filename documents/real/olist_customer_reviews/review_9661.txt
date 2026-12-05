@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76aa9d78a4f1594dcb28d8eca7734469
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o relógio é bonito, porém não é para o dia a dia, por ser de material bem inferior, mas pelo preço está ok

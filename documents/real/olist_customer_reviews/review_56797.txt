@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afc22368eeb04afb4727cdec59103f90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Apaixonada...
+
+REVIEW COMMENT:
+Amei o produto, ficou lindo no quarto da minha filha de 14 anos, ela está apaixonada pelos nichos. Chegou bem antes do prazo...Parabéns pela rapidez.Produto de ótima qualidade. Super recomendo.

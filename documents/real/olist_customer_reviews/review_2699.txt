@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb23b9ffbd39df83ffd9b7e7dd6a00fe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+composição diferente
+
+REVIEW COMMENT:
+Na descrição do produto é indicado que o mesmo possui tecido superior e inferior de 100% algodão, mas na verdade são 80% algodão 20% poliéster.
+Propaganda enganosa.

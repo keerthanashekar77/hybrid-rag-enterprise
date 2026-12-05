@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b25c87440df98e833f8cec6ad163a098
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+decepção
+
+REVIEW COMMENT:
+quando fiz o pedido dizia que o jogo tinha 70 cm de comprimento, por isso comprei. Quando chegou me surpreendeu pois tem apenas 51 cm. Se soubesse que o produto anunciado nao seria o mesmo tinha compr

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b93b56bfb9867dddd26df4ee3efa2eb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfaçao
+
+REVIEW COMMENT:
+Não recebi todos os produtos adquiridos, faltaram o carrinho e o bebê conforto. Recebi apenas a base/assento.
+
+Aguardo esclarecimentos

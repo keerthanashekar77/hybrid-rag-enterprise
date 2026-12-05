@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0036757472ece3dde52fd4bfd929c90e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Mesa com cavaletes 
+
+REVIEW COMMENT:
+Demora absurda para entrega, dentro do prazo especificado por eles, mas ainda sim muito demorado!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc28b66895e0f6bfd7050ab5bc7b39bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo a todos.
+
+REVIEW COMMENT:
+O produto chegou antes do prazo, o que me deixou muito feliz. E estou apaixonada por ela. A pia é tudo de bom e muito mais. Super recomendo.

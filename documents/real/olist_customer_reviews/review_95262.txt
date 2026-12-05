@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c5c7803f731287953ed066d8b599372
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cumpriu a previsao de entrega porem poderia ser um prazo menor... e o produto veio com marcas da soldagem. Nao é da melhor qualidade.

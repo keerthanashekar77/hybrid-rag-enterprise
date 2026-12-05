@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f062eadab4f6382208fe17ca7fbaaec3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos no mesmo dia, de 2 fornecedores ( lojas) diferentes. A Saraiva me entregou antes do prazo, a targaryen não compriu o prazo para entrega que era dia 01.06!
+Ainda estou aguardando!

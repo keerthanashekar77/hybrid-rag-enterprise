@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46bdd39417baa706de4e1931fb95b4dd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrivel
+
+REVIEW COMMENT:
+Não sei como nos dias atuais ainda existem lojas assim. O prazo de entrega já é muito extenso. E o maior problema de todos: o item não foi entregue!

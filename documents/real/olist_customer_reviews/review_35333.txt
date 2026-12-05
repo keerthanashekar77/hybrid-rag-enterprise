@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d579a51c897e8a3467e71e4db5a88b29
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Canguru para bebe
+
+REVIEW COMMENT:
+Chegou antes do prazo, veio direitinho, super reforçado. RECOMENDO

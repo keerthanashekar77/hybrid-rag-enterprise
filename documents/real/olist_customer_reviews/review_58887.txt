@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b16bc6a09b0fc583a3b696a0e80396e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto de boa qualidade
+
+REVIEW COMMENT:
+O produto de boa qualidade, entrega antes do prazo final, mas a pintura interna veio diferente da imagem do produto no site.

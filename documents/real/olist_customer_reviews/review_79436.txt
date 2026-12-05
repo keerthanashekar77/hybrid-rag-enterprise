@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 304e7fc7db4a67a8ab0403ce4eb42ae0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou no prazo e parece ser bem bonito! Ainda nao instalei, mas pelo quero corresponde ao anunciado!

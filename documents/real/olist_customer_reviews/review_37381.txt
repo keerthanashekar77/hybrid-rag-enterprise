@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4caa878dd26539c88f5243c6bd277ad5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto e me entregaram outro e ainda escreveram na nota que a embalagem era nova.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 777fcaf946b6f903bc6549785d3b3c2d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+eu comprei as bacias e achei que era as bacias grandes e vieram pequenas eu nao gostei
+eu queria os jogos de bacias grandes ate a pequena acredito que e as la cusine

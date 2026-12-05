@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91681be83015c5760383644518e80ec6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Razoável
+
+REVIEW COMMENT:
+Apenas a imagem das fotos é muito ruim. O restante é bom.

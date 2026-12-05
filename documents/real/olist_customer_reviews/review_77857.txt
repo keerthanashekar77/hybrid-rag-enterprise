@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69f2cc4a16bc2b523813a8ceaef17891
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ocorreu tudo bem, embora os correios ter demorado muito a entregar o produto

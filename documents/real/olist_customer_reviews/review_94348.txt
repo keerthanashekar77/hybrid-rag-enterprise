@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0926505809f1295c7ca6902c2c4d932
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cortina Boa.
+
+REVIEW COMMENT:
+Produto conforme foto. Gostei.

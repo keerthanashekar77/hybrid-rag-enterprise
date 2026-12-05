@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa62e1d89af0554cdcb6a75d86ddb961
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Chegou antes do esperado
+
+REVIEW COMMENT:
+Chegou antes do esperado, me ligaram informando que não teriam a cor que pedi e se podia ser outra, disse que sim!

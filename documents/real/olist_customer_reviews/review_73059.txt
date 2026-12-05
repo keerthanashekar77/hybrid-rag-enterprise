@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9cbffd61028eba6badc7fe8367674130
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto vale o custo x benefício. 
+A entrega foi feita dentro do prazo.
+recomendo.

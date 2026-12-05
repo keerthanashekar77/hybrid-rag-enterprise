@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3bd3b4d482f916c2c9662b8da6f2758b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto usado e revendido
+
+REVIEW COMMENT:
+Meu produto não veio novo, veio embalado em uma caixa de sapato.

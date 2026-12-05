@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cbfc1637c7e8b1fefc098ea8220a57e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente 
+
+REVIEW COMMENT:
+Ótima compra chegou 2 semanas antes da data estimada, veio muito bem embalada.
+Amei a compra.

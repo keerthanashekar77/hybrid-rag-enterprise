@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bfc6a0fec1d7e511b040f474ced0c0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otima 
+
+REVIEW COMMENT:
+Entrega rápida produto em dia

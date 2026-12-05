@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41fe5122a99e994da33095efeb38f8a6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tesouras boas
+
+REVIEW COMMENT:
+Tesouras boas e baratas .gostei muito e vou comprar mais para dar para a familia

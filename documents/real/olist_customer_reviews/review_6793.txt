@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b95ee76467f40a43ca737b18839d83d6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+lannister o parceiro fez a entrega do produto, evitando transtornos como ocorrido anteriormente.

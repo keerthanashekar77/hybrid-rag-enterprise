@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1ba0776bb79a0826691352f8d6ea4e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo certo!
+
+REVIEW COMMENT:
+A compra ocorreu como o esperado, desde de o pedido até o recebimento do produto. Tudo bem certinho.

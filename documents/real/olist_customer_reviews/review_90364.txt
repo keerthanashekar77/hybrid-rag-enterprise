@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0dac831729de109c5f878882316eb43f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+amei
+
+REVIEW COMMENT:
+Produto chegou antes do prazo tudo certinho amei obrigado

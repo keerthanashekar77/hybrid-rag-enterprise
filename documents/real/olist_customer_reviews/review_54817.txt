@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d8662c2c25b6afb4e8fd8f9ee247d84
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha opinião é que foi propaganda enganosa, mostrou um produto e mandou faltando peças, isso não está certo.

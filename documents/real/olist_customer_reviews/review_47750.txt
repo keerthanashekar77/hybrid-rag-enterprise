@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 925ee6cfbb7a083de5384773197aa9f6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi parte do produto
+
+REVIEW COMMENT:
+Só chegou o acoplamento dos carro. O carrinho e bebe conforto não veio.

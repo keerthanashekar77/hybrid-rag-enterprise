@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67e554166ed3da3b14abe112395b74a2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ao verificar o mapa no site não havia as medidas do mesmo ou seja 1,20m x 0,90cm

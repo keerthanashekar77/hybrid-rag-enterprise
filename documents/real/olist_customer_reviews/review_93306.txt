@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 550c9803e94828d5b3c5c891561b7200
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa entrega
+
+REVIEW COMMENT:
+A bateria e fraca descarregar logo

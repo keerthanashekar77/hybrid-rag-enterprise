@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 504779028c4065be89d73e2b2aac60e2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto dizendo que era de fundo rosqueado e quando chegou percebi que o fundo é parafusado. Não gostei!

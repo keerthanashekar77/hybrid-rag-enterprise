@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82cfc721893072e906ea29b1f0fa08f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio aberto
+
+REVIEW COMMENT:
+Com um mix da Walita Philips e veio aberto.
+Fiz o teste e está funcionando. Achei estranho e não gostei do produto vir aberto

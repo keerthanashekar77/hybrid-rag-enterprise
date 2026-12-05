@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 504a177139942c6e3aee4be10accaac6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+Ótimo produto, material muito resistente e entrega antes do prazo.

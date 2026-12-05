@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7b9a152c1afa4cc6369201a7b04dc68
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A respeito da entrega saiu tudo conforme protocolo mais infelizmemte o produto veio com avaria

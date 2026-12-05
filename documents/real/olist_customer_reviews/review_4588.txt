@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 415029216b664ca8671c17b0be718a0e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+FICOU DúVIDA!
+
+REVIEW COMMENT:
+Ao instalar o cartucho a impressora apresentou a seguinte mensagem: "Não há mais tinta original no cartucho."
+Ficou a dúvida se o cartucho é original.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ca68e6f3682ab0ee4ae0c4f069772d7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa veio com a ponta um pouco amassada mas acredito que não tenha atingido o produto.
+
+Entrega dentro do prazo. Gostei. Se continuar assim recomendarei mais e mais.

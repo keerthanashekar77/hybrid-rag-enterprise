@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a6d3cd77ef3a533edef69dccf6c0de3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produtos incompletos 
+
+REVIEW COMMENT:
+Comprei 3 cadeiras, todas vieram faltando peças. nao consegui solicitar troca pelo site, dá erro de conexão. Também não consegui por telefone. soliciitei por e-mail e nao recebi retorno
+Insatisfeito

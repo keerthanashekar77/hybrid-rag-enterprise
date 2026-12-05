@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 707ce3d3698a90d1ab9d9c2dc47223c2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendado
+
+REVIEW COMMENT:
+preciso de ajuda este meu produto veio quebrado e desde que recebi estou entrando em contato com vocês e não tive nenhuma resposta.preciso de ajuda por favor ou vou procurar outros recursos me ajudem.

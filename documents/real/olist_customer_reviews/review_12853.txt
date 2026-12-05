@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f36d049775f796795ad32ae00310ee97
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Comecei a usar agora
+
+REVIEW COMMENT:
+Ta em fase de teste

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9ec9404685b3beb2a2eb3d2c57ce666
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO COM DEFEITO
+
+REVIEW COMMENT:
+Cartão Micro SDClasse10Com Adap64GB Sandisk , rec. dif. do anunciado não funciona parece prod. paralelo reportei no site das lannister o ocorrido em 17/05/18 até o momento não tive nenhum retorno

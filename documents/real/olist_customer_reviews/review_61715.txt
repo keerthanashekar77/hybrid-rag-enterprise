@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31602bd34088eca0a7371827ab479b92
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Todas as vezes que comprei por esse site ele me foi entregue, só que tenho que buscar no poste de entrega dos correios pois eles não entregam na minha residencia, fora isso tudo ocorre perfeitamente.

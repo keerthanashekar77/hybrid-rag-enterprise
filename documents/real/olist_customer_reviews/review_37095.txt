@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 735458a5d288ba55c03a10cb1b2dd481
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessima
+
+REVIEW COMMENT:
+Já é o segundo produto com problema o outro foi cancelado quero saber se vou receber ou não se não quero meu dinheiro de volta com correção.

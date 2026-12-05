@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2e69397a4831c2a5860d032ddbbe8f0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregue próximo do limite do prazo, entregue em embalagem bem protegida, ainda não pude testar o cabo mas aparenta boa qualidade.

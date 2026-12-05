@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1c4ab09bfeec2b1739a1a7c2e4c4634
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi tudo muito bem monitorado. Acompanhei todo o procedimento de entrega. Parabéns!!!

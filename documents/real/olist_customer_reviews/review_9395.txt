@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bd5c53e69d9f7ddcd2ac219938bb4be
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+Amei,sem burocracia para comprar,chegou rápido,produto correto,quando precisar de alguma mercadoria vou comprar na baratheon. Obrigada!

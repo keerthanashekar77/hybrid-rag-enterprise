@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd4907109f6bac23f07064af84bec02d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Enganada
+
+REVIEW COMMENT:
+Comprei um relógio por ORIGINAL, além de vir falsificado veio com defeito, não funciona, e ainda me cobraram garantia estendida

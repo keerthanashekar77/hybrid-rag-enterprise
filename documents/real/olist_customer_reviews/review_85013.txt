@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5bb23a6bf7d9bd0d8b8d4575dd82b58
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Péssima Qualidade
+
+REVIEW COMMENT:
+Entrega feita dentro do prazo, parabéns a lannister, mas o produto é péssimo joga muita água pra fora, é de um material bem fraco e não veio a receita que informam, embalagem original toda rasgada.

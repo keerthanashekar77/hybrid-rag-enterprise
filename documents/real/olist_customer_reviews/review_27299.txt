@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bda572f45be73ea760e1284b291abdca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia!?!
+Recomendo sim.
+Foi um excelente negócio.
+Confiança total.

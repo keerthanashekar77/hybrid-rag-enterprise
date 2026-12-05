@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aea07e49bd6cb10236c4f58a429d3591
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi 
+
+REVIEW COMMENT:
+Enviaram para origem em Blumenau e estão pedindo pra eu retirar lá. Impossível

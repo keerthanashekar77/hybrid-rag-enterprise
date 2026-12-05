@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c54ede964379de26323adc42faab3d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otima
+
+REVIEW COMMENT:
+não tem o que falar sobre site ótimo.

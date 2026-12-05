@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfb6a56c471c1a04a0714eed6ce75de1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou certinho, pena q sempre tem aquela desculpa de área de risco p demorar p chegar 
+O produto é mto bom

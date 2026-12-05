@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12871e7ec010930e767517686d955c47
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recebi minha entrega ok
+
+REVIEW COMMENT:
+Veio em perfeito estado. Chegou 1 dia apos a compra. Adorei

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a98012aa8c697f2bcff9f8c2183e0f2b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O pedido chegou faltando 
+
+REVIEW COMMENT:
+O pedido, não chegou com a quantidade correta. Faltou o Suporte De Peito Cinta Peitoral Para Camera Gopro Go Pro, faltou um Adaptador Conector P2 Macho P10 Femea Estereo Microfone sendo 3.

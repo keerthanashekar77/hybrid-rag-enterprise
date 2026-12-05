@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e79636f6031f6b4f05b671928369588
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+bom dia.
+ainda não testamos o produto,pois a máquina de xerox ainda não chegou.
+mas quando chegarvamos testar.
+obrigada
+Abraço

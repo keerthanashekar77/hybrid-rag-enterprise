@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f334fd16605daff29477b725df9162cb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi no prazo e o produto que comprei, porém, não funciona no aparelho para o qual pretendia usar. Irei devolvê-lo. A empresa aceitou devolução.

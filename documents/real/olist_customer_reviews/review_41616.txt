@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee8b2d168886de97bcaf86366cf3e2b0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Extintor incêndio carro a
+
+REVIEW COMMENT:
+Gostei.

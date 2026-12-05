@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51fa5b2b3ea1aa99dc3cea8f008216ce
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom acabamento. Produto atende expectativa! So não gostei do atendimento empresa/consumidor. Demorou 10 dias para dar retorno sobre duvida.

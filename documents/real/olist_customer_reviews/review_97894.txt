@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3dd51abe467d226f8be61f48388eba2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+problema com o relógio
+
+REVIEW COMMENT:
+O relógio foi entregue sem nota fiscal nem manual

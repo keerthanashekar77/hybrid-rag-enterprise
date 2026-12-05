@@ -1,0 +1,8 @@
+question,expected_table_or_topic
+How many orders are present in the dataset?,orders
+How many orders were delivered?,orders
+What are the top 10 product categories by item sales value?,order_items and products
+Which sellers generated the highest item sales value?,order_items and sellers
+What is the average customer review score?,order_reviews
+Which payment type is most frequently used?,order_payments
+How many orders were placed in each month?,orders

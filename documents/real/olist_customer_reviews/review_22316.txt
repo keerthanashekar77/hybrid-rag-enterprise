@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24914fccbca3abf70528903ab2af4bf8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+Recebi meu pedido, três cartuchos para impressora HP "originais", porém ao instalá-los na impressora, a mesma recusou informando que eram recarregados. Solicitei a devolução, mandei dia 16/07 e nada.

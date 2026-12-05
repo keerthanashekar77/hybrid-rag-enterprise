@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 896fbd78a9ef3839b34b893f48f6bc67
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Problemas com entrega
+
+REVIEW COMMENT:
+Não chegou ainda estou na esperando ainda

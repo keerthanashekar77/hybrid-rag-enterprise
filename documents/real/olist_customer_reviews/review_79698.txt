@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3171f1efdad00e249ba4ba19af1726eb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim pecimo 
+
+REVIEW COMMENT:
+Só chegou metade do que comprei fiquei tentando entrar em contato com a loja ou com quem 
+Quer qui seja e não obtive resposta

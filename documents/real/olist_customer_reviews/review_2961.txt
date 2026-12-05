@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a096fcdddba23fd2ee58971dcd1654e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Farol de milha
+
+REVIEW COMMENT:
+O farol estava como preto e veio cromado.

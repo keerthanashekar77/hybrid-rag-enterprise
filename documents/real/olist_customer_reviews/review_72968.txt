@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be0f8b9e1444dc69d1288a37e32d2895
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto não foi entregu
+
+REVIEW COMMENT:
+Somente as prateleiras foram entregues 
+A mesa e a cadeira não

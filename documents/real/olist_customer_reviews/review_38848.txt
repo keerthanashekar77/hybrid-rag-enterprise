@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b20541ce2d6f4c7d3b204035f09ea681
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Surpreendi-me com o produto. Achei que seria bem mais frágil, todavia tem desempenhado muito bem a função. Compraria outro.

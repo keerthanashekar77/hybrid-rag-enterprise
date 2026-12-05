@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfac3f1dc24186a8287f0a64c7b9f2a8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei porém achei q a peça menor ficaria encaixada do cel , mas ela solta com muita facilidade !

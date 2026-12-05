@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f209a7c48b44a32ff3196ddbfb4d67e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kérastase Chronologist - 
+
+REVIEW COMMENT:

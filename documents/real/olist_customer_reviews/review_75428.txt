@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: defab1e640d2aed0c5c98b1465ceb7b7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lannister.com
+
+REVIEW COMMENT:
+Estou satisfeita com os serviços de compra e entrega.

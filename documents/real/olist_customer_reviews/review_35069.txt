@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c566b950d2202b136e2ae899fc0f5df4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente perfume, estou muitíssimo satisfeito com o produto ,foi entregue muito antes do prazo, só tenho a parabenizar vcs.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98dfb59cc8884799f0bdb54acae8735e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom o meu produto que no caso era uma fonte para computador não foi entregue. porem eles tem um otimo atendimento.

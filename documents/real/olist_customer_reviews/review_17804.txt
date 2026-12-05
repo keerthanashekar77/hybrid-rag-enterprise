@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dea18c7d711cbfab32281c88b2650a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom. O detalhe vazado nas bordas é frágil, mas tendo cuidado, dá pra usar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96aa0966b88abeb986cc17b9a6ee63d0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Relogio 
+
+REVIEW COMMENT:
+Qualidade deixa a desejar pelo preço

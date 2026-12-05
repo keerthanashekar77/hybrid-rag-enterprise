@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a328e1340a59982235a158a25133cba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi.
+
+REVIEW COMMENT:
+Boa noite. Preciso de uma posição da baratheon sobre o Meu pedido. Ou o estorno no meu cartão ja que o produto não foi entregue.

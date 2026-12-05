@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 503a4b807aa2c90fcf93c3c5e85a33d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso 
+
+REVIEW COMMENT:
+Amei a agilidade da entrega do produto

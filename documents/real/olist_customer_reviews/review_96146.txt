@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57829c554e00894996ac7cdc85692e8f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eu recomendo 
+
+REVIEW COMMENT:
+Recebi minha mercadoria antes do prazo...
+em perfeito estado aparente. Ainda não testei...
+mas acho que funcionará. Embalagem sem muita 
+proteção contra prováveis impactos. Estou feliz
+com a compr

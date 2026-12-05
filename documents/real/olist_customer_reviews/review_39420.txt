@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d03d538e1d175455ecad99c3d0ff007f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda não foi entregue, mas a empresa mandou uma carta se desculpando, com um produto de brinde, e informou que o meu pedido será entregue na próxima semana. Parabéns pela iniciativa.

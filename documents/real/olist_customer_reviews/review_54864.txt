@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4857ab4a4500b4de3c4bbf57b2e04789
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega
+
+REVIEW COMMENT:

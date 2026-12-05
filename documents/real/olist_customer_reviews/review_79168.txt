@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb4a0e0fa996c4a0815f6ac1347235d0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Rede de dormir
+
+REVIEW COMMENT:
+Gostei. Achei um pouco frágil.

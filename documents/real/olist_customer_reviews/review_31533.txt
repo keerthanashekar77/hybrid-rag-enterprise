@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec8e9794cc2de09054361b036773b543
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde, eu recebi no dia 2/04 apenas o móbile, a saia não veio na entrega. Como podemos resolver isso? O que aconteceu?

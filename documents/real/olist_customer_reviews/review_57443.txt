@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bfebeac835b97870a72461537c137ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessima
+
+REVIEW COMMENT:
+Havia cancelado o pedido e mesmo assim foi entregue e foi cobrado.

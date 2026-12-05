@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21799a54bd487cd78f616aac588377de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Porta documento
+
+REVIEW COMMENT:
+Muito bom

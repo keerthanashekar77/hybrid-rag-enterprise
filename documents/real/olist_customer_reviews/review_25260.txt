@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f92e5fb7bc8594b9ce97ecf12b43cf5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi meu produto 
+
+REVIEW COMMENT:
+Empresas que trabalham com correios tem um grande descaso com seus clientes, pois esta "transportadora" não tem respeito com ninguém.

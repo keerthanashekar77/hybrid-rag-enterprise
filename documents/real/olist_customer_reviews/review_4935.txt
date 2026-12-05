@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 217bf2a8e5504add2b381326f7582a24
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeita
+
+REVIEW COMMENT:
+Mochila linda e resistente

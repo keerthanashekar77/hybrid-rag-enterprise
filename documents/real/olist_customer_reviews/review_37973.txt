@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb63df7449a5caa0edc362d01cf54f36
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom negócio
+
+REVIEW COMMENT:
+Veio no prazo, se fosse um prazo mais curto, ficaria excelente!

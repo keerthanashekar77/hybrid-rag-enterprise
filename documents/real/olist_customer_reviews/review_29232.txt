@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e2f320acd9cf7428412fb4ba5c537fe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Poderia melhorar
+
+REVIEW COMMENT:
+As peças vinheram desmontadas e algumas delas vinheram maiores dificultando a montagem das peças.

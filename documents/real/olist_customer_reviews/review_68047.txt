@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54a33eb07a24da26f790d99fa2adfd7c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Cadê meu produto
+
+REVIEW COMMENT:
+Já to a tempo esperando e a unica mensagem que recebi foi que meu pedido não foi enviado e depois nada.

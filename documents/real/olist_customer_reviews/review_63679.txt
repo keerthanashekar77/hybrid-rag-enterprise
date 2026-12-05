@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b027e9d1b5a30853af2663e94f2e8a00
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Golden Waffle 3 / Pedido:
+
+REVIEW COMMENT:
+Comprei lente acuvue oasis + 6,00 e entregaram -6,00 (miopia)
+No site esta 8,00 que é o mesmo que +6,00 (positivo), se tivesse o sinal negativo não teria comprado.
+Agora preciso devolver para troca

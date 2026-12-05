@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1a5d5365d330d10485e0203d54ab9e8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto compatível com seu valor, muito bonito e barato, simples, mas um bom custo benefício.

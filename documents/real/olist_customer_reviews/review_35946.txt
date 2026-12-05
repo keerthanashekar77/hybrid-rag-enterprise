@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 505a00852bc2f5b6d0b53b7a04c2fbad
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Paguei o frete mas tive que buscar nós Correios. Insatisfeita.

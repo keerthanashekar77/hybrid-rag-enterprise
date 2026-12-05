@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ccdba05192bfa286b86afb44d5296c6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo ótimo, chegou antes do prazo, o relógio é lindo, mais bonito do que eu vi na tela, veio tudo certinho, funcionando, super bem embalado, loja séria, com ótimos produtos e atendimento excelente.

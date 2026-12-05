@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5570dc7d80f99aa07875d9bf7f1db998
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pequeno, mas lindo!
+
+REVIEW COMMENT:
+Entrega super rápida, chegou bem antes do esperado. O relógio é lindo, só é pequeno.. mas muito lindo!

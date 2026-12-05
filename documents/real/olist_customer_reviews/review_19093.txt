@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e03e8525003c5a756f7c3c5bd8fea79
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima aquisição 
+
+REVIEW COMMENT:
+Material resistente, as costuras bem feitas, comprei a branca e achei muito bonita depois de colocada. Apenas me confundi e comprei a com alças e não a de ilhos, mas o resultado final foi melhor.

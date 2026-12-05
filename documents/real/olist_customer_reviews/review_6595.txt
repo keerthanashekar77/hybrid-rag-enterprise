@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66e7b21711a5ac0d6b6a5f60e4c79a75
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+um simples produto, encontrado em qualquer esquina, já se passaram 30 dias e não foi entregue

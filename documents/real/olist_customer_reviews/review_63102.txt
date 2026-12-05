@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67eb3ce7b13b9f4112f71b922f69d234
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora demais por um produto sem qualidade que veio todo dobrado e marcado. Não recomento.

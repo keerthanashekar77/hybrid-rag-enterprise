@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 373ed2d4d423781420b5755892ef90ff
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+tudo no prazo certinho
+
+REVIEW COMMENT:
+essa versão 2.1 que pelo que vi, não funciona, não recomendo, testei em alguns carros, em nenhum tem sincronia com a ECU

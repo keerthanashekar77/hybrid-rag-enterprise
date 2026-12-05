@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b969559771f915ab40f2421e6f1a582
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Carga de 2 amperes /hora no lento e 20 no rápido. O display é muito útil. Lembrando que a velocidade da carga não deve exceder 10% da amperagem da bateria. Excelente equipamento.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 025830a006d984bf712a8c6a1eca41c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando meu produto chegar está em atraso! 
+Mas já recebi outro produto antes queria saber porque esse não chegou?

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d87d0391a942964abee51bf76befef0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relógio muito bom mas....
+
+REVIEW COMMENT:
+Relógio muito bom.
+Botões, visualização mas a pulseira deixa a desejar. Marca muito no braço e chega a incomodar. Tirando isso, relogio muito bom...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79bb5d4973c99b7718ed109c618f85a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+Muito bom negociar com este parceiro. Recebemos o produto certo, na data combinada.

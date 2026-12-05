@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68fed8c67c135afe92f670687163fafb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+seja senmpre asim
+
+REVIEW COMMENT:
+muito bem foi entregue antes da data estão de parabens

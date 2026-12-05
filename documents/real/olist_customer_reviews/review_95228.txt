@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d2ed05c6bf17b1e0dc17dde0cc4768a8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Perfume maravilhoso e entregue muito antes do prazo. Parabéns pela competência e compromisso com o cliente.

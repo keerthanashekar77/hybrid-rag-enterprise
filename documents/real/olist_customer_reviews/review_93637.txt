@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f6a05e51088bdf60e8f9b6d753234a9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto que fora entregue é totalmente diferente da descrição do site da lannister. Se a descrição fosse compatível com o produto entregue não havia nem comprado.

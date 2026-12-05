@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42df71f66e653cbe9e87913834e59873
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+acusação de recebimento 
+
+REVIEW COMMENT:
+acuso positivamente o recebimento do produto.

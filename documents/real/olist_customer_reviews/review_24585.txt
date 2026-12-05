@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 162fcce5f7c895e5afb504f6f1cee4ed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+relógio exercito
+
+REVIEW COMMENT:
+excelente produto,ótima qualidade e rapidez na entrega ! recomendo com toda certeza !!!

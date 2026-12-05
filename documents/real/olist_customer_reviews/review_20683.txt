@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08b986f813ffdc9e5872992aaabf796f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim, recebi o produto correto, e no prazo estabelecido. A caixa estava perfeitamente lacrada e, quando aberta, tudo estava aparentemente normal. Todavia, não este o produto, mas creio que está tudo ok

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d521dbaec823d745bc7657d32442975
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto, não sei o que aconteceu e ninguém me deu satisfação, preciso do produto.
+Aguardo resposta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8462f0be98b582991e37cc159d74781e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+PRODUTO AVARIADO
+
+REVIEW COMMENT:
+O produto chegou rápido, porém apresenta avarias em seus componentes.

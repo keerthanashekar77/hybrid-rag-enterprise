@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9d624fff0e97399f92fe058220ba64f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom!
+
+REVIEW COMMENT:
+Confesso q fiquei receosa por não conhecer o parceiro ...mas a mochila chegou bem embalada e antes do prazo. E é exatamente como na foto.Gostei bastante.Recomendo.

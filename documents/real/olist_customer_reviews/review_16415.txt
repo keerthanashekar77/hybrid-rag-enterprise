@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d6298d6f28bd5a6ce39be4faef068c8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo!
+
+REVIEW COMMENT:
+Produto maravilhoso, ótimo material. Recomendo.

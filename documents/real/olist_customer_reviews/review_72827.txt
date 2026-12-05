@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5e2da86d5da6b3c66ec9f76a8c91bb3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Tamanho 
+
+REVIEW COMMENT:
+Faltou tamanho na descrição, acho q veio faltando peças, pois é muito baixa

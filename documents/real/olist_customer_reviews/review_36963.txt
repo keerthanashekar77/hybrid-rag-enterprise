@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a7763a8b66b496ef5253606f9a09110
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de respeito 
+
+REVIEW COMMENT:
+Chegou apenas a nota fiscal

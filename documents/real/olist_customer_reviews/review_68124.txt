@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf016dc3001d212ba8bd4870b721dcca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio conforme o combinado! Recomendo!
+Vou instalar na moto ainda... mas visualmente o material é muito bom!

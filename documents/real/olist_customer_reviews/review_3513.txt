@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 626c03cf0cb3efae944d6ac6c75c4a10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo!!!!!
+
+REVIEW COMMENT:
+Primeiramente meus parabéns a loja targaryen que entregou o produto em menos de uma semana e em perfeito estado, produtos acima do esperado, muito bom mesmo, super recomendo!!!!!

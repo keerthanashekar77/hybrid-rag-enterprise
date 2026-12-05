@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e45f581751e44a52f09b4c1746612e54
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+De acordo com a especificação descrita no produto, o modelo do computador para qual comprei a fonte não está aceitando carregar com essa a fonte comprada

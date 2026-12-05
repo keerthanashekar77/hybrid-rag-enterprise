@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 966f85d6e1a0628e2093a3d24b53805b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+demorou um pouco por causa da greve dos correios acho eu, mais eu recomendaria essa loja sim.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f59496f70e2c30c7d588903a7df7a768
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+excelente atendimento
+
+REVIEW COMMENT:
+Não dei 5 estrelas, porque o produto ainda não foi instalado e não usei.
+Porém a responsabilidade com o cliente, nota 10.
+O produto chegou super rápido.

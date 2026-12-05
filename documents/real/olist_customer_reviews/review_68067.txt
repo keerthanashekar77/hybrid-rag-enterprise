@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c137d955d66546c460453c13ce560ad4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo produto
+
+REVIEW COMMENT:
+A cabana é bem ventilada, muito facil de nontar e linda recomendo com certeza.

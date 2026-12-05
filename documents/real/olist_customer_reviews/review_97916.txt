@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 822439c9a01bc64ce644063229f3edd1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+O produto em si não testei, não instalei ainda na esteira. No entanto a rapidez na entrega foi eficiente.
+Parece resistente, porém somente com o uso prolongado é que permitirá uma melhor avaliação.

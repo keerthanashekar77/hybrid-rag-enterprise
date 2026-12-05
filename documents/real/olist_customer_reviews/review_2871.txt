@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b3e1c68302779e0c67d97c5b8ed17f7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo produto. 
+
+REVIEW COMMENT:
+Embora funcione a 3 pilhas grandes, funciona muito bem. Recomendo...

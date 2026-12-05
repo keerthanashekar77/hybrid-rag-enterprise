@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ef36d7c9950e291544d3a68d123992c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A embalagem na hora da entrega estava perfeita.
+Infelizmente só abrimos a embalagem depois que o entregador foi embora.
+Para nossa surpresa a lata do brinquedo estava totalmente AMASSADA.

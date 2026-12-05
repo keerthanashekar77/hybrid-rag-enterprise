@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21dd600edd64e225d04af3670d1803b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Luminária excelente
+
+REVIEW COMMENT:
+Bom produto. Entrega rápida. Recomendo

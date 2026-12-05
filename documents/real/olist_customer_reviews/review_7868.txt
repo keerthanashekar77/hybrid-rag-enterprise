@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c6a2732270e3f0f66bd73dbde93b59e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Funcional 
+
+REVIEW COMMENT:
+Entrega dentro do prazo.Mais a película fica descolando as laterais

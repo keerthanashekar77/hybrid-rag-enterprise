@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b6691a02fbc1d93db80af20e602b8e9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+potes herméticos 
+
+REVIEW COMMENT:
+otimo

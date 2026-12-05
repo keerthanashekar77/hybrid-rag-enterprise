@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c78e72b5160190f45195d6ecf7875dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+0
+
+REVIEW COMMENT:
+Sempre comprei na lannister e não tive problemas,mas dessa vez não recebi o produto.

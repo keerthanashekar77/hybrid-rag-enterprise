@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83d9d9a85946d3089b6b360120a54dcf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo!
+
+REVIEW COMMENT:
+Não consigo contato para saber notícias do produto.

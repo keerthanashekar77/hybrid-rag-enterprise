@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b520da4895f8ce53c41d6be41bbd17c5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto veio todo quebrado, não tive uma resposta até o momento.. 
+Aguardo uma resposta
+Att.
+Arquimedes

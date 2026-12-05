@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62ffb8b5fc46e6cba7ccb763025fd09c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O item enviado diverge do solicitado (capa de celular) e apresenta avaria na película e na capa

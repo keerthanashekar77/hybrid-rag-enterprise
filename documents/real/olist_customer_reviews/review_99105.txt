@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cbaa06517efa6c48a336a917c53e2561
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Poderia ser excelente se o suporte não tivesse vindo com defeito. Foi só o suporte. O restante está perfeito

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86336bae769e4fb1af25f7bdb4b12cea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+Recebi anteontem um unico pacote de pregadores (10 unidades), veio embrulhado, e naquela embalagem não caberia 2 pacotes de pregadores (total de 20 unidades). Vou fazer a reclamação às lannister.

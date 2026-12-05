@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12fadfa917595c54415e404234e32d2a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+mo produto é bom, mas tem que ser melancia pequena, grande ele não tem capacidade para cortar.

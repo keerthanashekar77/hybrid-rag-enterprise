@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e669f037ffe4a64a1bd28bc8d9c97d34
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo !!!!
+
+REVIEW COMMENT:
+ameiii dms... chegou muito antes da data prevista.

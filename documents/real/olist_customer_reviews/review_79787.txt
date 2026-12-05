@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc5161712eb3121670b819908ada7032
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue somente a metade,comprei dois rolos de papel de parede e foi entregue somente um rolo.

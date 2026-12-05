@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87da0bebd85724d8dc20289da550ce1b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou dentro do prazo prometido (12 dias úteis) mas esse prazo me parece muito longo. Compro produtos da Amazon.com, nos Estados Unidos, e eles chegam mais rápido.

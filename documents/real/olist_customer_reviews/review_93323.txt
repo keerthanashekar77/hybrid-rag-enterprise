@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f1b02bb30db18d2091666741c05684a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Chateada
+
+REVIEW COMMENT:
+O produto ainda vai chegar?

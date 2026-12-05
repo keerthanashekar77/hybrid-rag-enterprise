@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57274b4596c5c76c54168e88dbcf922f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Luminária linda e de boa qualidade. Chegou muito antes do prazo e bem embalada.

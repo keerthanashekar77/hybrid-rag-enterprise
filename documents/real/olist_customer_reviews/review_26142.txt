@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b62fb8675350e9d26562d21d74f310bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otima 
+
+REVIEW COMMENT:
+Muito boa essa loja recomendo para os meus amigos entrega rápida e eficiente muito Boa mesmo

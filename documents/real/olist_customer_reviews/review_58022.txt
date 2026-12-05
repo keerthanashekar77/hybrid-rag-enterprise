@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfdb5bbb06458d600a33d61f5f287472
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto (luminaria pendente) veio todo amassado. E ainda não obtive resposta da loja que vendeu.

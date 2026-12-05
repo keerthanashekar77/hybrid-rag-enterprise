@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7be4a210a223f13fac663c64d8cb6d04
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de ter recebido antes do Natal. Mas foi entregue dentro do prazo estipulado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 505f19ae28f4c808af9275206b5b7c49
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto faltando peça
+
+REVIEW COMMENT:
+Recomendo a loja, mas o produto não. Vieram faltando prendedores.

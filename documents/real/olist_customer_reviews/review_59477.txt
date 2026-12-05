@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87cbf7ffbc8a1c96b554c759e6a6f5b0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A lannister.com é excelente como loja online. Já fiz varias compras e todas foram bem sucedidas.
+Unico senão: achei o frete caro.

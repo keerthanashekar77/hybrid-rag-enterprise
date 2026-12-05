@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3d1138add2934e968eaa91ce26da835
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente!
+
+REVIEW COMMENT:
+Além de muita organização desde a emissão da nota fiscal o produto foi entregue sem nenhuma avaria!

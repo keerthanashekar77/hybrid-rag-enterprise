@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 431e70e0fb93448af0d2e42e6af75e96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei muito!
+
+REVIEW COMMENT:
+Linda !

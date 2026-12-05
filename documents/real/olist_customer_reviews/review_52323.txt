@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7cd987e2097ac5faff39ff244b5e784
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação
+
+REVIEW COMMENT:
+Eu já paguei pelo produto e ele ainda não chegou

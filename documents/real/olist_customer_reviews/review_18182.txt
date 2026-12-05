@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0daecbe187c296a08f40888a8cb139a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pano de prato muito bonito, simples mas de nuito bom gosto. Feito de pano de saco, o melhor que tem.

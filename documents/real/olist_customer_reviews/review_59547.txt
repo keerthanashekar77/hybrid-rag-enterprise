@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26e2db0bd73689ff814692e3dc232671
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mop
+
+REVIEW COMMENT:
+Produto ótima qualidade entrega muito rápida recomendo o produto a loja tá de parabéns

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a29c25c2c9c3100daf48a25880312c23
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação 
+
+REVIEW COMMENT:
+Meu produto veio faltando com 5 quantidades e apenas recebi 4 e ninguém me atende no sac ou me da alguma satisfação

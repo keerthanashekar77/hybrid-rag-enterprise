@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b30f6677ba659390857271ffd12c0d29
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Propaganda enganosa
+
+REVIEW COMMENT:
+Além do produto ser réblica de acabamento grosseiro, feito com o pino da catraca solto.
+E estou tentando efetuar a devolução mas a lannister não está me dando esse suporte.

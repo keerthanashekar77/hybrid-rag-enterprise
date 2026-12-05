@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c76b75e541b06461ec9cf363fd962ee3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+supe recomendo
+
+REVIEW COMMENT:
+mt bom

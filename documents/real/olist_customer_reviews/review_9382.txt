@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5814c4efa071d212c5b84498d9ca5809
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto ainda não foi entregue, difícil acesso para reclamações!! Não recomendo para ninguém 
+E o correio também é uma bosta...

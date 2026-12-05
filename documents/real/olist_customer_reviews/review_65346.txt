@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d68bca6b32291bfc980e6c3a89257ea1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cumpre o que anuncia.
+
+REVIEW COMMENT:
+Tudo certinho conforme divulgação, o produto chega sem surpresas.

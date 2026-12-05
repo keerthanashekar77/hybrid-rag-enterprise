@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a6309669545b27a89528e2afcf76b6e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preferia que fosse direto com a lannister.com. Entrega mais rápida e frete mais barato.

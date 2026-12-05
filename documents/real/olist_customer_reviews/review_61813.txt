@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dac3092fa896a585ef8cfe91762294e5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Loja Lixo
+
+REVIEW COMMENT:
+Eu comprei o livro educação física e organização curricular, este do anúncio da foto e não o que me enviaram. Eu recebi um livro de nome: educação infantil e cooperação, quero meu dinheiro de volta!!!

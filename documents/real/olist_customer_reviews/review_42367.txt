@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b44d71edad65f41824d2e177470ef8f6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito satisfeito com a compra que fiz neste site, tudo ocorreu como combinado. Recomendo.

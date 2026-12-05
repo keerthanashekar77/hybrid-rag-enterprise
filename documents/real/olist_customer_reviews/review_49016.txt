@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a17a8c999619b6b4a7aec9d534cd56f2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Falta de cabo
+
+REVIEW COMMENT:
+O carregador veio sem o cabo de energia.
+Quanto a entrega, ok

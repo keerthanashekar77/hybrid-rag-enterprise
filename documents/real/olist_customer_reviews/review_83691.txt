@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 168d45af7dd36e96d0a16120eafce384
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só uma coisa que me confundiu eles entregam primeiro a nota e depois o produto. Aí achei que a encomenda tinha sido entregue errado.

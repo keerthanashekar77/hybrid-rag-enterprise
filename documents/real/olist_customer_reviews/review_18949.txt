@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d2a11bab82354e3c134c7212988228a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima Loja
+
+REVIEW COMMENT:
+Chegou tudo certo, dentro do prazo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94be6b672a642c5c33415e7ccc13c00c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+venda honesta
+
+REVIEW COMMENT:
+Ainda não sei o resultado prometido, mas quanto a venda, tudo como esperado.

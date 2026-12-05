@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa413696416fac21a0e58f3e6802978d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Linda boneca .como é presente não tirei da caixa para ver como esta .mas aparentemente tudo certo

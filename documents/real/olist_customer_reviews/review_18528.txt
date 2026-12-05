@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc3d816db1aa7215dbde5b1b00d3d32b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega correta
+
+REVIEW COMMENT:
+Correu tudo normalmente. Mercadoria chegou no prazo, bem embalada. Sem nenhum oribjems

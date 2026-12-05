@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32e76b791f3833aebe9064d2c09dc1c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega do meu produto era dia 19/12 e até agora ele consta apenas como encaminhado para Brasilia.

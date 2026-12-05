@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1acb85231edcc2f8c1904837bb11a3be
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Recebi uma mensagem da lannister para que eu fosse retirar meu pedido no Correio. Fui e deu tudo OK. Inclusive já tenho um outro pedido com o mesmo produto.

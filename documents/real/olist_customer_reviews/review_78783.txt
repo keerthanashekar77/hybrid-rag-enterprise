@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 317f677073cd35ced91d8e59ce483b0e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Mochila ok
+
+REVIEW COMMENT:
+Pelo valor, é uma mochila boa. Os fechos são um pouco dificeis de manejar e alguns bolsos nunca ficarão 100% fechados (não é bom pra colocar moedas e coisas pequenas).
+Um zíper também veio sem o fech

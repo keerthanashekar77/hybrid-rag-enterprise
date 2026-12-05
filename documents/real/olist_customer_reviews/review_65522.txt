@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec300e68099785d2f09e65a62be091f1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Conforme anúncio
+
+REVIEW COMMENT:
+Beleza. Conforme anúncio.

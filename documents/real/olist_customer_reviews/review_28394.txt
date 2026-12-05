@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4013cb5a6fe10b85e1483166d5ce1dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora
+
+REVIEW COMMENT:
+Ja se passaram 9 dias do combinado, entao terei que da essa nota!

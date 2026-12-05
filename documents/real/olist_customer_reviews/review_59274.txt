@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c7e8d67d9bf60c5baf05bb0193b4908
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nos conformes 
+
+REVIEW COMMENT:
+Ótimo produto

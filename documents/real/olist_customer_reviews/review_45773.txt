@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33df70afce3d048ea97b52a230185c90
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bem tenhoqueteroproduto
+
+REVIEW COMMENT:

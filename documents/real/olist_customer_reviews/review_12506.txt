@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f6ca8c1fe7561766aaaf3f6e2011654
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto de boa qualidade e a entrega estava prevista para 21 dias, chegou em menos de 03 dias.

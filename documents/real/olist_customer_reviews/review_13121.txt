@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 388241639571ce95ace22e76655719f9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Produto muito bom, porém comprar pelo site tem o inconveniente de não ter como saber se o produto (nesse caso) é forte e resistente. Vou ter que usar por um período para avaliar melhor.

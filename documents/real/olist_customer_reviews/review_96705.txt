@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e71c628cbad616783246ac09faf8f11d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super feliz !!!
+
+REVIEW COMMENT:
+Recebi meus produtos no prazo estimado.
+Super feliz!!!!
+Recomendo as compras no site da baratheon.

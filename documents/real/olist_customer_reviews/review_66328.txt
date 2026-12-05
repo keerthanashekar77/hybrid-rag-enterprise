@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae6ef9d73ed303060dc1a61a9ab01424
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo 
+
+REVIEW COMMENT:
+Meu produto está errado. A nota fiscal e prodito está na nome de outra pessoa. 
+Eu não estou conseguindo entrar em contato pra pedir o meu produto certo

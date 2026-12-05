@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f5d62970c5b3cfedc1b2a8d15ffe40d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendaria o produto porém o tempo de entrega demorou demais, mesmo estando dentro do prazo.

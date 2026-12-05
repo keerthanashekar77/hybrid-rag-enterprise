@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e457aee274ec7e2e18d25ab6d212921
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente qualidade dos adesivos, entrega super rápida! 
+Recomendo para quem deseja deixar o quarto dos filhotes mais divertido e colorido!

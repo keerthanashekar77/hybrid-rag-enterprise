@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c5cccf873a409e565ece5d56bf5a49a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendeu O que promete.
+
+REVIEW COMMENT:
+ N

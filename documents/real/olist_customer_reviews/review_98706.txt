@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7a8ef5e5c0cbcfc28c0b4a4959a2daa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sim, recomendo!
+
+REVIEW COMMENT:
+Comprei para dar de presente e a pessoa gostou muito

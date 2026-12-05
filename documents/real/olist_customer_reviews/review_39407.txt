@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45a46954c20efacf8126f86e45a91e62
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom serviço
+
+REVIEW COMMENT:
+Demorou um pouco pra atualizar as informações no site fora isso a compra foi tranquila e o produto entregue no prazo.

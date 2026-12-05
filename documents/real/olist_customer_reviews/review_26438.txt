@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a67709a381f98fdb878825f92a95128e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente!
+
+REVIEW COMMENT:
+A luz é forte, tem uma base sólida e firme, bastante potência e parece ser muito resistente, fácil de instalar, recomendo.

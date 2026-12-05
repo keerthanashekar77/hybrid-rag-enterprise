@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 442dccfb1443cb7035f2b7810f974dd9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Até hoje não recebi 
+
+REVIEW COMMENT:
+Fiz o pagamento, já faz mês e não recebi o meu produto, estou indignado pois dependo deste para atender uma pessoa que precisa ficar constantemente com uma central de ar ligada.

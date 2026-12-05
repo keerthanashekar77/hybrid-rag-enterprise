@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51a9b8069f801dc897252c09cd5831ca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+O prazo de entrega é razoável, mas chegou antes da data limite. Recomendo a loja.

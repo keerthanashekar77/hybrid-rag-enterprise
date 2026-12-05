@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57ad546c4ee60f252c608efa534c0fbc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendedor não atualizava a situação da mercadoria o que me gerou insegurança. O status até a entrega era: aguardando emissão de nota fiscal

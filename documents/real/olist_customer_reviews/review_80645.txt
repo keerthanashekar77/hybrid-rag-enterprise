@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28f12a3e5117f5e70bbdb45be9188639
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ainda nao recebi o produto, apesar de ja ter passado do tempo previsto de entrega.

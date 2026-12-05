@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76fe90b7376fab4bbce87be140c970f1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+entrega incompleta
+
+REVIEW COMMENT:
+Comprei dois produtos da mesma loja porem recebia apenas não recebi nenhum retorno da loja ate agora

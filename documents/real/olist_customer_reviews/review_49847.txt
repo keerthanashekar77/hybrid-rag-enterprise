@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f61fa1d4656d0e770c197ef9f28c60d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega a milhão!
+
+REVIEW COMMENT:
+O produto é exatamente como o apresentado. Pelo preço, é o melhor custo/benefício. Sem conta a entrega, que foi uma das mais rápidas que já tive na internet.

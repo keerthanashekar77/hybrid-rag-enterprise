@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24f07a52ca6b749c618b46ddb2e94b8a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando meu produto ,dei numero errado mais ja dei o certo e ate agora nao recebi o produto

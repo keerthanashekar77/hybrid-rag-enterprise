@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17f6822b66a6bb2281a02c2c906336a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação 
+
+REVIEW COMMENT:
+Só tem um problema. Ela está marcando errado

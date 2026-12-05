@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 051fcda88d997d3ff86012da2a556342
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Carteira ñ é de couro 
+
+REVIEW COMMENT:
+É couro sintético!!

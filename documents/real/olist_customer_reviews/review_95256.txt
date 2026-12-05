@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5e6b060ecc28faa0d97b0202f739106
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+compra tranquila.
+
+REVIEW COMMENT:
+sem estress.

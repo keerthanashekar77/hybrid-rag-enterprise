@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87df71eb46077c66a8e53d4e92bc71ef
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Uma boa loja
+
+REVIEW COMMENT:
+Recebi antes do prazo chegou corretamente

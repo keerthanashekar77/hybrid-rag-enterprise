@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93be45ffc4c8eaecb1eaf7654308acc1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+O produto que foi entregue não é um produto original. 
+É uma réplica da pior qualidade, daquelas que se acha na 25 de março por 30 reais.

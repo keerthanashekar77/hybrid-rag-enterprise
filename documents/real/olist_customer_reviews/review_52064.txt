@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 657f263221ced6c31242141877e13f66
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi comprado a quase um mês e ainda não foi entregue.As compras anteriores realizadas pelo site foram entregues em uma semana. Apesar da demora nessa entrega, recomendo o site.

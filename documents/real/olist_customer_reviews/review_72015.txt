@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48ea816d75222e26e37782d2ebe2ea5b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com problema
+
+REVIEW COMMENT:
+O produto apresentou problema no cabo de alimentação de energia, o mesmo liga e desliga diversas vezes durante o uso, nem pudemos testar ele na verdade, optamos por devolvê-lo, infelizmente!

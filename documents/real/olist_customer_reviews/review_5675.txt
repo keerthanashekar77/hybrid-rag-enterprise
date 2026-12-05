@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d40f6aeb11aa6d03d17b3fa59b14fbe
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruin
+
+REVIEW COMMENT:
+Não recebi o produto que comprei. Comprei o seguinte produto: Isqueiro Zippo Preto Com LOGO 24756zl, foi entregue um sem logo, não correspondendo ao produto pelo qual comprei.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e72f85f6fe5543d0e70e5ffc67976643
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+TOP
+
+REVIEW COMMENT:
+Cadeiras top, fácil instalação dos pés... não tem o que falar curti bastante.

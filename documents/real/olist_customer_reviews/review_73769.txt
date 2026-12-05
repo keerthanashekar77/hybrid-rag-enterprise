@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7e751031488310638a5952834dadf4d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue 
+
+REVIEW COMMENT:
+Como sempre não tive problemas com as lannister.

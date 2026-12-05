@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f58bddd33f2b976d3676cccd97e4d776
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+melhor atendimento, entrega no prazo ,enfim melhor site para se comprar.

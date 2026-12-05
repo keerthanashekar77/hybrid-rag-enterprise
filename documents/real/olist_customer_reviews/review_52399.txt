@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21235c5a99a117c776a72a4de3276027
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto pequeno demais.
+
+REVIEW COMMENT:
+Foi entregue, mas produto muito aquem do solicitado. 
+Veio a medida muito pequeno, no site de venda o ideal seria ter um link demonstrativo de; P, M, G e GG.
+Att;
+Laudenir Carvalho

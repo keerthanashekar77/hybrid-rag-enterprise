@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bf744c017456c82da8849a2c92bae84
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noite! Gostaria de saber se tem como eu cancelar esse pedido, não posso mais esperar. Obrigado

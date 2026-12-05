@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5ffe8d91be29c41069321b0704e1a06
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Como é cobrada a entrega e nos meus dados está que é apartamento, e foi entregue durante horário comercial, deveriam entregar no apto e não na portaria.

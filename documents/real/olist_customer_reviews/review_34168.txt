@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d5169ccfdb4902626694da89865ebd0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tive problema 
+
+REVIEW COMMENT:
+Mandei e-mail e ninguém me retorna. 
+Sem querer paguei 2 vezes o mesmo pedido pedi estorno de um pagamento e ninguém me retorna

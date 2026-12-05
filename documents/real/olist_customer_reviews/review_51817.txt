@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 883d0564720695a23787ff3224aaa83f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+Essa máscara simplesmente faz milagres.

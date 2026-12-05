@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ad3ff8de0c9473f99616e4dd7bfe7fb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compromisso
+
+REVIEW COMMENT:
+Manter essa fiel filosofia de cumprir datas e se preocupar com o pós venda

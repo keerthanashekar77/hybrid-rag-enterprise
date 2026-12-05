@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 363524b17966c3a64696d5a68c5f4d34
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi os buchinhos
+
+REVIEW COMMENT:
+Não recebi os buchinhos só veio a nota fiscal em um carta

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8a6d329a01bec6edaf5e8bf65b4b9e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+entrega
+
+REVIEW COMMENT:
+a entrega foi bem rapda, otimo trabalho parabens

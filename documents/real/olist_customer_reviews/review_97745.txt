@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64ae773be04783279d6b0763dc3cfcba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fenômeno 
+
+REVIEW COMMENT:
+Muito boa a loja! E o produto chegou dentro do prazo, em perfeitas condições. 
+Espero poder comprar mais nesta excelente loja online!

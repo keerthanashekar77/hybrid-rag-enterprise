@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc4dc2d6667cba8c386c69eb4f76f0c3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+demorou muito o produto ser entregue eu pensava que produto nao ia ser entregue no prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33708182c0744618307722dbbfd31a3d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria foi entregue no prazo, veio a capinha e a película, porém, a película veio totalmente quebrada.

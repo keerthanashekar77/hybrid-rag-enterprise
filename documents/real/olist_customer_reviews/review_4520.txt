@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77f0ae10c13cc7c78a5393b27d121044
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o item que já contava como cancelado no momento que consultava meus pedidos.
+Não obtive nenhuma resposta às mensagens enviadas

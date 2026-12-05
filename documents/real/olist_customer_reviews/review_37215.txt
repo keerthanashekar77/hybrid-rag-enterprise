@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e72aa4f22ed34fdbeb7434859ec54d8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Parece q vc só pôs uma lona na parede, mas cumpre a função que é impedir de entrar luz.

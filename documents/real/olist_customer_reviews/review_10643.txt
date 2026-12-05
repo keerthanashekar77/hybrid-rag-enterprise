@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 881e6608d8b7f15fc4133a04c4933e48
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei trabalho deles 
+Ainda precisa.melhorar nas entregas 
+E nas datas 
+Cancele meu produto

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63e7f3b68db3707aee7cb7b4c10db358
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a entrega encontra se no prazo,
+constaria que entrega se antes pois necessitaria do produto antes do prazo determinado.

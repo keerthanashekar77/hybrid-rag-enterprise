@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97aeae7e7b1d8a32cf3f26c3946eab1d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O produto chegou com os botões sem funcionar. Desde então venho tentando me comunicar com as lannister para trocar o produto, mas sem sucesso.

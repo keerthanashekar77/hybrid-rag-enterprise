@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ae758e9dfba42257dd89e48380b3d1e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima compra 
+
+REVIEW COMMENT:
+O produto ainda não foi entregue e já passou do prazo.

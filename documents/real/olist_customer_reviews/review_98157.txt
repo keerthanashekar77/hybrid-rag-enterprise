@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bba5aa837be7e597e91c6ddedf604cd8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ecelente
+
+REVIEW COMMENT:
+ótimo foi ara dar de Presente a minha Cunhada amou super Feliz

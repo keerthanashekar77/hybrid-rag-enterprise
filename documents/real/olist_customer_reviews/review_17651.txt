@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29cf7109ebb328f37a4c757bf8104827
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima relação custo x benefício. Produto conforme o esperado. O manual de instruções poderia ser disponibilizado em pdf, pois é uma simples impressão. A entrega demorou muito.

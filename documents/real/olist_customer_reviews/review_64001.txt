@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f849f319243bc7755c4fa9ccdb35eea7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nunca recebi o produto, entrei com o pedido de reembolso e fui ignorado!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9fe6e11e33871e71f921d5051e72bb4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os quadros são de baixa qualidade.
+A resolução das imagens deixa muito a desejar.

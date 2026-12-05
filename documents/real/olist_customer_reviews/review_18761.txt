@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71d81a35f1b361216ed02aab5d56325c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não comprei esse produto, foi feito o cancelamento dessa compra.
+Meu cartão foi clonado.

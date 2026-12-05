@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 043cdeaa13251e7dd736f65b9ef6498f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Capa carteira
+
+REVIEW COMMENT:
+Ótimo produto de excelente qualidade com certeza recomendo a todos.

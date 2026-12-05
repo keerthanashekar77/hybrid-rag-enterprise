@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24a31355e0e690141e93c85f2e846368
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recusa
+
+REVIEW COMMENT:
+O produto chegou avariado e recusei a entrega

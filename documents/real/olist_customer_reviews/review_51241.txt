@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 200f4d883fcc701355e46b8c6035743f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+almofadas lindas porem meu pedido paguei por 6 almofadas e foram entregues 5

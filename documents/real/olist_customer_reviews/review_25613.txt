@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5daaa187e63c2f1c7636a129c6afc3c3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi um dos livros
+
+REVIEW COMMENT:
+No envelope só tinha um dos livros, embora a nota fiscal listasse os dois livros comprados. Ainda não recebi posicionamento a respeito do meu questionamento.

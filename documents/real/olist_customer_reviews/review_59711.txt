@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc0482c9c30742e1f8ce96e0e1cebe07
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+condiz com o anunciado
+
+REVIEW COMMENT:
+bom

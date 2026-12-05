@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a4d49c9ef72a561be7ce1df8d7493d0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Horrível 
+
+REVIEW COMMENT:
+A capinha veio completamente danificada e rasurada, com os cantos rasgados e toda defeituosa, a película não encaixou corretamente na tela, ficou menor, os dois produtos horríveis.

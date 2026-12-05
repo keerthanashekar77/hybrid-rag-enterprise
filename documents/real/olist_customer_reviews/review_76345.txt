@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc6b76e937308e88a3464d0f4352b959
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia
+ Fiz a compra de um Notebook com uma capa, até hoje não entregaram a capa.
+
+
+Att: Maurício

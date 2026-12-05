@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 860e7b15d9daf5ec2b4357fb6cb57f43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto FALSIFICADO
+
+REVIEW COMMENT:
+Produto barato vendido no camelo por 20 reais , veio sem o celo de qualidade , sem etiqueta e manual do relogio , veio numa caixa simples e nao na preta original da casio

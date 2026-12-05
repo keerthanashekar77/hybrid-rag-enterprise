@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25cbbd756ea300d0566add5ebb8b3a25
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito ruim
+
+REVIEW COMMENT:
+Muito ruim, não recomendo

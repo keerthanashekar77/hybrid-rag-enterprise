@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f331b00c595c7954cd8f704b2f74056
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+incompleto
+
+REVIEW COMMENT:
+Recebi apenas um dos itens do pedido, o segundo item "Jogo de Lençol Buettner Queen Malha 200 Cipestre Marinho" não foi entregue. Estou aguardando reposta da loja.

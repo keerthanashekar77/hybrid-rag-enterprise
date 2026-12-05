@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94c6db2dce626f40e64942d830d8f086
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto foi entregue em um tempo recorde, estava previsto para 1/02 porém em 2 dias após a compra chegou em minha casa e estou até surpreso.

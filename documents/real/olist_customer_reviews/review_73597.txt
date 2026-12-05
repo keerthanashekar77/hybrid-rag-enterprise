@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b8c19c0cc7dce8d3706d6f67008d18a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita
+
+REVIEW COMMENT:
+Confiança total no stark. Entregou antes do prazo. Perfeito !

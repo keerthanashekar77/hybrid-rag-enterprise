@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ceb0508b7d0cebf8cd0cf1052322da3c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Péssimo material , falta de respeito com consumidor, mandam as cores q bem entendem

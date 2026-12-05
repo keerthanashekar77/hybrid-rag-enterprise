@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f23a4132d42810c7f591d372282ae3eb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Ok
+
+REVIEW COMMENT:
+O produto é compatível com o preço.

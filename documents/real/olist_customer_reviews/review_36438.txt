@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b88655bfa5742903fa6b2162ee31ac87
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tamanho e quantidade erra
+
+REVIEW COMMENT:
+Eu pedí um tamanho e quantidade, porém veio tudo diferente. Agora tenho que fazer a devolução e aguardar mais um tempo para receber a outra encomenda. Mais de uma semana.

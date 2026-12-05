@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22a0afb00de21962e96bef9ec5b51223
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Até agora nada
+
+REVIEW COMMENT:
+Ainda não recebi o produto, por isso dei "não" em "recomendaria"!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c78b7d2ec9206abfd9d1853a97deaa07
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto, somente o frete q/ foi muito salgado. Porém o produto, é de qualidade!...

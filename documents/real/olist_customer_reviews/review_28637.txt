@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b70c696a802c8faa368856e6d6309e3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Mochila da patrulha canin
+
+REVIEW COMMENT:
+Ótimo custo benefício, recomendo é a entrega foi de troca do prazo.

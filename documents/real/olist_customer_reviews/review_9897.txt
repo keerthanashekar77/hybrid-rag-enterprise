@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7f71d136da2fa678c39380a22d117df
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O arejador veio errado
+
+REVIEW COMMENT:
+Infelizmente o arejador não é articulado e nem 3/4, pois não coube na torneira do tanque.
+
+Quanto a mangueira, ainda não testei. Espero que de certo.

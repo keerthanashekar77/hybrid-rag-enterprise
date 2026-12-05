@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48e715c549b6c9eb4ac2c75f6df8b01e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Me deslocar para retirar o produto nos correios . Não consegui rastrear o produto é isso gerou desconfiança qdo e se receberia. Um email se referiu a problemas na entrega, sem explicaçoes claras.

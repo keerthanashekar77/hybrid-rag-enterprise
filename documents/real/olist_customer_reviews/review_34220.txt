@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43c97b638252a2fdcaa52a6aeb91e7e0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto recebido apresenta alguns defeitos e de dupla fabricação, nada que comprometa o geral e precise ser devolvido.
+A entrega foi dentro do prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 608d2b1247d371f22cbfa16713c82786
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Sobre a pelicula
+
+REVIEW COMMENT:
+Só achei a película um pouco pequena em relação ao tamanho da tela, na largura. Se tivesse 2mm a mais acho que ficaria melhor.

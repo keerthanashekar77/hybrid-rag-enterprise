@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7585d4e21b02da91dd6b9dae232f96f8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sei o que aconteceu mais o meu produto foi desenvolvido ao contrário,

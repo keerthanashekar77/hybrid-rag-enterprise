@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4dffee41f8592aed45c0e12c872a731
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi um produto diferente do que comprei. Mandei 2 email e ainda não fui comunicada o que houve.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2603cde1eaeb66a0b1519fb923666ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei!! 
+
+REVIEW COMMENT:
+Ainda não instalei, mas eu me surpreendi com o material! É lindo demais e parece bem resistente!

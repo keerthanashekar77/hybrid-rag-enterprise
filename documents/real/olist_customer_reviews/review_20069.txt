@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7eceb983991b7e80256afc58a39d0aa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Gostei 
+
+REVIEW COMMENT:
+Chegou super rápido ..antes do prazo ... O plástico é um pouco mole mas no geral produto bom e funcional

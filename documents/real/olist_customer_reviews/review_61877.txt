@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4cad943ab8ba8479347dd102125fa87b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O lojista entrou em contato, dizendo que não havia o produto escolhido e nos mostrou o que tinha, ai conseguimos entrar em acordo.

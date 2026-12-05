@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6af818a251febcd39d030ffdff923fd0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Meu kit nincho venho com umas lascas na tintura ,, acredito que devido ao manuseio do pacote e tbm da transportadora.

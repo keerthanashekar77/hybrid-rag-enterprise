@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 328c309ec547992c3c426906fe279dc0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aerógrafo
+
+REVIEW COMMENT:
+Produto entregue muito antes do prometido, e o que foi anunciado,muito bom, recomendo o fornecedor é o produto

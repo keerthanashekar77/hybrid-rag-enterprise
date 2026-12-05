@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24791bba1a08147c3b660bb80d0de8d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim, já comprei e sempre compro, estou satisfeito com os produtos e seus prazos de entrega.

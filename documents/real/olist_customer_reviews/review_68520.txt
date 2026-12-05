@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be40003fbcabb63c85ff36dc4a85b5be
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto foi devolvido pelo os correio e a loja não me passou nenhuma informação até hoje.
+Estou aguardando!
+Vou espera essa semana se não eu vou cancela a compra.

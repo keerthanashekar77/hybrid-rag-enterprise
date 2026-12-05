@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db2b52fdedf34f34c6569ed5cd692c81
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não compro mais
+
+REVIEW COMMENT:
+Produto não funciona e sem manual de instrução.

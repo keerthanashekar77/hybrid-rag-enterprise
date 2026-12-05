@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f7db45b6f8cc96acdf9c10d8a56bf74
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Onde está meu produto?
+
+REVIEW COMMENT:
+Quero o meu produto onde está?

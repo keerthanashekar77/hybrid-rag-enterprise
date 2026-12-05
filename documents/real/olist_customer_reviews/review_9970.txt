@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79c886043a847d8d2e58c43a1ec1ebd2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto de ma qualidade
+
+REVIEW COMMENT:
+loja pode até ser boa, porem o produto e de ma qualidade

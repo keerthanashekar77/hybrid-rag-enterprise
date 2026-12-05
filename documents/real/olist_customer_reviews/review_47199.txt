@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8f28698e5ebccf86845a38726e56ada
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Quase bom
+
+REVIEW COMMENT:
+Seria bom, se não estivesse vindo com um botão quebrado.

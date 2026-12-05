@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d5f437b878f76103ac129b13e81bbbb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Um desserviço ao cliente
+
+REVIEW COMMENT:
+Comprei dois rolos de papéis de parede conforme anúncio.... Recebi dois rolos de cor caramelo e flores bege (horrorosos de feios).... Totalmente em desconformidade... Abri reclamação... Péssimo !

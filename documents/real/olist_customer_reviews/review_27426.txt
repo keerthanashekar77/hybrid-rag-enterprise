@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dff2aa79a32615789218574e63fe8829
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já uso esse produto há um bom tempo, sempre faço pesquisa de preços e acabo comprando na lannister, e entrega é super rápida.

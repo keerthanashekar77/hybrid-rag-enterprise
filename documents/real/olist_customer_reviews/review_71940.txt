@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 907424cd045f2dcb775507e367f9ab60
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora no recebimento
+
+REVIEW COMMENT:
+Estou a 3 dias em casa sem sair aguardando o produto e nada da entrega

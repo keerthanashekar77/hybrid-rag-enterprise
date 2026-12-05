@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6f543c68b695c88dd2d1e0f5c7528e9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ao receber o produto notei um trinco na lateral do vidro. Gostaria da devolução do valor do produto.

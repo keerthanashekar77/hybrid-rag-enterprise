@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce021ef42ff5227b0658faac2069ab5a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde,
+Gostei muito do serviço e espero ser atendida bem assim na próxima compra!

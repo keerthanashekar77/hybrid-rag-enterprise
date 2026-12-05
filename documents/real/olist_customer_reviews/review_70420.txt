@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efc035fd1de66e8eba117b98ae0b1f7f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto diferente 
+
+REVIEW COMMENT:
+O produto recebido não é o mesmo que foi comprado. Manifesto desejo de fazer devolução.

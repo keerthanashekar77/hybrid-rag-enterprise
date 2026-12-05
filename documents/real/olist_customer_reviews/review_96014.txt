@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fed4434add09a6f332ea398efd656a5c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Chateada
+
+REVIEW COMMENT:
+Esperava qualidade no atendimento e estou tendo muita dor de cabeça.

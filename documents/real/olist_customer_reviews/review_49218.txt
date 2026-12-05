@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd675af66d4e1a4c1a3bf57b8d31f791
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Melhor do que a encomenda
+
+REVIEW COMMENT:
+Na foto parecia cinza, porém eu queria preta mas comprei mesmo assim por que o valor estava ótimo. Chegou preta como eu gostaria. Amei!!!

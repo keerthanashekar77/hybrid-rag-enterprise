@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90ae645ceacd8832133a491224beb6b1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia! Até a presente data não recebi o meu produto e ninguém ainda entrou em contato para dar satisfação.
+Quem vai dar retorno??

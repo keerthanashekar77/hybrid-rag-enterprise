@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a93b122106fb3a1e62510b02010af8d2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo com ressalvas.
+
+REVIEW COMMENT:
+Recebi o MP3 sem o fone de ouvido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c35a37d0a33beb367aad6fc4dc2178ec
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos chegaram em conformidade e com mais de 10 dias de antecedência do prazo máximo que foi dado. O único ponto negativo foi o preço do frete, achei absurdamente alto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a4d085561af094aeffaeb7fdaeac8ac
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregue antes do prazo 10 dias. Recomendo demais. E o produto veio exatamente o que comprei.

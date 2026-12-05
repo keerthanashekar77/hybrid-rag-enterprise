@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f8c45241719d873d8f5e3899b7101be
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto na cor branca, que era, inclusive, mais cara. Porém recebi o produto na cor preta.

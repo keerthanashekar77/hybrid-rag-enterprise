@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3a4f2b35690a1938c71e4543dc6cb18
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega dentro do prazo. Mas ainda tenho um pedido na shoptaime e até agora não recebi.

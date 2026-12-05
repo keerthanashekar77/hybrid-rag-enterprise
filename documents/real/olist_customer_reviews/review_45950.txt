@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2002527d89799a0cfb0adf6f4710bf95
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o pedido no último dia prometido, o que me deixou um pouco ansiosa. Sugiro mais rapidez na entrega.

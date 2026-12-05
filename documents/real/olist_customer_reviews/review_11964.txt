@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59bdbeeec9cd5173e5b9e86dcb9bce0c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto veio levemente avariado, provavelmente por pressão na embalagem durante a remessa.
+Mas está funcionando normalmente.

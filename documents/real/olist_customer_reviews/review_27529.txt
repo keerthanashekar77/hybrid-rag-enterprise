@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ad8c6d48181888c8e70e7d65b0508d7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom!
+
+REVIEW COMMENT:
+Gostei, pequeno, delicado e lindo!

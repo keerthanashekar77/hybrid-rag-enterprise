@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97691a90d5eb8a7124ddb5908851274e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atende as expectativas. Somente a entrega não foi como sempre, ao invés de chegar em minha residência tive de ir aos Correios buscar.

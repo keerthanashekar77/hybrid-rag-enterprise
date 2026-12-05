@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac6c5572c59ca76c1e87fc0ed8415a93
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo Fornecedor 
+
+REVIEW COMMENT:
+Ótimo fornecedor entregou rigorosamente dentro do prazo...Mercadoria de qualidade e bom preço, atendendo bem a minha espectativa...Recomendo e comprarei mais vezes...

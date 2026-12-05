@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdde87555bcd91df4fa4f191cbc77774
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de compromisso com o cliente. O meu produto nunca chegou apesar das minhas reclamações.

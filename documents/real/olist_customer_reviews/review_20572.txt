@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87886486a0abc01909fdaf209fdf740e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Prazo
+
+REVIEW COMMENT:
+Dentro do combinado agora colocar no asfalto e marca km pois tem várias borracha deferente pois estamos no Brasil

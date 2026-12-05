@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acfa87544c19d596707d25cf2f7dab61
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao entregou 
+
+REVIEW COMMENT:
+nao entregou o pedido dentro do prazo ja solicitei cancelamento

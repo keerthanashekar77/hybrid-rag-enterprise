@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fb104ec6918efe57f7e105fe598d96f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+entrega parcial
+
+REVIEW COMMENT:
+recebi apenas a forma de gelo e a forma de bolo amarela. A forma de bolo girassol, na cor rosa, não me foi entregue.

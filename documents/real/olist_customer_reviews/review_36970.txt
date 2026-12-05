@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c3e71109e904d8e0c8d034456f87eca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei no fim de Novembro/2017 e a previsão era para 22/12/2017, chegou em 14/12/2017.

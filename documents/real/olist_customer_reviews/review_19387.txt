@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c20f5cf8451a562b0fc50dd48fc8d68a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá gostei muito da boneca, porém ela veio com o nariz pintado de rosa. Como não tenho como devolver,fico com medo de não chegar para o natal,gostaria de saber se existe uma maneira de sair a mancha

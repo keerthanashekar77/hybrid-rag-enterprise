@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9739c55348e0dff4c220e6c29285dca7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Imagem ilustrativa excedeu as expectativas para o real produto, portanto propaganda com caráter ilusório

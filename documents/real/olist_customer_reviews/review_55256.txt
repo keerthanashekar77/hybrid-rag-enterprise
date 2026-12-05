@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f6509ff22303ff04b9bf1b2c8bf69c6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+comprei um e veio outro
+
+REVIEW COMMENT:
+até agora ninguém me contactou pra resolver o problema, comprei o motorizado e veio o semi automático, diferença de preço quase o dobro..o tel é de uma atendente digital que diz q vai passar o contato

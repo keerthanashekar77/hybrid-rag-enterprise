@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 559e3bc7d9dd587ccb23c90505340ee1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue no prazo
+
+REVIEW COMMENT:
+Produto entregue com duas semanas antes do prazo. Ótimo custo benefício :)

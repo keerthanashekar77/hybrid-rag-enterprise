@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae9da8a9447f05b1310ecf197fca8bb5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima loja
+
+REVIEW COMMENT:
+Boa tarde. 
+O produto acabou de chegar. Contudo só veio 01 unidade e eu comprei 03 unidades. 
+Quer dizer que além do produto chegar atrasado, ainda veio com a quantidade errada. Estão faltando 02 un

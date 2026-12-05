@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e6ae85d806fd4563f0e68f5521321cc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não chegou! 
+
+REVIEW COMMENT:
+Chegou o kit da colcha, porém não chegou a manta Rosa, e no app esta com entregue.

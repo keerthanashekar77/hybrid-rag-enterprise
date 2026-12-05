@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3cec8fb296bfeb57c9f6265048b23ef
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+otimo
+
+REVIEW COMMENT:
+vale a pena compra produto

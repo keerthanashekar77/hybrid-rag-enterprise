@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53bc886b1ad60443b3169542b7947f3b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cortina
+
+REVIEW COMMENT:
+Recebi no prazo. Infelizmente a americana não me permiti comprar mais, pois não aprovou meu cartão de compras da loja, sendo que sempre compro no site.

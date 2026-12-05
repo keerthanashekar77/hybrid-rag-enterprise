@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7a9de0ea61229818bdab21f76b0e804
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já enviei 3 e-mails para a empresa solicitando informações referente a entrega do produto. E até o momento não tive retorno para saber se vão estornar o valor ou entregar o produto.

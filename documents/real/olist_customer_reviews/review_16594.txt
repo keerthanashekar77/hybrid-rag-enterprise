@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98771387311d5662831d6b31e5804bb6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo certo.Eu pensei q o tecido seria mais groço achei o tecido muito fino
+..

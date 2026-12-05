@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bda890cf0f7976e4e2af17ed814336fc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O problema da entrega foi comunicado via site da lannister...depois tudo certo, produto entregue perfeito.

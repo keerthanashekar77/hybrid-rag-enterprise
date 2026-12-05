@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 512c6d2dd9904e8ce639b106a7689949
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Colimador/ajustador de mi
+
+REVIEW COMMENT:
+Ok.

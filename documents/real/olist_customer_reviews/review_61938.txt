@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a99e79dbc864f031d94b7f7957b34a5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ter numero para contato
+
+REVIEW COMMENT:
+Comprei 3 objetos só chegou um o certa era vir tds juntos ou estou errado..

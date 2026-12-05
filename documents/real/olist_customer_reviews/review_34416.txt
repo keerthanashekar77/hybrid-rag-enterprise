@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 626add0c9183e7802564bf732e183dd1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Gostei
+
+REVIEW COMMENT:
+Recebi o produto certinho, mas quero o reembolso do frete pois eu paguei e tive que ir buscar no correio.
+Gastei gasolina e ainda paguei o frete, sacanagem

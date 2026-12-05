@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26884dfc89f32e105d001c993035c55d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+frete
+
+REVIEW COMMENT:
+no geral, acredito que deverão ver esse lance de frete, é muito caro.

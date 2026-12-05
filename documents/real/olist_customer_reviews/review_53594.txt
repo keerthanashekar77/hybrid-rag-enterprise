@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2355c3ba8f870f103fa43351ffc1a905
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto maravilhoso! Entrega dentro do prazo, sempre comunicando a gente dos status da compra. Super recomendo!

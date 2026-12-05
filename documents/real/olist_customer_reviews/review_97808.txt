@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a21488f55d20f5d8ff41c2f3a2408cb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto que tinha rádio e veio somente mp3 . Tenti contactar o vendedor mas na nota não tem telefone e o que consegui na internet ninguém atende.

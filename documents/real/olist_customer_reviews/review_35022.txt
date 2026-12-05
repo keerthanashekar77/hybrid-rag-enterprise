@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 186f042cdce95c754951633686eb1dc5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mangueira fabricada na China, componentes frágeis. Tinta aplicada na malha com o odor forte.

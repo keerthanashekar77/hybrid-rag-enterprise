@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b999bcbc5dcb6e24a831378739f69e88
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Venho agradecer pela conduta profissional de vocês. Devo informar que o produto chegou antes do prazo estipulado.

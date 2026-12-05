@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32386e3cef2cb1882324612240a96cad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprar na lannister é algo que vale a pena, preço bom, entrega antes do prazo, enfim é bom de mais.

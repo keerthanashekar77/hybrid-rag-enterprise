@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70c93925111cd037297909641f16f2f4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Não consigo falar com vocês.

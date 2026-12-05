@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44b03207799885f7c5973f59dc81fae3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+Paguei a taxa de entrega, mas tive que ir retirar o produto no correio, mesmo tendo enviado um e-mail, recebi uma resposta eletrônica genérica que não me ajudou em nada

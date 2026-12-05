@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7307b10c1d2a536f3f07f18be33d9de7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim porque outros produtos foram entrego no prazo determinado.Só não estou insastisfeito porque essa entrega não foi cumprido com o prazo previsto, estou esperando há quase 40 dias.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c0659561e8e95e839b8a4f9f4b6fab9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de acompanhamento 
+
+REVIEW COMMENT:
+Maior controle de estoque.... colocar l produto como indisponível antes do cliente comprar para q não tenhamos todo esse transtorno no cancelamento.

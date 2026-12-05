@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9758e655b4d2fca01c69a4dde9d4fb5b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gostei, mas a panela veio com um pedacinho do cabo quebrado, nao tenho paciencia pra troca.
+mas atencao da proxima vez

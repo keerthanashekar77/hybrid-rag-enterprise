@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99a89fd45903c4a9d6731af6ca4dd5c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não tem manual de uso 
+
+REVIEW COMMENT:

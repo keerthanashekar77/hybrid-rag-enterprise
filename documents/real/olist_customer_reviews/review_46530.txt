@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: deab5b501cae4f6475a45bb4eaf79b61
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ela é bem compacta, porém, se nao tiver cuidado, podem cair os documentos. Seria bom que tivesse um lacre na vertical para evitar isto.

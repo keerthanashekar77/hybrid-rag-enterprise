@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29a90f492af617c1c2063ee8fa115115
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima mercadoria
+
+REVIEW COMMENT:
+Atendimento muito eficaz

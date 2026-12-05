@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea4fcfe5ac29f18e634476ce3f68760c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto de má qualidade
+
+REVIEW COMMENT:
+Recomendaria a loja por outros produtos que comprei, mas essa armação de óculos é de tão má qualidade, extremamente fraco, que não vou poder usá-lo. A armação é mole, não vale um centavo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5065dc0da187940cd74472e443c1ff65
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei 220 volts e entregaram 110 volts. Desejo o envio das resistências 220 volts

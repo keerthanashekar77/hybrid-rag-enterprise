@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79581b0708489f6f9539c0d29dc53bb7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfacão
+
+REVIEW COMMENT:
+Foi um servico que funcionou como previsto da compra .

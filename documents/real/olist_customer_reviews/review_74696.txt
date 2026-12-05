@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 885c32207686ca2c0028eb4ca6a37535
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é o que realmente eu havia solicitado, e a entrega foi no prazo. Recomendo compras no site da baratheon e o produto também.

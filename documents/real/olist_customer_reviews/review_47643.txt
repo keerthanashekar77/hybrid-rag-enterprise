@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d75fa0f9d85ca4f5a1b29487cab3e143
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindíssimas
+
+REVIEW COMMENT:

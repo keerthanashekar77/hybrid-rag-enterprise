@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 338be6220254203898339bb8b6021138
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo perfeito
+
+REVIEW COMMENT:
+Mesmo com a paralisação o produto chegou antes do previsto. E vieram sem nenhum problema

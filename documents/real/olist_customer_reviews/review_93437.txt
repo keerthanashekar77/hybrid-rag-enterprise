@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ece326e25f193d084e3dc092bbdd93b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+eu vejo como positivo esse vendedor bom produto e entrga no tempo combinado por este motivo simplesmente recomendo

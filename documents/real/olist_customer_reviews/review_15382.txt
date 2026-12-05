@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ae8a88bf94d02224f932e18297baa64
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Aguardando o recebimento do produto. Foi entregue parcialmente restando alguns itens.

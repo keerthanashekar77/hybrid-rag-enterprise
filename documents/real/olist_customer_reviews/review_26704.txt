@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d3a0426fb1b51bacd3297517f48b0ae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até no momento ninguém entrou em contato sobre o produto, não consigo rastrear o mesmo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 915e2d730ef38d45a41bad2a89f88950
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio errado 
+
+REVIEW COMMENT:
+Comprei o kit de 3 peças, cobre leito com capa de travesseiro, só recebi o cobertor e na cor errada.

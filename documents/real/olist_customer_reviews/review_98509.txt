@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c82ee47a0c061997cf82b995f702fa1e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio veio com defeito, pulseira quebrada, estou tentando fazer a troca, até o momento sem sucesso

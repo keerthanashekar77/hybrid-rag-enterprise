@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5325c0655c8fabfab6654453c2265397
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Falta de comprometimento
+
+REVIEW COMMENT:
+Como está especificado no pedido, solicitei o cadeira branca com lilás e recebo uma nota fiscal com a cadeira branca com roxa, é o produto branco com roxo, então a minha escolha não valeu de nada....

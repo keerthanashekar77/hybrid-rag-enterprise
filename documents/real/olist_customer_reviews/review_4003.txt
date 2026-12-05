@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fb7722468335f3e0c49814fb820fff6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Adorei o produto..
+
+REVIEW COMMENT:
+Adorei o investimento, apesar que só testei por enquanto. Porém segundo as resenhas que eu venho na internet o produto vem com a luva térmica e certificado, porém a minha não veio nada além do manual

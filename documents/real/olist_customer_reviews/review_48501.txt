@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5911ba3eb3648e7f6f55ebbed69f5daa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao poderei avaliar a empresa como recomendada ou nao pois ainda nao recebi o produto

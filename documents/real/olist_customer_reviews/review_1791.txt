@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d60a89ab9bc1e68834465ae630c3343e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kit festa
+
+REVIEW COMMENT:
+Excelente produto, veio embaço perfeitamente, chegou antes do previsto. Amei

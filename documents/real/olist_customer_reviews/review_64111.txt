@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88c7831d968f7cd33c64d1733cb90510
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A foto sugere que o brinquedo é maior, com mais peças mas na verdade vem somente uma

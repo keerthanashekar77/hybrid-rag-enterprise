@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25be8e0ff01817a8a96f61605da2e447
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+capa de notbuk 
+
+REVIEW COMMENT:
+Veio conforme o anunciado simples mais bonita.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 075cc7ce268544c780299db653d21467
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vergonha para o stark
+
+REVIEW COMMENT:
+Uma vergonha um parceiro destes. Vendeu o produto, confirmou, descontou o valor do cartão e agora quer cancelar o pedido pois alega não ter em estoque. Isso é crime. E o stark segue em silêncio.

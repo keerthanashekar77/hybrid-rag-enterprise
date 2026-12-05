@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40ccf6af09b0aadbf3e2710fb2f17715
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente aquisição
+
+REVIEW COMMENT:
+A bomba é ótima, não dói e é fácil de ser utilizada.

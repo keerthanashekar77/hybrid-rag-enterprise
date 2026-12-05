@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7b4b4fa31e517b9af7706d637d3de1b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Falta de uma peça
+
+REVIEW COMMENT:
+O produto foi entregue dentro do prazo, Porém veio faltando um ítem. Imediatamente entrei em contato com a lannister que me disseram entrar em.contato com vcs e me retornar. Mas até agora nada!

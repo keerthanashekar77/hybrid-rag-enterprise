@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38ead2ac61ab32ce96209301f9d365f6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+òtimo fornecedor
+
+REVIEW COMMENT:
+O produto adquirido atende as especificações contida no site, foi entregue com 15 dias de antecedência e recomendo as compras pelo site da lannister.com

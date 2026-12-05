@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bb1bff5951d630e985ec8d3f8037b86
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega
+
+REVIEW COMMENT:
+Comprei achando que iria receber em três dias úteis. Já passaram 5 e nada do produto. Um absurdo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 758888bc05afa2d25b8ebd3c47020016
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Amassado e incompleto
+
+REVIEW COMMENT:
+As luminárias vieram mal embaladas, portanto amassaram. Os copinhos que escondem o fio na base não vieram.

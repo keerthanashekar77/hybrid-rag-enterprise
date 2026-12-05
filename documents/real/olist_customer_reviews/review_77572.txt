@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bef67738a473b9e3dafb560907533864
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto não foi entregue errado, no lugar de um trampolim entregaram uma bola de pilates. Revoltante, já abri reclamação mas até agora nenhum retorno.

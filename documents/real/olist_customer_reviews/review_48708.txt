@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e318792ba96e5cfa5b52739226398ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+está faltando 1 produto
+
+REVIEW COMMENT:
+não recebi o produto completo como deveria, comprei 2 unidades na mesma loja, porém só veio 1 unidade. Espero receber o produto que falta o mais breve possível.

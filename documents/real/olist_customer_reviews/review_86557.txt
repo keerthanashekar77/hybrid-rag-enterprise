@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7eb9bbd576fca30c40d1ed0f1908cf37
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cadeira é bem simples, é nova então não deu problema ainda, mas é bem barata e por essa faixa de preço não se poderia esperar nada melhor mesmo!

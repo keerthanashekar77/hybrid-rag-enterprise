@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f8f0e3ba6fb99d979b8db8728b6a385
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+nao recebi o produto acredito ser problema dos correios prazo de entrega expirou

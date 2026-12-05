@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17c4a954c13689e07cee2c1080a3a812
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto 
+
+REVIEW COMMENT:
+O ideal era dizer o tamanho do produto para é ajustes para não correr riscos de ficar pequeno, mas no geral foi uma boa compra

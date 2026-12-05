@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea1c943b92b11b5d15ba43481b4e3ab8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente 
+
+REVIEW COMMENT:
+Estou muito satisfeita com este parceiro de vcs que me enviou este produto, e também com a Empresa lannister

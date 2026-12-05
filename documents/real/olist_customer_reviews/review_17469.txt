@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 019aaee09698daf81dcffe9d94a18b5c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+tudo correu bem com a loja e com a entrega mas o produto não funcionou, vou devolver

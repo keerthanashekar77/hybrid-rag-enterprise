@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 687827c3a3bcdf03c6956d9bbe263ed5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não exatamente o que eu e
+
+REVIEW COMMENT:
+Não é um espelho

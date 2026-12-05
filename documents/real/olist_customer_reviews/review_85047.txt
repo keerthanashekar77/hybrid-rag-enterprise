@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95e42e6aaf6264cd3e77c06b32dc3003
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao entregaram o produto e nao entraram em contato para resolver o problema ate o momento.

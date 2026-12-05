@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e325e4af77424e58e4ed99a20549a7b0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto não funciona
+
+REVIEW COMMENT:
+O produto não funciona por erro no envio dos itens que compõem o aparelho e não retornam para auxiliar na devolução do produto.

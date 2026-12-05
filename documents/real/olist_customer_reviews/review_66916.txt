@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b55d769ec9ecc14f35096c6a4c5d83d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de qualidade baixa, o vidro fica embaçado sempre, veio sem embalagem...

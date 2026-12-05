@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02593f8472d9ab3c2620b1b46166c231
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só achei ruim ter pago o frete, e ter que buscar no correio, se continuar deste jeito quero meu frete de volta.

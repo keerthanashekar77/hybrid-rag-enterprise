@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b491297893cc6ff027713e3b2023461
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na troca de um produto com defeito levam muito tempo e demais uma vergonha oque está acontecendo comigo

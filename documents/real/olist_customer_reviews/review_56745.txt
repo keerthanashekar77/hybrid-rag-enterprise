@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bee12a6a1b3bc446b3c061239cd1e23
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Show de bola
+
+REVIEW COMMENT:
+Produto completo com as 24 peças, 3 de cada cor.
+Produto fragil, mas bem bonito.
+Minha filha amou.

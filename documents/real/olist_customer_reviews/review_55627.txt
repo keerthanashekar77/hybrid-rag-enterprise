@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbb56a8ecf60edb17a584daea927824a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda n recebi
+
+REVIEW COMMENT:
+o produto ainda n chegou a minha residencia e ja esta com alguns dias de atraso na entrega.

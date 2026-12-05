@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d8aaa7ab5a5877605cca6876f13e9b3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia!! Produto entregue parcial, pedi uma bateria + cooler, e só foi entregue o cooler.

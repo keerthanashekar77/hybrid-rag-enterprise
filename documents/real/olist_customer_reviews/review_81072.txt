@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85e05c3c9aa9834518f35d4f286014be
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pior experiência. Evite!
+
+REVIEW COMMENT:
+Após longa espera, recebi produto errado (cor diferente), com marcas de manuseio (parecendo produto usado), embalagem sem lacre e amassada. Marketplace = juntos na venda, ausentes no problema.

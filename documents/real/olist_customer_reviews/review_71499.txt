@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9dba6bfcfe93b3c8e6f4ab356cb90df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mais ou menos
+
+REVIEW COMMENT:
+Essa lanterna não atende bem o que esperamos , é uma lanterna boa ...mas não é o que eu gostaria...a loja entregou dentro do prazo e chegou tudo em perfeitas condições....

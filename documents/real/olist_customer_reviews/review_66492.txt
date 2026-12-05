@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e0238f4a57ea0c2a69aad35627b57f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto
+
+REVIEW COMMENT:
+Recebi somente 1 unidade e pague por 2.

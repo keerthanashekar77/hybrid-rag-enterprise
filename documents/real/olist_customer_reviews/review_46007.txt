@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d26e5113b124c2bf24274139cf339a8b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+aspecto do produto
+
+REVIEW COMMENT:
+o produto branco veio sujo como se já tivesse sido usado e dando a impressão de não ser novo.

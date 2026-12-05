@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 328d5a04b6412a52e3fb8f5da4997e38
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito.
+
+REVIEW COMMENT:
+Cumpre oq promete com eficiência, com preço baixo e eficiência.

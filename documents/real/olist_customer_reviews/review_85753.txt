@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17a3d477ebcd2f70cf12135d4e07fb17
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O kit é lindo. Porém nao veio fofinho por dentro, sem forro.

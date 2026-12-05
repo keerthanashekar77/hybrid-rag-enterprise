@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9630c641313083fe39397cfa75810e4b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeito 
+
+REVIEW COMMENT:
+Gostei muito de todo o processo de compra. O produto condiz exatamente com a descrição e a qualidade é melhor que o esperado, afinal o kit custa o valor de uma camiseta. Voltarei a comprar com certeza

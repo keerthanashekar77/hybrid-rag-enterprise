@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f42f4d540bb667dcd3bde1a50c9e442
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido não veio correto
+
+REVIEW COMMENT:
+Acho que deveria explicar melhor o que está sendo oferecido, para que o consumidor não tenha duvidas na Hora da compra. 
+Pedi k1 que tem os nomes no fone de ouvido e veio kb1 que não vem.

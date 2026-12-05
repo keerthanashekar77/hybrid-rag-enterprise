@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 129c72226e320a7bf5b89efce442afd5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha única dúvida é, se eu comprei dois cartuchos pq só recebi um e-mail não os dois juntos de uma só vez?

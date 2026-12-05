@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 601d101f152fdff51e7ee9d43af78d06
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otimo
+
+REVIEW COMMENT:
+tudo certo , so teria embalado de uma melhor forma pois dentro tinha coisas que quebraravam facil

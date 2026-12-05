@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9d0365e799572906dd4a83e17d1b6e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei ótimo, era para demorar até 20 dias, chegou 4 dias depois que meu pedido foi aprovado. 
+Ainda não testei, mas pelo que dizem ele é maravilhoso!

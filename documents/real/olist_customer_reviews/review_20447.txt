@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da8831dfbb89ea6b128840224899b348
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom para ótimo
+
+REVIEW COMMENT:
+O que seria mais fácil seria fazer uma nota só para os produtos qdo vc fecha um pedido sem ter terminar as compras e ruim .Deveria qdo vc coloca a compra no carrinho haver tendo retorno mais facilita

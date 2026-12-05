@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2a9b051883676e2f50cd619fe68bee6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Qualidade
+
+REVIEW COMMENT:
+Informo-vos que a furação das peças não coincide e precisei fazer uma adaptação para colocar as peças. Mas de modo geral estou satisfeito.

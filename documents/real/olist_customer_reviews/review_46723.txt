@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23072f93197ce1005af84937345b910d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabeniza
+
+REVIEW COMMENT:
+Não usei a mascara ainda , quanto a compra e a entrega foi excelente , recomendo .

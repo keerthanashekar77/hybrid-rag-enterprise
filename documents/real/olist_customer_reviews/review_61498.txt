@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5b5ab085f7990b385bdef3b27b2df1b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Enganação
+
+REVIEW COMMENT:
+O produto não é IRON GYM como informado no site.
+Exijo meu dinheiro de volta.

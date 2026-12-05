@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30d19b812b28dacc532f74cd39bba67c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma crítica é quanto a entrega.
+Efetuei o pagamento do frete e tive de ir buscar o produto nos correios, tendo de pagar passagem para tanto.

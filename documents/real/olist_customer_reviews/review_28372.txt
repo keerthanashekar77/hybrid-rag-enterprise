@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2815a204994b6f6e3eece71ab035d5ae
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega atrasada
+
+REVIEW COMMENT:
+Este produto era para presentear minha esposa, infelizmente até a presente data não chegou.

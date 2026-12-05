@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 122db42cf230e496258825c75d544c15
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+A equipe do stark me informou o tempo todos sobre o status da entrega e a loja entregou antes do prazo previsto. Os produtos são ótimos!

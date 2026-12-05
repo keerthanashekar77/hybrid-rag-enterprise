@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db8551232150d37b0f71902146aba978
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu fiz o pedido de duas Bíblias na cor azul, mas recebi na cor preto.
+Quero trocar ao menos uma pela cor certa (azul).
+
+Att.

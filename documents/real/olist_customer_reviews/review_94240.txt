@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b76a5ae2b022043f9a47795f7ba9b763
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito Recomendo
+
+REVIEW COMMENT:
+Ótimo produto gostei muito, leve e super confortável.

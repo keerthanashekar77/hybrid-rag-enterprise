@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ce09fabe89667119f813bcaa531e675
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora
+
+REVIEW COMMENT:
+O produto não foi enviado no prazo

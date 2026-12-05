@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5c8d33a3102ffa7d6fe4072ddf0ea8e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação 
+
+REVIEW COMMENT:
+Recebi o produto errado, há três dias tento resolver e não consigo. Quero devolver o que recebi e não sei como fazer. Quero receber o valor de volta, pois tive que comprar meu produto em outra loja.

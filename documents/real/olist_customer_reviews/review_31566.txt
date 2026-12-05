@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05ebeda0c1aefd787e0ddc914af75039
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendedor prestativo
+
+REVIEW COMMENT:
+Chegou no prazo, segui as informações, e tudo certo

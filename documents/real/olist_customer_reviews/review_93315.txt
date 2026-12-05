@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b8b089bc022c76fdc8a31a7db000bb0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+relogio cuco vintage
+
+REVIEW COMMENT:
+Produto barulhento sem controle de volume e não há referencia nas instruções do produto

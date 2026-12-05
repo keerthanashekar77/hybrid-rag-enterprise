@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d39d357291a0e87c2c2816dabc0b23a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 4 chegou só 3
+
+REVIEW COMMENT:
+Comprei 4 produtos, sendo que só recebi 3. Faltou um lençol branco sem elástico. Foi quase R$ 100,00. E como eu fico? No prejuizo?

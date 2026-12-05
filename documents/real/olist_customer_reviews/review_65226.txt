@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a6c27f9d9f17facdd07d9d8a275dd15
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+**
+
+REVIEW COMMENT:
+eu que retirei no correio, eu paguei o carreto e não me entregarão. Não gostei da atitude.

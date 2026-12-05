@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a62ca1ecd2ebb5a76f2df38e3024c324
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bandeja 
+
+REVIEW COMMENT:
+Excelente vendedor

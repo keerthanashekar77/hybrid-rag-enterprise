@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd8f2120c33a529b80500e09d7ac22c9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atrasou muito a ser entregue. É fiquei sem informações de rastreio por um bom tempo mesmo tendo pago taxa de frete.
+Recebi o produto mas vou desistir da compra a NF veio com um valor menor.

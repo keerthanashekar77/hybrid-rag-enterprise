@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bdaacec1587fdf0b7c123d64020f552
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota dez
+
+REVIEW COMMENT:
+Ótima emoresa coerente com o serviço de entrega e também com os produtos

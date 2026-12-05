@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 081857a1fe99545a55e83b3b1e8a8ce0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedi de 1/2 e veio 3/4
+
+REVIEW COMMENT:
+Minha opinião seria se o cliente pede de 1/2 e só tem 3/4 não mande, há mas faz o mesmo efeito, mas o gasto com redução e maior e não fica bom.

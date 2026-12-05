@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3385c99ff53af3e0f1115d79f6165d6f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+houve muita demora no envio do produto, mais de 10 dias para enviar o produto, o que parece que a loja não tinha o produto em estoque, ou foi descaso mesmo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64a9f2b487f66506d463ca18152280e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ruim
+
+REVIEW COMMENT:
+O mocho não tem nem 6 meses de uso e a parte da estrutura já está rachando! Produto de péssima qualidade!

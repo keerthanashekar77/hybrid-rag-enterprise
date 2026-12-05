@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 287b045cfe9ba0ed08308efc06c366ae
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Suspense
+
+REVIEW COMMENT:
+Fiz um pedido de 4 garrafas de azeite.Chegaram 2 num dia e as outras 2 quase 48 horas depois.Contato com a loja muito dificil,tanto via e-mail qto por telef.O suspense terminou mas lá não compro mais

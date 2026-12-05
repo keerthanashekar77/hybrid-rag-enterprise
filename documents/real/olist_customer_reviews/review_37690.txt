@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b4495ee12b140977975b7ef18c904aa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom, mas o frete poderia ser mais em conta, já que era um produto não volumoso e nem pesado. Mas de qualquer maneira estou contente em ter recebido a minha mercadoria.

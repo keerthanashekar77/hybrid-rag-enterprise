@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d338e94a703f4d7af1612be068a85bb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito, super recomendo
+
+REVIEW COMMENT:
+Entrega realizada antes do prazo determinado e a bomba funciona perfeitamente.

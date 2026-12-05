@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98bd84aec6d35c66e7b5baa6d2cb8dbf
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei da entrega, pois feito uma única tentativa na residência, o produto voltou para a central dos correios, sendo que poderiam ligar ou mandar e-mail previamente informando o dia exato

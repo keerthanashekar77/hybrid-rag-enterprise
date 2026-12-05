@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed869c0c89353ad056e1e883e4be35bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Sim
+
+REVIEW COMMENT:
+Faltou 1 luminária. Estou aguardando o envio.

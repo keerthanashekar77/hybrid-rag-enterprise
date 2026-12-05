@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e075f06285446d7a9e69956e64309ec
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo ok, produto de acordo com o anunciado, só não foi melhor porque a entrega foi pelos Correios, empresa estatal que presta um péssimo serviço, mas dessa vez entregaram no prazo...

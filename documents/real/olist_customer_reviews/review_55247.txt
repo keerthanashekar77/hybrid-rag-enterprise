@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cec31771f7be596e463066dab5db839f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo negociar
+
+REVIEW COMMENT:
+Não entregou o produto, nota fiscal emitida em nome de outra pessoa com outro produto. Cancelou a entrega do produto por conta propria

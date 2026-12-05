@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d84d70e52f7b7abba77d84d49d97a134
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cumpriu as expectativas
+
+REVIEW COMMENT:
+A rede é bonita como na foto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a156911dd7e008e373ba70af8ddf3ce9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+falta de cabo
+
+REVIEW COMMENT:
+embalagem veio aberta produto encardida faltando cabo de força

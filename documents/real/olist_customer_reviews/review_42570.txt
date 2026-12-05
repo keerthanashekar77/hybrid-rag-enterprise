@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc303df898b2e4f80f8596f6f77c2373
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ainda nao usei o produto vou ver quando lavar e usar se o produto eh de qualidade

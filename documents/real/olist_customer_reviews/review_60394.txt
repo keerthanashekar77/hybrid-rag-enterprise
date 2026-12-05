@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38a86eb53c2309d6234fc9bad96331ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto danificado
+
+REVIEW COMMENT:
+Meu produto chegou todo quebrado, quero trocar, por outro igual do mesmo

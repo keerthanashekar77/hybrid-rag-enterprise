@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae7ebc8121246202b1ff260fb0b9d719
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando a lojas lannister resolver o problema, solicitei a desistência da compra pois o produto nao chegou

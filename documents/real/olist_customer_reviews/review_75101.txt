@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66c1172ab0ddb605d4012ce1d4339ffb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+A satisfação 
+
+REVIEW COMMENT:
+Desde 2007 sou cliente de vocês fico muito feliz em receber os produtos do baratheon, sempre que possível faço a propaganda de vocês aos amigos e familiares!

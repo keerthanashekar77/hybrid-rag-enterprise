@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc79bdcefc8fbd9f44f8cf9633793359
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram dentro do prazo, mas meu protetor veio em parte descosturado, pena que veio com esse defeito de fabricação.

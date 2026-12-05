@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5a1cabede9ba7b85cc04f0c65bddb88
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Vale a pena
+
+REVIEW COMMENT:
+O produto tem boa qualidade e tem tamanho suficiente para um celular 6".
+Recomendo.

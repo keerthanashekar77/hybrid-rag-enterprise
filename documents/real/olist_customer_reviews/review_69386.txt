@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7384cdc62fcd832cd6c6026440c42821
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo - B
+
+REVIEW COMMENT:
+apenas um dos fones chegou com a parte de cima um pouco folgada, mais acredito que não vai influência no produto.

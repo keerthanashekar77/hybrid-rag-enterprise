@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f97a4a857b9a91dd1e7989becaed02ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessima entrega
+
+REVIEW COMMENT:
+Produto com caixa violada e amassada. O frete mais caro que o produto. Precisa melhorar bastante. Pior que nao foi a primeira vez.😠

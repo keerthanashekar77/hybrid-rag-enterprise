@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ff7f56a09daeaed69f90107b12f32ab
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não achei justo ter que pagar dois fretes pra mesmo local porque comprei dois produtos.

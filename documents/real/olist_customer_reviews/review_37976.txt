@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcfc50a9520809adee86b167b0cf297e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+lixo
+
+REVIEW COMMENT:
+ate agora nao recebi

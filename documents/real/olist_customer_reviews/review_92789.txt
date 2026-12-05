@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf7c6448537b35fcded92b0df9050145
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Coqueteleira Top, produto com ótimo preço, entregue bem antes do prazo, recomendo!

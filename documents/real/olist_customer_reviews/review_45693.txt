@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 024ab991361d48e491b7dad2f172b43f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeito 
+
+REVIEW COMMENT:
+Comprei a cadeira com a previsão de entrega de 2 semanas, já fazem mas de 30 dias e nada da cadeira. Comprei a mesma cadeira em outro site para uma amiga, ela recebeu com 20 dias e eu a minha nada

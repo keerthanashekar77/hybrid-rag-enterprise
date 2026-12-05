@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3bce1be95e783fcb928b6435d268d89c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Quadros kit
+
+REVIEW COMMENT:
+Recomendo a loja

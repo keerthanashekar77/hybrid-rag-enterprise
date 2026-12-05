@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12d8f84b2205c7654fdf6768718d243d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível
+
+REVIEW COMMENT:
+Produto falsificado com sinais nítidos de pirataria. Além disso vem vazio, sem tinta...Pode isso Arnaldo?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50cb20f783b26639e858a27798b315b6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom 
+
+REVIEW COMMENT:
+para minha surpresa chegou antes do tempo previsto que é o maior problema de comprar neste site

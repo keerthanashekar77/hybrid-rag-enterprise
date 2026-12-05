@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25bfb1b5d3a09e494eeea67d570cdcf2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei um pouco receoso por ser entrega pelos correios. mais deu tudo certo. entrega antes do prazo estipulado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d8add25381cd597c33ad196fda3c36f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+Comprei um produto e enviaram outro completamente diferente e com a nota fiscal descrita com o produto que eu comprei.

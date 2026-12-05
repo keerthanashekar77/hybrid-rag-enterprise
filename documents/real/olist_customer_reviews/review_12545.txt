@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0efd493233dcc9266a7423754db0079c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei 3 produtos e até agora só recebi 1, a gente não consegue acompanhar os pedidos!

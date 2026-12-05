@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e41e5861711a10524b80a63d022ae776
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo correto
+
+REVIEW COMMENT:
+Tudo como esperado, sem surpresas

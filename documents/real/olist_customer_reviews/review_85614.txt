@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5e0f2a9ec5de62d967428daf383b830
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Precisei retirar 
+
+REVIEW COMMENT:
+Sempre compro no site da lannister, mas essa vez, não sei por que, tive que retirar a encomenda nos Correios. Isso gerou um certo transtorno. Fora isso, tudo certo.

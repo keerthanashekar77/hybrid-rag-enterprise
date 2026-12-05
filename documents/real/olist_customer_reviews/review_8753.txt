@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61edec4c7086a5383dc4f5e6fca69e9b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não veio o produto total 
+
+REVIEW COMMENT:
+Comprei 2 produtos e recebi apenas 1

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a1826a678534f6229f4d60aedbdbb94
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só ficou a deseja pelo fato de pagar pelo frete é ter que ir pega nos Correios.

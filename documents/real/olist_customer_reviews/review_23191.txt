@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84b1048a4e9d46efbb9e5a65c973cd11
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente Fornecedor
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo e com um defeito ocasionado pelo transporte. Contudo, o fornecedor foi super atencioso enviando um novo produto que chegou super rápido.

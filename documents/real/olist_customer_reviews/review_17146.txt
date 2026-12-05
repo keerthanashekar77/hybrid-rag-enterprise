@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d5eba84336d0f61b5cc25228d21b8ee
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cor do produto no anúncio é completamente diferente da cor do produto que recebi. 
+No anúncio é um marrom "forte" e o produto que recebi um marrom "fraco" muito diferente.

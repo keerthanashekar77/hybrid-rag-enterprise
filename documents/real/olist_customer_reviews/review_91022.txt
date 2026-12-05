@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2bcb35eae24dc9a57f35090df6a7cb67
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+entrega foi realizada antes do prazo máximo, foi bem mais rápido que o esperado!

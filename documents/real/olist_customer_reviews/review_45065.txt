@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d51efba225d758550821c63b23bcf48b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+o produto não funciona
+
+REVIEW COMMENT:
+o produto não funciona e não consigo falar na loja no site.preciso que me ajudem a trocar o produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 466fa6875c92ccd8425b0a91a8d1a771
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltou 1 cadeira
+
+REVIEW COMMENT:
+Comprei 2 e paguei duas e recebi uma. Já avri Reclamação e nada

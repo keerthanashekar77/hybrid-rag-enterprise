@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 228b82b829438b71d9b164c1a8cea481
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+FALAR C/ATENDENTE NO SAC
+
+REVIEW COMMENT:
+Realizei a compra e o pgto no msm dia e ele foi confirmado em 1 dia. Levou semanas para a emissão da nota fiscal. A nota foi emitida, mas até hj o produto não foi p transporte. Ou seja, nunca nem vi!

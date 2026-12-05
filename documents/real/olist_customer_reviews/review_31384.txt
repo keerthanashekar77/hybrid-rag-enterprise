@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 240143ab3914b9052e329d80e795b1c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+veio faltando uma carteir
+
+REVIEW COMMENT:
+veio faltando uma carteira e querendo saber como vai fica

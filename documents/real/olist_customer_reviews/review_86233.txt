@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a268898598fdef7f8a38b795bc111d9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+gostei muito só achei que após a confirmação do pagamento demorarão muito para postar o produto

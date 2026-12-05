@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1ff65479834ffeb424c5a78cd65ce4c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto lindo!
+
+REVIEW COMMENT:
+Super recomendo! Lindas as luminárias e entrega rápida, antes do prazo.

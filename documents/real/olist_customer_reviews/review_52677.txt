@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f375a22986f5561dd6c2a22c86c6b25
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+hiper recomendo
+
+REVIEW COMMENT:
+A entrega foi tão rápido ,que quase não havia fechado o pedido e já estava o correio a porta da minha casa para entrega !Recebi o que comprei,produto totalmente do jeito que esperava !

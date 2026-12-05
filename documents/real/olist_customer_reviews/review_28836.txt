@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d195cac9ccaa1394ede717d38d075fac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez e qualidade
+
+REVIEW COMMENT:
+Havia solicitado cancelamento devido a data de previsão de entrega, que seria em outubro. O que me surpreendeu foi receber os produtos ontem. 
+Quanto ao produto, é de excelente qualidade.

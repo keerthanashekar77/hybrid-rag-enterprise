@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6cd9d63e25452e0278cb6eeed08de6b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O produto veio quebrado
+
+REVIEW COMMENT:
+Um os produtos veio quebrado, estou tentando trocar ou devolver.

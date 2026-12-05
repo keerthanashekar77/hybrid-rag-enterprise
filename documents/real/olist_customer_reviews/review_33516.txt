@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4894d53b6be36cd0c12a1e648e35758
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Avaliação do vendedor
+
+REVIEW COMMENT:
+Na verdade não sei se indicaria está loja , pois o pedido da pomada Santa chegou sem problemas , mas o outro produto foi pago sendo que não tinha o produto

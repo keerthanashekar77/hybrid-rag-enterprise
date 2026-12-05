@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49c5132b03e35ffa18fdca050d1f8e33
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi realizada a compra porém ao verificar o detalhamento da encomenda o produto não tinha em estoque.

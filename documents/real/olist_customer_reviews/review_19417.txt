@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf851a3ce6ce940823fdfb5b0a8eb337
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Ainda nao recebi, nao posso tecer mais comentarios .
+
+Att,

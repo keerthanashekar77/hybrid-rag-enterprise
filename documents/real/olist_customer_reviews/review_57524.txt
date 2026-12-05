@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57de08bdf9af8887e90203f0a8e22cef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Zero 
+
+REVIEW COMMENT:
+Tem mais de um mês que fiz a compra mas não recebi. Quero a devolução do dinheiro

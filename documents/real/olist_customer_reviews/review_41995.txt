@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24c78c3d4dc744978c9e4e077d3caf8e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio com defeito
+
+REVIEW COMMENT:
+Antes de recomendar a loja preciso ver se a loja irá trocar o produto que veio com defeito. Para mim minha compra não foi finalizada ainda.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9e76f41dadb7c83d5f8dcbd2ca7473a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dentro do prazo porém poderiam agilizar como no meu outro produto que foi entregue em 2 dias.

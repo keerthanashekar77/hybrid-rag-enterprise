@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 430d9c263b0c59e3ce1ad49cb55e0531
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo o vendedor. Não recebi no prazo devido a greve dos correios, mas o produto foi postado dentro do prazo!

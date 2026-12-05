@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88bdc1b450547cf9abf79d07f2aedbac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Aguardei 30 dias e produto não foi entregue, mais honesto seria comunicar que estava indisponível e não faturar no cartão de crédito.Não é a primeira vez fazem boas ofertas que não se cumpre.

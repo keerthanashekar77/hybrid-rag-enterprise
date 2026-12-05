@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e94157cd8482dadb5e152f977ac0a097
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio é bom, porém a pulseira dele é muito frágil e ja veio com uma manchinha.

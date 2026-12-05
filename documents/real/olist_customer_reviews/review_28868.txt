@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aaaf39a2d037083a190432524162a3fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Problema no pagamento
+
+REVIEW COMMENT:
+Tive um problema na forma de pagamento, segundo os meus pais, o cartão foi "clonado" e apareceu outra valor, com isso tive que cancelar o cartão, não foi uma situação agradável.

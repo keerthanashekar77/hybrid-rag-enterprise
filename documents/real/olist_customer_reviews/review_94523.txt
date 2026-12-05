@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b553c2eaaf7ce5f82361ae904f3dbb4d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+entrega ultima hora
+
+REVIEW COMMENT:
+a postagem do produto foi feita quase no ultimo dia do prazo... demorou quase 20 dias para enviarem

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f882dc69fbc15adb2c82cc8898c3c917
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Aconselho a comprar nessa loja deu um prazo de entregar em 20 dias e entregou em menos de 10 dias

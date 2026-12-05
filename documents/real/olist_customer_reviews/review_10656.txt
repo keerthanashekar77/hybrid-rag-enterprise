@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 151c27c128aed0a8f60f8ed31c5d62f2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+mandaram o carregador sem a parte do cabo que coloca na tomada, mas o carregador funciona

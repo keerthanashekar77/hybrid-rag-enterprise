@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 047250e11ece4201a2083bc3b62866bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Entregou tudo muito bem embalado, amei. Amo esse fone por isso já comprei 3 pra família toda.

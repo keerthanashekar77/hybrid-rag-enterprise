@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04836fc7917dc0bfcfbd4456ec4156ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Belo serviço ... Produto chegou inteiro ...5 litros de suco de uva bordô...

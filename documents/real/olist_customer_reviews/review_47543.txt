@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecb3c47121629f6c378f25a3185b9283
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Realmente o Produto foi entregue antes do Przo solicitado e com o Melhor Frete e Preço que pesquisei na Web. Recomendo.

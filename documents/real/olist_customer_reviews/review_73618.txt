@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adea49c55eec4c7af7b2cf7ba506d874
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lindo! 
+Pintura bem feita. Ainda não testei.
+Entrega rápida.

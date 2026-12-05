@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c32cfe30ac8d846c41d6695f9967bd04
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gosto muito desse site, pela primeira vez o produto veio errado, creio que jã estão providenciando a troca.

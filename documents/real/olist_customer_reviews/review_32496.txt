@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f97741c29250239ff213d393949f2e3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não gostei que cancelei o produto que foi o pedido duplicado .um erro e não foi extornado logo ..Não sei se o número desse se trata do que eu pedir o entorno ou do que eu recebi

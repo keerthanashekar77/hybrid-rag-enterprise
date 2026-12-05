@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14f71e03c472d2b37384b55708ac8354
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Toalhas de banho
+
+REVIEW COMMENT:
+Nao gostei do produto. As toalhas sao muito finas, nao enxugam!!! Infelizmente vou pensar se vale a pena comprar pela internet sem manusear o produto, principalmente toalhas de banho.

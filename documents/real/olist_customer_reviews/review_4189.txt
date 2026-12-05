@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72add4bd00723dddd208bfd31cdfe97b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ faltando o meu produto é um guarda roupa e veio faltando o fundo de uma gaveta.

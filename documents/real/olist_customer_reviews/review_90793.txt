@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 332406cc34a6bcc1ade93cae9e11ab06
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Um lixo
+
+REVIEW COMMENT:
+O produto veio errado, não tem nada a ver com a descrição. Estou completamente insatisfeito, quero meu dinheiro de volta. Não recomendo esse produto, a película além de ser de uma cor feia, é inútil.

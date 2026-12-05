@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7e46fa6ab3491ceca084b0552086f93
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo certo!
+
+REVIEW COMMENT:
+Pendências resolvidas.
+Só não gostei de " ficar no escuro" enquanto eles resolveram a questão...
+Obrigado à todos os envolvidos!

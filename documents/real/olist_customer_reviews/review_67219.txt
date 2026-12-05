@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a23cfcc5fcb50ed8cfd257506a5e84b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Recebi o produto antes do combinado, estou satisfeitíssimo com o produto , a loja e a entrega... parabéns continuem assim.

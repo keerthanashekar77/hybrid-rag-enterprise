@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43d5b31ed2c5e37b66622cdc0c4f6452
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Uma negação
+
+REVIEW COMMENT:
+Falta de respeito com o cliente já faz mais de um mês que fiz a compra e até hoje não recebi meu produto, infelizmente nunca mais voltarei a comprar neste site.

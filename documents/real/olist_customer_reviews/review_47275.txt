@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6fedebf9c9b16a18f2db9814cd79353
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos na loja: uma mochila e cinco bonecos... Entretanto, recebi apenas a mochila. Além disso, a entrega toda aparece no site com o status de entregue.

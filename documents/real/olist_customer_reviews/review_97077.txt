@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d8213566e4ed04b2a4659f52a1021b9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Único problema é que a tinta não "se prender" bem na caneta.. Tem que mergulhar várias vezes para poder usar(como se ela tivesse diluída) 
+Mas pode ser um problema que só eu tô tendo
+Vale a pena com

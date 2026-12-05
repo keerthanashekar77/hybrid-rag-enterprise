@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d3bc1f6ed458a137c51adc3cab7a488
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Atenção 
+
+REVIEW COMMENT:
+Infelizmente a informação principal em relação ao produto não se encontra de forma clara na pagina das lannister .. comprei uma maquina para extrair oleo com voltagem 220. Vou devolver!

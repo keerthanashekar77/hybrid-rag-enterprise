@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d302458a5c2070516051da353068870
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regula
+
+REVIEW COMMENT:
+Meu produto chegou pela metade Ainda estou aguardando o restante

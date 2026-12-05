@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 660c1d7b1c79eac538006732c1246f32
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina
+
+REVIEW COMMENT:
+Muito bom. Foi exatamente o que pedi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5137d2621656ff029745600e991f1835
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não me deram nenhuma satisfação,no rastreamento parou em São Gonçalo e não foi mais adiante.

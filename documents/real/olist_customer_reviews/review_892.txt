@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b60eebc028bc36dca9f731556d1581f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+fornecedor não enviou o produto correto. solicitei o sabor chocolate e me foi enviado outro sabor.

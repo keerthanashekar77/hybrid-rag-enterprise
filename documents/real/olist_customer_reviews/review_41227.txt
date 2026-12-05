@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc9d74eca99800ac6ddfffb42f0d3cc6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olha comprar nas lojas lannister e bom, o problema é que a transportadora que cobra pra fazer a entrega, nao entrega o produto á gente tem que retirar no correio. E aí o valor do produto dobra...

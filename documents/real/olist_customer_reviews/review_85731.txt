@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 467e12527db98ba8ff31b60f0a2cddfd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cabeça é linda, design bem desenhado, estilosa, chegou no prazo e é um produto excelente! Só achei mto caro o frete, e o preço dela podia ser melhor...

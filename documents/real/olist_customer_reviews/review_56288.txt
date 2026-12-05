@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a020395877c6ee1e49b1bc6a71eb774d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja ótima!
+
+REVIEW COMMENT:
+Gostei muito da capa protetora de colchão!! Ótimo produto !

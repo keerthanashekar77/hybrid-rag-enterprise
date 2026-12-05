@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c769f1263d481510a383d435d81095f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que demorou um pouco a entrega mas tudo bem, pelo menos a chaleira é linda dorei.

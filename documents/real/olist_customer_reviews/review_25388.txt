@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdd09f356f1fb252571e6834bbea357a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+As toalhas realmente não são grossas, mas são gdes e bonitas. P uso diário gostei.

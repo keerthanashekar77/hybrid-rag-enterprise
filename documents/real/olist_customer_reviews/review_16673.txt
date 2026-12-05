@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d83aba07ceeacfba5b6edc931e9fb9a3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a compra foi processada rapido bem como a entrega! 15 dias antes do estimado.
+O sabor do produto não deu pra escolher, mas acabou vindo o que desejava!

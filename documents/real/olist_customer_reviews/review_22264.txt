@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64bd3c2db3673ba37030ccfcbfce8fe3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito insatisfeita 
+
+REVIEW COMMENT:
+Não recebi o pedido completo e consta como entregue

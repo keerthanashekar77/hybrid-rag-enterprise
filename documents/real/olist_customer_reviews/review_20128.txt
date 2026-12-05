@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a695e8fc1b0a6e9c814da33ed8cd9703
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue.
+
+REVIEW COMMENT:
+Infelizmente, a empresa trabalha com os Correios, que nunca cumpre os prazos de entrega.

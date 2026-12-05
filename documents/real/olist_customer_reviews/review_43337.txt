@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ae74f27a662e60bf2efb26a4b8d81fd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto
+
+REVIEW COMMENT:
+Comprei 2 kits do polivitaminico hemovital ,onde cada kit tem 10 unidades ,pôrem só me mandaram 2 unidades ao invés das 20 unidades .estou aguardando pra ver a resposta deles ,espero q resolva isso.

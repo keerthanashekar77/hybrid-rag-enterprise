@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92abbc3feb3045ffa00bc4cb5f18859d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou no prazo, porém o prazo definido era muito grande. Há uma demora muito grande 
+para entrega, quase três semanas, que prejudica a compra. O razoável para minha cidade seria uma semana máximo

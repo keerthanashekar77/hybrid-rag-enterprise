@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 456ed1919e7baeb18f95d9c1ab8d2cca
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Kit comprado era composto por 7 peças, mas apenas 6 foram entregues

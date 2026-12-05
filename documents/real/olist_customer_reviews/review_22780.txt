@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdbe8da70dcc6e6a23a1893aa359d547
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeita
+
+REVIEW COMMENT:
+Quero agradecer toda a atenção, o produto chegou uma semana antes do prazo de entrega. Recomendo .muito bom.as bbs ficaram felizes e nos tbm.

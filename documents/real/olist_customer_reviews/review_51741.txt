@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca4b213fb1a9d596a82d6e343a6370fe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Kit tesouras 
+
+REVIEW COMMENT:
+Amei o produto super recomendo

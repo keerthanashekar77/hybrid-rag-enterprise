@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca757dbebcac3d3bbaa4eb7ea0f699c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo!
+
+REVIEW COMMENT:
+O produto não vale o preço cobrado. O material do fone é de baixa qualidade com exceção do som que é muito bom.

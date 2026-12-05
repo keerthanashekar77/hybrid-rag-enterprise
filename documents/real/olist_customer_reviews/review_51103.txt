@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c23f0b32904be1b015b14086f097dfd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja entregou o produto com coesão, dentro do prazo estipulado e com embalagem em bom estado. Recomendo.

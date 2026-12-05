@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc7a419b3cd13b51c38ff9442dfd4009
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de respeito com o consumidor, um dia antes de fechar o prazo máximo de entrega os status mudaram para "produto indisponível", falta de respeito é pouco, não recebi uma ligação ou contato da loja

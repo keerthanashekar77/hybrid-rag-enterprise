@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce5f998d724ed1ac61c890e33b24a33f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cadê meu produto ... pra querer saber minha opinião tenho que receber primeiro não é mesmo

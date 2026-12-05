@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 19f7f56c6be510246f52557f78c2d0d0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Capacidade da bateria do carrinho poderia ser maior e a carga poderia ser feita sem a necessidade de retirar a bateria do lugar.

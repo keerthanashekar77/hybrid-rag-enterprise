@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7643fb0ecfc2447d800aa40f62ef7fdf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O teclado é um pouco estranho, difícil de se acostumar, mas vale o investimento.

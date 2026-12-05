@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b07ccdfa28017f65163b05eaa308ff97
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de produto 
+
+REVIEW COMMENT:
+Comprei duas cortinas porém só veio uma cortina na nota consta duas gostaria de saber o que vai ser feito porque isso é falta de respeito com o consumidor que compra e quer recebe aguardo retorno

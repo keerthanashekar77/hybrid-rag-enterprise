@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a0dc245291d541409eb9044ccfe5875
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema são as agencias de correios que dizem ter ido a residência entregar e que não havia ninguém na residência, o que não confirma. Mas no geral esta tudo bem. Grata.

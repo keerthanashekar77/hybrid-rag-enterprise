@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa3e939d90791cb80173b38e4faf79a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foram compradas duas cadeiras, uma azul e outra verde. Foi entregue apenas a cadeira verde.

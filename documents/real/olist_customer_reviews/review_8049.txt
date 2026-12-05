@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db62e0a0d6c8476c079bda2174228551
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja não cumpriu com o prazo de entrega informado, que seria "até" 08/08/2018.

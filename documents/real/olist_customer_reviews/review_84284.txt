@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41944cf624269caf43e02d939e33e8bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível 
+
+REVIEW COMMENT:
+O produto é desproporcional e de péssima qualidade. Não acredito que uma instituição com um nome desses se queime por tão pouco. Só não entro com pedido de devolução pra evitar desgastes.

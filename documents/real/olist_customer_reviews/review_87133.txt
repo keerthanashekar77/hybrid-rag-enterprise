@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4ec449685a17c13a7713a7dde31fba2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção! 
+
+REVIEW COMMENT:
+Produto muito inferior ao que aparece na foto de compra.

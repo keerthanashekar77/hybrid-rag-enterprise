@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb436a0beef49b493351afe287150239
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso
+
+REVIEW COMMENT:
+Relógio lindo, perfeito. Entrega super rápida. Parabéns.

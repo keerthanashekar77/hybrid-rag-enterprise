@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d66fe524b24e426e1f20aa7358ef80db
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto veio com defeito.
+
+REVIEW COMMENT:
+Levaria cinco estrelas se o produto não tivesse com defeito.

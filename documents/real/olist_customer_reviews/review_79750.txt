@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6853ae5670c85a2bff0f46a53ab4c966
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de qualidade 
+
+REVIEW COMMENT:
+Relógios Casio são os melhores, principalmente com bateria que duram até 10 anos.

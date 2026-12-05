@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a336de4bbd836a89f9cb2a5b58ed2578
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto de qualidade infe
+
+REVIEW COMMENT:
+Bem comprei esse quadro pela targaryen,e solicitei troca imediatamente,quadro parecido com o do anúncio no entanto apresenta impressão sem qualidade,sem foco imagem trêmula,o material da tela terrível.

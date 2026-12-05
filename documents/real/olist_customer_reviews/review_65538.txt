@@ -1,0 +1,15 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc90e3bb74a1bebc1091534ceb664313
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noite, empresa stark
+
+Recebi essa semana o produto solicitado, em ótimo estado, obrigado.
+
+Atenciosamente
+Jeferson G.

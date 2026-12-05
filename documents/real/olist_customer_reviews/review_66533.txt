@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a73487544d0b9f2ae19eaf22e3c7462
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+atendente as necessidades
+
+REVIEW COMMENT:
+seguro e firme ótimo material, boa pegada

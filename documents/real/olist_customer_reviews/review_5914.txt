@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84580325d236dbdc6585c81d12f5c9ab
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+É de se chatear, você compra a mercadoria, paga o frete e tem que se aventurar para retirar sua mercadoria. Você vai porque precisa do produto porque a vontade é de desistir da compra.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8197dddd8d9e9a9789a8573d6f84d7e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto levara 60 dias 
+
+REVIEW COMMENT:
+Arrependimento de comprar. O produto levara mais de 90 dias para chegar. Desisti da compra... Compra cancelada...

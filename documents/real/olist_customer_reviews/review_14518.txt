@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ae00507ab69f40106a7c87aa6a1531f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+lixeira branca
+
+REVIEW COMMENT:
+A lixeira branca com 1 peça não foi entregue, mas ainda está no prazo - até 28.05.2018.
+O kit de lixeira com 4 peças foi entregue.

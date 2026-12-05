@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f65abc0b3f3401b14505a57fb6113cf1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cor divergente: pedi azul turquesa e veio verde.
+Produto mal feito. Rústico demais.

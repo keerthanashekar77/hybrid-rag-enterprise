@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eaec582d6403b30186964f6df957047e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Estava previsto para que o produto chegasse dia 20/04. Dia 03/04 houve uma "dificuldade na entrega". Enviei e-mail para a empresa e segundo eles, houve um imprevisto dos correios.O produto não chegou

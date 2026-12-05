@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 707efa4c66f0d268d9f106c2d6aa9c90
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de compromisso na e
+
+REVIEW COMMENT:
+Estou insatisfeita com a entrega

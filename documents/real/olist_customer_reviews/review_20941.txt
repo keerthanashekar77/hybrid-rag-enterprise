@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd945884aa64e33bd6c1777facafc0ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não enviado
+
+REVIEW COMMENT:
+Comprei duas unidades do produto só recebi uma. Aguardo o envio ou informações sobre a segunda..

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8eadc965ed4d6b12b39991aeeb09cd63
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cuidade com o clliente.
+
+REVIEW COMMENT:
+Gosrei da pontualidade e gosto muito do cuidado 
+Que a lojas lannister tem com os seus clientes . Obrigada pela atenção.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 224417719168eaea9497efd016f3bd43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei do produto
+
+REVIEW COMMENT:
+Dormir com o aparelho meu dentes sangrou,estão dolorido,não recomendo.

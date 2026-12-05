@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d251b81035d3fd507b708ce3c3cbb5d6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto. Previsão de entrega de 09 dias e na verdade entregaram no dia seguinte da compra, o que gerou uma satisfação muito grande.
+
+Travesseiro superou minhas expectativas, por ter regulagem.

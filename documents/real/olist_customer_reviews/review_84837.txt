@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32510b081654e6d2e96fad5a6525660f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima loja, não comprem
+
+REVIEW COMMENT:
+Simplesmente não entrega o produto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d949d4dcea6ae27ff040b9f9f40fac7a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Dez
+
+REVIEW COMMENT:
+Ótimo, foram muito prestativos !!.

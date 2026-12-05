@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cee13b4c26d8a1508693a49a3859285
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomendo
+
+REVIEW COMMENT:
+o produto não correspondeu as minhas expectativas, comprei um esteto e recebi só o estojo.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b32d875309c45ab9e5217b42c8b9e070
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto inteiro. 
+Apesar de um pouco de atraso na transferência, recebi o produto conforme combinado.

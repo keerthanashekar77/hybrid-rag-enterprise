@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf57d12f25beeb760bd30983c67f21cd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+9
+
+REVIEW COMMENT:
+Nesse valor deveria ser o frete grátis

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0f3bbb3ae2e2d74db5fcd5a0e3c84e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendado
+
+REVIEW COMMENT:
+Para minha cama box conjugado o tamanho foi perfeito e o produto de muita qualidade.

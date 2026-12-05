@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce74c5a481b64dd9d76c6c766d5dc72b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Passou do prazo dado e ainda estou aguardando pela minha mercadoria ...

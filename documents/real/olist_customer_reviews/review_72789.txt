@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa3cc6b1b48c7b730f6c4c43e423c5aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta 1 lustre
+
+REVIEW COMMENT:
+Entregaram só 1 lustre e ficou faltando o outro

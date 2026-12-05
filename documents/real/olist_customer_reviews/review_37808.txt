@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0d9e11d4daffb6828bd2ca9ea78d916
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Não gostei. Muito fina. Não é cara, mas por esse preço compro uma melhor.

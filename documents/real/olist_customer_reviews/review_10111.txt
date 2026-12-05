@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d5edcd8dc3dd4c5a02b9a0d0773b621
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dois técnicos tentaram instalar o produto mas, segundo eles, o aparelho não conecta: "provavelmente trata-se de um defeito". Sendo assim, solicito a solução desse problema. Aguardo resposta!

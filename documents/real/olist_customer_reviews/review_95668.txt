@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 856f18ac2d008bc9a92673a46c6057ce
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue parcialmente, só chegou uma luminária a de cor preta, a outra luminária não foi enviada até o presente momento.

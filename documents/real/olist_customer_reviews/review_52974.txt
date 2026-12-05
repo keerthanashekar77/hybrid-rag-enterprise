@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83a2c8f38977e68d54c3c28a49c6cb99
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo
+
+REVIEW COMMENT:
+Chegou antes do prazo!

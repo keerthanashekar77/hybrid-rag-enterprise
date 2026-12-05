@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b950d21f427aa8164e70c667017b97e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entraga poderia ser menor.
+O prazo foi cumprido.
+O produto veio corretamente .

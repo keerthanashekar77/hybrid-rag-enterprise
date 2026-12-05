@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25b07f3f8652eeb49c6badad653a014b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita com a entrega
+
+REVIEW COMMENT:
+Estou muito satisfeita com o a entrega foi muito antes do esperado não gostei da luz do relógio e um laranja estranho que não clareia nada e outra tive que ver um tutorial de como ajustar a hora

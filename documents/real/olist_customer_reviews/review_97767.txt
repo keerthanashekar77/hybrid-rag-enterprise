@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebdda80942c80aa56b15e26ebf8211ed
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a loja da um prazo , e o produto nao é entregue nele.
+E mesmo com o atraso não fornecem nenhum tipo de informação sobre o atraso

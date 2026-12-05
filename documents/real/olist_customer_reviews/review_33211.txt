@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc36912ce651720c4c3ed389377085fc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na realidade estou viajando mas este final de semana estarei em casa para ver o produto se veio correto.
+Obrigado

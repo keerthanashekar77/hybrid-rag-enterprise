@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b23aeca07ccf41934cc0bbdd0f2cc662
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda maravilhosa amei! 
+
+REVIEW COMMENT:

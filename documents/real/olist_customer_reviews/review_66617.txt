@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c6541ccd245c735762e6dfbeeeef23e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto site é um 
+
+REVIEW COMMENT:
+Produto anunciado era um e chegou outro, na verdade tem dois tipos de foto do produto, achava que era a primeira foto e, não veio manual do produto.

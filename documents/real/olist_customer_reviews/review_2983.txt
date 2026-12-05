@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e14fbb884fb89b4ed687485a902caf75
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi aberto chamado no site ontem dia 22/11, pois o produto recebido é diferente da foto do anuncio.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf42ba647cf1164c3f1f5757b3f0cbd1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O aparelho tem um som na hora da chamada baixo e para desbloquear é um pouco confuso mas do resto é bom

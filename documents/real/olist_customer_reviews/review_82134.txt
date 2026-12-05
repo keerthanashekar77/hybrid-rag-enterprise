@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1d3f67ea81edae5f2975c2adb668b80
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio apenas uma unidade. Porem na nf vieram as duas descritas. Quando vira a segunda unidade?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd7f8a8a67a2c07406735945fc28b4c7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+Como comprei o celular e a capa+ película juntos, o. Ideal era receber tudo junto.

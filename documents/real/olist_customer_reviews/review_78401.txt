@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcc5914e9f71ef930cd32cb26b3563c4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei duas mochilas, a nota fiscal está com dois produtos do que só veio uma mochila.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a46125908fdacca936ce28a0b4835ea
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou muito, nao prestei atenção na hora da compra, pq sempre me entregam em poucos dias.

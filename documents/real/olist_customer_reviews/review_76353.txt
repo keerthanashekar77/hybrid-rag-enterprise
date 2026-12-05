@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0760a852e4e9d89eb77bf631eaaf1c84
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bolo fake
+
+REVIEW COMMENT:
+Gostei do produto, porem fiquei preocupada não chegasse a tempo pois não foi atualizado o status da compra chegou no ultimo dia do prazo.

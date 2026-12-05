@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 031a7dab65c3430d325ad35ab8a95277
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Me entregaram o produto e
+
+REVIEW COMMENT:
+Quero a troca do produto por favor

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdfb5638a80d0fa6ec030a921c695a5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não chegou disse q tava com problema e até agora nada...preciso saber vai chegar ou não... preciso saber..

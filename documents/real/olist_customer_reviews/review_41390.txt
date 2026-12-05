@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7c0573cccba9f9162671f96f5f12e60
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto abaixo da expecta
+
+REVIEW COMMENT:
+Produto muito abaixo da expectativa e veio com o lacre aberto, não gostei e já solicitei a devolução do produto.

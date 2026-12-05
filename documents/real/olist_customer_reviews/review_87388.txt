@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f003b284055ebd824f3f4b259a49045
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Encomenda em atraso
+
+REVIEW COMMENT:
+targaryen não entrega no prazo, total descaso com o cliente!

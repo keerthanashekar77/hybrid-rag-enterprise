@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c75eebf08446545f765d7cfc1ab89342
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lucileudo Firmino sousa 
+
+REVIEW COMMENT:

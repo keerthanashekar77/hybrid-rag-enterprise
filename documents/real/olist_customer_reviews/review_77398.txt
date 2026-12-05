@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edcf1e1eeb52381be9388c90152be52d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pedido entregue
+
+REVIEW COMMENT:
+Recebi em 3 dias muito rápido tudo perfeito parabéns

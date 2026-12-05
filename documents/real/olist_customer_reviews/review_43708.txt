@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a21e3eb07861993fbaae74314b0d224
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Descrição incompleta
+
+REVIEW COMMENT:
+No anúncio não diz o tipo de gás para utilização, e infelizmente o que chegou não é o que eu preciso. Como a compra é por empresa parceira, tu não tem contato com eles. Tenho que devolver.

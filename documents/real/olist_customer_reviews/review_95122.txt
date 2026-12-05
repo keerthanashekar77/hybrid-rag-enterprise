@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a39b459bad02888e07ddf9d3321673c7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio faltando 
+
+REVIEW COMMENT:
+Chegou somente o preto, está faltando o colorido

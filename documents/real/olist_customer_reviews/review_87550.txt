@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4a4383d0ef8c742a8c2c58be61b9722
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Porque utiliza entrega pelos Correios e já tive vários problemas com entregas assim, nesse produto mesmo afirmaram que fizeram uma tentativa e não havia ninguém na residência, 3 adultos no local

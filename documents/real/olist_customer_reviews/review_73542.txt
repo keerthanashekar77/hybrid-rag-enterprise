@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25f9cd6cf05f1ee2caea2bfecc60abdd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo estabelecido e é muito lindo. Serviu muito bem em meu pulso, que é muito fino.Recomendo esse produto sem dúvida. Ótimo para presentear. Fica a dica.

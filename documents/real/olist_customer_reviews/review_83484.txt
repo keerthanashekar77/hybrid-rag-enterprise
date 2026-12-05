@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc839831ba2010861cf9e75ed8f1306f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atendimento Péssimo 
+
+REVIEW COMMENT:
+Primeira e Última vez que compro com essa loja, comprei uma mesa cavalete no dia 02/08/2018 , hoje estamos no dia 24/08/2018 e minha mesa ainda não foi entregue , não consigo contato com a loja

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b69bd58058e7fc58b745d22ad1c62eb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeito.
+
+REVIEW COMMENT:
+Cara não tem nem o que falar, foi impressionante a rapidez na entrega, recomendo a todos.

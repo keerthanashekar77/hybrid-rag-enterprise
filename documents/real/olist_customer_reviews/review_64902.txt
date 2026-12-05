@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 877c56a87d1eefa29773ebc703954287
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+super recomendo americana
+
+REVIEW COMMENT:
+produto muito bom, porem bem pequeno.

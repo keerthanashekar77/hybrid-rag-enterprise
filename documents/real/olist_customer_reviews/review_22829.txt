@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 464903700caac1e06ce732afb660cfe2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi só 1 dos produtos
+
+REVIEW COMMENT:
+Só recebi a cortina.. o rolo nao recebi.. e consta como se tivesse entregado os 2.

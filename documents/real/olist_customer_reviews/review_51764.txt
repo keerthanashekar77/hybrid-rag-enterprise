@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ab4ba2aaa118a756ac6f15764adb2ec
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Avaliação de pedido.
+
+REVIEW COMMENT:
+Comprei um produto e não foi entregue sob alegação de que não havia mais no estoque.
+Em seguida o mesmo produto estava sendo propagado com um valor maior.resultado adquiri aquilo que não era meu plan

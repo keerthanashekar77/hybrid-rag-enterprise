@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ec2bc5de0fe81f5d14adb115df88e36
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não foi entregue em casa .disseram que não tinha ninguém pra receber;só que tinha. Usaram o expediente mais comodo ..entregar todas as encomendas no posto do correio e o cliente se vira pra retirar...

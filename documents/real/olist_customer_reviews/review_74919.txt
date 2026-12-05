@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e87d5b27ba52796b2b5250002426561
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito ruim
+
+REVIEW COMMENT:
+O produto foi entregue em outra cor. 
+Solicitamos rosa e veio preta. 
+Também veio em outro modelo e não conseguimos efetuar a troca pelo site.

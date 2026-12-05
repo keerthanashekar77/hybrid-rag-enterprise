@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13022256b6b5b8535e57b1877c0812ee
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A targaryen entregou bem antes do prazo, O produto ainda não vi mandei entregar na casa de minha mãe.

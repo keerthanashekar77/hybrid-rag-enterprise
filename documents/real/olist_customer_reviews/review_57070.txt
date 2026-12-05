@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 502324e1f5fe134521e73937bfc90320
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito prático de uso e limpeza, forte, bonito. Apenas acho que deveria serem mais afiadas as laminas, pois dependendo do que coloca dentro, acaba ficando algum pedacinho sem moer, mas não é po

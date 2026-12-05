@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6552ae78f1de31bcde1fc2cfcab0d25d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está na transportadora há dias e até hj não foi entregue. Prazo pra entrega dia 07/06. Péssimo nunca aconteceu

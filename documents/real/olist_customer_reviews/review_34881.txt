@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c2a52b8ca498855b567ef1e5577940a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi apenas um produto, sendo que havia encomendado dois.
+Estou no Aguardo pelo outro produto.
+O produto que recebi é de boa qualidade.

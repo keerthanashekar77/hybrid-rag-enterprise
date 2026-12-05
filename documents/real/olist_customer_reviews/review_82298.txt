@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3791546188451960cd4606d482b3658e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi feita corretamente, dentro do prazo estimado, porem o poduto é de baixíssima qualidade. Nao vale a pena!

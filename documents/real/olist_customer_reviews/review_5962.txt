@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b67a30791edcafcda84679f2f08f70ff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lojas lannister é a melh
+
+REVIEW COMMENT:

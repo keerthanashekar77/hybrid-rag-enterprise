@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4472eca3b65b1dca5e0d59c0e4e0c6bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi notificação dos Correios que o objeto foi roubado na tentativa de entrega solicitei o cancelamento

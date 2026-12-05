@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d81c04e1888cf43b0ec0f83b5efe746
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o pedido dia 27/03, e constava que previsão para a chegada do produto era até 16/04. E, até agora, nada. Parece que está um jogo de joga e empurra.

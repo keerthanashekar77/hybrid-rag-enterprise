@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6196dcf85530e6e2d9eb1b65d0d8e55
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+excelente joja
+
+REVIEW COMMENT:
+já compro na loja já a muito tempo, eu recomendo!

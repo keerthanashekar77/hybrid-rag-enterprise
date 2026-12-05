@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a91c3d9045c21f1f101bfc28c30fbef6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei!
+
+REVIEW COMMENT:
+Muito lindo! Nota 10.

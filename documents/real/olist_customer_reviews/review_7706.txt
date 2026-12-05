@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8420b0f7022cf4d4ec5eec76ce180669
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cortina sala
+
+REVIEW COMMENT:
+Apenas uma reclamação, paguei o frete para receber na minha residência, e o produto foi entregue nos correios, agora quem vai me ressarcir com o valor que gastei para ir até o correio??????

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb7688c98b85305cf636fb26b2804186
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Atraso
+
+REVIEW COMMENT:
+Produto não chegou no prazo

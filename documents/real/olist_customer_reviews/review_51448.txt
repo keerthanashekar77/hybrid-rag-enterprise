@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eaa862b99d06a963cff6699021d83f09
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Sobre o fundo do relogio 
+
+REVIEW COMMENT:
+O relogio em si é bom mas, esperava q tivesse os ponteiros no fundo em vez de um adesivo mas ta bom.

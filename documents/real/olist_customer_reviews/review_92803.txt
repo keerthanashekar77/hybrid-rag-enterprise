@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c57efb710fa0df4433b44a5c39e4b6e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora dms
+
+REVIEW COMMENT:
+Ainda espero o produto...

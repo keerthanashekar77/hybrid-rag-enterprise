@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8092da256aefda13b330290d2ca86521
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega ok
+
+REVIEW COMMENT:
+Entregue bem antes da data!!

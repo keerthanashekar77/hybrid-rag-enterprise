@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca4ba0b98a93b132627b97a29c658637
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssima 
+
+REVIEW COMMENT:
+Um absurdo!Sempre comprei no site das lannister...nunca tive problema,mais essa última compra está fazendo vergonha...apesar de dar um prazo enorme para entrega q foi quase dois meses ainda não chega

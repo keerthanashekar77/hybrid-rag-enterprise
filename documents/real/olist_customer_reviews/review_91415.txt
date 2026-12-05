@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9374b5aa4433ce60115973a1ef0b1541
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa Compra. Recomendado
+
+REVIEW COMMENT:
+Recebi o produto adequado, antes do prazo previsto.

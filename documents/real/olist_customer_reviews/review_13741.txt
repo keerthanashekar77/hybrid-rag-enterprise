@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdc386da6334df2a3ed8c51f0fe77c16
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto comp
+
+REVIEW COMMENT:
+Não recebi o produto comprado completo. Comprei dois pendentes, mas só entregaram um.
+Como faço para receber o restante?

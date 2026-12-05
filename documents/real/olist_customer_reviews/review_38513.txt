@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55d273b56003b6897fad01895ef4f482
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+No geral eu gostei, porem o produto não veio exatamente na cor que aparece no site e ele veio enrolado em plástico bolha sem caixa própria do Relório

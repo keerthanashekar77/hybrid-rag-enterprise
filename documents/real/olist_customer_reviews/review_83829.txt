@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba410d3716d84da98d4c313d16b13bf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não se parece sem um pouco com o da foto mas pra evitar aborrecimento resolvi ficar com esse mesmo

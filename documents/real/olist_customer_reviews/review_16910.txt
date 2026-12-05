@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e66c28c44f4a12382611f0de3e522478
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Serviço de amador
+
+REVIEW COMMENT:
+O produto foi entregue sem estar na embalagem adequada, o que danificou o produto.

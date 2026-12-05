@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a47d9d942ab28a004f583312932bca8e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto foi entregue com defeito com a pulseira cortada .... mas não consigo contato adequado, não tenho retorno

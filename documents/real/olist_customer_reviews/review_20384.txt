@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da7843573e4914d76380f7f0a86995a3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tapete bem bonito, com acabamento bem feito. Não é exatamente um capacho, mas vale a compra!

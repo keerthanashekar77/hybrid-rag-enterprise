@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb505678409e79b0864083b3a24d48f5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Houve atraso na entrega e o produto veio sem o manual e sem o pino de proteção contra água.

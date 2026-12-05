@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 897b4da63b6edde1a33a9fb7caf1dd10
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima compra 
+
+REVIEW COMMENT:
+Bom dia 
+Gosto de comprar pelas lannister mais desta vez fiz a escolhar errada, acho que quando escolher os parceiros eles tem que cumprir o que anuncia.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cbec458163d85abfb23e8838fd9196e6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom produto
+
+REVIEW COMMENT:
+Panelas dentro da qualidade esperada....muito boa!

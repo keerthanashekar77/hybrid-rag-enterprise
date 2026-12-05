@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e4064c4b1df562463ea9a75839db134
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega dentro do prazo .
+
+REVIEW COMMENT:
+Quanto a entrega , tudo bem . Mas o perfume não gostei , muito fraco. Fragrância muito diferente das opiniões que li na internet .

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 260d235e25b0be20b5688b8a76ae2f09
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não estou satisfeita com o produto pedi um e veio outro.
+Comprei o produto com alça e veio uma capa.

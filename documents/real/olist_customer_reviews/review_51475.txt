@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 567b8d2e08305bf8754eb7f1a3ad7351
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Site seguro,eu recomendo para os colegas que realmente estejam interessado em fazer a sua compra neste site.

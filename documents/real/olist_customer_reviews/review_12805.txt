@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1527028c6f0d2ca7a42e5337dc2762e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Caixa transportada parc c
+
+REVIEW COMMENT:

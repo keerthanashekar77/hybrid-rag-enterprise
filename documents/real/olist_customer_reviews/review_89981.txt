@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9beb5e7d5f3259ffe94f61e9766cd478
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto pelo preço 
+Mas poderia melhorar a parte removível que não encaixa bem
+O resto ok

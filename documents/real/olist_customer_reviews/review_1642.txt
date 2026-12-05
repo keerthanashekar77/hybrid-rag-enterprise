@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c73a56b991707be0c940896c7b7dd98c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Hoje no mercado encontramos roteador de baixa potência. E este aparelho é muito bom e potente

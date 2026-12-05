@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71d7141d917163379d3bd485bb9a4265
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado 
+
+REVIEW COMMENT:
+Comprei um tapete marrom redondo recebi um azul retangular, produto de boa qualidade porém errado

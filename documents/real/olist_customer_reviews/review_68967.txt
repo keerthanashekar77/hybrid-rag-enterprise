@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55c5b6e322eed3fe3dbbd82da9906019
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Enviou antes do prazo, sem defeitos, com todas as peças, recomendo!!

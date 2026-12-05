@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1879b2219f6eeb88592378483e06c702
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Espero que me envie meu pedido o mais rápido possível para que eu possa avaliar o trabalho de vocês

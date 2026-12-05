@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28d54ed8d82e889932eed0c294c88a6d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capa veio errada. Um tamanho maior que o telefone, e não encaixou com o buraco onde fica a câmera.

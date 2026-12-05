@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a87e931eec5702ceb837f15fdcf39684
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi as cadeiras
+
+REVIEW COMMENT:
+Assim que receber posso avaliar

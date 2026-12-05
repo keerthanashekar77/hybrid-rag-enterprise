@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88596e84592cd67e51c4727732dddde0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de respeito
+
+REVIEW COMMENT:
+Até agora não recebi meu produto e nem os correios receberam para fazerem a entrega, uma vergonha que está me trazendo muitos trastornos.

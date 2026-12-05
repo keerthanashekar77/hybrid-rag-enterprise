@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c2989919c369ef67197ecb7a2e4c4ba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Seria melhor se o prazo não fosse tão longo. Mas chegou antes da data prevista!

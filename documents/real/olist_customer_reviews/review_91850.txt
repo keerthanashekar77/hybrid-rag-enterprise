@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 657453140a74ec1d5771142a82e09fec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Torneira maravilhosa
+
+REVIEW COMMENT:
+O produto chegou antes do prazo, de muito boa qualidade, de fácil colocação, O filtro não possui gosto forte. A torneira possui dois modos de jatos, chuveiro e continuo, além de ser articulada. Ótima!

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 793d395a896de12a846ed4f345bce550
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei um produto para ser entregue por essa loja
+e ainda não recebi
+pois assim já se passou a data de entrega

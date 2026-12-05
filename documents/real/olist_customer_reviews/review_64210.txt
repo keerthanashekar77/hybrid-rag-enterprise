@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b35945f2f7f01113c25e3029adafc413
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou um produto
+
+REVIEW COMMENT:
+Faltou o picolitano de cromo no pedido. Na caixa só veio o Whey Protein

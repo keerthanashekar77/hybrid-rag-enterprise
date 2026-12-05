@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f58be0e75ed0e5862bd6dbf261a8b05
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+O produto esta retornando para que seja trocado na versão de grau positivo.,+ 4,50 e +3,00

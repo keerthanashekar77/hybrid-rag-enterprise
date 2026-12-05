@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecf079f16ac07328e5153aa201fbbb1e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo ! 
+
+REVIEW COMMENT:
+O relógio é lindo gostei muito. Em relação a embalagem veio muito bem protegido.

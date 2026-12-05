@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64d6282bba1a1c015acbdcacca391253
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Único problema foi no ato da entrega onde o produto chegou no destino é voltou ao remetente por falta de comunicação.

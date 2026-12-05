@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce6d150fb29ada17d2082f4847107665
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Como sugestão deveria constar mais especificação do produto.
+Deveria conter juntamente co o produto o manual de instalação.

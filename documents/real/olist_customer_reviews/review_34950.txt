@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d46c95c090a478e52c89008e729bea2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+TOP
+
+REVIEW COMMENT:
+Muito boa, reforçado cabo de aço, chave tetra, comprei para prender minha magrela, recomendo

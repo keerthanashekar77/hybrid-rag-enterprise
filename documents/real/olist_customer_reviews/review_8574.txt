@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e406f3cf4b3e23077d22eb4346d6471c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Parabéns 
+
+REVIEW COMMENT:
+Só achei a bíblia um pouco cara pelo tamanho

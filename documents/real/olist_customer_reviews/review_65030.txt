@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 538d5b9c472ee5e0f766651adc2e016d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O acabamento deixa a desejar. Tintura com vários pontos estourados. Metal muito fino.

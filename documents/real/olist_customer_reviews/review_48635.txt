@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ab17daedbb4312627c61c38d20dac10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Produtos entregues conforme a solicitação e exatamente iguais à proposta oferecida no site. Entrega no prazo e o produto veio embalado sem danos pelo transporte. Sem contar que as malas são lindas.

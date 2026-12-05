@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09a5c8d751662bfb96c5a3307619cb36
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+Somente 1 dos produtos foi entregue (a corda)
+Não recebi o palmar.

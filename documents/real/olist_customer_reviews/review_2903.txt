@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f210038c217da04d2d88a6a59614f6a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega muito rápida
+
+REVIEW COMMENT:
+Ainda não utilizei o produto então não posso opinar sobre o mesmo. Contudo recomendo a loja, recebi o produto de forma extremamente rápida.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7eee54ba457fae7999f42b79f623fd66
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção 
+
+REVIEW COMMENT:
+Compra em 29/04/18. Previsão de entrega em 18/05/18, o que já era um prazo excessivo para uma simples entrega de SP para BH (lembrando que o produto era apresentado como disponível). E até hoje nada.

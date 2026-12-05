@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e743287a2def21228e3becf7e66f6fef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar dos Correios terem entrado de greve o produto foi entregue em tempo hábil dentro do prazo.

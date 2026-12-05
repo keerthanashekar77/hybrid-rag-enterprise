@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e57a0a9be49f002ca81bd94ec9b7021
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Chegou antes do prazo e ainda não pude utilizar todos os cabos, mas já usei o da bmw e funcionou certinho

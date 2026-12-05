@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb75cce6a888911baa94b70ed54fd7be
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tratamento VIP!
+
+REVIEW COMMENT:
+Chegou no prazo certinho
+Eu recomendari simm,produto perfeito

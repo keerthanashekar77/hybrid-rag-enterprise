@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0707e2f91c707859b79e711d852150c8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendo a loja Vitrine dos importados, não tinha o produto que comprei, entraram em contato avisando pra mandar outro similar. Fiz outra compra direto no site da loja e aconteceu a mesma coisa.

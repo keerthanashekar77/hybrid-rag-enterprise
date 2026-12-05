@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c7337cab00bdcc8c9aaa8b1c2671a85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo produto e rapidez 
+
+REVIEW COMMENT:
+Comprei o produto dia 15/05...Dia 21/05 Já recebi....qualidade e rapidez...top

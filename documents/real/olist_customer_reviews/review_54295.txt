@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ed48d726a289639aa011e94ad6dcf87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pelicula
+
+REVIEW COMMENT:
+Parabéns chegou bem antes do prazo eu recomendo nota 10

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e86dc64373eaaf9fc1d9d58bfce38f2f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com avaria
+
+REVIEW COMMENT:
+Comprei 2 unidades do produto, veio avariado visto que a embalagem é muito fraca, sendo que veio com dois buracos no fundo da panela, devido a pressão que dog colocado em cima dele.

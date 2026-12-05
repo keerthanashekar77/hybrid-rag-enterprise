@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3e50ea4c86a1cfb30aa36e3e388d021
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO FALTANDO PEÇAS. 
+
+REVIEW COMMENT:
+Gostaria de receber o produto completo, muito ruim vc ficar com um produto incompleto. 
+Gostaria de um resposta.

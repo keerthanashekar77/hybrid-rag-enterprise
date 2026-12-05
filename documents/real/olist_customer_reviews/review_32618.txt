@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0c6b466f1a099c343926b4a538a887e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria não foi entregue até o momento sendo que o prazo previsto era 25/10. 
+Acompanhamento do pedido muito ruim.
+Após a compra aprovada está aparecendo produto indisponível.

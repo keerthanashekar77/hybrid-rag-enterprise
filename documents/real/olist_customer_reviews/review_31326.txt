@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ba38eb02a4a3e3b991c454cff9c9f39
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Impressora não reconhece
+
+REVIEW COMMENT:
+Então a minha HP DeskJet Ink Advantage 2676 não imprimi com esses cartuchos, ela imprime a página de teste mas depois disso ela bloqueia, por isso decidi solicitar devolver o produto

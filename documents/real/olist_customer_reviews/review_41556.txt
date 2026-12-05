@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6249cf2ec8f9ed63814e33eef1536bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+Só compro eletrônicos e eletros no stark , nunca tive problemas, as ofertas são feitas com clareza .

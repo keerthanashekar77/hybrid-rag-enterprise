@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8624511aa767a83ed91a47c158320964
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Informação\preocupada
+
+REVIEW COMMENT:
+Minha avaliação ta sendo esta pq aqui aparece q recebi o produto e ainda não chegou em casa.Por favor, queria saber o q está acontecendo ???
+Atenciosamente, 
+Juliana

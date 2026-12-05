@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d22a4e7760c64525433b46cd0cefe47
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto.
+
+REVIEW COMMENT:
+Uma vergonha comprar um produto e não o receber.

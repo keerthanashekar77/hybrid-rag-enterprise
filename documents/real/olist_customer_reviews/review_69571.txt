@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f5c5719818df4d83050dd5174ca0288
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi tudo bom, só os correios que entraram em uma greve que atrasou a entrega, nada mais, não foi culpa da loja.

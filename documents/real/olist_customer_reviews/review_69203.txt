@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46162b40be0f9a769ab382cfac1d9a20
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A qualidade foi um pouca abaixo do esperado, mas como é compra via internet, estou satisfeito

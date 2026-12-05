@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 869eb48662057e0341d47dae5334b693
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está em anúncio no site, mas a previsão de entrega é muito demorada.
+E chegando a data de entrega o produto não é entregado.
+Absurdo.

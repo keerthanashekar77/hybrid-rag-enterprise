@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c88dcb67671acd5a7aeef76f77cc16f5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Jogo de cama
+
+REVIEW COMMENT:
+Excelente produto. Recomendo a todos

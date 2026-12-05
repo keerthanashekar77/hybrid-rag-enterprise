@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ba5747e5730389e76a7d30694beeff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto ruim
+
+REVIEW COMMENT:
+Eletrobomba não encaixou corretamente na minha máquina 
+
+Obs: gostaria de devolver

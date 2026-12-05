@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4810ed84accc83eb4ecab078f19a3dff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto quebrado
+
+REVIEW COMMENT:
+Estou tentando entrar em contato com vcs, mas pelo site não está dando. A vela veio quebrada, com o carvão saindo pra fora. Solicito a troca do mesmo. O produto chegou antes mesmo do prazo. Obrigada

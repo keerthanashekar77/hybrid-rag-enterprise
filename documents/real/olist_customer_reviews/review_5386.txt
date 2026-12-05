@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4726e333b8605a51b03b823f5021f3d1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Chegou quebrada!
+
+REVIEW COMMENT:
+Chegou quebrada pois a embalagem era péssima

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5dbdb8a54c3c54da706c4b123ea075bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+O produto é excelente
+
+REVIEW COMMENT:
+Recomendo a compra desse produto, meia segunda pele.

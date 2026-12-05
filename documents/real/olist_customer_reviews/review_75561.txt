@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8da21fa53a570d0624c7a5d0c14c617a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não estou satifeita.
+Realizei a compra no dia 07 de junho e até o Momento não recebi o produto.
+Quero cancelar a compra

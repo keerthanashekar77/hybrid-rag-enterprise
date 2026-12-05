@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 718657cc80e6e1cd6bb1277c4ced4eab
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+ENTREGA INCOMPLETA
+
+REVIEW COMMENT:
+Recebi uma unidade somente até agora a Colcha Giovana, falta a Colcha Beatriz.

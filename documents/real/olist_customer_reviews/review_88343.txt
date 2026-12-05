@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f330860e4cc30640994fc5d022b00934
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Descaso
+
+REVIEW COMMENT:
+Comprei, solicitei informações e não recebi. Cancelei a compra duas vezes e até hoje não tive nenhuma resposta. Vou pagar e não levar. Lamentável.

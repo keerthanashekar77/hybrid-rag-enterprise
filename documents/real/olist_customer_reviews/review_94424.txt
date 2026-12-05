@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d9f1e084075088c799d8294e1d7de68
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram produto differente. Quero recever de volta o dinheiro ou o produto conforme meu pedido.

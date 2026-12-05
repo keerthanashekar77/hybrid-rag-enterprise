@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a5fdd1338ab8d42e2bdfb83dbb7b9c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Chegou o mais rápido que esperava e o produto de qualidade. Achei muito fofo a mensagem para o entregador. Parabens

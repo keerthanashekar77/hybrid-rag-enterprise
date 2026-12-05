@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 146ee0d0528dc62bebbd50fe53f2ec43
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Acessórios Sony Xperia XA
+
+REVIEW COMMENT:
+O pedido chegou dentro do prazo, a capinha é perfeita, corresponde ao modelo XA1, SONY XPERIA, mas infelizmente a película não corresponde ao modelo. Ficou pequena

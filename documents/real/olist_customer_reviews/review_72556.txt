@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 189f4fd5230d4cb9093778f1fe5545dd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+entrega no prazo e
+
+REVIEW COMMENT:
+entrega no prazo e gostei muito do produto

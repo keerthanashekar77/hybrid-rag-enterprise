@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b9a1d812c91401093d659b221e17971
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+qualidade
+
+REVIEW COMMENT:
+A qualidade da tinta não é boa, A cor laranja, por exemplo, saiu marrom. Não gostei

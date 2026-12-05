@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43d5113f8c14cc2c72b763c801f47ac6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Everaldo
+
+REVIEW COMMENT:
+Produto Bom e Bonito, mas na descrição do produto na compra era 100% Algodão e veio 80% Algodão e 20% Poliéster, única coisa a reclamar me senti um pouco enganado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 018cb6a10649393055c272ba2984e8bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega dentro do praxp
+
+REVIEW COMMENT:
+Produto muito bom. Preço realmente bom em relação a execelente qualidade do produto.

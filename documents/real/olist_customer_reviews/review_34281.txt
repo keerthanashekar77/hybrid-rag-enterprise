@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f6d8ee78537f5977e5b70a12761403b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A atendente do baratheon, por telefone, nos informou durante a compra que o kit seria com 5 refis.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73a701180eb8c7933d23e211f735302b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto pirata
+
+REVIEW COMMENT:
+O produto não veio correto pois é pirata e não estava descrito isso na descrição do produto. Estou entrando em contato para trocar pelo original que deveria ser enviado

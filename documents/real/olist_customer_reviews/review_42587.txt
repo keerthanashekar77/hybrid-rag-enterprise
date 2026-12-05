@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3aebf099badf8a95a8c1831fc2373eda
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Os parceiros da Americana estão de parabéns...prazo de entrega e tudo muito bem embalado

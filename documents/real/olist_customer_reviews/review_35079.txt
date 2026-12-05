@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec5865f7945e691793bc68e066c837fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+UMA ÓTIMA AQUISIÇÃO!
+
+REVIEW COMMENT:
+Ótimo produto, tamanho bom, maior do que imaginei. Compraria de novo.

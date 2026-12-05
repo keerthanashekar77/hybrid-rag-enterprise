@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e8ea8fda49ecffe10111ac1d475ff47
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto e tempo de entrega, apenas uma ressalva que o saco do Correio estava com rasgo.

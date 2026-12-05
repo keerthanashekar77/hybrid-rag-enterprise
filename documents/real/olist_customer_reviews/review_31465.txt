@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38f774e2c34f2f57819fda4fe0de9d56
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SURPREENDEU
+
+REVIEW COMMENT:
+Entrega muito antes do prometido, por isso comprar aqui é surpreender o cliente.

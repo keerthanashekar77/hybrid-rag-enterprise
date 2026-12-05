@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca3462ab47c1f63763b386ff9376cc1a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+bom produto achei um pouco fina a toalha. Falta na hora da compra a marca do fabricante

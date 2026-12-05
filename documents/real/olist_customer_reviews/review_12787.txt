@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad40bc353ed6f8f975faf818439c7de1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima aparência
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a006aaefd88b5bb6c7ddcecc74916db3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez
+
+REVIEW COMMENT:
+Só faltou o outro que foi comprado junto

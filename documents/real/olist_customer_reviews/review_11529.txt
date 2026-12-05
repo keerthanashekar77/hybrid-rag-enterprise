@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b915355d5d44aa71d50cf04caeb78a53
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+atrazado
+
+REVIEW COMMENT:
+não recebi ainda

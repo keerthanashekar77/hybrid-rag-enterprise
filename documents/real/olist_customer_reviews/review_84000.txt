@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84d73646bd06c266e75c700a81865efa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+uma empresa muito comprometida com os clientes , agradeço por tudo e até a próximo pedido

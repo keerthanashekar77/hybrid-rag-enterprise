@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07320b1c77905dc3d2e11126b143221e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo programado, muito bem embalado e na primeira semana de uso já pude perceber os primeiros resultados, estou muito satisfeito.

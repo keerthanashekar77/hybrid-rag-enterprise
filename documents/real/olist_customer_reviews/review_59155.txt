@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f6c56738e9a7a30c78b735a231d3f56
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega Parcial
+
+REVIEW COMMENT:
+Recebei apenas um dos dois produtos. o Rolo de liberação miofascial não foi entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64958ed60e12bac04474ff739271a3b3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo, mas frete caro
+
+REVIEW COMMENT:
+Recomendo, mas frete é caro.

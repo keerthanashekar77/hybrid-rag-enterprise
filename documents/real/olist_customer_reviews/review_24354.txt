@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c23a7464f6fbc39be8e3a13b9966c54
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima 
+
+REVIEW COMMENT:
+Poderiam treceirizar as entregas, porque meu pedido foi pelos correios . Não sei já estão. Obrigada.

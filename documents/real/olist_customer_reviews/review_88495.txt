@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 022d4b171a04520ca2113a48b6b61380
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade
+
+REVIEW COMMENT:
+A pintura da placa é de péssima qualidade. Após manuseio para instalação, as bordas começaram a descascar. A impressão é borrada, sem nitidez, não corresponde à foto de apresentação. Não recomendo.

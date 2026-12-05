@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8505d7267ce3f58c129ffa8468cebf21
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda aguardo o produto. Após recebimento ou posição da empresa poderia recomendar ou modificar avaliação.

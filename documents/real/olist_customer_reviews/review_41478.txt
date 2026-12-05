@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de658852c7c4ebef68f148bdd87fbf41
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido não foi entregue
+De São Paulo SP foi para em Belém PA e nunca chegou aqui

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 989b311c6f1b2dc47aeec072786f1757
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo a compra
+
+REVIEW COMMENT:
+A película é menor que a tela do celular. Mas a capinha é muito boa.

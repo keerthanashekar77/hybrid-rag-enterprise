@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87505fcc62d2679d048529cf9fcb6ca1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto faltando
+
+REVIEW COMMENT:
+Comprei duas formas para gelo e recebi apenas uma.

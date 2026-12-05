@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8298521946fcd8c9f8b984aad6176694
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+uma ótima loja, só que depois de ter efetuado a compra que fui informado que não havia mais produto em estoque.

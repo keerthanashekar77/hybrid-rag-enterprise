@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e137acc00a73478b179ca50de0176bbb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda estou esperando
+
+REVIEW COMMENT:
+Preciso da cadeira, comprei e já faz mais de um mês nada da entrega!!!

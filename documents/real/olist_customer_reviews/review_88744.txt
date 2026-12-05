@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 070a62ae87136bfbe6ef6d0e2883cda5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tenho um produto comprado nos EUA, vou verificar se a qualidade é a mesma.

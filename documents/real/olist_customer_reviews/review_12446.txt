@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a36ab298e151e229a2d1cb6bb0e5839a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 unidades, recebi apenas 1. Gostaria que entrassem em contato comigo.

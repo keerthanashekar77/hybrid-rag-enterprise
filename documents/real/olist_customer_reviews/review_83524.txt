@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc0e690ee61ed479d110f301bd4e6b5a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto ainda não chegou, e não tenho nenhuma informação a respeito do mesmo. Total descaso!
+Na rastreabilidade aparece apenas "dificuldades na entrega", sem dar nenhum prazo...

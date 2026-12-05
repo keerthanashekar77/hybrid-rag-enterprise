@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61b1a17bdd024a92f00d79097599f221
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+avaliação de recebimento 
+
+REVIEW COMMENT:
+O teclado sem fio veio com peça faltando o que impossibilita a conectividade com o PC e o mouse veio sujo, amarelado, com aspecto de usado. Solicitei a devolução com emissão de voucher de crédito.

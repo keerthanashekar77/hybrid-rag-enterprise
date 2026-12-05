@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b1c4067e1c0f598ff2ac836df756f66
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo 
+
+REVIEW COMMENT:
+Mesmo com a greve dos caminhoneiros entregaram dentro do prazo. Comprei no segundo dia de greve.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc7b37be243e081241f0929776e0ff3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ate agora nao revebi o produto.
+Espero que ao menos a pontuação tenha sido feita de acordo com a promoção.

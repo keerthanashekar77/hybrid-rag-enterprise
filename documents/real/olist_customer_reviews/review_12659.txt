@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12464d1f4f0401e086966a5333ae812a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nota Fiscal 
+
+REVIEW COMMENT:
+O produto é bom porém a nota fiscal veio com o nome da pessoa que recebeu sendo que o pedido foi feito em meu cpf. Caso precise trocar ou fazer alguma coisa não vou poder porque está em outro nome

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6586e869984a35a55b2a67b4b494f8e5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produtos mto bom!Apesar do medidor nao vim de acordo com o pedido!era pra ser com 2medidas e veio só com uma! Mas esta tdo certo!

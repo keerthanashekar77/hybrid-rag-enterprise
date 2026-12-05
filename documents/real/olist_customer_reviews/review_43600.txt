@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbe8fba9c7020282d2cf4a214f28a256
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Chatice!
+
+REVIEW COMMENT:
+Coisa mais chata isso de ficar perguntando a gente como foi a compra. Faz a sua obrigação e ponto final!

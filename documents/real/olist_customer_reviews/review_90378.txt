@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e558bf8bb8fddae947c5ab3a53b8ff64
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não tirei o produto da caixa, por estar fora da residência, então ainda não posso avaliar.
+Quanto à entrega, foi feita bem antes do prazo estipulado.

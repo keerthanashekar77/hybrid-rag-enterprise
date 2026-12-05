@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 146bde81f92815f59ed9c7d44d8335cd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+sei que isso é culpa do correios q é uma porcaria estatal do Brasil mas é a unica reclamação quanto ao produto tudo ok

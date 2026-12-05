@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a379a199737c91a626e5d746f9ca6b51
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Comprei 2 tapetes e so recebi um. Já reclamei e não tive resposta.

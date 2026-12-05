@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1b1f1599820d6e5bfa1f1d74236bfcf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meio demorado mas dented do prazo, ou seja prazo longo... Mas veio TD certinho

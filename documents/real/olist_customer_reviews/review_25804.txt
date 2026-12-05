@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e838452caf63df94d1fc9a3253734414
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+RUIM
+
+REVIEW COMMENT:
+Não recebemos as notas dos produtos, como isso é possivel, é gravíssimo transporte sem nota fiscal, o cliente fica sem garantias, no site do stark não é possível imprimir, preciso das notas.

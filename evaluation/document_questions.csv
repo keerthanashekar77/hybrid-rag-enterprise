@@ -1,0 +1,8 @@
+question,expected_document
+What discount is available for orders above $100?,discount_policy.txt
+How long does a customer have to return a product?,return_policy.txt
+Who approves discounts above 20%?,discount_policy.txt
+What should employees do if they discover a data leak?,employee_policy.txt
+How should customer complaints be classified?,customer_service_policy.txt
+How should managers evaluate inventory decisions?,company_guidelines.txt
+What do customers say about product quality?,Olist customer reviews

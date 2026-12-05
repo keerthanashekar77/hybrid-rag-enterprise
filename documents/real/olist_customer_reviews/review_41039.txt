@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f785d080775c235e41c1bd3326841a93
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+problema
+
+REVIEW COMMENT:
+porém não funcionou, quando ligou na tomada esquentou e não funcionou mais.

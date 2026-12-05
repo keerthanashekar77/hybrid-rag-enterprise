@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 152a293b457051eb0d7673c27bba44c7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre comprei na América e estou bem satisfeito com os serviços prestados, entrega antes do prazo , e sem nenhum defeito

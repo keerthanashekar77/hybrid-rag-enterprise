@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0987363c91de454d42d084b84a691f99
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Relógio falso
+
+REVIEW COMMENT:
+Relógio falso, me admiro com uma loja grande como as lannister permitir terceiros a vender produtos falsos

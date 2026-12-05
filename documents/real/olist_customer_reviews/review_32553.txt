@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e4b96fef250adf4067371705b2289e3c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi registrado como entregue no dia 23.08 e até o presente ainda não recebi. Resido em condomínio residencial com portaria 24 horas. Solicito providências. Grato.

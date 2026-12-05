@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d2a68ca0ac61329c56e0b74695b04b4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Material do produto muito inferior do que é exposto no site. Não é o que eu esperava. Sem acabamento também.

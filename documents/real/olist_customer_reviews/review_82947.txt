@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc5940447e1729d88293fb999ad3c2da
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Adaptador de 12 v p/ 110v
+
+REVIEW COMMENT:
+Comprei o adaptador, porém muito fraquinho, não serviu para mini compressor. Achei que deveria vir com mais especificação. Mas voltarei comprar na loja, perguntando antes sobre o produto com o vendedo

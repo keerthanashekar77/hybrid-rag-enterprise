@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c45c33d2f9cb8ff8b1c86cc28c11c30
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+consta que meu pedido foi entregue mas nao chegou ha possibilidade de informar assinatura de quem recebeu no local???

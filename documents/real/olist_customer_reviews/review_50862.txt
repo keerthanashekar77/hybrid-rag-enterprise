@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9f046249ca6beb35e2d00f2eecece56
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+RAPIDEZ
+
+REVIEW COMMENT:
+Foi a primeira vez que adquiri um produto da baratheon e estou muito feliz pela mercadoria ter chego com RAPIDEZ, pois, como moro na região norte (RR) temos muita dificuldade quanto ao prazo de entrega

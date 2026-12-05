@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7fd4b0e047195ca197c3660772a8d8c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja me avisou quase no final do prazo que o produt comprado não estava disponível e não seria entregue.

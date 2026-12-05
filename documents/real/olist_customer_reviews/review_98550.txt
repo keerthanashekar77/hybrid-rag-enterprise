@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cc3c6f1d89338c78360e079513f99d2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Apesar do produto estar ok, a caixa estava amaçado e houve um pouco de vazamento de tinta.
+Acho que faltou uma etiqueta de frágil.
+De resto tudo ok.

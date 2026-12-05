@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04e00ba23c33890eaee39b02e8185cc2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+pena que so pode uma cor
+
+REVIEW COMMENT:

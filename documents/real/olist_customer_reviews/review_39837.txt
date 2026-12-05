@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97291e812341c4a06c5614415aa9354a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Quase ótimo 
+
+REVIEW COMMENT:
+Estou tirando onda com os amigos, só acho que o suporte de gelo poderia ser de alumínio.

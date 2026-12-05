@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6f243cc1d05e11375858c88a032ac32
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto condizente com foto e descrição, bem embalado e entrega dentro do prazo.
+Uma observação importante é que o rastreamento do pedido estava desatualizado quando recebemos o produto.

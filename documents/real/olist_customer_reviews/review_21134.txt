@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c246fd65fbfdfd5eaf13ee936827a1d8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acabei de receber os dois cartuchos(preto e colorido), porém ainda nao testei

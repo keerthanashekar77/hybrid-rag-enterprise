@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f04bfdbef5359607d39e66fccc9cc0de
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+targaryen não entregou os produtos completos. No dois itens comprados veio faltando unidades.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b9e3d73bc7731420bb3f45c2cec9ed7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto errado, encomendei no tamanho 2,00x2,50 e recebi 1,50x2,00.

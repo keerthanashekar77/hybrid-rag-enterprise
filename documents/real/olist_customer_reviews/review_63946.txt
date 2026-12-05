@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a190028f649b28fd7a98cee4d7e947c8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+faltou mais cuidado com a caixa e o produto veio avariado, nada preocupante, mas mesmo assim é um defeito.

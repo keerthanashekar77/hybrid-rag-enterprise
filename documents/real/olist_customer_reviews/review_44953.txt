@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 610120ba77a1814ffebf401a2f2b4bae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega não foi residênci
+
+REVIEW COMMENT:
+A compra não foi entregue na minha residência,tive que ir nos correios buscar, vocês poderiam informar se entregam ou não né..Estou com uma outra compra que até agora não chegou,já até passou da data.

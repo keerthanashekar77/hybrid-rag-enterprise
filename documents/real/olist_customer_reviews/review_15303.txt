@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 782e3d360043ba18b527832597a53543
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando peça
+
+REVIEW COMMENT:
+Só recebi uma manta. Espero receber a outra.

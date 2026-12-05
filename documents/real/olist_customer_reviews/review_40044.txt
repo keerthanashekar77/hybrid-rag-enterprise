@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b71ec8ef75f62e3cebce5c907d0919f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto defeituoso 
+
+REVIEW COMMENT:
+Quando fiz a compra, solicitei o cancelamento pq comprei o produto errado, mas mesmo assim foi entregue.
+Resolvi então ficar com ele mesmo assim, MAS NÃO FUNCIONA

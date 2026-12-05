@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2408c82f4d0bc3152844a50802d332e3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+casa de cachorro e gato
+
+REVIEW COMMENT:
+Muito bom o produto e a entre!

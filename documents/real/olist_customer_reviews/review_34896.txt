@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e01278f6cf7cd9f094f320a1d2a8e5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto tem forro em EVA quando tirei a etiqueta o tapete rasgou! Qualidade péssimo! Em relação a aparência, é bonito! Mas isso não basta!

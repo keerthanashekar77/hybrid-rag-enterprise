@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb4d41fc71d5a2350b182caae19fbd37
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto original
+
+REVIEW COMMENT:
+Produto com etiqueta de autenticidade.

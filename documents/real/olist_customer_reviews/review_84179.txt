@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b34f86c59a76bef28aa32825ab4370f6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo correto e a contento
+
+REVIEW COMMENT:
+Recebi os produtos no primeiro dia útil após a compra, foi muito rápido e deu tudo certo. Recomendo

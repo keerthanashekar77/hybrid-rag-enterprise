@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b42647c500cf637710473a668b0ff934
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio trocado
+
+REVIEW COMMENT:
+Comprei de 240 tabletes e veio 120 entrei com pedido de troca estou aguardando resposta.Dependendo de como a loja parceira resolverá meu problema direi se indico ou ñ.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67c029563d7111f0c266898988cc30d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+0
+
+REVIEW COMMENT:
+Não foi entregue na minha casa tive que arca com a passagem de ônibus para panha no correio e não fui reembolsado.

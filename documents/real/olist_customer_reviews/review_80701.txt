@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 714116faf20798923fc240671c0032a9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois itens e a loja enviou apenas 1, estou no aguardo do produto ou a devolução do dinheiro.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c021596b865eb54c02ad64bf7d55aea
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mosquitos frustrados pela boa qualidade do Mosquitero. Nunca mais acordar cantando.

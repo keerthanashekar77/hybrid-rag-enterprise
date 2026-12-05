@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd66c3e6a85bd67e68275e13bbc71c44
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo produto
+
+REVIEW COMMENT:
+O produto veio antes do previsto, gostei muito dele, porem esperava que ele fosse maior. Tamanho do leitor e bem pequeno

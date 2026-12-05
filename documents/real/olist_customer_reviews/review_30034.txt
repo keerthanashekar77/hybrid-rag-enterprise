@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cacbc4da6d979f44adb568674fe8763
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Devolução 
+
+REVIEW COMMENT:
+Solicitei a devolução e recebi um prazo para obter a reposta do cliente. 
+O cliente simplesmente não respondeu. Fiz o pedido de devolução dentro do prazo de 7 dias conforme o codigo do consumidor.

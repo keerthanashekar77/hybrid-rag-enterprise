@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65a39f90b35161fae82145e9a9725bb9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+pedi casio prata com fundo preto veio com fundo branco

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a18318628961a2982d19b5ef6026e2b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto consta como entregue aos correios do RJ desde o dia 20/03 e ainda não saiu para entrega.

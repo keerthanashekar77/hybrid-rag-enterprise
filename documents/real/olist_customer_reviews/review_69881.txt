@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12c03d5b5ba9badd6cc9bf90f981ca92
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio amassado
+
+REVIEW COMMENT:
+tentei usar a opção de devolver produto no site das lannister e não da certo, fica dando erro, entrei em contato com o vendedor e estou aguardando para fazer a troca do meu produto

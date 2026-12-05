@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 192e8093aeeb86d202c1035db3a5bd48
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ainda não vi o produto
+
+REVIEW COMMENT:
+Não vi o produto pois estou viajando ! Mas surpreendeu quanto a prazo !

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c37d6b170816f736bfa468714b2b41d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente produto 
+
+REVIEW COMMENT:
+Adorei o cobertor. Muito confortável e bom custo benefício.

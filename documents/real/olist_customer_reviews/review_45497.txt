@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2218e4b81089f8cf52139915bdc1e48d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou muito antes do previsto, fato louvável. No entanto, veio com defeito. Como devo proceder?

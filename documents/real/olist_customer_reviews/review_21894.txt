@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5cdfba01ba3c4b8c6b31ac8573b2432f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois prudutos e achei caro o frete. Quando recebi eu entendi o motivo.
+Cada produto veio numa caixa separada do tamanho que caberia uns 10 produtos numa unica caixa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18c1040bac4b6a31a10b6d4201072ce2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom !
+
+REVIEW COMMENT:
+Rápido ainda veio com um brinde! top

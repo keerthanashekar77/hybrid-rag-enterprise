@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5012f0f1b371c6d1dffb743758d3c522
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cortina é muito bonita,mas uma parte veio com a medida de 2.50m e a outra um pouco menor

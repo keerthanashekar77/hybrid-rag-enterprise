@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82857312ad869f872b950b616dc58273
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Compra de uma prateleira 
+
+REVIEW COMMENT:

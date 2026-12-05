@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de065b7e84000ca31be47aa282f6be6b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+Ainda está dentro do prazo estipulado, como também acabei de receber outro produto(TV) antes do prazo.

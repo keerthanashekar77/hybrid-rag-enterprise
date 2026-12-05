@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bac84a37ff8746de71d3ba5a6aadecdd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito ruim a demora na entrega. Se fosse por transportadora seria mesmo valor e muito mais rápido a entrega.

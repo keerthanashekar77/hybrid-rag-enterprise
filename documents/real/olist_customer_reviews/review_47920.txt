@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f7e7db8a14c1448fb17c00bcf1b8564
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não é apenas o fato de não acompanhar a curvatura da tela, mas falta pelo menos 0,5cm para cobrir toda frente do celular. Fica feio demais no aparelho.
+Não recomendo.

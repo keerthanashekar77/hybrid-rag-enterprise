@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81134c0da031fc1208ab4376cb3f384a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Nome no controle não condiz com o comprado que é o PFC HD2, mas funciona tudo perfeitamente.

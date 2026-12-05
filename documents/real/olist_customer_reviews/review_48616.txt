@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c68ebb39f1acedc7b1b543ecb53194c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Devolução do produto
+
+REVIEW COMMENT:
+Prezados gostaria de informar que fiz a devolução do produto no dia 06/07/2018 e até o momento não recebi a devolução do valor pago, sendo que mesmo assim ainda esta vindo o desconto das parcelas .

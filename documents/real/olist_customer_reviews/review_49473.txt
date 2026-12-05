@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a05e512c3e656802c930be4c1766c2a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nao recebi
+
+REVIEW COMMENT:
+muita demora comprei a fruteira e maos de um mes pra entrega insatisfeira . Meu pinceis comprei estava na data pra entrega e nao entregaram passou a data e ate agora nada

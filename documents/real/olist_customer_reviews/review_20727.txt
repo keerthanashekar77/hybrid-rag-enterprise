@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c2ffdbbbd418a6e9f2bb7fa8ebd9b35
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mochila de rodinhs
+
+REVIEW COMMENT:
+Otimo produto resistente e bonito. Chegou bem rápido.

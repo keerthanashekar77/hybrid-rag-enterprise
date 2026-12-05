@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7c5cb848cb25afc53c7a8d2527a9ad0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não veio em embalagem do fabricante, tudo leva a crer que é falsificado. Irei retornar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0fbc60d51bb40c156688d9ce008237f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+So houve problemas na entrega, mas foi por causa dos Correios. Ainda sim foi entregue no prazo

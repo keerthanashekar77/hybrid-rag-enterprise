@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22c05027bd97d6cf4376df52e0a7e5a2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi corretamente
+
+REVIEW COMMENT:
+Realizei a compra na quantidade de 02, porém recebi apenas 01 e na nota fiscal a quantidade é de 02. Oque eu faço ?

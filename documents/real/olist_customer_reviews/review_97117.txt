@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4a32beb8b98613d7bb9766c41475901
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Funciona
+
+REVIEW COMMENT:
+O controle não é específico da marca da TV, é um controle universal que você encontra em qualquer lugar.

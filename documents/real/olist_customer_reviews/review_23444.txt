@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3988b16758968e3d0683b0917f9e76bf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Erro no modelo 
+
+REVIEW COMMENT:
+Gostaria de pedir a troca do produto, pois mandaram o modelo arredo.

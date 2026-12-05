@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c94821db10df06a6d17a8054d3a0b919
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Firma não cumpre o prometido, pagamento foi feito à vista até agora não recebi o produto.

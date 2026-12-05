@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 415a141f4a7002a9415cdb40ded310a8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o relógio é simplesmente lindíssimo! Não sei se é durável, entretando é maravilhoso o produto.

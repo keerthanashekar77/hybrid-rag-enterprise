@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8153b217909426be6b194646850bde63
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Descupa ae teve um equívoco recebi sim o produto muito bom o trabalho de vcs agradeço peço descupa qualquer coisa

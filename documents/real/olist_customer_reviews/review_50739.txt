@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3fffdbcdd7ed6b3acdb0bdbc5c96df52
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendeu um produto que não tinha e além disso cobrou e depois de um mês não entregou e nem deu satisfação

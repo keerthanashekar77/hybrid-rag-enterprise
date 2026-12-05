@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4495f509457db82fbd44608ebbcddca8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do tapete e bem bonito muito parecido com a foto.
+Compraria novamente nesta loja

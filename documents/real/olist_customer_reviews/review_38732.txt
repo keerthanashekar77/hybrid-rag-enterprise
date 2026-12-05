@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0847b01cece36c36c9c439bd502babe5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entregue antes do prazo
+
+REVIEW COMMENT:
+Muito eficiente. Infelizmente, nao se tem muita nocao do produto divido a poucas fotos do mesmo e quase nenhuma informacao sobre o mesmo. Mas a entrega foi eficiente e eu recebi o que comprei.

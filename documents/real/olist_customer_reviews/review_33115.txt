@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac1a1d01dcd4350d31887f6eab3f63d5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cor do produto nao é a cor q Preciso, gostaria de trocar, como faço?

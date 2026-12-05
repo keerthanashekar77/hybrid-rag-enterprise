@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49ac83265a3a9d7d492eb5e1909b485a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Sim recomendo a todos 
+
+REVIEW COMMENT:

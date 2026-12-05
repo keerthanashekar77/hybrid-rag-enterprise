@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92f21edc7e69a84e3e521e9adc7c83b8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto faltando
+
+REVIEW COMMENT:
+Boa tarde !
+Comprei tres produtos so chegou dois, por isso nao tem como eu responder que meu produto chegou. Por favor resolvam isso.

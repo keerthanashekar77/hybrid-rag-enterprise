@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6149381a3f89663b98bdbf7728d37cce
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda não recebi 
+
+REVIEW COMMENT:
+Meu produto ainda não foi entregue.
+Pode ter sido por falta de gasolina no pais mas mesmo assim preciso de uma posição de vocês.

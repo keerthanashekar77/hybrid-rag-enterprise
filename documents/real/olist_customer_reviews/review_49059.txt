@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf0dded3953c720dae956498ff3b0376
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Espero que a baratheon continuem sempre a oferecer os melhores produtos a preços acessíveis e entregar sempre dentro do prazo. Náo é a primeira vez que compro e amigos também dão boas referências.

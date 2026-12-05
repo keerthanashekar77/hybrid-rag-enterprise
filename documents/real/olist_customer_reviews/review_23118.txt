@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4718e26e21843ffdf11aec010a344436
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relógio inteligente
+
+REVIEW COMMENT:
+O produto corresponde com o anúncio. Aprovado

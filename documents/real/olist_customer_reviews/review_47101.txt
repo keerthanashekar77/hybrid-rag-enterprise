@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2a5a9157ae607d38cdb1593f74c0686
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compra efetuada no dia 24/11/17, com prazo de entrega até o dia 13/12/17(um prazo já bastante longo). E hoje 16/12/17 o produto ainda se encontra aguardando nota fiscal, sem previsão de recebê-lo.

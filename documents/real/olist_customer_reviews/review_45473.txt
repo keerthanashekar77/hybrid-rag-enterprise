@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5545b19e008b4a2989c495761e53456a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Aguardando a entrega
+
+REVIEW COMMENT:
+Aguardando a entrega

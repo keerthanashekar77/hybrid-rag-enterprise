@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7002a78c79c519ac54022d4f8a65e6e8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei. O material não é tão bom. A cor dos desenhos está fraca, não como demonstrado na foto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f963c329c770720f168067c84761f221
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda
+
+REVIEW COMMENT:
+A BÍBLIA é linda, muito satisfeita! O produto chegou antes do prazo

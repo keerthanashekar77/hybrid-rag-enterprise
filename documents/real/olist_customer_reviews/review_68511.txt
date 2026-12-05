@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc94aa62777cf27c082eaa521ba00747
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não é o mesmo produto
+
+REVIEW COMMENT:
+Eu solicitei uma extensão elétrica com 3 entradas, ou seja deveria ser igual o da foto. 
+Porém não vou realizar a troca, pois não tenho tempo de ir ao correio fazer a devolução.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68f22824fa054075c52f660019cce134
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Incorreto
+
+REVIEW COMMENT:
+O produto oferecido no anúncio é um, mas o que foi entregue se difere de forma que altera seu funcionamento.

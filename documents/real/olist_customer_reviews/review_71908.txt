@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4d70f0aec6cb2f3918729c54bb38538
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Qualidade anunciada
+
+REVIEW COMMENT:
+Produto entregue conforme o anunciado.

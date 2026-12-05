@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3268eb4ec8dd57e0ec471da34e35f5e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito Bom
+
+REVIEW COMMENT:
+O produto foi entregue dentro do prazo, chegou do jeitinho que eu esperava e super bem embalado.
+Adorei!!

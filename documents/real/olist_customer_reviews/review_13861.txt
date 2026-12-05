@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09ce65f75711be9f04a63700ae3c5adc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vocês deveriam passar algum contato direto com o fornecedor, minha encomenda ainda não chegou e agora ?

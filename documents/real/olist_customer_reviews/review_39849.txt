@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ae2e8b8fac02522481d2a2f4ca4412c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo certo
+Só não gostei porque não trabalha com duas bandas.Na descrição do produto não explica direitinho.Não tem como saber

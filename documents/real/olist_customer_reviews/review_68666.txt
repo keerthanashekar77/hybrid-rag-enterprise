@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c7c35deaf3a1639e247ce03babdfded
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Transação excelente 
+
+REVIEW COMMENT:
+Otimo produto. Entrega rapida negociação plena

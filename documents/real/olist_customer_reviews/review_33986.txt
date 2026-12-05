@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f771f4b3d070d0621bf89b9b66dbe8f1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Esperava mais 
+
+REVIEW COMMENT:
+Pelo preço, o kit deveria ser muito melhor.

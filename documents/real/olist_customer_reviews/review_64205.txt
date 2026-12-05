@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 892a7f8b5be130248e2219e7d5136d57
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Por ser um produto vendido pela stark, mas entregue por outra empresa, o frete se torna caro e muito demorado. Se soubesse teria comprado diretamente na loja, inclusive o produto mais barato!

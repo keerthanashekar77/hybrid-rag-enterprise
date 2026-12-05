@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92de9d50e681619c103a7634c2f8bdaf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não entregou o produto
+
+REVIEW COMMENT:
+sem preocupação com o cliente, não há transparência, pois não mantem nenhum canal de comunicação direta. quero o cancelamento e devolução do dinheiro.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ffb58ad396250f240a3969dfbbc586c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero devolver o produto 
+
+REVIEW COMMENT:
+Produto não é original, e não era isso que tinha no anúncio. Quero devolver o produto e o estorno do pagamento

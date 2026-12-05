@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88498659c4bfb68808d6b49a57a6ed17
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto adquirido não foi entregue; Já se passaram 5 dias da previsão de entrega dada pelo fornecedor.

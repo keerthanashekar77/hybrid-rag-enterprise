@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df82ea7ca7f0f799161e0fd92c3ab96a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A avaliação geral foi regular porque ainda não testei o produto. Avaliei a compra/entrega.

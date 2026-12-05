@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e444dbf63e18f98c43c81f5ccc7ef8a0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não me entregaram o produto até agora, não cancelei o pedido e em contato com as Lojas lannister me disseram que não entregaram pois não tem em estoques e isso ja faz quase um ano que comprei.

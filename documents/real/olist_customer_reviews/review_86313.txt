@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b2219c364534d3bc6d3e82b1db3c37d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+o unico prolema q o produto não veio com manual de instruções

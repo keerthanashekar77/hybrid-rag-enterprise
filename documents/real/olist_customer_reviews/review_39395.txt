@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0af6d20649a1a4e1d876620b3e1129e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma mala e na descrição do produto constava que ela teria 16 cm de profundidade. Mas, na realidade a mala tem quase 20 cm. Apesar da diferença ser pequena, penso que fui enganado.

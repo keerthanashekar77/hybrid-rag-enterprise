@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e1fb96e2f63c315a9ca0c11d9254ada
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Eu tive que ir buscar nos correios.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a910d6ba29d7c6a50b791a7819ad3bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O site stark dificilmente atrasa sua entregas, por esta razão será sempre recomendado por mim.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3e02de362fc9f3853a322184625c590
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia... Recebi o produto no prazo e em perfeito estado... Porém n da cor escolhida.. Escolhi c detalhes azul e veio verde... Porém n vou devolver o produto, pois é mto burocrático.. Obrigada.

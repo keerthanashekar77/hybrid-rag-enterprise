@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a14c872deca4d99bf8414d3dfb72bc34
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda estou aguardadno
+
+REVIEW COMMENT:
+preciso muito que me envie de volta o meu pedido

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 767fda6e19393700c009ed3c4cb55980
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fui surpreendida com a entrega 2 dias depois da compra, incrível...
+Obrigada

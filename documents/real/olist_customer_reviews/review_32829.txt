@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f1966428c44328b7f97baa1569ea5b8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+A melhor compra que fiz 
+
+REVIEW COMMENT:
+Gosto de comprar no site das lojas Américas tem preço e a entrega é super rapida

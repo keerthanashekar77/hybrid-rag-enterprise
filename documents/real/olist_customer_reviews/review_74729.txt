@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3d6fd64df1cf1428ea9f88aaabb4713
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Talvez recomendaria 
+
+REVIEW COMMENT:
+A empresa deveria responder aos e-mail dos cliente 
+Deveria revê essa questão, porque empresa que se comunica com seus cliente passa mais credibilidade e demostra que esta atento ao seu cliente.

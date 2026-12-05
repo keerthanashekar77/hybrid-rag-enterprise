@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec082d3ffd103096f9274b6247217ff9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Comprei 2 itens...uma rede de dormir e mesa com 2 cadeiras infantis .Só recebi a rede.

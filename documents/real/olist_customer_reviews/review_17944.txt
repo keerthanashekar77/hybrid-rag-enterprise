@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 082390c0275d73d20f55fec91903bbd7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ainda não recebi o produt
+
+REVIEW COMMENT:
+Só foi entregue apenas um produto, a nota fiscal veio constando apenas um produto, mas a compra foi de dois produtos.

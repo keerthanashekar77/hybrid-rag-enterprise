@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22e4add79c3efc7828d1119a222b76da
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+excelente!!!!
+
+REVIEW COMMENT:
+Gosto do respeito e preocupação que vocês tem com os clientes! qualidade e agilidade

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02546acbfd2949a1f63c44ad04978ea1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vcs sao 10
+
+REVIEW COMMENT:
+Parabens..

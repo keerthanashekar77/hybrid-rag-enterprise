@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ac55ad4ce4706e06f7284f61746503a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está sendo oferecido pela lannister, mas quando realizei a compra a mesma foi cancelada por não existir o produto.

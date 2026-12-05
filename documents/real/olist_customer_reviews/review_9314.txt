@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85eef2d342b0de363c45c1bc324729c5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+pena que ficou pequena
+
+REVIEW COMMENT:
+teria que ter a medida certa e a cor, porque não gostei da cor

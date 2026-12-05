@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1170def5f575ee492231108cb5185570
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+O produto não foi entregue, retornou ao destinatário há 15 dias e ainda não me procuraram para devolver o dinheiro, não consigo falar com ninguém pelo sac

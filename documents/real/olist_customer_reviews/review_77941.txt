@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 940018724d5c0c1847f642dc1d8d0ea2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+até o momento não recomen
+
+REVIEW COMMENT:
+produto ainda não recebido

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58cf4bf760edf8c8fd391eb871b0eaa4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Veio tudo certinho
+
+REVIEW COMMENT:
+Ouve uma demora para a emissão da nota fiscal, fora isso veio tudo certo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f269e83a82f64baa3de97c2ebf3358f6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A embalagem deixou a desejar, por pouco o produto não foi danificado, a caixa estava toda amassada.

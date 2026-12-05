@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2a1ed735f0637ffdecf88eefa01399d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Parabens
+
+REVIEW COMMENT:
+Muito feliz com minha compra,produto de otima qualidade.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85bb0aae7a51f1e5e6541dded1f89a86
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A embalagem do produto não confere com a do site. A que recebi veio com o "HD" na vertical e na parte superior, alem da descrição não ser a mesma que a embalagem do site.

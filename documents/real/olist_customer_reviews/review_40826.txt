@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 075e94be744f3e28a18d6ea444785f45
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lixeira quadrada verde
+
+REVIEW COMMENT:
+Muito bonita

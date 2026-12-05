@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 587359e7534c6f6cb987a31070b3171d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ainda estou testando
+
+REVIEW COMMENT:
+Ainda não testei. Mas a embalagem é impecável, tudo separado certinho, vem dentro de uma bolsa compartimentada que me agradou muito.

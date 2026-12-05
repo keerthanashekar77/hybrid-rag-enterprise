@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d87c46e5d841c98f8f7c42a5069f6e0c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+relógio casio
+
+REVIEW COMMENT:
+ótimo produto

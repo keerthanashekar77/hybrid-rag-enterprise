@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d39b614462020b03dbd6b14f515137f5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Travesseiro ortopédico
+
+REVIEW COMMENT:
+GOSTEI MUITO DO TRAVESSEIRO. Veio no prazo, que aliás acho longo demais. De São Paulo para o Rio demorar mais de 15 dias,. parece brincadeira.

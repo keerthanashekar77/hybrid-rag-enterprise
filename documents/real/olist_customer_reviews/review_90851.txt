@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e7d25f611e794f9614dd3e10a8596e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+o produto não chegou
+
+REVIEW COMMENT:
+A data da entrega era dia 23/08, já estamos no dia 27/08 e não tenho nenhuma posição de porque o produto não foi entregue. Estou extremamente irritada e insatisfeita.

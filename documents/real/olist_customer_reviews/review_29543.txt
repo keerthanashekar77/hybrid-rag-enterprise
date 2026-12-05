@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 826a3cbec0990cbd6cd78c4418f7e092
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capinha é excelente. Material muito bom. Emborrachado internamente. Muito bom mesmo. Bonita e resistente. Só o preço é salgado mas é compatível com o valor do S7 Edge.

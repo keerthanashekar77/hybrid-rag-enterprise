@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17f12788b667e6b9af13a3f11ae1db08
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Prazo de entrega demorado
+
+REVIEW COMMENT:
+Sim, por ser medicamento de uso contínuo, uma demora de quase 15 dias para entrega é um absurdo, eu prefiro pagar um pouco mais caro no produto, e receber em 3 dias.

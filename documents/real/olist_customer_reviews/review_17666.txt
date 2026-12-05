@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5525c00bfd980bae1cac46f7dcf88224
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete não é tao peludo quanto a foto... ele é bem fino e os pelos bem baixos.

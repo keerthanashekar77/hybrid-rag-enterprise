@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dadc329b35c6c0dcbe7c3ddb1923f51a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto é muito bom. Recomendo.
+O problema foi que recebi o produto em 220V e pedi em 110v...

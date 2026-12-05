@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84a8ab2b1def6828368f56b359215428
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio dentro do prazo e está funcionando normalmente, todavia, veio faltando um dos pés de borracha do produto.

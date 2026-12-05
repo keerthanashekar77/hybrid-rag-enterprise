@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f001d39de25ce801a4b275f5ad3e1c2e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicito informações sobre a compra e o estorno da compra? Se o valor for devolvido, recomendaria a loja sim

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7f52d7843e579d62167f8afb3d1d946
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom.
+
+REVIEW COMMENT:
+Gostei muito do atendimento, levando em conta a pontualidade. 
+O único problema é que as pilhas não eram compatíveis. 
+Eu recomendo o produto.

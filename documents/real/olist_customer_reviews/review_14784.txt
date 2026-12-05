@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc36a6d118d0b05ade471f42c007f030
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de saber quando vou receber meu pedido, porque eu acho que se veio entregar a nao tem pra receber, deve haver outras tentativas. Aguardo uma posicao.

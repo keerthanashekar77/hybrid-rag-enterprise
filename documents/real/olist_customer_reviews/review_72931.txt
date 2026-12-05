@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38ee876a426aeaf353e2a06a0e2b17d9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Avaliacao geral
+
+REVIEW COMMENT:
+Na minha opiniao o rastreamento de uma mercadoria nao foi satisfatorio. Nao era atualizado com frequencia.

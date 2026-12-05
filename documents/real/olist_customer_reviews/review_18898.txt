@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ff2dbf70542c665c17ad70b80d48a46
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Compre 2, Leve 1
+
+REVIEW COMMENT:
+Minha compra foram de duas bandejas, a loja só mandou uma peça na embalagem.

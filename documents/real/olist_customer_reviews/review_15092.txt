@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72e57d0b326731ddd25d0d44212a42cb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+Gostei muito da minha balança digital

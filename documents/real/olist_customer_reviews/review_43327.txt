@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b802a721cba4cdeb7d3b390b4f24495f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha única crítica é sobre a imagem do produto. A imagem é de uma cortina longa e eu a comprei achando que era grande o suficiente para a porta, no entanto ela é para janela.

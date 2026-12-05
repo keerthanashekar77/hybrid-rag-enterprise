@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bb821f726200115364aae8fe1126ee1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto idêntico ao da foto, porém o material faz muito barulho, deve ser o fato de ser impermeável.

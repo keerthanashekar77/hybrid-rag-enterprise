@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b394c91714441e1146cc0091a94f99bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tive problema no produto, mas já entrei em contato com a loja e ela já está efetuando a troca.

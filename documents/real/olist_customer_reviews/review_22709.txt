@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a7dc0f1de6be37b24d30c88398ff4cb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Qualidade razoável
+
+REVIEW COMMENT:
+Produto de acordo com o valor... Mas não gostei da embalagem, que praticamente não existe.

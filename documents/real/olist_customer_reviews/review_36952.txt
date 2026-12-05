@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4fda650261665b8a8e0fd3cd7b00177
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+cadeira alimentação
+
+REVIEW COMMENT:
+excelente produto, recomendo

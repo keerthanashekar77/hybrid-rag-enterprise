@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34af854160e7ab47a2b578f22dce8684
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não condiz 
+
+REVIEW COMMENT:
+Produto pequeno demais

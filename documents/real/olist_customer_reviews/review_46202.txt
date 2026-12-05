@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ca4efdc485d435bf550022118cb95db
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi nada ainda 
+
+REVIEW COMMENT:
+Falaram que iam me ligar e até agora nada !!! Não recebi meu produto

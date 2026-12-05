@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d38dcb503cd4ddc6ce7702552918bd8f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom mas vem sem manual. Nao existe informação de como carregar a bateria, quanto tempo pra carregar, qual a duração da bateria, voltagem, se precisa um carregador a parte...

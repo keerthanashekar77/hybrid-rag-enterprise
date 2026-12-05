@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a452fba32eab28a4a62af18eed010c0b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo correu bem na entrega do produto e o mesmo chegou em perfeito estado. Houve apenas um problema com o furo do parafuso da base inferior da grade. O orifício estava fora de alinhamento e foi precis

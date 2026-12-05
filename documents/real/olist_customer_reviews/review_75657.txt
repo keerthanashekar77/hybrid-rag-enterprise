@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2aab860630cc1798482e942ad176f05c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Modelo excelente, ergonômico de verdade. A entrega foi bem antes do prazo. 
+Muito satisfeita

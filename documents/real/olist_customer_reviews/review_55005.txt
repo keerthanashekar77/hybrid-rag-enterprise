@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eae1293aeed65d7db9f483a53938a755
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso
+
+REVIEW COMMENT:
+Muito bom, fiquei com medo quando observei que seria entregue via correio já que o mesmo sempre deixa de entregar qualquer encomenda, mas me surpreendeu no dia seguinte foi entregue.

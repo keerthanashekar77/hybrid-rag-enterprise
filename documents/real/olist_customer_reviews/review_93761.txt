@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3a071b5ca0f9c693c5276d4dcf7fdcf
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Envio rápido 
+
+REVIEW COMMENT:
+Muito bom o produto. Muito caro o frete.

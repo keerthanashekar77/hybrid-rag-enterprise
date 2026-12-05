@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfaf7d1351211f9eda13848b34364c9f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei produto da foto e recebi outro bem inferior, me sentindo enganada. Sem respaldo para devoluçao,

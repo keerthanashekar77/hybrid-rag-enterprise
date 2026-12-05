@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 803d9be249d7c523418ceffa07d99724
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ENTREGA
+
+REVIEW COMMENT:
+ Não entregam na residência, o produto fica na agência dos correios.
+ Os atendentes do Fale Conosco são péssimos, falam qualquer coisa e encerram o assunto sem solução!

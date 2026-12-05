@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 798a8105c87bcc1f35bc710d5b31278f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O Aparelho é bom, só faltou o fio que liga na eletricidade, vc tem que comprar.
+Paguei caro e tenho ainda que comprar fio.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4ab3c8b8131fffa0e973dcc87eed802
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeito
+
+REVIEW COMMENT:
+O produto nao corresponde ao modelo

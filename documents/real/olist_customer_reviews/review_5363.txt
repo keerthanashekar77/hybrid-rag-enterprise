@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47b3fc542306133e109f00371870c632
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a compra foi realizada a 1 mês e o produto ainda não foi entregue. Não tenho acesso ao rastreamento

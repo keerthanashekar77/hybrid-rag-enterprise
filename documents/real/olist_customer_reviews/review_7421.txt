@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fc6440104c0af2d54ef7ff9e71703eb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Recomendo com ressalvas. Não gostei do acabamento. Mas a cortinha é bonita, apesar de fina!

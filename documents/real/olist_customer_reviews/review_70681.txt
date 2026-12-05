@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88147bfe4762e9d0e545871dbc994734
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Retrovisor lindo
+
+REVIEW COMMENT:
+Qualidade razoável, vale o preço.

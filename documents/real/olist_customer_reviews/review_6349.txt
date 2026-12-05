@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74fedc6aa056c9359846751fe21a8676
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado 
+
+REVIEW COMMENT:
+Comprei o relógio casio rose Gold e o que chegou é completamente diferente da imagem, após fazer umas pesquisas na internet descobri que se trata de uma replica. Fiquei bastante chateada com a compra.

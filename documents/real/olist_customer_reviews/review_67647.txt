@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b0608ab7dcbc73db0b62291f23c55bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+*******
+
+REVIEW COMMENT:
+OBS: So fiquei na duvida, porque a embalagem nao é branca, e chegou na cor cinza?

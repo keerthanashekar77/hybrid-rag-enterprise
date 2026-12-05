@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7db9af6a773040b8776d2c4ab7f7b7ef
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a compra foi feita no dia 11/04/2017 e ate o momento nao foi entregue

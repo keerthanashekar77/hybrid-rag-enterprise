@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6afee4d1cd8a4356cf91e4d9247824f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu ja tinha comprado um mas era maior esse que veio agora e bem menor do que o anterior

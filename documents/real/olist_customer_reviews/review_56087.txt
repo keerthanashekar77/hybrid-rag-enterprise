@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1544c3a5e5f00c3c65b8a7d5b83d7b04
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sou cliente faz tempo , e se depender de mim não vou deixar de ser nunca 
+Muito bom

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b39ecb6c0af8f006d1bf639d962fb92e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Perfume original...
+
+REVIEW COMMENT:
+Perfume original, boa fixação, porém a embalagem externa (caixa) é branca e tem apenas o nome do perfume e a escrita "Tester" ou seja é para mostruário de lojas, desagradável para presentear...

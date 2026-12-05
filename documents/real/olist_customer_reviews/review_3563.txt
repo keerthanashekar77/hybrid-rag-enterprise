@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3dc3b1441a6356bd23b21ac507bd38d6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei outros produtos e devido a um problema técnico do site das lannister ainda não recebi. 
+A central de atendimento deixa a desejar.

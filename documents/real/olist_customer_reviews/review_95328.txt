@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdf01c636a3cfe009908584927de7e32
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi tudo certo, tirando um trinco na película de vidro, mas não posso culpar a loja por isso ou os correios pois não sei de quem é a culpa do ocorrido, mas do resto tudo bem!

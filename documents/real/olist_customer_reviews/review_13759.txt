@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f26fa27bb0f1337c570d70e32fc2e413
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi meu produto com a.
+
+REVIEW COMMENT:
+Olá boa noite recibi meu produto com à cor errada. Por esse motivo não recomendo à Loja..

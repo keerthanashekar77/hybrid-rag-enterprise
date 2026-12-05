@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46dc14e76e68252f0c7883545008ca1a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+dvolução do produto
+
+REVIEW COMMENT:
+quero devolver oproduto,po no mesmo dia que comprei cancelei a compra antes de emitir a nota fiscal,como manda o site então gostaria de estar devolvendo

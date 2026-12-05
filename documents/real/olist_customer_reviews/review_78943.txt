@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05c32785b5245ab31eb5bc6b0d41f698
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+Só fiquei chateado porque ele estava 2000 , quando eu comprei , depois ele foi para 1.690
+da próxima vez poderia me da um desconto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ecff8cca2d76a428d055ec79b94f0a1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bulk link
+
+REVIEW COMMENT:
+Não posso afirmar nada do produto pois os correios já atrazaram muito

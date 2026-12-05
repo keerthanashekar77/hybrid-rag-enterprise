@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d04d69f547962363d9ddba414975a8cf
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de ter recebido com uma rodinha quebrada, recomendo por conta do prazo de entrega que foi menor que o prometido

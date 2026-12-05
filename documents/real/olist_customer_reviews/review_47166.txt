@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff0c21ce499842601e2ad5f73dbfb9ec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa parceria
+
+REVIEW COMMENT:

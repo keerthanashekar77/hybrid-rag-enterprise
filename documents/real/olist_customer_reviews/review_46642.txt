@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90beece9d18a64f4d24e2959e971f769
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi um produto falsificado da loja e estou extremamente insatisfeita com o serviço de vocês e com o atendimento

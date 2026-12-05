@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdf8844cd505f957ba4349c95ad5357c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Luminárias
+
+REVIEW COMMENT:
+Gostei muito do produto, tamanho, qualidade,porem a cor interna da luminária não foi conforme descrito, não gostei da cor.

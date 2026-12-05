@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3016aab208504e35592823875a18d588
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Urgência
+
+REVIEW COMMENT:
+Tinha urgência em receber o produto para dar o presente no dia dos pais, mas não chegou no prazo e não tem nada dizendo o porque da falha na entrega do produto.

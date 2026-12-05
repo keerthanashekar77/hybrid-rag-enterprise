@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ec0d9c2347fc20153ba3d827f2be2be
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O suporte da lixeira com papel higiênico é bonito e atendeu as expectativas..

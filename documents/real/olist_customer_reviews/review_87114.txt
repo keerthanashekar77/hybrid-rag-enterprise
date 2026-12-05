@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa5d6c8f531d300ba705fa1f78e02a9c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ubirajara 
+
+REVIEW COMMENT:
+Eu recomendo ótimo!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 994e1f4a0a62e1dea607edbf63528bcb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero fazer devoluçao 
+
+REVIEW COMMENT:
+O produto não veio conforme o anuncio

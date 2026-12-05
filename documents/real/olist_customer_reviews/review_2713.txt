@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2aff111da5413ddf7c6ab3717f366c06
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tristeza
+
+REVIEW COMMENT:
+Comprei, esperei, esperei e até agora nada.
+Ainda tenho esperança. Quem sabe houve algum problema que venha a ser resolvido.

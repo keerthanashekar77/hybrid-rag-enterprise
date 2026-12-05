@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41948e7b013201d8f4f7da938bfa7fd6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atendimento perfeito
+
+REVIEW COMMENT:
+A encomenda chegou certinha e antes do prazo previsto. Recomendo!

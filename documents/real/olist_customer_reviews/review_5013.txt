@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dbd319d233611ca45b64cc56eac5e34
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou muito chateada pois comprei um produto(kit de Pincéis) e veio um outro produto(Bare Lifts).
+Enviei um e-mail no mesmo dia que chegou (22/03/2017) e até agora não obtive resposta.

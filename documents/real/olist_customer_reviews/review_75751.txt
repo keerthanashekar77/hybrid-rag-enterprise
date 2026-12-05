@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4baa06417aa0574e5ebf76cc4015f680
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio correto, estampas e acabamento perfeitos...
+Acho que o forro deixa um pouco a desejar, mas pelo preço acho que recebi um produto justo.

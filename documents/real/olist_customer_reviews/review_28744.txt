@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8f7fb9bc13c0bbfaf2eb09493de90d6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não chegou 
+
+REVIEW COMMENT:
+Produto não chegou e não tive estorno.

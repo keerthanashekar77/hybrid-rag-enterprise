@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c1c60f422c242e539075d9b9edca95c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+encomendei e paguei por 2 unidades do produto (Película de vidro 3D Moto X4) e somente uma foi entregue.

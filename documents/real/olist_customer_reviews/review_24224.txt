@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc6200aa38e0aedcfc581a09bba8c170
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Logo no primeiro dia já percebi um aumento da energia e disposição para fazer exercícios.

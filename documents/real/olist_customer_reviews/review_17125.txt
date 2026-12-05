@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92a195ed387f8e7f9151eae7a7ec13f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi
+
+REVIEW COMMENT:
+O produto não chegou e agora esta dizendo no rastreio que estão aguardando estoque, mas quando comprei dizia que tinha em estoque.

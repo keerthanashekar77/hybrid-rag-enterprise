@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ac76d681b26fb9a0bacc88b2e532430
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+produto devolvido 
+
+REVIEW COMMENT:
+fui bem atendido, mas o valor cobrado foi divergente do valor apresentado no site(desconto de 5% pela forma de pagamento). mas tudo ja foi resolvido.

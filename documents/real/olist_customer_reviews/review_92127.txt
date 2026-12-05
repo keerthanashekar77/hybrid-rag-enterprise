@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cdc6614473c4e81f86feff55e54d964
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+Fiz a compra com entrega de 18 dias e me entregaram dentro de uma semana, o produto veio certinho.
+Adorei e recomendo.

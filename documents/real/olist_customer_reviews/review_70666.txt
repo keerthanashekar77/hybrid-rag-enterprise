@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a27f3aab93e8f43407c0fe4296f475c1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Correios de outra cidade
+
+REVIEW COMMENT:
+Primeiro o produto estava com retirada nos correios de outra cidade. O produto retornou, o reenvio foi solicitado. E agora está constando cancelado no site. Estou aguardando o reenvio da meu pedido.

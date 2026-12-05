@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abd3f51d3ea91685824a0975e07ab463
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Paguei e não levei!
+
+REVIEW COMMENT:
+Paguei e não recebi o produto. E agora???

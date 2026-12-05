@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2331f636052d7a25b7a1844dac95a4ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue quebrado e minha funcionária foi intimidada para receber a caixa mesmo ela estando toda amassada. Já registrei o problema e até agora não obtive nenhuma resposta.

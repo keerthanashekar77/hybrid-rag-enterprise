@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 576560b37e7f23e3dfc9d154b23bc614
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Termômetro fácil de usar e preciso, apenas a bateria que é bem diferente e a reposição deve ser difícil.

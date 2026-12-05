@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a316eee6dacbc0393c28dff3568a67ee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+odiei
+
+REVIEW COMMENT:
+infelizmente não fui feliz ao realizar essa compra, pois ate hoje a minha encomenda se encontra parada nas agencias dos Correios

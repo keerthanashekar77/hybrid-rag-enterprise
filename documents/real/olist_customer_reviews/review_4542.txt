@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f96cf7be5b1953e51fa74aba8b620037
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cesto e bonito,com um bom acabamento 
+Mas na foto parecia ser um pouquinho maior

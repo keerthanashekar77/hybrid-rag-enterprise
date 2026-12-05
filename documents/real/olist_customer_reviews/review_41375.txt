@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 237fe1628607420f6e0a5a4c4a64b298
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom 
+
+REVIEW COMMENT:
+Como eu já tinha comprado o tatames eu comprei outra vez Pq e muito bom

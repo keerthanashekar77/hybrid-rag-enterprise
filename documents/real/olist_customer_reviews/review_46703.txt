@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76b38fc94d93c9aa8d4f335f8ba87128
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo 
+
+REVIEW COMMENT:
+muito bom o produto minha sala ficou linda amei

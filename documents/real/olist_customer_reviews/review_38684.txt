@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4dbf5de576e0e8d18ad0932e1ed8e89d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega Incompleta
+
+REVIEW COMMENT:
+Eu comprei 2 perfumes e veio apenas um! Quero o estorno do meu dinheiro!

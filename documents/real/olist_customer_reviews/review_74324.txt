@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b06a335eb20f25b8c5ba42e29355b6a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega perfeita
+
+REVIEW COMMENT:
+Recebemos mas ainda Não testamos o produto . Amanhã sábado o faremos

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8973a53fcad22a79e0ff315e7f9a0fd9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+mercadoria não entregue. Mercadoria em atraso. xxxxxxxxxxxxx

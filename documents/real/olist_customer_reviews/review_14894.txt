@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6068425eef94486cf980570a1e00b58c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo!
+
+REVIEW COMMENT:
+Veio antes do esperado, o produto não é como eu esperava, a malha é meio fina, mas pelo preço é aceitável

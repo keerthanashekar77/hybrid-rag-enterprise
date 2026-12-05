@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54222af95be89a263082f3998e8bf8a0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue, porém, com o prazo de validade para vencimento em dois dias após a entrega. Logo, não conseguiria utilizar totalmente o que comprei. Estou aguardando o estorno combinado.

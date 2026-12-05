@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9edbaf6e61c4fa2251a7bdc8640b8cc1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao recebi meu produto em casa
+Paguei frete, e tive que retita-lo nos correios.
+Dessa maneira, nao vejo vantagem de comprar pela internet.

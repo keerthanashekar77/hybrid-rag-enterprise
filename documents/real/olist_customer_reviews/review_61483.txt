@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e3bb52f6ab81cd1d26e60a8ef12ffa5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei bastante de comprar na loja , eu recomendaria aos meus amigos a comprar na loja

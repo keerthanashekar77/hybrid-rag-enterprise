@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae820ecd285ee7d0db7eac6f69049b36
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima loja
+
+REVIEW COMMENT:
+Comprei um relogio, veio outro, mandei msgs, ninguém responde, ninguém retorna! Vendi pra uma amiga pra não perder meu dinheiro!! Não compreeem!! Mandam errado e não respondem os clientes!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a52b513e3ad42b2ec72f145c2ffcfeb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei muito do produto. E a entrega foi antes do previsto. Minha filha ficou muito feliz. Estão de parabéns.

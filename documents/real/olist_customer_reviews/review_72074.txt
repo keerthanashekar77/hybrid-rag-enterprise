@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a6bec11c832798d5062d5fcad19635a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+bom 
+
+REVIEW COMMENT:
+o produto confere com todas as descrições ...meu filho amou....

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c9373d4b368de80c20e6a2ca4a43904
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até o momento não tive nenhum retorno da solicitação que fiz. Não há nenhum canal para fale direto com uma pessoa para resolver o problema

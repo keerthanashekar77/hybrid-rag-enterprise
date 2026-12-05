@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8a7be3bdd16ebaf4601bc8252f54a08
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chegou antes do prazo
+
+REVIEW COMMENT:
+Chegou antes do prazo, porém percebi q o zíper da parte menor na primeira vez ele nao abriu o feixe, mas da segunda em diante abriu, caso o feixe abra novamente entro em contato com a loja.

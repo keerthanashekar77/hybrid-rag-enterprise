@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98e3a00dc4ec45980ec0c6fb585edef4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só acho errado vocês cobrarem o frete e eu ter que ter ido retirar nos correios.

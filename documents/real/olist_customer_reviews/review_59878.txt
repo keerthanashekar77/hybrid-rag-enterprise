@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69f8ac735b4a0bbbcdbe4a87e9041a21
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Óóótima! Amei!??
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7c0c5a345bb63d37fc8aafab1f86a4d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+entregue antes do prazo, sistema de acompanhamento do produto credibiliza a loja.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb391ad27dd9d875df8a2be3a7758713
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue 
+
+REVIEW COMMENT:
+Produto entregue antes do prazo. Loja confiável

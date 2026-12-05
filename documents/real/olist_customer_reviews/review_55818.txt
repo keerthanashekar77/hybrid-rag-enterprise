@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7aad0379bac4fe5dcb0a97650eaf957d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja é boa 
+Mas meu produto veio com defeito
+Um cabo hdmi. Gostaria de saber como faço para trocar.

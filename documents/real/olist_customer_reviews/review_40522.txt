@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc65a9b6855f6b8e44c417736cfb340d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+protetor de porta
+
+REVIEW COMMENT:
+Produto dentro do esperado. Bom.

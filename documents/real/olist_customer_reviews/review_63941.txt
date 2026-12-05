@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96a902cd4b751087e41ef64474975946
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente não recebi o produto, por falha de informações com empresa de entrega; recebi aviso do correio após o produto ter voltado à empresa, não podendo retirar.

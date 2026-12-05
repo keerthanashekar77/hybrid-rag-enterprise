@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67b0f3d0a405fc007841f73f2792323b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Negativo
+
+REVIEW COMMENT:
+Não vi nem a cor dele

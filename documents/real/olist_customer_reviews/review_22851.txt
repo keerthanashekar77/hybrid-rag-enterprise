@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ef50a2c9652e429d7d7591a0712aad0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+entrega Pifia
+
+REVIEW COMMENT:
+desde que começara a trabalhar com parceiros a entrega ficou ridícula

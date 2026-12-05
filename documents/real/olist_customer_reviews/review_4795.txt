@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 312bfb221da51864b9fc4b361542ee5b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto mal embalado 
+
+REVIEW COMMENT:
+Produto chegou com risco e manchado.

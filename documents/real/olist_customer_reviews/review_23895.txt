@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58fda12832cc512415ef25b96f1638b4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram um produto totalmente diferente do que eu comprei.
+Me entregaram uma antena de 15 DBI, não foi o que eu comprei.

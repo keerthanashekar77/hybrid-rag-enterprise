@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb2407826087507a6c67c9329bbfaadf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+pedido chegou mto rápido
+
+REVIEW COMMENT:
+Chegou em uma semana,o prazo era de um mês ou mais,pq em dia de jogo da copa não seria contado como dias uteis, fiquei muito satisfeita com a rapidez.muito bom .

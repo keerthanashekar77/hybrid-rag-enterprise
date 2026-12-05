@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6c422d2b642708cb8aabe049013a49e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atendimento muito ruim. 
+
+REVIEW COMMENT:
+Não temos um rastreamento eficiente e não sabemos porque não entregou , outras lojas que comprei sempre foi entregue antecipado , portanto não gostei é compro com vcs Diogo.

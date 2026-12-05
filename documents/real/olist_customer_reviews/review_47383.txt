@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39f0fe1c2222cc91a2c126338ffd0a77
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra foi efetuada de um produto com valor x ,a mercadoria recebida foi de um valor bem inferior do que o solicitado. Fiquei insatisfeita com a loja pois era um presente que eu iria dar.

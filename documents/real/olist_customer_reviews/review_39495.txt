@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf2b1a6921421d6455c8be0a1e2677d4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recebi no prazo
+
+REVIEW COMMENT:
+Essa máscara é excelente e deixa o cabelo muito macio.

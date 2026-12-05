@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6012c4f6717daddf50ae413224098301
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda Manta
+
+REVIEW COMMENT:
+A manta é muito bonita e um tecido muito bom! Recomendo

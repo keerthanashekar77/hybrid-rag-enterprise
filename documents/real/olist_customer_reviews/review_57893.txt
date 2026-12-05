@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d200a7526c6d29e8c2742a0bff8cff14
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto novo foi entregue,e recebi um vale no valor e efetuei compra de outros produtos do baratheon.

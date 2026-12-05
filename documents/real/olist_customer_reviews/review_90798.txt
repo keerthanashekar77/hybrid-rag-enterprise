@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1201a29eba6a0210ac935c2e926f58ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nos dias da entrega nao havia ninguem para receber, recebi um email, entrei em contato para que algum parente retirasse

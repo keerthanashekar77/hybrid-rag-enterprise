@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 208d2f562248053cf12d13a00b6777fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadê meu produto?????????
+
+REVIEW COMMENT:
+Quero saber quando receberei o produto comprado? Da última vez que olhei nos Correios, ele tinha sido enviado para a região Sul, sendo que eu moro em Salvador!

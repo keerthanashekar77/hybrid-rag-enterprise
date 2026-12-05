@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c59a70dbcb923876763ecb18ff3fad4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Apesar do cabo ser um pouco curto, é um ótimo produto. Chegou dentro do prazo estabelecido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8081c44895cefcfebc13faec5c9ed8bf
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Relógios errados 
+
+REVIEW COMMENT:
+Os relógios veio com modelos diferentes do que tinha comprado pelo site. Só não vou devolve los pelo fato de ter que usar na minha viagem.

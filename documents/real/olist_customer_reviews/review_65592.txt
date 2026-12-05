@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a97a20383c7664aca72d666d1858be2a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pior possível
+
+REVIEW COMMENT:
+Comprei um coisa e recebi outra, já enviei e-mail e até agora ninguém entrou em contato comigo.

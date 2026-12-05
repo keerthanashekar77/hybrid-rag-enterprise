@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3683a05264a0926a8c06607f4623a0a3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um relógio Casio.
+Chegou em perfeito estado, no prazo. Produto original na caixa com certificado.
+Obrigado stark, fiquei muito satisfeito.

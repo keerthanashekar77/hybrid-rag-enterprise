@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5eb20ae1c43449285cdab2d15a04816
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+O produto chegou muito antes do que eu esperava, três dias exatamente, da data da compra ate a chegada do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d529bbb9140716e60d14a05d2cb6f94
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue com agilidade,e o vendedor atualiza o status da compra e envia a nota fiscal logo após a compra, deixando o consumidor mais seguro.

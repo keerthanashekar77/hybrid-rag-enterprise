@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28c9cde35b3af2a32c1371a199bf7ce5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ainda recomendo
+
+REVIEW COMMENT:
+Se o produto não chegou, como pode ser obrigatório o preenchimento da avaliação geral ou se eu recomendo a loja?! Piada né?!

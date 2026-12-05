@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5286c3adca434033c81d5622ebf1c2f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega muito rápida... Apenas acredito que seria bom o vendedor informar no site que o produto possui apenas frente, não tem verso e ilustrar isso em fotos

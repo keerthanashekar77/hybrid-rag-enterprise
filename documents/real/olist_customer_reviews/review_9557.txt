@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d37ad8b44dd4ae4bdbfb3e43e4ae2c02
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de baixa qualidade, diferente do que a imagem passa, fino e frágil

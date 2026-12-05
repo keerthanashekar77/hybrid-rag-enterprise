@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54a51314febd38a9bfb89a9f49006289
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhada
+
+REVIEW COMMENT:
+Recomendo sempre o site da baratheon, pois sempre que compro são entregues dentro do prazo, o site mais rápido. Valor sempre em melhor condições. Atendimento ao cliente satisfatório!!

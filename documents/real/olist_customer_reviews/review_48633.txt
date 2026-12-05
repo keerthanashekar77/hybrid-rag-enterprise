@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17ba08ab21ccbb0c886139aa8557ca7a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foram pedidos 2(dois) suportes para duas TVs e somente veio 1(um).
+Aguardo o segundo suporte.

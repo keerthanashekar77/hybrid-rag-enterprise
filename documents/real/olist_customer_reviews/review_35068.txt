@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd5771079a027230000ab7992a902f0c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Desejo o cancelamento
+
+REVIEW COMMENT:
+Por favor preciso do estorno do valor total da compra.

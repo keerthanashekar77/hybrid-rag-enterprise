@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32dd7913bfe4d7f0647e7d5a5e711f2d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Especificar o conteúdo 
+
+REVIEW COMMENT:
+A imagem divulgada da a impressão de que se trata de dois itens, porém na verdade é apenas um.

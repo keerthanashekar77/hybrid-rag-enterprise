@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac2403ebd2706b3bd5399ac7ef4ea9e7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+***** recomendo 25/07/20
+
+REVIEW COMMENT:
+um otimo produto adorei! a entrega tambem è rapido.Parabéns!

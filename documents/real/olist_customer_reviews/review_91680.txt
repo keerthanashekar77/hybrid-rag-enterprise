@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df987254ccf34931126a2292eddf72a9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+regular
+
+REVIEW COMMENT:
+recebí os produtos faltando a tabua e um bule.

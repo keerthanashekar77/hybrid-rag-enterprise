@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef21ebeb08690a0a1e20959c4d9f6357
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Gostei da mercadoria , chegou rápido, mas não veio na voltagem certa

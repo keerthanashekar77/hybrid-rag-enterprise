@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb299ee4fb79d4056dad3e6bc0aa8a46
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+pedido veio incompleto e não me atenderam nem por telefone e nem por email.

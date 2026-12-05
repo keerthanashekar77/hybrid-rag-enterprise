@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d68d7bd9cf7a752bf49e61522d69542
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Regua fora de escala
+
+REVIEW COMMENT:
+A régua medidora é totalmente fora de escala. Não tem a menor utilidade. A distância entre o 50cm e o 150 cm é de 90 cm e não de um metro!

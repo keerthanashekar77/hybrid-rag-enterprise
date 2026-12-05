@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c262d9407971d247fc7683fc716ab9ab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deixar o cliente sem notícia do produto fica complicado, o aplicativo só diz que a nota fiscal foi emitida e agora recebi um e-mail dizendo que não tem mais previsão para entrega

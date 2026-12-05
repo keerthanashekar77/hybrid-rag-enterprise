@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dde78819e886082885ebfd1c71d9c5a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi porém não veio o produto correto, no site está a foto de um mas com a especificação de outro, fui pela especificação e código, me dei mal, mandaram o produto da foto mas está resolvendo

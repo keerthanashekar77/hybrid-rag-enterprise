@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 655a5b69bafd871b61130f67836142ae
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+ok
+
+REVIEW COMMENT:
+Produto não é original. Qualidade ruim e com defeito (fica oscilando o carregamento)

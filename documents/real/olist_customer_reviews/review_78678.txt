@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 601f50b489700f94b4495812a8b09b57
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre entrega muito antes do previsto. Não causa dor de cabeça caso haja algum contra tempo... se o compromisso com cliente continuar assim, a lannister nunca vai perder minha fidelidade.

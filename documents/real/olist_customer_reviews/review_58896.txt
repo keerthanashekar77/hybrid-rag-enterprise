@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c6abb921625dd44d3d406ce4b890cac
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto original 
+
+REVIEW COMMENT:
+Produto entregue antes do prazo, o relógio é original e de ótima qualidade. Não veio na embalagem original da Casio, veio em uma caixinha de papelão escrito Casio e não veio com a garantia. Loja targaryen

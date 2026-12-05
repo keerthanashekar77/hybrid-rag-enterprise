@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58274272cfde0e71c0ee61eaee5a60e1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega
+
+REVIEW COMMENT:
+Quero saber quando entregarão o produto? Era presente de aniversário e não chegou na data.

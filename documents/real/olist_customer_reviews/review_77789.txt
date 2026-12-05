@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f795a37f40d58c4385cac618d078f202
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima.
+
+REVIEW COMMENT:
+Adorei a chaleira. Muito linda.

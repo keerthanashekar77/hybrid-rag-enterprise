@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00f9b6769c6648ac08bf43081d1f2b07
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de informação.
+
+REVIEW COMMENT:
+Meu produto estava previsto para entrega em junho/18. Porém houve antecipação sem avisos do site e nem do correios. Por fim, tive q buscar meu produto, isso pq paguei o frete.

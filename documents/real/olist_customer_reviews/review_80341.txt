@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a18fea05bb2617bc74ee0bd1009c0c7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não atendia as minhas necessidades. Pedi cancelamento, e mesmo assim o produto veio, obrigando-me a ficar com ele. Mas tudo bem...

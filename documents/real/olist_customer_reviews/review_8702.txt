@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85390f5003d9b2084c226bac317cca79
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete parecia bem mais alto (os pelos) do que na verdade era. Ainda por cima veio cortado torto.

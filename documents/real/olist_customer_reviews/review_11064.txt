@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14b791be12b020b826c2ee4c7662a5da
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boquilha
+
+REVIEW COMMENT:
+Produto OK, entregue no prazo estabelecido

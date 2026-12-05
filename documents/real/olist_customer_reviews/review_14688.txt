@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d48e6b043ed5dac29ca0e41d3e3b584
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebimento de um pro
+
+REVIEW COMMENT:
+Gostaria de uma posição coerente quanto a chegada do meu produto, pois desde o dia 11 era pra ter chegado e até hpje nada, nem sequer consigo rastrear!!

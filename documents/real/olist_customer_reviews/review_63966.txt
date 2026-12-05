@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3e5126cb05e7c16dd2ef864271fa8e6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ponto positivo foi a entrega. 
+Muitíssimo rápido.
+Ponto negativo da negociação, para mim seria o principal, comprei o tapete bege mesclado, ele veio um bege próximo de um amarelo.

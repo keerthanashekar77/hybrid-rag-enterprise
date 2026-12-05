@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 734e66350ff1d845ab707409554c76c4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendado
+
+REVIEW COMMENT:
+Não recebi minha compra dentro do prazo. Estou aguardando mas parece que a única solução dada pelo site é cancelar o pedido (o que não vai acontecer). Preciso do produto! Aguardo retorno

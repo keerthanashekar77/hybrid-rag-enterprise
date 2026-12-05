@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bfd0cddafa5fbbaa95429ed5577be6c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de pessima qualidade e ainda por cima a cor da foto nao é exatamente a cor da colcha.

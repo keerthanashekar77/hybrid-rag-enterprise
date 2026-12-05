@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b57c0e23a2516e0b9a5259c83fc0883
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mochila não é de um material e acabamento de primeira. Mas é um bom custo benefício.

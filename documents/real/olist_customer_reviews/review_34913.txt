@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb2481cfc7467d4d8ee14699270dd7e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma garrafa super linda, que cabe na minha bolsa, levo para o serviço com meu chá, me impressionou.

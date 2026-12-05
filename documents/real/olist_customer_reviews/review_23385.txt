@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4745f711938c643ef4a604576d6289e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Carteira perfeita
+
+REVIEW COMMENT:
+Perfeita para o uso diário! Bom acabamento, comprei para meu esposo e ele gostou muito!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a979e13109e885e514dd6e33ea99895
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+o produto parece ser bom,
+
+REVIEW COMMENT:
+o led do produto não acende

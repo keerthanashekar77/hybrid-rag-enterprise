@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bd594c78a30e73158b926233be0b6e5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Película
+
+REVIEW COMMENT:
+Mal colocada, ficou com uma bolha grande no centro da tela do celular
+Tive que retirar para usar sem película...
+Funções em observação...

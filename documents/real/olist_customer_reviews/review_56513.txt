@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7708ffa8966514c098d15e1abfa6417
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Agora sim
+
+REVIEW COMMENT:
+Recebido o pedido finalmente produto ótimo

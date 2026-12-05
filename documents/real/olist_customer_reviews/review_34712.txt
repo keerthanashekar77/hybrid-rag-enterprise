@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68c266b203d2b5b9e4f724d2b0bf532f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Pneu e suporte articulado
+
+REVIEW COMMENT:
+Show de bola continuem assim

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 851b8de268e532c930dc8f315d1434d0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto, mas penso que o livro estava em estoque há muito tempo, assim a embalagem plástica ressecou e a cola da última capa solta...

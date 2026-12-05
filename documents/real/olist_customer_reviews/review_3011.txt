@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5a9bcd8e843bed6dc81287ccf656d3f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Otimo, mas muito pequeno
+
+REVIEW COMMENT:
+Gostei, produto bacano só deveria ter tamanhos de raladores diferentes.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48c43415ea1c4af9afa92542183b6e55
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+gostei do produto, funciona bem. nao gostei de pagar o frete e ter que retirar na agencia do correio.

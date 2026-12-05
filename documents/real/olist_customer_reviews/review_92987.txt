@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35edfe0ed82ffa12bb88c0395209e513
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 6 termômetros, mas 4 vieram quebrados. Como devo proceder para que sejam trocados?

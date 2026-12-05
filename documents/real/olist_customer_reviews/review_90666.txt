@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2130488399245a8d0444111813b29d86
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Produto de qualidade, entrega demorada, prometeram 15 dias úteis, após finalizar a compra alterou para 25 dia úteis. Poderiam ser mais rápidos ou passar informação correta de prazos. No mais, tudo ok.

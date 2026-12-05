@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 614b79e86eb799054a44828c5a2b28e4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom produto,mas a renda não é tão bonita quanto na foto, ela é bem aberta.

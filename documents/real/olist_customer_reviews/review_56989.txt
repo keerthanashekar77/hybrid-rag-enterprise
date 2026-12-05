@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da7e4fe598c5bcd3fb94f8f32456a6a3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+1 estrela pelo produto.
+
+REVIEW COMMENT:
+panelas pequenas,não observei a dimensão quando comprava.

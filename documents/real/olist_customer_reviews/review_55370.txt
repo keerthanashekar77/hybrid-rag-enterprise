@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d036b12f69efa48855cbfa30a2db23c6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Superou minhas expectativas. 
+O produto chegou 1 dia depois que comprei, sendo que o prazo era de 9 dias

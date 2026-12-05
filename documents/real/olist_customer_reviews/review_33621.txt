@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cbc22c005a12ed79f03d377045951ed
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu indicaria a loja americana, não a targaryen, por ter me vendido um relógio totalmente diferente do qual eu escolhi.

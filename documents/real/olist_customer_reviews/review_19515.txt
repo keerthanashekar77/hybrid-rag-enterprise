@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eec4699eb4ec4511a25aead6ed4e6c9b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto para honda biz. No entanto na embalagem havia escrito e marcado para handa broz.

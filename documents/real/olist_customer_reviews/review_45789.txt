@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a9543c90f188e2e4fb14327ad4a9c9b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+- a compra foi efetuada em 30/01
+- a emissão da nota fiscal emitida em 05/02
+- até 16/03 ainda não recebemos a mercadoria
+- que avaliação deveríamos dar a isto?
+- desonestos? ineficientes? etc, et

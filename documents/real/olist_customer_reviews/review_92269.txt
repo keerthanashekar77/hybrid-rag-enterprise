@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45e00abea326ffad82887cb48faf12b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Site da lannister é mto confiável e o produto é exatamente como nas fotos jogo lindo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abbfc7ae64d171744f8143a68e3cbe1a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recebi somente 1 de 4
+
+REVIEW COMMENT:
+Fiz o pedido de 4 unidades deste produto (Mochila de camping 60L da marca denlex) mas só recebi 1

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66e2e7ab183de22fa431c8fc3351bef3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já foi protocolizada junto ao stark pedido de cancelamento da compra. Estou aguardando resposta do responsável.

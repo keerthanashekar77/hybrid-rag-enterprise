@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 891f571079436f35901706c6abe82ab0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue! 
+
+REVIEW COMMENT:
+O produto tinha data prevista para o dia 30/04 até agora não foi recebido e nenhuma ligação da responsável pela entrega. Nenhum email, nada. Estou no aguardo! Ainda tenho esperanças de receber.

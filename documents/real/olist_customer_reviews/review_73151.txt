@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca7887c5152594f00b83af3cc8aef217
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fácil navegação pelo site e cumprimento de tudo que fora solicitado (produto correto, sem violação da embalagem, prazo respeitado).

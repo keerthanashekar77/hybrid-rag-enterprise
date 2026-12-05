@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62d6b75c62b447ebcacb509154ae9958
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Antes da entrega havia cancelado a compra mas mesmo assim, o produto foi entregue

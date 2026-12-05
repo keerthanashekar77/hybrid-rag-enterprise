@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45d0086d88024df86e193e5bf86bc989
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade errada
+
+REVIEW COMMENT:
+A loja deveria prestar mais atenção nos ítens do pedido antes de enviar ao cliente.

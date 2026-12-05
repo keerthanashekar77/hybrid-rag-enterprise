@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 091b6eccc5e978d6c77d8da3f3cec254
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Valeu a pena. Como dica, deixo a sugestão de colocarem uma embalagem mais resistente, uma vez que o produto é bem pesado.

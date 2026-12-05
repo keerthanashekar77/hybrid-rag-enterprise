@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 937d5309f2f6bc3548d704f56ef83ed1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega do produto já venceu e não tenho retorno do fornecedor, e não consigo mais rastrea-lo.

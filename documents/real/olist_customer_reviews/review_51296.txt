@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d788474677e79e148bb5cf2c5f0f637a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo o retorno 
+
+REVIEW COMMENT:
+Solicito o cancelamento.

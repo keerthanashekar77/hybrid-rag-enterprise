@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f3257f5d312b32a49d12e934af13545
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Capa fragil
+
+REVIEW COMMENT:
+Nao creio que essa capa vá durar, material mole e de aparência frágil, pelo preço deveria ser melhor

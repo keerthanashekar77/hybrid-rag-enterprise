@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9845d84225d361cb655d4963c6aeaa87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito satisfeito. 
+
+REVIEW COMMENT:
+Ainda não fiz a instalação, mas creio que não haverá problemas , mesmo quem Vendeu ter sido terceiros, o frete foi super rápido , obrigado lannister.

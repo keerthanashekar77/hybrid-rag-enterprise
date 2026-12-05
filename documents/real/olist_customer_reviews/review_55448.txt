@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a2098244c1910e8e9e9251e2e5faa2b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi apenas um controle, porém comprei dois. A nota fiscal consta exatos 2 controles. 
+Receberei o outro quando? Houve algum problema?

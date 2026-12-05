@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf7cd0f395801ff5971596509470129c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Zero
+
+REVIEW COMMENT:
+Nunca mais comprarei a essa empresa . E as lannister também perderam um cliente.

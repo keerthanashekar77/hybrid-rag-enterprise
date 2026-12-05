@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d78939bfc4d766dcab37fe477841c1a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi só um dos 2 itens 
+
+REVIEW COMMENT:
+Comprei 2 chaleiras com infusor mas a empresa só Entregou uma. ainda estou com a caixa pequena para provar que só recebi um dos produtos. Quero reembolso ou entrega urgente da outra chaleira

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df0036e685fb491dbb08531f082ddbb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rapida
+
+REVIEW COMMENT:
+Entrega rápida e produto em perfeitas condições.
+Exatamente o que eu precisava.
+Inclui parafusos.

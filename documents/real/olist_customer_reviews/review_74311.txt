@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d052bba15113c0ee4700d9916844605
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo cartão de visita!
+
+REVIEW COMMENT:
+Comprei esse produto para meu filho; como toda criança, ficou ansioso com a chegada na data prevista; ele ficou muito frustrado quando isso não aconteceu e eu estou constrangido com a situação.

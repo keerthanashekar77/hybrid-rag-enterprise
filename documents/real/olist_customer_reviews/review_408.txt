@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 544789a536e56050d352f95b48062912
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O MP3 player não funciona, mesmo trocando a pilha diversas vezes. Tive que devolver.

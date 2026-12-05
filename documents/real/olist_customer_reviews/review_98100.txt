@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 28f5ed3bc19080a3a72e7548df0a5ed4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto tem aroma adicionado, precisava do oleo puro. Mas recebido tudo ok

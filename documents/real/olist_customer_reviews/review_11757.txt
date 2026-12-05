@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74ee76f41c91df1fd8473a1fc19f362a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Loja confiável parabéns.
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f712d6b3989692ceb30fb3cefe2a3593
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Qualidade
+
+REVIEW COMMENT:
+O material não é muito bom.

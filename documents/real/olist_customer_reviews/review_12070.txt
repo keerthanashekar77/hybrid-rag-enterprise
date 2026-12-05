@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e74f6c3c70d626486d9b6b36f15c595
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Atendimento excelente.
+
+REVIEW COMMENT:

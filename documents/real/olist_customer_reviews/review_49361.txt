@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f2b11a0394b442df7e5f4419d5f9f2c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+sempre compro com voces,porem dessa vez o produto que comprei deu problema no prazo de entrega

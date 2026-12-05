@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ef9e877644c6bc7049bbd78f6e2846b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+até o momento não foi entregue o byeblade kit 4 tornado

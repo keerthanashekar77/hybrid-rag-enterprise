@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9cb00de5b638536df59a274ce43e811d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto, Maleta Médica da Barbie é lindo, perfeito, nossa sobrinha amou...
+Só teve atraso na entrega, deve ser pq foi enviado via pac dos correios.

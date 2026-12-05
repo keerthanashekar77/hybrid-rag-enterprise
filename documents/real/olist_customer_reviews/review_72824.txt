@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a14df9fc5ca3766de545916e143acb06
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+O produto é bom, mas recebi cor diferente da cor que eu queria e ainda não consegui trocar.

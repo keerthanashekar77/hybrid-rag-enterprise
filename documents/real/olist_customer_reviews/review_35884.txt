@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7371767ee0b71bfe6d023e7525f3cdec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto 
+
+REVIEW COMMENT:
+Eu comprei um kit de 4 pneus e só veio 2 pneus.Eu quero saber o que vai ser? vocês vão me mandar o restante dos pneus, ou vão devolver meu dinheiro? 
+Eu já tinha mandado um email, mas não me responde

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ece0cf2cf0883cbd70a586e3174ad1d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto chegou até antes do prazo estipulado, mas veio o produto errado. Aguardando resolução.

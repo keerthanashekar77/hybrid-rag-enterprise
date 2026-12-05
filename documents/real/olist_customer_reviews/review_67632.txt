@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09dd83f72b2516179cd46b81121fad23
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Produto Chegou de acordo com a descrição e imagem , mas demorou muito Quase 2 Mês

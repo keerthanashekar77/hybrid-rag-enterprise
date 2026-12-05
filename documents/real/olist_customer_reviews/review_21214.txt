@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 673af36c8b5395e5199820c02b42abe9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Elegios
+
+REVIEW COMMENT:
+Gostei muito obrigado por atender os clientes com muita competência.

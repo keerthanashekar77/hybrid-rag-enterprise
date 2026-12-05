@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c437b4d4326d36b71e91dd7a7c2c4f6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recebi tudo
+
+REVIEW COMMENT:
+Foi entregue apenas 2 capas das cadeiras sem a toalha de mesa sem outras 4 capas das cadeiras Isso que foi cobrado um preco muito alto pela entrega

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdad365333623e415b8afe922b97aef9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A foto do site enganou o tamanho do relogio. Achei que estava comprando o pequeno e era o grande.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa523156b5162b36d717c11ab1d48509
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gratidao
+
+REVIEW COMMENT:
+Muito bom o apoio

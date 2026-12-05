@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3162e7a4bd72ecb02f89eba7df43673e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega pela metade.
+
+REVIEW COMMENT:
+Comprei um whey protein e uma creatina e somente o whey foi entregue, já tem uma semana que o whey foi entregue e nenhuma satisfação da loja foi dada, e nem responderam a mensagem que eu enviei.

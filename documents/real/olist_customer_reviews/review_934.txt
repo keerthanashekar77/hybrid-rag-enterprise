@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41a48f4dc75f01b16dfa7e32cb456ebc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 2 produtos 
+
+REVIEW COMMENT:
+Comprei 2 produtos so mandaram 1 e n mim deram nenhuma justificativa !

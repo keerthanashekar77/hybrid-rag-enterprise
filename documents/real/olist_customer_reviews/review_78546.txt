@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 035c06c36cc8685238297b6af0c280f3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o acabamento poderia ser melhor, nas laterais principalmente.
+mas está dentro das expectativas.

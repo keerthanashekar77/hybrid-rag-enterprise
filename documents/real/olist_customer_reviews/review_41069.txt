@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80cfa0890f4319950ce8e5dae346a7b5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ótimo produto 
+
+REVIEW COMMENT:
+Sô lamento que paguei o carreto e tive que buscar nos Correios

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebb7f99f3da056facfc31f1fd9c56b99
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+falta do manual
+
+REVIEW COMMENT:
+o produto veio correto porem faltou o manual de instruções, entrei em contato com a empresa porem não obtive resposta, o equipamento esta parado pois não tenho referencias de como usalo!

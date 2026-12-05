@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62fb68c86804042f32e43982f71ebb1d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O comprimento do parafuso é maior que o original e ficou um pouco para fora da roda, na minha opinião deveria acompanhar as medidas dos parafusos originais.

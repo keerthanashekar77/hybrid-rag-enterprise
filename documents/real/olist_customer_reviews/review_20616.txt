@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa21f82ef6bb86d2dbc878354e1df49d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Disonestidade
+
+REVIEW COMMENT:
+Eu comprei três unidades de um produto e a empresa, apesar de ter expedido nota dos três, enviou somente uma unidade

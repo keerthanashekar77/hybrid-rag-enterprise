@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0635e2196d30b3003d5381ca15cb3d87
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Linda carteira
+
+REVIEW COMMENT:
+Carteira linda conforme descrição aparentemente de ótima qualidade vamos ver com o tempo

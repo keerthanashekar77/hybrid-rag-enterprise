@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0812eb902a67711a1cb742b3cdaa65ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mesmo a máquina ter vindo errada, já se prontificaram e estão me dando assistência para vim a máquina correta.

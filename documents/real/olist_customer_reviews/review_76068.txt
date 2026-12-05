@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8283e42dd17845a4b3621ca92e934866
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A composição desse produto comprado, não não é a fórmula original...
+Quando fiz o pedido achei que era a fórmula original..
+Depois que recebi vi que não era..por isso eu quero devolvê-lo e o estorno

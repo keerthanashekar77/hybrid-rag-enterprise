@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7159096c5aa9be77f7f0c26c01ee9793
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preciso saber se existe um prazo para receber meu produto ou se meu pedido será cancelado?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05906ff9618d78153208c80165d91b2c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom! Frete Ruim 
+
+REVIEW COMMENT:
+Produto chegou com um amassado na parte de baixo da estrutura. vou testar para verificar se afetou o funcionamento. Acredito que foi no transporte.

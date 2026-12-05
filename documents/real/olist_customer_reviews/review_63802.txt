@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36ee5e5872c5ae9c20647fcc29511b56
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Disco flexível
+
+REVIEW COMMENT:
+Senti falta de manual sobre o manuseio dos da bobinha com dois bicos e como esvaziar. Quanto ao produto fiquei satisfeita.

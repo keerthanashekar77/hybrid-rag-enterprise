@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0f3f49e2316b72f49e23fea6ffaa2371
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Erro na informação 
+
+REVIEW COMMENT:
+Solicitei o carregador para o tablet. Génesis. Conforme a informação do vendedor ,solicitei o produtos não se adaptou ao meu tablet.

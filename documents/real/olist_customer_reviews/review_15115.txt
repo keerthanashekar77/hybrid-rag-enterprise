@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39147bdfd750c2d950429efe16ea6cf7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+material com uma qualidade muito boa,letra para leitura muito boa,e foi entregue tudo certo.

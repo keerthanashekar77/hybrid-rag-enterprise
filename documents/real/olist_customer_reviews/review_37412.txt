@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 780fe22baa36991bdbb1559f5b549596
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei a devolução do pedido!Devido a ter feito outra compra, mas tudo veio certinho no outro pedido!

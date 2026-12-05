@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef9a774a63ac7a8f256cd7dc7a52f03c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido foi entregue no prazo
+Mais o pedido tem o acabamento e a qualidade ruim e a mala pequena veio com defeito

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7dd829472da0fa5d56b7eb94ec5be1b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+COMPRA/ENTREGA COM SUCESS
+
+REVIEW COMMENT:
+Já tive problema sério c a lannister.com. Telefone sem fio entregue fora do prazo, ?envio em tal data? e nada de enviarem.Mas a presente compra foi sem problemas,produto correto, prazo cumprido!Grata

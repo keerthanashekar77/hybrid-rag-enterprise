@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3571574976e22e1323a30f5c04c13f33
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Motoca 
+
+REVIEW COMMENT:
+Cumpri o que promete , muito Bom.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1810b37b35111f0cf8e99dc2e0bed67b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tamanho maior
+
+REVIEW COMMENT:
+Gostei do produto mas está maior do que na foto

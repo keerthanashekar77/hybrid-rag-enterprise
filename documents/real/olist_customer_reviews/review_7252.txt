@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94a4c515439bdf79c3380fd5372f516c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Produto com prazo de entrega no dia 01/08/2018 e foi entregue no dia 26/07/2018.

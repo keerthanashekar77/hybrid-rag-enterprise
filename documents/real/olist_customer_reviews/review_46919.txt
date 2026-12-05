@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45056f9c6ae664d816c385b9f2d2c1f8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O manual veio todo em.ingles outra coisa.alguem mexeu na mercadoria no trafego talvez para testa lo

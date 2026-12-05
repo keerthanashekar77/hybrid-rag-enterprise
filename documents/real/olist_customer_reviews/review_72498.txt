@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f47ec0b2559c907cfd0ba667d4674b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+designer
+
+REVIEW COMMENT:
+muito bonito, ficou charmoso. Recomendo.

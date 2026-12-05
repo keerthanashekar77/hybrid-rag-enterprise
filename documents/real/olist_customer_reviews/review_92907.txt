@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63feacd35842cf0c330466827955c7fa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendedor super atencioso!
+
+REVIEW COMMENT:
+Loja super completa! O vendedor é atencioso e super ágil nos prazo! Vale a pena

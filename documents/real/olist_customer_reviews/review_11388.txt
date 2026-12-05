@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fea4df6f0bd3b6a85cfe1555dad66203
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muitooo bom 👏🏻👏🏻??
+
+REVIEW COMMENT:
+Linda, e de muita qualidade.. ficou perfeita no meu Quarto 👏🏻👏🏻??

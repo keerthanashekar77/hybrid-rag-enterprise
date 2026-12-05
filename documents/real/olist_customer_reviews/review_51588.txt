@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88d7e753142771dcd0b1e0ad155fc626
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Produto diferente do anunciado.
+Muita dificuldade para devolver, o site nao entra em contato e nem responde minhas reclamações. Não recomendo!!!

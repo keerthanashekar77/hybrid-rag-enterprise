@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a992886b2689bf77a10ee24fb661d3c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que a lannister.com deve ter obrigação de exigir o cumprimento dos prazos.

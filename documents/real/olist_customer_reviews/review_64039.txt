@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b70c2a4797319570dbecddc366fb25c0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sem dúvida recomendo
+
+REVIEW COMMENT:
+Loja extremamente cuidadosa, desde a embalagem, produtos de excelente qualidade, muito bom mesmo !! Superou as expectativas !!!!!

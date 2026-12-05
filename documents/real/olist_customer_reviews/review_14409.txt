@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7286844f1cfcbf3932adba03a2ab3e7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito bom. Porém o sistema não corresponde com o produto.
+
+Ex: falar sobre nota fiscal

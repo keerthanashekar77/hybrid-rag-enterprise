@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99500821b9a347353e010d41c2204481
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega super rápida
+
+REVIEW COMMENT:
+Entrega realizada bem antes do prazo previsto. Produto bem embalado, condizente com a descrição e de instalação muito fácil. Recomendado.

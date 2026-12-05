@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0261eac8b7b097ab1e28579b69e6ea90
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito Boa 
+
+REVIEW COMMENT:
+Meu produto veio falta peças

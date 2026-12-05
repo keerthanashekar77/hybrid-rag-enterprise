@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7bd14c5af1532736b0e1e432e73d69e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou no prazo e bem embalado. Senti falta de uma caixinha, mas tudo certo... não me ative isso na hora da compra... produto chegou intacto.

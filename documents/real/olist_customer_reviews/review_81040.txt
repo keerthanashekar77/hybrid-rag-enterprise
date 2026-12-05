@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 984238b9906320ee4e847b98f9f2c699
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns lannister 
+
+REVIEW COMMENT:
+O Produto Chegou Rápido...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8f92d7e898a1027a0957b82f58ddbc4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Por enquanto
+
+REVIEW COMMENT:
+Por enquanto o relógio está funcionando corretamente.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7378621b4be10c02f302cebc32aae15b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto demorou a chegar, apesar de estar dentro do prazo, Recebemos um aviso sobre problemas no transporte do produto, mas ainda sim foi entregue, dentro do prazo e em perfeitas condições!

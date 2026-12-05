@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edd63d440fff63cfb4a5d662945a6a28
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita
+
+REVIEW COMMENT:
+Adorei a agilidade

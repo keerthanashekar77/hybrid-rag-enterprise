@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a39da066364213f94f3fe99a34a1c4b2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Foi ruim pq eu tive q buscar no correio o produto e depois vi por mais barato em outros sites. Então, pesquisaria mt antes de comprar.

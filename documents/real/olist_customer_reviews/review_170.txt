@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cadd4c5765abf658117f2cc7e2a639c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+prazo entrega
+
+REVIEW COMMENT:
+Espero receber esta semana, o que não seria tão extravagante, porém...mais atrazo do que isso me faria desistir do baratheon.

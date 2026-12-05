@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 149a156d90f9d0f82f554fba2f4a9cb0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Há muito sou cliente de "lannister.com.br" e até o momento tudo transcorreu de forma tranquila.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcf4d80488b9f38a8d2649960da26771
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima
+
+REVIEW COMMENT:
+Frigideira muito boa !! Digna da culinária mineira !!! Melhor estado do País com pessoas excelentes !!!Pode comprar !!!

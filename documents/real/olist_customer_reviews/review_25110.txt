@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3407bfcbaa0cb49c244ededbc777014c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Caminha muito fofa
+
+REVIEW COMMENT:

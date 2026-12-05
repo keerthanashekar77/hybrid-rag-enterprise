@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49d82571c200aac8b226cae094dc8f0c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não tenho como avaliar
+
+REVIEW COMMENT:
+Como posso recomendar para alguém se o produto ainda não chegou?

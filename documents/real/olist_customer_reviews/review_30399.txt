@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0756f4ba0fd88d3e50c7ae0d66edfb4c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou esperando o meu produto já tem mais de 10 dias e ainda não chegou na distruidora de Juiz de Fora.

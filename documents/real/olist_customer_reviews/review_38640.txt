@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f68d2c7cf192e85e39bd08dc995dca5c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto, progressiva all time.
+no valor de 199,00 mas me mandaram o produto da edição especial que no site está no valor de 51,90.
+Isto não é justo. Espero que seja ressarcido a diferença

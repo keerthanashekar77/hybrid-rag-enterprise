@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10799b37b7755c4d8b315b4c0dfb187e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+elogio
+
+REVIEW COMMENT:
+comecei usar o produto ontem, nao tenho como avaliar a eficacia. entrega rapida e bem embalado.

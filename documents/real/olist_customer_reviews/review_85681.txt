@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62a906256e72774922d85060d98c8a5d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo 100%.
+
+REVIEW COMMENT:
+Recebi o produto exatamente de acordo com o pedido e dentro do prazo previsto. Parabéns a targaryen e ao stark.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a353ddf8b0cac74d4b4376f526283cd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cabo bom
+
+REVIEW COMMENT:
+O cabo chegou no prazo tá tudo certo Por enquanto vou testá-lo para ver a qualidade do produto

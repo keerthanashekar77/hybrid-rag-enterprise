@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e531f04ac27aac6bf0cba03986415776
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto quebrado!!
+
+REVIEW COMMENT:
+ Comprei um Troninho Musical, p/ a minha surpresa veio quebrado. Estou aguardando o retorno da loja para efetuar a troca. Infelizmente, existe muita dificuldade para entrar em contato com as lojas.

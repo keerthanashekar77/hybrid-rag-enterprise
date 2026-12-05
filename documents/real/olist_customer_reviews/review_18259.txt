@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a440318fc0b00f62bd45c052abf0837d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Rapidez
+
+REVIEW COMMENT:
+Gostei da rapidez.

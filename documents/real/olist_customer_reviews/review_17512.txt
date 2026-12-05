@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4acc7f665ca9273b5848f19cde62b6d8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo conforme prometido!
+
+REVIEW COMMENT:
+Como sempre, tudo dentro da proposta das lannister, sem nenhuma inconformidade.

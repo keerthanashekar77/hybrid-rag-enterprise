@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5351f503c54ee55d453e848ab9b922cc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recebi todos os produ
+
+REVIEW COMMENT:
+Comprei 05 unidades do produto. Mas recebi até o momento apenas 01.

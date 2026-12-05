@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4de4b5399589ac552a438c88653fa27b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom atendimento.
+Gostei especialmente de ser notificado sobre o acompanhamento do itinerário do produto até a entrega. Isto dá um senso de segurança.

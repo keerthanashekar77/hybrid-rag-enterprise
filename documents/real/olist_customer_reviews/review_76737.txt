@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a1f6fa828ef936fd572951d408841bf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue
+
+REVIEW COMMENT:
+O produto não foi entregue no prazo estipulado. Nem ao menos uma satisfação foi dada.
+Espero um retorno e recebimento do produto ou o estorno da alta importância gasta.

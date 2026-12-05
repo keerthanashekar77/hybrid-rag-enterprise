@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a35f08311f3c3ceb67be9ff5c1828886
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+bom serviço
+
+REVIEW COMMENT:
+Satisfatória, é a palavra que define minha experiência de compra com essa loja. obrigado pelo atendimento. Pode atuar no mercado com esse nível de compromisso.

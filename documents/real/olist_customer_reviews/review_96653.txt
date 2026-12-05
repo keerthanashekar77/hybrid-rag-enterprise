@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 795c16acb4e3c30dfa5b6827727ef488
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao atendeu minha especta
+
+REVIEW COMMENT:
+Produto naõ atemdeu minha espectativa ,material muito fragil e fino

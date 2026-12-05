@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccfa6e3822b06cf58321331e07db2a2a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Médio
+
+REVIEW COMMENT:
+As toalhas tem um bom tamanho só não gostei pq são finas ainda não usei mas as lavei pra ver se muda a textura notei que mudou um pouco vamos ver se enxuga

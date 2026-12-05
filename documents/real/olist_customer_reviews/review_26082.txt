@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44ea86700a44cf863db3616415b5f9ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando produto
+
+REVIEW COMMENT:
+Veio faltando produto
+Comprei 2 cortinas e só veio 1
+Quando resolver o problema mudo minha avaliação.

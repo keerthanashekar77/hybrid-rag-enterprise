@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b523ce1995c46d7ad970da56cbf867e1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Veio outro produto
+
+REVIEW COMMENT:
+Comprei uma pelícola do Moto Z2 Play e veio do Asus ZenFone 4 Selfie. Os tamanhos de tela são diferentes. Sacanagem.

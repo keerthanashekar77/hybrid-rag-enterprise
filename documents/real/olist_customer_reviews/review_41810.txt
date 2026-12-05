@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4aedcb4bba7bd4df97054bc2c6de7aed
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Teclado
+
+REVIEW COMMENT:
+Produto bom

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b2a739ca7263b2f66f54ebd17cf7337
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+pode
+
+REVIEW COMMENT:
+poderia melhora

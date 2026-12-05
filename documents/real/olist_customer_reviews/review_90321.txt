@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37b2bceb2db60f10b24b1699aa3ad7c1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio faltando controle.
+Só foi entregue o console e os cabos.
+Não estou satisteito.
+Não sem com quem reclamo sobre isso.

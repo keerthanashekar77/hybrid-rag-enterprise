@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 553d40c3dee8e6294b1b393c1499c25c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Tamanho meio pequeno e a grama sintética tem pouca qualidade, esperava algo um pouco mais resistente. Mas pelo valor compensou. Conforme a imagem

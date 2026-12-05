@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9db5ceb6f107ae0944c19188c8869a03
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Acabamento
+
+REVIEW COMMENT:
+Estou tentando entrar em contato com a stark para verificar a troca do mesmo, pois veio com defeito de acabamento, mas não obtive exito em falar com algum atendente representante do e-commerce

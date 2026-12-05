@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a30bac46bd67c48565822b5789c0954
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Repeti a compra
+
+REVIEW COMMENT:
+Comprei um organizador de porta malas para teste. Gostei muito do produto. Muito prático, dobrável e ajusta perfeitamente ao carrinho de transporte. Chegou antes do prazo.

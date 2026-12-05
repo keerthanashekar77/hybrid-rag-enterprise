@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46944b54ffc20e22cd2792f7b7b12a82
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+****
+
+REVIEW COMMENT:
+Prazo cumprido.Mercadoria chegou bem embalada. Vou desembalar e verificar internamente.

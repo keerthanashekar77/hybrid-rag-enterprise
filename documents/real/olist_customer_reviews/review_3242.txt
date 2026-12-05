@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32f1eaf64e65f64c1f57ef1612431740
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Maior do que imaginava, mas é muito moderno e lindo. Vai deixar linda a minha decoração da sala.

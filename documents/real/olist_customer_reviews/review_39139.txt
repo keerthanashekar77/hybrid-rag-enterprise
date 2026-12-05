@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b84d210abf237ef478dd4f1b0f4c10b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindooo...minha filha amo
+
+REVIEW COMMENT:
+Super recomendoooo

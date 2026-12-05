@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64f0da9068715955d37b40377363ecc7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto comprado não tem a mesma qualidade de outros perfumes da mesma marca que comprei anteriormente.

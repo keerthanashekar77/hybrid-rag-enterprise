@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52b584ffb85f68adad88374d3c150147
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo preço e qualidade
+
+REVIEW COMMENT:
+Tudo como esperado! Obg

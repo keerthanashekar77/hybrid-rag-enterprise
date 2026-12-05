@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18a5254b4a88faa21f6d9c53abc79924
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+meu produto foi violado entao nao recebi o mesmo 
+peço que me envie outro

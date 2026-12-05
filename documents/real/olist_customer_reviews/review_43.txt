@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6456e781cb962cc3f412b04de4fed7b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega perfeita
+
+REVIEW COMMENT:
+Muito bom. muito cheiroso.

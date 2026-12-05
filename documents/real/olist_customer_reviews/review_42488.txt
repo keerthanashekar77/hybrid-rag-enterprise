@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83f40343811b7a7641af81d74e1a7875
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O relógio que veio com uma falha no vidro
+Mal acondicionado na embalagem
+Estou totalmente insatisfeito gostaria de devolver a mercadoria

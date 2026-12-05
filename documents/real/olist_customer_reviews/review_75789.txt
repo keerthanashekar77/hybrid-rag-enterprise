@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4c9b64645181fa7193ab68ae9ed3422
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha entrega voltou estou com dificuldades de recebe-la novamente.
+Motivo foi digitado numero errado do predio para a entrega.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 688c85d1e56b382a67c05b5807521e92
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindíssimo
+
+REVIEW COMMENT:
+O quadro mais bonito que já vi! Entrega ágil e tudo muito bem embalado...

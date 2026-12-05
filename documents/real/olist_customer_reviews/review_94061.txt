@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8bd24d561ec1ec5f12ca94ba62f44909
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Uma das melhores lojas
+
+REVIEW COMMENT:
+Excelente compra e melhor loja para comprar sem burocracia entrega antes do prazo

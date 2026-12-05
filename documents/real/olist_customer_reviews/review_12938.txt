@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f3eedb2479ad51a98647779fce346a1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Suporte Projetor.
+
+REVIEW COMMENT:
+Suporte muito prático e util, de muita funcionalidade.

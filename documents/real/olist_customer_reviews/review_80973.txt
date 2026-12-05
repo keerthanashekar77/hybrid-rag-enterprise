@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 807ab3e85f25f4d8abe5a1379b177d69
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiquei muito satisfeito com a compra. O produto chegou antes do prazo previsto. Por se tratar de um material eletrônico, ainda irei testar seu funcionamento, mas penso que está tudo ok.

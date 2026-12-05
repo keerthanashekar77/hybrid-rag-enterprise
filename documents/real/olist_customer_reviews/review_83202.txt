@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d99c7464570fd548f9936438c57f394a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei
+
+REVIEW COMMENT:
+Chegou bem rápido, bom tecido e acabamento

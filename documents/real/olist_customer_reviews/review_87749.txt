@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6643fcf7be174c77fb72dea37c92aa19
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa ótima,produto entregue antes mesmo do prazo,adorei...
+Recomendo as minhas amigas de curso de enfermagem!

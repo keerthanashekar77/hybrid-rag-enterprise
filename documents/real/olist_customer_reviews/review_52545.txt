@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e6f75525b0560b96f0391f462dbb959
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+obd2 imcompatível
+
+REVIEW COMMENT:
+O site não informa que o produto só funciona no Android, sendo Incompatível com o Iphone via bluetooth. Tem que comprar o modelo mais caro com wi-fi se quiser usar com o Iphone.

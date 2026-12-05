@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2045198a6e7202ea847fd4816f7dde74
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Titulo diferente 
+
+REVIEW COMMENT:
+Na discrição do produto aparecia tamanho oficial, ,as quando recebi o xadrez era em tamanho menor. Não se aproximou do tamanho real de um jogo de xadrez oficial.

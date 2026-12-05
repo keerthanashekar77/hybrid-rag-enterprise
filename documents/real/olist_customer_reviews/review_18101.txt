@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6a0322c894b82bc08bc02b35a9f12e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Compra de produto
+
+REVIEW COMMENT:
+Gostei do produto, mas veio com a numeração em algarismo Romano errada. O número 4 está escrito como IIII.

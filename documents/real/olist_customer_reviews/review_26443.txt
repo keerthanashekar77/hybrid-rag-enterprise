@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 805eeb3298b184f196431dd54519edf4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+entrega do produto
+
+REVIEW COMMENT:
+Tive que retirar meu produto em uma agência dos correios extremamente distante da minha casa. Recomendaria a agência de distribuição DirectLog, pois a entrega é realmente feita.

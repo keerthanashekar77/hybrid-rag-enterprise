@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eec7f369423b033e549c02f3c5381205
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto chegou quebrado não sei como proceder pois acredito que tenha sido quebrado durante o transporte dos correios

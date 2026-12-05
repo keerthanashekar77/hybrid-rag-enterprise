@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56abbae9014467d35f46261ee6f7fa71
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produto. 
+
+REVIEW COMMENT:
+Infelizmente, o produto não chegou até o momento. 
+Estou aguardando alguma informação concreta das lannister ou do fornecedor quanto a esta situação. 
+Por gentileza, me dêem algum retorno.

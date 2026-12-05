@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38ac62af1b354671501c9bbfc55bf187
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noie o produto foi entregue na cor errada , eu pedi na cor preto e veio branco . Lamentavel .

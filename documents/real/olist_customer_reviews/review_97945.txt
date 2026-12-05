@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8be7f2e3e5428d0a09ffd89441878d38
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O rastreamento não estava funcionando,a previsão estava errada e eu precisava com urgência,fora que veio numa embalagem aberta

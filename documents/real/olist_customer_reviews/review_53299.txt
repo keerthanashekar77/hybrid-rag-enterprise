@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ec6f0269bc66a9f965c2fdff5af3652
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto muito bom
+
+REVIEW COMMENT:
+Adorei o aparelho, com volume super alto, só por via bluetooth o som fica um pouco mais baixo, mas mesmo assim a festa fica bem legal

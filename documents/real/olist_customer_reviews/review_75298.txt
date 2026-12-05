@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a12712273a3da7417b25f9108162305
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Prazo de entrega
+
+REVIEW COMMENT:
+Comprei o produto no dia 6/8 e no dia 17/8 ainda não tinha sido entregue.

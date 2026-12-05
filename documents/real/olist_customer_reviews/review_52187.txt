@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 176047e99b8d67f011ec8cf606497f41
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Muito bom!
+Me deram um pra de entrega de 17 a 19 dias úteis com prazo máximo de entrega até 13/07.
+Com tudo recebi o produto em muito menos tempo.
+Parabéns 
+Recomendo

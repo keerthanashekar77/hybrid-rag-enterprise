@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85ee0b549c2d6696190c17f5b9be6991
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+1
+
+REVIEW COMMENT:
+Não tiveram compromisso

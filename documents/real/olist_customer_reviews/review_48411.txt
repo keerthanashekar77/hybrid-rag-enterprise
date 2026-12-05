@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c00b90f6bc9d5a080080d5c3f852f50b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entregue no prazo
+
+REVIEW COMMENT:
+Chegou dentrou do prazo, porem a cortina estava um pouco torta na parte inferior, achei a parte em pvc "fina", frete caro.

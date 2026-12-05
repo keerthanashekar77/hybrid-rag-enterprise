@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 616105c9352a9668c38303ad44e056cd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Comprei 2 produtos chegou apenas 1. Aguardo retorno.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72074725a693246f2057f0d9e1c4398e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega atrasou sem nenhum contato ou justificativa. Enviei msg e ainda não obtive resposta.

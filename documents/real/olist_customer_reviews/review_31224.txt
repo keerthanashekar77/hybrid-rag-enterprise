@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ac745c240dae78ad2e1b9e191e92143
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pagamos frete para receber o produto em casa . 
+É mt chato ter que ir nos correios para buscar . Nem em área de risco eu moro .

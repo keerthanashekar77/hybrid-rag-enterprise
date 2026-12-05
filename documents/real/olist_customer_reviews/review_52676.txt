@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb6d51404fcdab7e80ad648d73edf4c9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Touca + fronha de cetim
+
+REVIEW COMMENT:
+Achei o material um pouco áspero e a touca apertada e pequena, para quem tem o cabelo grande ou volumoso vai amassar muito

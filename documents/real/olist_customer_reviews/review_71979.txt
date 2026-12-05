@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04c8fbbbe02b38bd685ad085fcaf29bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Frete caro . Apesar de entregar no prazo , demorou bem mais do que outras lojas com o mesmo prazo .

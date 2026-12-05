@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10fdf269eed6d4c024dc5eeb5c7f6c37
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Achei que o tamanho dela grande mas é média devia deixar isso mais explícito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74d57affde20203d533384dafa37f324
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Compra pen drive
+
+REVIEW COMMENT:
+Produto de boa qualidade, comprado e entregue em conformidade com as especificações

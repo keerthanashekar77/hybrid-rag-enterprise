@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9662b2b232add4b9dca5f9f755680cbd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido realizado dia 04/01, e até hoje dia 31/01, o pedidk está "aguardando nota fiscal" e não foi entregue.

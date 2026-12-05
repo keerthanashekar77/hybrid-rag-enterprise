@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fea59446572d8db3b8e9709ab5c096d6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compramos 02 peças e só recemos 01 no aplicativo informava que a outra chegaria dia 05/01 mas está atualizado como entregue 02 peca No e mail enviado pela baratheon diz que foi entregue somente 01 pec

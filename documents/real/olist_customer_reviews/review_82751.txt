@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 18259631aab7299bf25f83f5eac4c8d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto Excelente
+
+REVIEW COMMENT:
+Produto de ótima qualidade e muito bonito, Porém, o Chip code veio errado para configuração do Corolla, tive que trocar e pagar pelo outro code, do contrário não configura no carro.

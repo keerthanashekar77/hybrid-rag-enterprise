@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 212a9a21eb87489a105ca0a2aa67b72a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendeu super bem todas as expectativas, são bem afiadas e veio em um estojo preto bem organizado e bonito

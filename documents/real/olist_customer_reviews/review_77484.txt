@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16a811fb1fdf869b3b5ab6f91b6f36bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Comprei 5 produto e paguei 5 frete é um abisurdo tinha que ser um frete.....

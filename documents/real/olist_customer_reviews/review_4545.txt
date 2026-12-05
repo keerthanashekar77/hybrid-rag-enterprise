@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27e5ed2ecefbe0bcc9ae0c9b26b763c3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ajudem a rastrear uma das 3 prateleiras que faltou, só chegaram 2 delas...

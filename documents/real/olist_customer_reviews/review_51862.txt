@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51491c23fabcfdfc4950c9073911b993
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo Produto
+
+REVIEW COMMENT:
+Gostei muito. Muito útil na cozinha!

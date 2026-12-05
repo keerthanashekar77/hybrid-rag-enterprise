@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a308be0b454b3664e06318c9bd6a5be
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+fiquei muito satisfeita com o produto, apesar do frete ser um valor muito caro, foi entregue muito antes do prazo. .

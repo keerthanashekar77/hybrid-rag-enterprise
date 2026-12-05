@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c26f6a2ea3a573319aa40ffebdc1a43a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi produto de outro cliente totalmente diferente do que comprei...trocaram meu pedido....

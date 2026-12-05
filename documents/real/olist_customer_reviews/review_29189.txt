@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be35daa57103f24cb540c6e7f3ca252c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Meus sapatos ficaram uma maravilha. Tudo organizado. Só não cabe sapatos grandes.

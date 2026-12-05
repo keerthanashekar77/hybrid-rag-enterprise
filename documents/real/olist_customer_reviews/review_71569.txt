@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a178e5115c4f2f2b1f778cbf210e07cb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendado 
+
+REVIEW COMMENT:
+Alojas lannister mantem parceiros que não agem como ela pois comprei 04 colchas de casal chenille e a empresa parceira só me encaminhou uma e nem o codigo de rastreamento das demais foi encaminhado .

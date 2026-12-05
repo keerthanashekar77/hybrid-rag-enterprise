@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04cc9ab9d21b11d7aca691cf7facaaa1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega em duplicidade
+
+REVIEW COMMENT:
+O pedido foi entregue duplicado, recebi 2 de cada item. Uma das balanças veio danificada. Aguardo a retirada dos itens enviados em duplicidade.

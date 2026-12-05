@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d24b90d375b1415ca40e5b531d04a6bf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrivel 
+
+REVIEW COMMENT:
+Olha meu produto veio com defeito,ai mandei para garantia e a garantia veio com defeito tambem.

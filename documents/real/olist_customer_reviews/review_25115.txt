@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccd2795b4fd33757b039fb15b8a12109
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ainda nao recebi o produt
+
+REVIEW COMMENT:
+Ainda nao recebi o banquinho. Quanto aos cobertores. Tudo perfeito.

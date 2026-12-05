@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8258ee754942254bf787b58cfd650a73
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto vendido de baixa qualidade. Película nova já não aderiu por completo, a borda não "cola" bem no display.

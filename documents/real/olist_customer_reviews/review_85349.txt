@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d6ed3e982e12a1684b31540309e044b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acredito que se as entregas ocorressem através de empresas de logística privadas chegariam com mais agilidade.

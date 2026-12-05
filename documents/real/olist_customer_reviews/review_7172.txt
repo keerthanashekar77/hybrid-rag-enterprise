@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f533b4e7c45ae5248904a961cf710e6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi, e quero saber sobre o tênis que comprei e teve a venda cancelada! 
+Mas eu não cancelei nada e paguei pelo tênis.

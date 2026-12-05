@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93274b931b5771bd02154c9b716168ba
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Será que foi paralisação?
+
+REVIEW COMMENT:
+Nunca tive problema Comba política de entrega das Lojas lannister porém tem reparado que o frete tem ficado cada vez mais caro e os prazos mais extensos.

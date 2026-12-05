@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e4264d346083d24d1dc20b9f656a728
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Suspensão de Rosca Tebão
+
+REVIEW COMMENT:
+Mais um cliente satisfeito pode ter certeza que vou fazer outras compras e indicar para todos amigos... Nota 1000
+Parabéns

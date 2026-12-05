@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a5cc9b4e332e03d76bf553a7f2fa5d3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei de pagar frete já q não entregou na minha casa e condições de parcelamento q não mostra se foi ativada.

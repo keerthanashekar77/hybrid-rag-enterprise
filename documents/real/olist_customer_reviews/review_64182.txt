@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a569ceb9d89c45df6bd1d2569ec061e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não foi entregue
+
+REVIEW COMMENT:
+O produto não foi entregue, só as notas fiscais. Estou esperando uma resposta.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db103a5891ce37dbf3a84d9273f55dbe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo Produto
+
+REVIEW COMMENT:
+Minha mae adorou, ficou otimo.
+Bom tecido, aprovado.

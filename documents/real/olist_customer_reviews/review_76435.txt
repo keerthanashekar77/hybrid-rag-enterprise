@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f66a5fefcb2773c75713ad0742801b50
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom,, ótimo produto
+
+REVIEW COMMENT:
+Gostei muito do relógio eu aprovo....marca muito boa só não testei na água ainda

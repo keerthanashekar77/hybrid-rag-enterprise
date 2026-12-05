@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3eeb4f7586da186783c7820e81bf90ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Super recomendo a compra e entrega direto pelo Lojas lannister, mais pela loja parceira targaryen não.
+Entrega super atrasada. Avaliando o produto, não recomendo, baixa qualidade. Triste com a compra.

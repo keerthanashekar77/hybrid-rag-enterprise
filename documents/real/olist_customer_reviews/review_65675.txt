@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f1a41d5bbeb94665f4ada45facb4cf5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Antes do produto voltar para o emitente deveriam entrar em contato com o remetente primeiro.pois assim evitaria muito transtornos.

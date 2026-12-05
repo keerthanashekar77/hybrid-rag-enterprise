@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b6ed0131b6379b73b0dc313d55eb377
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O carregador foi enviado dentro do prazo. Porém, além do produto nitidamente não ser original, está com problema no cabo.
+Estou efetuando os procedimentos para devolução e estorno do valor na conta.

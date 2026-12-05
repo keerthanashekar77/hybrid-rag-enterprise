@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b03dc75d71e4a3940c88c4c9cdf6c2c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Excelente produto 
+
+REVIEW COMMENT:
+O prazo parecia grande porem me entregaram antes do prazo.
+A única reclamação é que pagamos o frete para receber o produto em casa e para a infelicidade a transportadora contratada é os Correios,.

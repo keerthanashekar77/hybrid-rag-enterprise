@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69d4b792fad7f4acff2e38e426f5e3ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recebi o produto
+
+REVIEW COMMENT:
+Comprei faz meses esse relógio e até a presente data não recebi e me sinto lesado e prejudicado pois comprei com antecedência para dar de presente e não chegou até agora!

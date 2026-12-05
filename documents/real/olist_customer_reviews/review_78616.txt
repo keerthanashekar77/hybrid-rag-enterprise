@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a014516e31169d67ede0e351097a9d8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Cobraram o frete e não entregaram na minha residência ,tive que ir la nos correios pegar.Se minha área que fica no centro é área de risco ,não sei onde mais é.

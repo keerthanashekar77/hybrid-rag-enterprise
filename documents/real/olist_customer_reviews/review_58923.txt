@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1ca351ecfd6a7962ae956aeb0c9f96c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Melhor preço e Rapidez
+
+REVIEW COMMENT:

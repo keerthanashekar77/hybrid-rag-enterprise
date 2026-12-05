@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f820dfff29d7bd20670d70c9a33ba51
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Agradeço pelo comprometimento da empresa. Produto entregue no prazo com responsabilidade.

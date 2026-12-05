@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52550cee1dda83b2c06260891897dc60
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não chegou no prazo dado.
+
+REVIEW COMMENT:

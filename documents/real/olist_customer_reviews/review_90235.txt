@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b2eaf2b5f115edbb32a2578b1dcb70f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima loja virtual 
+
+REVIEW COMMENT:
+Loja muito boa no atendimento e rápida na entrega do produto

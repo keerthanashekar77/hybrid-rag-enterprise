@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ebd7da4bdaffcf5891595b0f78707bba
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que o veda porta era de corino, como o outro que comprei, mas este é de tecido, não gostei

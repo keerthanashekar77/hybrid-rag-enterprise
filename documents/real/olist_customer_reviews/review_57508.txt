@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01b06b4d63c340902dbe3d9f8b2fe821
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia! recebi o pedido pela metade, só me entregaram um bico injetor!
+Paguei por 2 unidades e só recebi até agora 1 unidade! Fico no aguardo!

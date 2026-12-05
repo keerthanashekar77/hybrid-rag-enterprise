@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84db939b1ab9686533e9a06a0354beb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+atendimento ruim
+
+REVIEW COMMENT:
+a falta de respeito e considderação para com os clientes, essa perceira da das lannister, sempre comprei com as lannister, mais ultimentente não recomendo.

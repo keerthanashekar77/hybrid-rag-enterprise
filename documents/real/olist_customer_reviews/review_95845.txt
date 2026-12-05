@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecadc79d371003a0a6c4b52b2fc91c96
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é muito bom, mas as alças não travam no local de ajuste de altura, de modo que a alça fica descendo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d11c4164f4abab90d9262e2f1adcabb0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O produto foi en avariado
+
+REVIEW COMMENT:
+Gostaria de trocar o produto, pois o mesmo foi entregue avariado

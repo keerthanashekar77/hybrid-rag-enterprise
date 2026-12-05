@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 519ce376ccc4703b7e1335fb7df67694
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja coloca prazo extremamente extenso para entrega de produtos e nem assim consegue cumpri-los.

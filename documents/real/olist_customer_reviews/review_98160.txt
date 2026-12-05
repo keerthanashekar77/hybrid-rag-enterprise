@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c038fb4554281ef77e4f7c448295fd7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+lannister sempre eficiente. Entrega super rápida.
+Produto de excelente qualidade

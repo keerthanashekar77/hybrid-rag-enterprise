@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 521fac667299475d5d3de647d23c681b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compre com confiança.
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1e993f6e8b2761005ba148892c3af85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez e eficiencia
+
+REVIEW COMMENT:
+chegou super rapido , enviaram por sedex , estão de parabéns

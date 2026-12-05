@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25dd1f1d02c23e3aeae4950e52dc5c5b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Porém faltou uma embalagem descente! Vieram jogadas dentro da caixa de papelão

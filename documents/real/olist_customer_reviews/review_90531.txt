@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aca32a744ead78cb64a902170bf3147e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não veio 250 ml
+
+REVIEW COMMENT:
+O produto não veio cheio

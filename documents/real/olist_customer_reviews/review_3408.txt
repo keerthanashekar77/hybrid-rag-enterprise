@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dad7ec529acfeae5322bdcb8f933e5c1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina para sala 
+
+REVIEW COMMENT:
+Ótima qualidade, preço maravilhoso!!
+Chegou bem antes do prazo, super recomendo.

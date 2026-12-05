@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fada5293c9a23323a95ffe4129f45f9c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo, show
+
+REVIEW COMMENT:
+entregou em apenas 24 horas, show. produto igual a descrição.

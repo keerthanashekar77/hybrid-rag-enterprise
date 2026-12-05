@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41e12d2c0b4b336d20ccb6d37cffdb17
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Recebi o produto bem antes do prazo previsto. No entanto, uma panela veio com fundo amassado e duas tampas com amassados, também. Entrarei em contato com a loja para saber qual procedimento darão.

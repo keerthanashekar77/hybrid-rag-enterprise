@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8910c9e1de2c3b04e8ff423159d895a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O suporte para cartão de memoria não funcionou. não encaixa o cartão de memoria.

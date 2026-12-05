@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 481261db37f84927929168d7b183b54b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja em questão descreve o produto como original, mas na verdade é um produto falso, por lei de acordo com o CDC isso é crime pois o produto tem que vir de acordo com as descrições da sua propagand

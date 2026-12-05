@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e89e2312f1a1fd948c615602f200480
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O meu pedido foi para o correio e fui retirar e ja foi devolvido ...Por favor verificam pra mim

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: db398b78388fa1c67b3a505ea123c001
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei muito do produto e a entrega foi super rápida. 
+Após a compra só demorou 5 dias para chegar.
+Recomendo

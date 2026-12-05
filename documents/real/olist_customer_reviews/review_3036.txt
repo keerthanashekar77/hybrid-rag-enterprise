@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c48b937c24e7b161a3685f1a8bc963b7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma das peças que comprei não veio,veio a caixinha vazia,mas a outra veio certo.

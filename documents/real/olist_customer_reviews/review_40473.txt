@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e52fad87a8264c18cf50fd3cfd6dc3fb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adaptador USB wireless
+
+REVIEW COMMENT:
+Produto entregue em menos de uma semana, obrigado.

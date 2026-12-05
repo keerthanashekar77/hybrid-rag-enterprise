@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f05aaa145a323239764fc5948997db58
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo!!!
+
+REVIEW COMMENT:
+Comprei um carregador veicular da Belkin, porém, ao ligar no veiculo pela primeira vez queimou o carregador e a tomada do veículo.

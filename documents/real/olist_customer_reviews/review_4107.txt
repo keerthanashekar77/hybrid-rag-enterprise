@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1011d45b3b442fc2af90299beb134a2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido pela metade 
+
+REVIEW COMMENT:
+Recebi apenas um produto, e não dois, como paguei. Quero urgente o resto do pedido, pois tenho pressa

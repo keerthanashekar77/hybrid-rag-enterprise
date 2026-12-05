@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ae4ad0a162ebfca9800f1c1d490810e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Conjunto de panelas
+
+REVIEW COMMENT:
+Eu gostei de comprar na loja, o produto não demorou foi entregue no prazo e consegui acompanhar todo o processo depois da compra como emissão da nota e podia até rastrear onde o produto estava.

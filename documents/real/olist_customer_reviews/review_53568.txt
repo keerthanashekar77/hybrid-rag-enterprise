@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e6e27636992efb64ea41832caa1ecd2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fio elétrico 6mm
+
+REVIEW COMMENT:
+Parabéns gostei de ter comprado na lojas lannister virei cliente

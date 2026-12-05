@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ccc11577ae58791fde9fe83f4c7f106
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mesa muito adequada para aquilo a que se propõe, facilitando o uso do notebook em qualquer cômodo da casa. Embora simples, é sólida e bonita. Ponto negativo: entrega por Correios demorou + q previsto.

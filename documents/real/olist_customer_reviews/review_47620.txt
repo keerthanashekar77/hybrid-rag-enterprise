@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02c8da4642d8bb546d022a0701ea1b5a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima
+
+REVIEW COMMENT:
+Preciso fazer a troca e não tem ninguém que me dê o suporte para me auxiliar.
+No site não estou conseguindo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b41b68092121772821fcdd6f7fb1594c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma pulseira pelo site porque tinha em estoque e após a confirmação do pagamento me ligaram informando que as pulseiras haviam acabado e que tinha previsão de quando iria chegar mais.

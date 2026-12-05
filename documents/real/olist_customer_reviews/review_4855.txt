@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a585e716f1acad90ad2c2ac0cfbb1e3c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+pagamento
+
+REVIEW COMMENT:
+gostaria de saber de houve o debito correto no meu cartão. tive cartão clonado.

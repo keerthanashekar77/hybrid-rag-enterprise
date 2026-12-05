@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 072de9a4bbfba5f480706c24d61d25d2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto
+
+REVIEW COMMENT:
+Prático, pequeno, leve, testei pouco mas por enquanto estou gostando muito.

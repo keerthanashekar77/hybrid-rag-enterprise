@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20f93cb03af912a0ffbac65b7e96fed1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A cor é diferente
+
+REVIEW COMMENT:

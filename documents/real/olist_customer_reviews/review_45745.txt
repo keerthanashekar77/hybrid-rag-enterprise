@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddba311fbcd3b55e2964aadd8ca8d231
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto excelente!
+
+REVIEW COMMENT:
+Um excelente produto e entrega rápida! Apenas uma observação é que a função rastrear a entrega estava indisponível, impossibilitando assim saber o dia em que o produto seria entregue.

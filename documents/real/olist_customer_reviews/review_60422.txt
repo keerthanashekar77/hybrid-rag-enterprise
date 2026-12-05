@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fefeb61b51f4a30efa5d44a833e3a797
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esta loja targaryen não cumpre o prazo,este pedido eu recebi, porém o anterior a este ainda não chegou

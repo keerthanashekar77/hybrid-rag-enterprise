@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b760d6b613bc2bca107e3c852501e649
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A terceirizacão das entregas esta comprometendo o nome da loja, pela demora na efetivacão da entrega

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6bef43b399ad748e06bfbd0a31efcfb9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A Entrega foi em cima do prazo, recomendaria mais atenção e o produto é bom

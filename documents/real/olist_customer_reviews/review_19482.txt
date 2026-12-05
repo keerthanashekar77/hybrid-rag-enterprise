@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a7d7672806f5cfd6bc9cbd5a060806f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Só recebi a nota fiscal 
+
+REVIEW COMMENT:
+O produto não veio

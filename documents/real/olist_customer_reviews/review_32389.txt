@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f31ce5a220e0b97b2d1922c86bbbb66
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete é ótimo! Grosso e macio. Melhor do que eu imaginei.

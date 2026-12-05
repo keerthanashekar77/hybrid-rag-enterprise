@@ -1,0 +1,5 @@
+document_id,filename,source_type,organization,topic,year,source_url
+review_100,review_100.txt,REAL_REVIEW,Olist,customer_feedback,,https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+annual_report_2025,amazon_annual_report_2025.pdf,REAL_REPORT,Amazon,business_performance,2025,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
+policy_001,customer_service_policy.txt,SYNTHETIC,Olist,customer_service,2026,Internal project document
+policy_002,refund_policy.txt,SYNTHETIC,Olist,refunds,2026,Internal project document

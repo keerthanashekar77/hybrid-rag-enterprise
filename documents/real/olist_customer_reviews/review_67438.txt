@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8a8ff2fda1e5eeeed6e56a9a882f648
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bonito.
+
+REVIEW COMMENT:
+Um relogio Bonito, más sò pode ser usado o mínimo possível pois lavei as mãos e ele encheu de água.

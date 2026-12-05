@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6222b0551b7a86b06483e58df64df89
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+entrega 
+
+REVIEW COMMENT:
+muito rapido

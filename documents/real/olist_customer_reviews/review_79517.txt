@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63e2032f511dd7a0ac625d8bda0a07c9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mochila é boa,o zíper agarra um pouco mais é por causa do material da mochila que é tipo uma napa ou lona

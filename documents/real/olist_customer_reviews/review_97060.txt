@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9df206bb22d417017b52ddef1c2795e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+O produto veio diferente sem ser o anunciado nas lojas lannister e também veio bloqueado inutilizado para uso. Quero o produto anunciado ou o meu dinheiro de volta ou vou bloquear o pagamento ~do car

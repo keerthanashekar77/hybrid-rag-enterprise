@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c95faff6a7398b926ba8b0f23c9b2ea9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não recebi o produto e por esse motivo não posso avaliar o serviço por completo. 
+Estou aguardando o produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a00f891df81b2ee87c6c5eb73c81c571
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cabo não tem 3.5 metros. No máximo 1.5 metros!!!!

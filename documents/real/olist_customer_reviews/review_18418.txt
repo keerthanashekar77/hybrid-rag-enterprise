@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 679b69f80ba6fa25ec46803b1d838bb5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Estão de Parabéns!
+
+REVIEW COMMENT:
+O tipo do produto mudou, porém a loja entrou em contato comigo, me explicou o ocorrido, foram super atenciosos e educados. Além do mais eu recebi dois brindes de suplemento.
+Estão de parabéns!!!

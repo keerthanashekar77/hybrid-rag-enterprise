@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bb429b2f70ff5c85e7fdcecb5efa852
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O drone é lindo , porém a bateria não dura nada, e é um pouco chatinho de montar.

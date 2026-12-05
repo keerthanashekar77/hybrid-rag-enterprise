@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2321337240c200736e346c2445003fd3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima essa empresa 
+
+REVIEW COMMENT:
+Estou esperando o produto chegar ainda.

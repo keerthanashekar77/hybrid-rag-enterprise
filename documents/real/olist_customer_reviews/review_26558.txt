@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab463224aae0075d819f1a6a7d99e9ab
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super satisfeita 
+
+REVIEW COMMENT:
+Adorei, era do tamanho que precisava.

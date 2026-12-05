@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f36aa133ca7706c333252a46fc0b36e1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O preço aqui no site esta bem mais em conta do que no site oficial do produto, não tive problemas nenhum, desde a compra à entrega.

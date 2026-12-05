@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 642bb05feac1a0177c93210d0553e8e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+elogio
+
+REVIEW COMMENT:
+Produto muito prático...bonito e facíl de guardá-lo.

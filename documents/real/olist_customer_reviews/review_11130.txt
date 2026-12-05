@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60a30f7ea15c14582856b8ae771be976
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mercadoria não foi entreg
+
+REVIEW COMMENT:
+Preciso de um posicionamento se a mercadoria Será entregue ou se a compra será estornada do cartão. Aguardo urgente retorno.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca710aeaf469a14db2f46bf1bf7f5c54
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Efetuamos pagamento no dia 19 de fevereiro. Pedido foi confirmado no dia 20 de fevereiro. 
+Até hoje ( 17/03) não recebemos cartcuches.
+Precisamos muito esses peças urgente. Muito prejuízo pela praz

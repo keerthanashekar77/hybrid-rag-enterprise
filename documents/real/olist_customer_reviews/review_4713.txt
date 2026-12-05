@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5756666ccce49fda0eaf8b9cf57a9b74
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa faca
+
+REVIEW COMMENT:
+Uma boa faca, porém só não veio amolada.

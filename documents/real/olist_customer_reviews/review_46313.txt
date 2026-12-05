@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46a960198503941a98246a108f151e0b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Das 3 unidades, recebemos apenas 2 e não temos o código de rastreamento para verificar se está pendente a entrega nos Correios.

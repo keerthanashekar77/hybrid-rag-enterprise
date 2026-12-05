@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 029c545413b10a6bd7540401f6eef0a3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Aguardando o desfecho.
+
+REVIEW COMMENT:
+Ainda não tenho totalmente como avaliar a loja, uma vez que o produto foi entregue muito quebrado e não sei como será solucionado o problema.

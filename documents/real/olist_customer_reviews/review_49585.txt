@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f98480aef384f1cb8d5b1e0e4816fd89
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Surpresa!
+
+REVIEW COMMENT:
+Foi inacreditável qdo fui atender ao chamado do correio. Tínhamos um prazo de até 20/08 para o recebimento. Chegou em 3 dias. Parabéns!

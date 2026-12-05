@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70e4a16cdaa84276ed287a38cf800b41
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade, e chegou dentro do prazo. Mas tivemos que abrir todos os furinhos da forma, pois vieram com uma camada bem fina de plástico, acredito que seja defeito de fabrica.

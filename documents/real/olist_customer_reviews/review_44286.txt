@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: daed9e78d8caf060ecb46125d167dc67
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Chegou muito rapido 
+
+REVIEW COMMENT:
+Gostei da entrega . a unica coisa que não gostei é que o bocal de onde coloca a luz não está centralizado .

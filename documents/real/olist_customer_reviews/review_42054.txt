@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3404eea1f2d0725e85f2b793a7e1aa4e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente empresa
+
+REVIEW COMMENT:
+Tudo ocorreu conforme o combinado

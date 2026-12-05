@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abe8ef4e8c937aee88261fad3b80d503
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dos pendentes de teto, mas foi feito o envio de apenas um.
+Aguardando a loja enviar o outro.

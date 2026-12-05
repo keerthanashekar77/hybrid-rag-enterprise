@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64cfb816b4ac2467e485b923dc083ada
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom!
+
+REVIEW COMMENT:
+Comprei o relógio no dia 19/06 é o mesmo foi entregue no dia 21/06. Extremamente rapido!!

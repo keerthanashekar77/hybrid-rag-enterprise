@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f3458f0433d4cfa472f4682654b8d49
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora não tenha recebido a mercadoria por não ter em estoque, a devolução do valor pago foi muito rápida.

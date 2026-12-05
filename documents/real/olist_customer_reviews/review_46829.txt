@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 917738df2199692a3d9b6d85680a6595
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O frete foi muito caro. Não valeu a pena. Porque eu tive que retirar a mercadoria na agência do correio.

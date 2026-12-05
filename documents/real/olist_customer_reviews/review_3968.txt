@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1b535bf997fc6ff4e8ef4de0b0f3f6c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não entregaram na minha casa, paguei o frete e tive que ir buscar, mas de resto tudo ok.

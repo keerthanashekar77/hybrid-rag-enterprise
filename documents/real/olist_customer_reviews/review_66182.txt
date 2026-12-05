@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 564a38ee15a841a89a3e5c64fc8c0ce6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ gostei do produto so parece com defeito mesmo com uso constante o mesmo esta atrasando muito, vou entrar com uma solicitação de troca do produto

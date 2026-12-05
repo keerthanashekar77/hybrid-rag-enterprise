@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 745d2763c76bb75f1267554899ed96da
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Valor cobrado muito alto,após finalizar a compra,resolvi olhar em outros sites e encontrei a mesma mercadoria por menos da metade do preço pago,mas como fiz a compra com cartão de crédito...

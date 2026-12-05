@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdf36cd4632fe33085adec5cf3d6b306
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Precisava de um fogão para uma data especifica e a loja cancelou a venda sem me informar. O pior é que constou como eu havia cancelado.

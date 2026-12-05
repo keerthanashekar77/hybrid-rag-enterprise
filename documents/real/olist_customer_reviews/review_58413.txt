@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f18fee7e09d77c69bbb75054b8610b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja Parceira
+
+REVIEW COMMENT:
+Entregou dentro do Prazo ótimo produto

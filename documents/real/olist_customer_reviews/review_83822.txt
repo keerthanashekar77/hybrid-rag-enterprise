@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aafb89f11bef342ec3ca3571428ab77b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei a devolução porém não recebi os procedimentos... Produto diferente da foto no site

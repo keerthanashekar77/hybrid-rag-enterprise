@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc43b4be2ecaa2252af476b7f87f01a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+2
+
+REVIEW COMMENT:
+nao gostei da pelicula levei pra um profissinal colocar porem ela ficou cheira de bolinhas de ar ele fez de td mas ele proprio nao recomendou

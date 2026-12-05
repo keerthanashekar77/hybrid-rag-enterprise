@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f1642c8c5711247bfeb02715ea26281
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo dentro dos conformes
+
+REVIEW COMMENT:

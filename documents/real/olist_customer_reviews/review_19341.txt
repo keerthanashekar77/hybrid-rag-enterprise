@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 899577f2593c989a57a6826564281737
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido entre parcial
+
+REVIEW COMMENT:
+Muito ruim ... Comprei 02 Kits e foi entregue somente 1 Kit de cabide, porém, no rastreamento constam que foram entregues os 2 produtos e não consegui contato com o vendedor targaryen

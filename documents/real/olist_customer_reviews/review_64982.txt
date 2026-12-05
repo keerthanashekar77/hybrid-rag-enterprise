@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7adfbf493c629b11e4a3ceb40c136d63
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Gato por lebre
+
+REVIEW COMMENT:
+Foto não corresponde ao produto. Apesar de conter medidas que não dão a noção do tamanho do produto.

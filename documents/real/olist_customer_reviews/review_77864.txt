@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0dfa57672b4853ecb26cd28c31a79e54
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo produto
+
+REVIEW COMMENT:
+Produto de pessima qualidade!!!!
+Nao se encaixa na categoria ?capacho?, espessura fina, material horrivel! PESSIMO em todos os sentidos!
+NAO foi isso que comprei!!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c760e278dae85ccf9365fa1653bf04e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja de confiança! Vendedor atencioso ligou para tirar dúvida sobre a voltagem antes do envio do produto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e7938bd84b6b7a281bce96a5bc2340f8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns nota 10!
+
+REVIEW COMMENT:
+Saiu tudo conforme o combinado loja nota 10.... pode compra sem medo.

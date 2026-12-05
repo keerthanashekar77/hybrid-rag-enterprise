@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 398d714b55535c832a8bd66bf83defd9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+sou cliente assíduo das Lojas lannister e nunca tive um problema com minhas compras.

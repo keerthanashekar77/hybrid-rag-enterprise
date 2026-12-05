@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b67c30c269ecce5a92826b392f1749e5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+faltou as quatro pulseiras.. 
+só veio 3 pulseiras na embalagem.. 
+eu efetuei duas compras.. uma de um kit de 3 pulseiras e outra com um kit de 4 pulseiras..
+só chegou o kit de 3 pulseiras..

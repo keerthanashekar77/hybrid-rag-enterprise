@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1fb73a7a364bc2406681b3e16010660
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendedor excelente! Recebi o produto antes do prazo informado e veio tudo certo, caixa e certificado de garantia do fabricante. Relógio muito bonito, espero que seja tão bom quanto aos modelos antigos

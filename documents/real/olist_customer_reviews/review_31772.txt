@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7089edea86b66215b60ecb4c1c6b116
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Carteira de ótima qualidade, só achei ela grande, mas fora isso, ela é linda e tem um designer legal!

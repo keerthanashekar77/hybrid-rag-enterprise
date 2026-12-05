@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c6a400b3bbaff6cff070e8c6cdd17aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o material
+
+REVIEW COMMENT:
+Não posso avaliar por enquanto, o produto foi postado e ocorreu uma greve no Pais. Obrigado.

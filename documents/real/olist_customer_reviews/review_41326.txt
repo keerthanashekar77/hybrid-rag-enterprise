@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d6649f7e65c20a889ba38be4a54fcd3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega Garantida
+
+REVIEW COMMENT:
+O pedido foi entregue dentro do prazo estipulado.

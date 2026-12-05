@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 791a044148a5de3317595143ddcbd844
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+eu fiz a compra da cadeira porem recebi outro produto que não corresponde ao meu pedido.
+exijo o cancelamento e a devolução do meu dinheiro.

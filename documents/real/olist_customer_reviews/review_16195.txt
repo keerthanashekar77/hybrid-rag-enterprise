@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c21fcb36121a9b1c65eed7b20f0862bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+peça errada
+
+REVIEW COMMENT:
+o produto não veio como esperávamos, não deu certo pro carro.

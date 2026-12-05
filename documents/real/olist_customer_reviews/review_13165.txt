@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20e8b3dbc61b2396969ef5c3d02773d3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida 
+
+REVIEW COMMENT:
+A entrega foi muito rápida bem antes do previsto .
+Amei a Bíblia , excelente produto , de qualidade e bem embalada , chegou tudo certinho .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d19ac15d2d6a66a837bc8bff474218b2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+cancelei ha t3mpo
+
+REVIEW COMMENT:
+Cancelei ha tempos, enviaram mesmo assim e nao estornaram os valores

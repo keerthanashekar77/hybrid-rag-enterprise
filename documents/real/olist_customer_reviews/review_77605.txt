@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4eda4d97fa21f60b8c95b433085d2f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A capa encaixou perfeito! Mas a película não é do tamanho perfeito para o Xperia XA1ultra. Ela fica menor para a tela de 6", fica aparecendo a película porque não alcança toda extensão da tela.

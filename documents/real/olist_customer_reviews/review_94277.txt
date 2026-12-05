@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 305117a349bea514f1b57f0d17aa7055
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Luminária
+
+REVIEW COMMENT:
+O produto é um plástico Duro, vamos ver se suporta o aquecimento da lâmpada.

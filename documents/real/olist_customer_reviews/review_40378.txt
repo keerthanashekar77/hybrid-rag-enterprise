@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3775e436e60258e62e678a0f68a0f8d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos e ambos, mesmo enviados em dias diferentes, estão como em "dificuldade na entrega" segundo o rastreamento dos Correios. O que nunca me aconteceu antes.

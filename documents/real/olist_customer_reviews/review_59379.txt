@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d07177bc097beb1a6d82f01bdc6d6eec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Arrependimento
+
+REVIEW COMMENT:
+Pura propaganda enganosa.
+Comprei um produto e me entregaram outro,estou tentando um contato e ate agora nada. Não recomendo.

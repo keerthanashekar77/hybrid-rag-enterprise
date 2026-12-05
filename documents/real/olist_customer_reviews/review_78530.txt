@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20f124e5fc78bf859173b67e02ae2671
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em uma semana mais ou menos, bem embalando e lacrado, muito bonito. Estou feliz com o serviço.

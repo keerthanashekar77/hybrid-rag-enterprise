@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37c647851a4d30342bc4dd9ec8c95861
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi retorno
+
+REVIEW COMMENT:
+Estou aguardando uma luminária que não chegou, só veio uma na caixa que recebi, só veio uma luminária dentro.
+Não obtive retorno sobre a minha reclamação.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33adf242c9c30fa2e16fc97d70845487
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Incompetência 
+
+REVIEW COMMENT:
+Solicitei o cancelamento da compra após comprar, a nota fainda não tinha sido emitida e me retornaram no dia seguinte dizendo que não seria possível cancelar pois o produto já tinha sido despachado

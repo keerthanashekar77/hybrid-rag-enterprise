@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 39840651d975d5a257f08661d376e085
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo Sim
+
+REVIEW COMMENT:
+Como de costume, a lannister manda muito bem no serviço e o relógio era tudo que eu esperava, estou muito satisfeito

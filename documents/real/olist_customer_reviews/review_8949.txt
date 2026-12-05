@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47e8cbf8f737294d8ca46cb2c4229cfc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+top
+
+REVIEW COMMENT:
+bacana

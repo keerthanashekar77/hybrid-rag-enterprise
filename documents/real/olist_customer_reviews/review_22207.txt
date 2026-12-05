@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a01ca80edfd6ef1c7acefbef55ac7031
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue com defeito. O prazo de 48 horas já passou e não recebi nenhuma ligação.

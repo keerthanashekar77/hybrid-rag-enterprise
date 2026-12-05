@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d28f995a2a25ad8106b1fe23e23297b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Produto certo só demora pra entrega

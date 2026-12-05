@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ca5aaa7c0ebf70aab37862b7aff263
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+talvez
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ed4296590754b5d2eea172a5fdb7046
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cadeira chegou com uma das partes de encaixar torta, mas no fim das contas consegui montar, porém somente com ajuda de outra pessoa.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d56a6e6511ca428852199722032e8fe6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido atrasou bastante porém não por culpa do fornecedor mas sim dos correios. 
+O pendente chegou em perfeito estado e é lindo!
+Amei o produto é recomendaria a loja com certeza!

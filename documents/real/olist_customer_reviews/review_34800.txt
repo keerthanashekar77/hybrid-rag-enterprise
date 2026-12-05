@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ceb7c40345d31112e63e0f4624e39b0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto com alça quebrada
+
+REVIEW COMMENT:
+O material chegou antes do prazo, mas das três peças que comprei, uma delas estava com a alça(cabo) quebrado.

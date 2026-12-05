@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94fdc3eaf8fde842c5e9caf6e0b82d11
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei pq na foto aparece azul e as minhas vieram na cor preta.
+Odiei!

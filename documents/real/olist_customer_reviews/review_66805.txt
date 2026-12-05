@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e5a29e23ca4bc3c197b355d9c170a6b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+O produto é bom, só pecou pq na descrição não falava dessa parte plástica que tem nele, no mais foi bom o custo benefício

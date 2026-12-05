@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae0ba7f86594601c3dc2744295f47778
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Linda cadeira! Entregue dentro do prazo e em perfeito estado. Fácil montagem e de ótima qualidade! 
+Recomendadíssimo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b2fb881ec8d04ffa5bc7a27833ad984
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Da compra a entrega tudo certo,quanto ao ventilador,ainda não foi instalado.

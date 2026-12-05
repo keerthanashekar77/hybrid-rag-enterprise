@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3eea305452cf0bcad06beb48735dbd9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom serviço
+
+REVIEW COMMENT:
+O produto foi enviado rapidamente, e os correios milagrosamente entregaram rápido. A caixa veio com leves amassados e arranhões, mas nada que tenha chegado ao produto.

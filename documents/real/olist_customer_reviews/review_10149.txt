@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b1a7e1ba96a182c5eef89a67ef8217b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relógio Feminino De Pulso
+
+REVIEW COMMENT:
+Entrega antes do prazo;
+Gostei do produto ;
+Recomendo comprar.

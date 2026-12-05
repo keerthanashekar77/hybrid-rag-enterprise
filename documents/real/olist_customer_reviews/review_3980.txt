@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5780df6f99a1b41aaf41e0937ca5e9f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto excelente !
+
+REVIEW COMMENT:
+Mesa linda com acabamento perfeito . O parafuso do suporte veio solto e então deixou a parte de cima um pouco frouxa, tive que dar um jeitinho. Mas o acabamento é perfeito .

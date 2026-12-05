@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e1787326878b8d540cc14a0546c3eb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo correto
+
+REVIEW COMMENT:
+O produto está de acordo com a propaganda, foi entregue muito bem embalado e no prazo.

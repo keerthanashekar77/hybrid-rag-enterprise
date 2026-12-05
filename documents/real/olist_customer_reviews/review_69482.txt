@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20ed2a2a62a766cbb3f2636a85ce3eab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+reclamacao
+
+REVIEW COMMENT:
+por favor eu nao recebi o produto prazo de entregar era dia 02/08/2018 hoje e dia 06/08/2018
+espero explicacao hoje

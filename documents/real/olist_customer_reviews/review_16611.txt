@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ffbcdac3da2c2f23b699666818b0d38c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto duvidoso
+
+REVIEW COMMENT:
+Nunca havia adquirido um relógio da Diesel. Logo nos primeiros dias de uso o botão do meio se soltou e por pouco eu não o perdi. Sinceramente tenho dúvidas acerca da originalidade do item.

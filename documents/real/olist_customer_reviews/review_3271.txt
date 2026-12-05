@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88791555f9832d0bee1f87f2074392ef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido chegou no tempo previsto.O produto,
+um pouco inferior ao que eu esperava,mas creio que usarei no dia a dia!

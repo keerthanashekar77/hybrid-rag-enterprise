@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41d7166cd7b904ab5eb52a1fb6783e5f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+gostei muito do produto 
+
+REVIEW COMMENT:
+Gostei muito do produto é exatamente como imaginei, a entrega dentro do prazo. A unica reclamação é q s tiver problemas c a compra e precisar entrar em contato rápido c a empresa esquece q n consegue

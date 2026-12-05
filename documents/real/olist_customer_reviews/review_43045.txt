@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e9cd3f36a1e951e29d455913402c171
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Propaganda enganosa 
+
+REVIEW COMMENT:
+O produto veio.completamente diferente do anunciado e ainda veio com defeito quero a troca e quero o produto igual ao que eu pedi igual a que esta no anúncio.

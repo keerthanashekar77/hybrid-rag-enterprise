@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1fccaa7401a0afd72cf89d7c2f806df
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+entrega demorada
+
+REVIEW COMMENT:
+recebi dentro do prazo e correto, porem poderia ser mais rápido este atendimento.
+do resto ok

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 619d32010fd4ff5df842c79c8d2dee26
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou antes da data prevista e super embalado.
+O Meu filho quando abriu a caixa ficou super encantado ...

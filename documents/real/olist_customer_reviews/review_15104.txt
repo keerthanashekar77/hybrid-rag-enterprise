@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96c3a40e38272781dd5b3dfc4797e8f7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relogio Euro
+
+REVIEW COMMENT:
+produto entregue conforme o anuncio

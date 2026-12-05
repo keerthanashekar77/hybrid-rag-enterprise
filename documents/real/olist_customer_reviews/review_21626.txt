@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 98886a41872c9df13b990863b330f710
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo
+
+REVIEW COMMENT:
+Qualidade muito boa, completou minha sala e todos amaram!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab960bedab25b686fc5202ccf9be3094
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pus 1, mas é zero estrela
+
+REVIEW COMMENT:
+Venda de cartuchos falsificados/usados (mensagem da minha impressora HP quando tentei instalar os cartuchos). Providências somente sob pressão. Enorme perda de tempo com todo o processo.

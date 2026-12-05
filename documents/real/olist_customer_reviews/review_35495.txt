@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c292c7f11802d84e8c7d9927db72870c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Considero que a loja foi muito boa, produto entregue até antes do prazo, chegou bem embalado, não tive problema com pagamento.
+Quanto ao produto, tem bom tamanho, mas achei o rebote fraco.

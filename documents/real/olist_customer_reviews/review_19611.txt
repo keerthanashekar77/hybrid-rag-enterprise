@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb8d4fa3b150bb3a129a10015eeac145
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto chegou incompleto
+
+REVIEW COMMENT:
+Pessoa,boa tarde. Informo que só chegou a base ,o cesto de roupa não chegou. Informo também que o frete na nota fiscal veio diferente do valor que eu tinha calculado,veio 3x maior.Solicito devolução.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c0a028d6a294443cc9ca066194db51d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Equipamento Muito Frágil
+
+REVIEW COMMENT:
+O produto chegou antes do prazo, porém, eu não recomento a Caneleira é muito maleável e a luva tem pouco preenchimento.

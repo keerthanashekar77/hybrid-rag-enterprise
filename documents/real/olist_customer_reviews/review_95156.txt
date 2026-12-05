@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a874eec5edcf6172ec6d8bde7bcccd08
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+mercadoria incorreta
+
+REVIEW COMMENT:
+veio mercadoria errada, tamanho maior que o solicitado.
+
+como fazer para regularizar?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e684eea8e657e070728db7f897e2c6ab
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Embalagem inadequada
+
+REVIEW COMMENT:
+Tudo ocorreu beleza, só que a embalagem foi inadequada, não ofereceu proteção ao item comprado , que possuiu um CD que chegou quebrado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a56c0c034674a4f3655fdbd44d8df8d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super Recomendo
+
+REVIEW COMMENT:
+Produto Novo, em boas condições e a entrega chegou 6 dias antes do prazo estabelecido

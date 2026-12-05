@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 075867c84468363ed47de8b38d904253
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido chegou pela metade
+
+REVIEW COMMENT:
+Comprei duas cadeiras, mas chegou apenas uma. A loja prometeu reenviar a segunda cadeira. Estou aguardando...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 375555206d0a5e78407912c60af6f883
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+otimo
+
+REVIEW COMMENT:
+sou cliente das lojas lannister faz tempo a loja cumpre o que fala otima

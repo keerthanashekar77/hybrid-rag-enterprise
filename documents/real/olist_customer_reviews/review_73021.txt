@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b016b176ba1599cc8e192f447c432bab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Antena
+
+REVIEW COMMENT:
+Nao compre essa antena nao presta nao pega nenhum canal
+Comprei estalei direito e nao fuciona

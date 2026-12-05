@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bfce111a3fc0a622ab552626165ab2f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+nao
+
+REVIEW COMMENT:
+demora na entrega. e produto pesado demais

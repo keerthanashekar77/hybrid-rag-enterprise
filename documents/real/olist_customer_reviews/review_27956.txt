@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f2c54b3b1fcaef37893185bd79b7b61
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito boa
+
+REVIEW COMMENT:
+Comprei gostei e vou comprar outra agora 220 chegou bem antes do prazo parabéns

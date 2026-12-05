@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75acfc4ebfc9ddb503a29002b31d8d80
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+Comprei um produto de 180 reais e recebi um completamente de 50 reais. Um absurdo

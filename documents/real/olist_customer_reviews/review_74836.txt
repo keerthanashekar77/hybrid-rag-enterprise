@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0624d2980f37b2b7891d72cea900f0d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto mal embalado
+
+REVIEW COMMENT:
+Produto chegou quebrado é material não é bom

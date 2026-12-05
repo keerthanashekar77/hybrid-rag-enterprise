@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ab73486735f114f9e844522fa9b16ec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Comportamento correto
+
+REVIEW COMMENT:
+Entregou a mercadoria antes do prazo e em perfeitas condições.

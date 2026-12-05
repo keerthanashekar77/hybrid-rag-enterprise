@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ed7913722200b05e7d5df38f1ee777e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+excelente
+
+REVIEW COMMENT:
+Profissionalismo

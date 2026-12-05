@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f6c001bbacba3575b0852b17b0c3dd1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei a primeira Bota e veio a numeração certa. Ela é muito confortável. Valeu a pena.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 574e38ca454c86f60df545b65a03277d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não corresponde!
+
+REVIEW COMMENT:
+A garrafinha não possui 1,5 L conforme anunciado, nem se encher até a tampa! E o material também não é lá essas coisas, para mim não valeu o preço pago.

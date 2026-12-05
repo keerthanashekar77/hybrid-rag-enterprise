@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f489949dbe23cf9313deb342913ece0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Avaliçao
+
+REVIEW COMMENT:
+100%, produto entregue antes do esperado.

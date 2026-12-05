@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90407fc87b8430d3031e48be0d8ddd2b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O lustre é muito bonito, bem acabado, pintura delicada. Eu recomendo!

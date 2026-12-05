@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8707490ec96f386b36d2582753d9fcdb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entregue
+
+REVIEW COMMENT:
+Entrega antes do prazo, produto ok... porém não posso avaliar antes de consumir por um tempo determinado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1aef7a15aff34d2305b0e6994acd680b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cor do produto errada 
+
+REVIEW COMMENT:
+Muita falta de atenção, pedi as toalhas pretas e vieram brancas.

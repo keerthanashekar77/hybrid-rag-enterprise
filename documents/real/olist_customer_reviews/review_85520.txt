@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bb0a15df451de753efe768d4c907d4c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não gostei por ter entregado no dia marcado e naõ deram nem uma satisfação pela entrega.

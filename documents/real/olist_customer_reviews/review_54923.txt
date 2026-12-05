@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb1d3422684cab64f603f1b70a68e2ef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não vale muito apena 
+
+REVIEW COMMENT:
+Não gostei do produto o cabelo fico só um pouco platinado quase nada= não vale o valor que está sendo vendido

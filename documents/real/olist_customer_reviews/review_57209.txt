@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e8c81805b92ff169971231458670460
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ofertado/Pago lannister
+
+REVIEW COMMENT:
+Não interessa se opera Market Place. A compra foi feita no site da lannister e pago para lannister. Se tiver que ajuizar vai ser contra lannister e lá faça o regresso contra o fornecedor.

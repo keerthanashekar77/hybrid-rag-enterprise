@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4de5e476244e0fced5eabc7d26c02dd9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Pedido veio pela metade. Comprei extrator de cravos e caneleira, mas recebi somente a cabeleira.

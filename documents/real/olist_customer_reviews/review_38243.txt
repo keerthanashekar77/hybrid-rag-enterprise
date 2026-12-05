@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba403fc6762185ac676fa515ce2b1afa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Bonito só na foto
+
+REVIEW COMMENT:
+As funções dele é meramente ilustrativa não funcionam apenas a hora

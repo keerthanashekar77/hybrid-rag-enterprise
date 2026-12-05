@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 200cb3a47d4f37e4c7a76abf51fd7ef1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue. Tentei cancelar o pedido, mas é impossível, pois, mesmo preenchendo todos os campos, acusa que falta campo para preencher. A targaryen nunca respondeu meu email. Não recomendo

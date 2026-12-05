@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bde483878bed3f9a95fed760af049891
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Esperando Receber
+
+REVIEW COMMENT:
+A semana toda ligando e nada de resolver meu problema. Hoje faz uma semana que a mulher das lojas lannister deu um prazo de 48 horas e eu ia receber um email pra retirar no banco o valor do produto.

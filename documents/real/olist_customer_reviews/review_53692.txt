@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9093d1fda3e04c4f34b2cd7b0fc18549
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Devolução do dinheiro
+
+REVIEW COMMENT:
+O relógio escolhido, esgotou.E não tinha um outro agradável para substituí-lo. E até hoje a impressa não entrou em contato, como vocês confirmaram. Espero, sinceramente, que seja resolvido.

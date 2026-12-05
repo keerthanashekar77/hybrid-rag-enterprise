@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89d32b64af005178b318f76cd60f2c3c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Gosto da loja lannister e da rapidez!
+Nunca tinha tido problema. Só dessa vez que o produto veio com a cor diferente da que eu pedi. É uma pena...

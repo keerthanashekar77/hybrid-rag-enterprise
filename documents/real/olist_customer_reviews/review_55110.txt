@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4af58f695f1f0ed484c93be8b6e8b845
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue super rápido! A cortina é idêntica à foto, muito bonita e com acabamento muito bom, comprei duas! A 2ª veio com algumas linhas soltinhas mas cortei e pronto.

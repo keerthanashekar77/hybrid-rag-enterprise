@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61b1dbc033920b4d291fe4a768eed1d0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega errada 
+
+REVIEW COMMENT:
+Não recebi o produto correto.
+Era um switc hdmi o correto. Mas não chegou.
+
+Me enviaram um swith hub USB.

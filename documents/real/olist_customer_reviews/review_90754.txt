@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58a905d84e652e79a19de830f2209bd3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde.
+Recebi somente 01 relógio e a nota fiscal dos 2 que comprei.
+Quando virá o outro??
+Att

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b482da27c44f99cbb2c11a278ba31d6c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+PEDIDO PARCIAL
+
+REVIEW COMMENT:
+o unico problema é que comprei dois produtos identicos e recebi apenas um, a loja alega que o pedido sera enviado separado, isso não é bom... Mas alem disso nao tenho o que reclamar!

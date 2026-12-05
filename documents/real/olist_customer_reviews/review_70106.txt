@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0c49af20b2a6c2089f40a9d7a60d6a5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o Produto apresentou problema de funcionamento
+nao conecta com o Smartphone ( nenhum celulara )

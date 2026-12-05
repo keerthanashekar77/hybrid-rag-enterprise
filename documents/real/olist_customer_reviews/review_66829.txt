@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4abd25ff34f0b324cadc39a6529b05c8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos e só recebi um, já enviei dois emails ao vendedor mas ainda não obtive resposta.

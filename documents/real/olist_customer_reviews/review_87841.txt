@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e64fa6df99d260d54897bdbd85f762e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Teve um pequeno contratempo o correio etregou os produtos fracionados mais chegou tudo correto.

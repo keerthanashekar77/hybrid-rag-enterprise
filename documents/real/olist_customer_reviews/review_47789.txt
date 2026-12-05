@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f0dfb5b5398b271cc6bbd9ee263530e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+Produto bom, mas o pegador da tampa é de plástico, a dobradiça dela também e ele é bem menor do que parece na foto. No resto é bom.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5041274e6fb755ecb3f38d5285c396b2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto, recebi outro completamente diferente, ja abri uma reclamação, estou aguardando retorno.

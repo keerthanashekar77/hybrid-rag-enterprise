@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd2774a60636ce7ebc1f7efa829bf729
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente os correios demoram muito pra entregar. Compreendo que não seja culpa da loja.

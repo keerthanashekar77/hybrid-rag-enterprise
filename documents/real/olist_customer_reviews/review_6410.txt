@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa4c59a94711decb9c0410a0e7f878bc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sem comprometimento
+
+REVIEW COMMENT:
+Sem previsão de recebimento, a lannister deveria não fazer qualquer tipo de negócio e prezar pelo clientes da lannister que são fiéis.

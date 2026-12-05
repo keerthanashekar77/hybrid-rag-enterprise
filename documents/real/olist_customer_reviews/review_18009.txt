@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04082ed3fe3aa0b4af00796e94ead6ba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Relógio Casio.
+
+REVIEW COMMENT:
+Show de relógio, modelo muito bonito com preço excelente, entrega antes do prazo, recomendo.

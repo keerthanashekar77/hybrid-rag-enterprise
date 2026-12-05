@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6f1fd48e3b9fbaa5ed2794838559afb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cliente super insatisfeit
+
+REVIEW COMMENT:
+Quero informar que acho uma falta de respeito com consumir final ficar aguardando algo que já foi pago e não entregue, favor resolver essa situação urgente ou estarei acionando minha ADVOGADA.

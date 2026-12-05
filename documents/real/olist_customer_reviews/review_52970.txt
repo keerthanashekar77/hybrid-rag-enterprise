@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 067cdcc9257641b7d0ed7a49a466dd8d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pelo valor...vale a pena 
+
+REVIEW COMMENT:
+As bolsas chegaram bem antes do prazo, no entanto a bolsa grande veio com pequenas avarias; uma parte está descosturada e o acabamento dentro não estava tão bom quanto o da pequena, que veio perfeita.

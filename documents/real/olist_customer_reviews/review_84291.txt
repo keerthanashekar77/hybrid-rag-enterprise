@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c785ca029b3cd40a7f840e44231789e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O produto enviado eh 
+
+REVIEW COMMENT:
+O produto enviado não condiz com a descrição.
+No nome do produto informa que eh porta shampoo rádio relógio, logo entende- se que possui o recurso ( radio e relogio) e não verdade eh um adesivo

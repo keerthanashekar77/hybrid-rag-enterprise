@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb953a084ab406da9e19dfdc06df0245
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+muito boa
+
+REVIEW COMMENT:
+Tudo aconteceu de forma favorável, desde o início, até a entrega!

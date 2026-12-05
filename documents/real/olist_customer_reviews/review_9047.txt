@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 078f6a01964ee122ef20881df839af31
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido
+
+REVIEW COMMENT:
+Não recebi o produto que esta sendo cobrado no meu cartão de credito.

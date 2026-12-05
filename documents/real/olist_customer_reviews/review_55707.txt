@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b83ae3a3dbd7388b86f75c4e41eba63
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, gostaria de dizer que a entrega aconteceu antes do prazo, porém a cortina pessoalmente é bem menor do que na foto. 
+Outro ponto, verifiquei que a cortina estava desfiada em uma parte do forro.

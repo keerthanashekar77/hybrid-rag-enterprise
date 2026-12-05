@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6fea02b03afef8797df7b9fd8efb3f5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto incompleto
+
+REVIEW COMMENT:
+a montagem esta muito dificil e o produto veio incompleto, esta faltando peça. Não gostei .

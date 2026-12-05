@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdf4a80e044daa0de2d8d7f3ea697f7f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Veio incompleto
+
+REVIEW COMMENT:
+Recomendo pois é a primeira vez que acontece, mas pedi a devolução pq o produto veio sem acessórios, diferente da propaganda. Esperando lannister dar retorno.

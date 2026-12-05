@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc8088acbc3136f9baf41c1d43d2599d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compensa comprar. Pra quem quer um material de reserva pra usar em treinos, vale bastante.

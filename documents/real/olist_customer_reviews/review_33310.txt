@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c08918f04f354ae73e08676fd16d5527
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Indignada 
+
+REVIEW COMMENT:
+Meu produto veio faltando a faca maior, estou muito indignada, pelo preço que paguei só justificaria se viesse essa faca, e na descrição diz que é a tábua mais cinco facas!

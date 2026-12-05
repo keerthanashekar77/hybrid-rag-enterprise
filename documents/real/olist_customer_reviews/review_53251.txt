@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb69b189eff3d0b2c623ced020983c03
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Dúvida 
+
+REVIEW COMMENT:
+Produto lindo como no site uma pena que houve atraso na entrega.

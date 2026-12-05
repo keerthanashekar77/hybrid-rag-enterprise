@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 882f92adde58820c4ae257ec5c31bf16
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Elogio
+
+REVIEW COMMENT:
+Amei o produto, chegou 2 dias antes do prazo, parabéns lannister por essa parceria com essa transportadora tão boa, continuarei comprando sempre, obrigada a todos.

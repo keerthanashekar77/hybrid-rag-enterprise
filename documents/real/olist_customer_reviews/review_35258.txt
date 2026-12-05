@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f3e98938afd17558e267ed6afda4c95
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+ Tive muita dor de cabeça com minha compra!demorou mas foi resolvido!só pra constar,tive problemas com o site e não com a loja do produto!pelo menos com essa loja não!a mercadoria chegou no prazo!

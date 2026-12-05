@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 626434e11c37535d5f24e9d844249b55
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+preciso de ajuda
+
+REVIEW COMMENT:
+apenas recebi 2 cadeiras e comprei 3, gostaria de saber como faço para receber a terceira

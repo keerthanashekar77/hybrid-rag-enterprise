@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cb67275a494651008ed5b1f0353ddce
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Aperfeiçoar o produto
+
+REVIEW COMMENT:
+As focinheiras n°s 01, 02 e 03 são ineficientes, pois o velcro está na ponta do tecido, ficando muito frouxa e o gato retira com muita facilidade, mesmo a n° 01. Precisa colocar mais velcro.

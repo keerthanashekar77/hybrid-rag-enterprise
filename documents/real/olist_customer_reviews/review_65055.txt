@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f9d451c16dd5f947f00e134f0ba3c9a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O squeese é de qualidade inferior pois permite vazamento de liquido entre a tampa e a garrafa. Seria melhor oferecer desconto no produto ao invés de disponibilizar esse artigo.

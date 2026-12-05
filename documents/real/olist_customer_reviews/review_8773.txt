@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3e2cb00e99c9e726151683fe032019e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O problema não é a loja, mas sim os Correios, que estão demorando demasiadamente para entregar os produtos.

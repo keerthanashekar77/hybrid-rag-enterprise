@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e40a411ec0cb464b5d17a84ff95cc25
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto super direitinho e estava funcionando super bem! Porém, o led agora não funciona mais :(

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a0c9271a9b5e2f5932bdcc2a0b89200
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Errado
+
+REVIEW COMMENT:
+Comprei o Kit e a película que veio é para o Iphone X e não para o Xperia X conforme descrito no produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 119da8fe76c893e189ee759f82bbc8d6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Película para camera
+
+REVIEW COMMENT:
+Não foi entregue!,,

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0f980e432c8f9394766734266ed753d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido 
+
+REVIEW COMMENT:
+Não recebi o produto, já faz 21 dias que comprei, agora apareceu na compra que o pedido foi cancelado, mas não cancelei nada e já paguei a primeira parcela. Exijo respeito até porque é um brinquedo

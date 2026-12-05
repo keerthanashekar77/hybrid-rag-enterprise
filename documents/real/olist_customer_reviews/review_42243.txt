@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4f4688be9887418ee0c130b6f061586
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só o produto tem uma voz irritante ao mudar entre os modos, o rádio FM não funciona no Brasil, os cabos de energia e conector são curtos e não existe botão de liga/desliga.

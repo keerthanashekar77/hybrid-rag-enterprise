@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 400067025519f050d696583e2e6df305
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+supr recomendo
+
+REVIEW COMMENT:
+produto bom, leve, forte. Facil utilização.entrega super rápida

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b00c25be45a0f9ab100986981fb084d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entregou rapidinho.
+
+REVIEW COMMENT:
+Na foto parece emborrachada, mas é neoprene. Mas nada que diminua a qualidade do produto. protege bem contra o vento, muito confortável e o material é de qualidade. Recomendo

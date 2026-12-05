@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99d3df1714b20b9eb9734e731927379a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido (como sempre acontece quando compro no stark) chegou antes do prazo final, produto bem embalado.
+Gostei muito

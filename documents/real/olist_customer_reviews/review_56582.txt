@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6fd8bc9e42591f17f566b1fba8bb912a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega super rápida
+
+REVIEW COMMENT:
+Só avaliei 3 estrelas por enviar em separado as memórias, sendo comprados em uma única vez. Frete duplo. Poderia ter desconto no frete quando comprados em várias unidades

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e99a451628b46086835d5da0bd58c932
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo 
+
+REVIEW COMMENT:
+ Não recebi o produto é consta no rastreamento que já foi entregue, um absurdo.

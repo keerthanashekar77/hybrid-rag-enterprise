@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f024323e3c3e4f505cd695bc87a9bee9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pendente é bonito, mas não é essa cor da foto. 
+Na foto aparenta ser azul claro, e veio azul marinho. Mas veio no prazo e em perfeitas condições. Preguiça de trocar.
+Mas é bonito mesmo assim.

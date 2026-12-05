@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb82809ea3ca9f3edbe589b60e14e0cb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Faltou um item na entrega
+
+REVIEW COMMENT:
+Entrei em contato com a loja há dois dias, pois faltou um berloque.
+Até agora não tive resposta. Espero que resolvam.
+Os demais vieram muito bem embalados.

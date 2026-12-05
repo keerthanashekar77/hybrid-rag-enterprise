@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 256c2127e05b924a7cbf69f95e3c4830
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Película não é de gel
+
+REVIEW COMMENT:
+A pelicula que informam como sendo de gel no anúncio na verdade é uma película comum de plástico.

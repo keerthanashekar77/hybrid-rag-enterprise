@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74fd3f19e82d4dc348cf34d3870605c1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+eu me arrependo da compra
+
+REVIEW COMMENT:
+gostaria de devolver o produto mais não estou conseguindo preciso de ajuda nao quero o produto quero meu dinheiro de volta

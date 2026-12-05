@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae7f30650fe9c91685d2fb23a527df97
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Incoerência 
+
+REVIEW COMMENT:
+Vcs faturaram e enviaram as duas capas para Zenfone 4 e cancelaram a compra do aparelho sem nenhuma justificativa. Mas sem problema , o Carrefour já me vendeu e entregou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48f38d47fa3e594216cbf679a60dc4fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima negociação. 
+
+REVIEW COMMENT:
+Até hoje ainda na tive problemas com compras nas lojas lannister. Muito boa compra.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3716cd16bc2a97768309209eb4d4c6a7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei cancelamento e estou aguardando o retorno. Não entendi porque estão me enviando essa avaliação...

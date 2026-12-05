@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 023ae47e11483bdb8aa35fa4662aee1c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esse foi terceiro produto que comprei, porém a qualidade desse, comparado aos dois últimos, é muito inferior.

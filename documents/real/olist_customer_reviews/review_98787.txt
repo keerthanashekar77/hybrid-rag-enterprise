@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a48457d74e555ecee7280368ee20123
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto incompleto, faltado alvo e mecanismo eletrônico, abri uma reclamação e estão tratando como desistência de compra, querem receber de volta completo, mas me enviaram com defeito. :(

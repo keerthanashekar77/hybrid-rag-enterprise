@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 090342fe317c0444e8220e4d902579cf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pruto muito frágil.
+
+REVIEW COMMENT:
+A solda de uma das hastes metálicas se desfez enquanto eu desembalava o produto. Estou aguardando orientação para devolução.

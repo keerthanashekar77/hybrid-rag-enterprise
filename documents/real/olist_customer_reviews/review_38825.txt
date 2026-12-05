@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8bfa83be33530ae82398716e67a2943f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabens pela seriedade
+
+REVIEW COMMENT:
+Pedido entregue bem antes do cobinado obrigado parabens

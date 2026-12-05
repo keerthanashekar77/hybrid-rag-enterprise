@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a72cf1dee03a23942590dff282e7182f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo vendedor, recebi o produto um dia após a compra, em perfeitas condições. Foi super rápido, surpreendeu-me, - sem a menor dúvida recomendo a todos.

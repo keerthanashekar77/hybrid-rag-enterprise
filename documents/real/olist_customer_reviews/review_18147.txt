@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94d343eb93a8da737ff05484f33ea4b9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Tamanho errado
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo porém, no anúncio diz que o tapete mede 1,80 e o meu veio só com 1,47.

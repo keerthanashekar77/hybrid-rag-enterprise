@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdfe93bb42c76425b86540b96ef4761c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+fue muy bueno todo y lo mejor es que entregan por correos no como mercado libre aqui me gusta mas

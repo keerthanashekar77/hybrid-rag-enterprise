@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c73d5fa01a74c67962173f17716b9630
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero a troca do produto
+
+REVIEW COMMENT:
+O produto chegou atrasado..e veio quebrado..e até agora não consegui contato com vcs para trocar.

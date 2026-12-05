@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50a6fb3fc2465d6d820f5a569be4d566
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O controle não funciona. Algumas teclas tem que apertar várias vezes para funcionar. Outras nem funcionan.

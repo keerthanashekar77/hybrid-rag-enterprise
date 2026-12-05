@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2d38ab302de39ef3087f6a3a58c8e6d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Como ocorreu a greve dos caminhoneiros no intervalo deste transporte, creio q foi em um bom prazo o tempo da entrega e a mercadoria chegou em perfeitas condições !!

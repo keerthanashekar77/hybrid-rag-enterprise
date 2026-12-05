@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47a59571eaf621fe16f74c18e25fa329
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto, não sei se o problema é da loja ou dos Correios, se for dos correios, entendo que a loja deveria arrumar outra forma de envio, já que não podemos mais confiar nos correios.

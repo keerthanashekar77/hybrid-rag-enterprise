@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0bedd120ca5fc643805cd124f8805a86
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Transportadora Merda
+
+REVIEW COMMENT:
+A loja escolheu os correios como transportadora. Paguei frete pelo produto, pra o carteiro não ir ao local e colocar no sistema que foi e não tinha ninguém. Achei ridículo isso!

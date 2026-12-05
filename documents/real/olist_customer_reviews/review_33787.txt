@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 462713cbc1abe1d91797604551133abf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cabeceira linda!
+
+REVIEW COMMENT:
+Quero agradecer a loja por ter entregue bem antes do prazo. Estou muito realizada com o produto. 
+Obrigada! Recomendo!!

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8855d9953624485990826e20fc9fc2e1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+Segundo site da Pineng, consta uma relação de códigos com produtos falsificados.
+Caso fosse para comprar algo falsificado não compraria pela internet, e sim em um camelô ou 
+ uma lojinha qualquer

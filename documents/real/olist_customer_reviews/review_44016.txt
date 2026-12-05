@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99db47a6842959e2064fb56a7b4c91e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo Certo!Satisfeita 
+
+REVIEW COMMENT:
+Gostei da experiência o produto conforme o anunciado, bonito as medições corretas.
+Muito satisfeita.

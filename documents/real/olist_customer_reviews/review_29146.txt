@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ee453b121f65674cd0525457f985513
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom negócio
+
+REVIEW COMMENT:
+Fiz um bom negocio em comprar em um site con
+fiável.

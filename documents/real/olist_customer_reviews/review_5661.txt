@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2fe2852de76ec325582d6cb9953e86fa
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Chegou parcial.
+
+REVIEW COMMENT:
+Recebi parcialmente.

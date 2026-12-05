@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a98f79318168a3b20eca9c4530909f49
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendado
+
+REVIEW COMMENT:
+O tapete não chegou na data prevista. e veio errado o tamanho que encomendei.

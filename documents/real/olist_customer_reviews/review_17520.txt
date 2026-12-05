@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de3fbfa556cedccc424406bcb5eaac96
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto cumpre totalmente com o que o fabricante promete.
+O que me deixou insatisfeito foi o fato de não ter sido entregue pela targaryen, chegou pelos correios com a caixa toda amassada, sem proteção.

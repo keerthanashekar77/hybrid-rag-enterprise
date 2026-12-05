@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a24eb60f1866ce0cf8d9c0a47f738d96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 1000
+
+REVIEW COMMENT:
+Produto chegou bem antes do previsto, tem qualidade e atendeu conforme descrição no site. Parabéns lannister!!!

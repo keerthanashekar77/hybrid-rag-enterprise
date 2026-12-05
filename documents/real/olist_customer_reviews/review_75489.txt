@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4519ce49b67354e83892e20c66e45b65
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Foto não condiz 
+
+REVIEW COMMENT:
+A cor da foto é uma, e o produto é completamente diferente, muito mais claro.

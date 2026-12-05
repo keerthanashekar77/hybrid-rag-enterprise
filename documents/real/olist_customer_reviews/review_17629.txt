@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0cb43bc4638d44188430b7d42b35866
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto trocado
+
+REVIEW COMMENT:
+Não recebi o produto ao qual encomendei! Recebi outro, que não era do meu menor interesse, no local.

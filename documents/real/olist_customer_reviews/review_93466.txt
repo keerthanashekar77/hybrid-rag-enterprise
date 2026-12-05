@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0df7ce137bbb12afe0a4e2643c6c43ee
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+É preciso entrar em contato com o cliente para informar qualquer mudança no envio do pedido.

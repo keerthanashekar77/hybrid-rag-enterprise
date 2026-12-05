@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc9b5b176c87f1c3bc2d69b282873d5b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eu super recomendo
+
+REVIEW COMMENT:
+Respeitam os prazos, produtos bem embalados, otimas dimensões, produto atende muito bem o proposto, eu recomendo pode comprar sem medo.

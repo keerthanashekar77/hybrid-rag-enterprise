@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8964f4133f8364b5b7e09a6b274751cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Comprei uma impressora HP deskjet 1015, valor de 179,00 e recebi uma impressora 1115 de menor valor. O agravante é que na nota fiscal, descreve-se a impressora correta, mas o produto ´recebido é outro

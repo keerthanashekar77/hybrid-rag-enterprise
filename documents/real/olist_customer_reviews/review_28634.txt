@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f7e2597afafe07f94a15e7f5da01135
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+Olá, a descrição do produto não corresponde com o modelo recebido

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f0b93157ce9331253cad4298ce6af61
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quadro quebrado
+
+REVIEW COMMENT:
+Infelizmente o meu quadro veio com a moldura quebrada, danificando a tela. Deu trabalho para concertar

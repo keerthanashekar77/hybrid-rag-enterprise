@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c03748652e7cdfeb73bf4aa3b41da0dc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+o avião recebi 
+
+REVIEW COMMENT:
+as prateleiras não recebi

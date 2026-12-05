@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f2e121506a561cd285173b300fd992f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A minha encomenda foi entregue em tempo record, recomendo a todos que tiverem intereesse no produto comprarem sem o mínimo receio.

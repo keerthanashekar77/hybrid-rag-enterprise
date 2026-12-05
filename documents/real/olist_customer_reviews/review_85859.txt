@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6779a7a489f7ad48ffd7ac5472345008
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega super rapida
+
+REVIEW COMMENT:
+A parceira da lannister entregou a encomenda muito rapidamente !

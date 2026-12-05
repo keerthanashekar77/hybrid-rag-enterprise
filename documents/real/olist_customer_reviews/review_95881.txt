@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1566e171c4b2ce6aae4f8d222097ef6e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pote de vidro com tampa 
+
+REVIEW COMMENT:
+Ótimo produto, eu recomendo!

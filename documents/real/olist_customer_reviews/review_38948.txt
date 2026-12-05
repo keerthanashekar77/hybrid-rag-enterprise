@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55cf955cfd4e236d76710709a400f845
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lindo amei...veio tudo certinho...precisa melhorar somente o acompanhamento da entrega online..

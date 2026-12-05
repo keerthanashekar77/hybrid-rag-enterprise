@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 102dff93d9ff9180027b57feff2f34cc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei na madrugada e chegou no mesmo dia, muita eficiencia.Merece 10 estrelas.

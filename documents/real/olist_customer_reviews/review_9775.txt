@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36fb716af0b33abaac585787ccd0c0af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfação da compra
+
+REVIEW COMMENT:
+Produto chegou em ordem, vendedor cumpriu o anúncio. Muito agradecido

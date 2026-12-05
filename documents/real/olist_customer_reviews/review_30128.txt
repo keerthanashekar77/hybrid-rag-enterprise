@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7aa4279cc25c67bbcf033b0ffa8e5587
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega
+
+REVIEW COMMENT:
+A empresa levou 5 dias para emitir a nota fiscal e enviar o produto, desde a confirmação do pagamento.É muito tempo. Pelo rastreio do produto, está próximo e deverá ser entregue em breve.

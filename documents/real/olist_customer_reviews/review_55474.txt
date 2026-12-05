@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b3138748728fe92cf423b0abf199c8b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio produto errado
+
+REVIEW COMMENT:
+Loja mal organizada

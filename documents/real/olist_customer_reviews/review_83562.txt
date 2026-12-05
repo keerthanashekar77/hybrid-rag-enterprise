@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 844c27433de65d38b642bf2350ea8054
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+O site não avisa q o produto é importado com manual de instruções todo em inglês. Pergunto: Terei a garantia que é dada normalmente pelo fabricante?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c66d52ab7ee1f262449a1c5aad867d82
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Toner não funciona. Impressão de péssima qualidade. Quase não dá pra ver a impressão

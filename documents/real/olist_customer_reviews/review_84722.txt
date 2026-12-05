@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a6cac3e6717e6a7ee4cb28aaa149a91
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi a primeira vez que comprei deste vendedor. Tudo correu conforme o combinado. Bem embalado.

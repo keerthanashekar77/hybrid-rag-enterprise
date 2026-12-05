@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d67f2941b4a27d61f6176446533e3766
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja lannister entrega antes do prazo, recomendo, mas nessa tal targaryen não compro mais.

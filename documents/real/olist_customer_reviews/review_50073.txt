@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27933786ce1d3fe5a2ce6243ff08754f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Profissionais! 
+
+REVIEW COMMENT:
+Recebi antes do prazo. Agradavelmente surpreso. Super-recomendo.

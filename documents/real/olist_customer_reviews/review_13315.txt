@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 912d6ebade30677cea365478156ad6d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Trocado
+
+REVIEW COMMENT:
+comprei um relógio chegou outro. quero fazer a troca!

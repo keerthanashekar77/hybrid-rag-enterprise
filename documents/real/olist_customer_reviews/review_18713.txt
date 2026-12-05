@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1dbf0806fc07152b9dc46b352e62c8b8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Ok, entrega não
+
+REVIEW COMMENT:
+O produto chegou em perfeitas condições, o site lannister.com provou mais uma vez ser confiável. Contudo, houve atraso de 3 dias na entrega (considerando o prazo fornecido pelo próprio site).

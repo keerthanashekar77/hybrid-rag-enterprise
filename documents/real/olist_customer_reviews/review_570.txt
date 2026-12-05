@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9537e35e835d4ae6b7b219b8b2e36817
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+PRODUTO OK
+
+REVIEW COMMENT:
+prazo foi estendido,porém entregue no prazo divulgado na propaganda. Cadeira conforme foto, vem para montar, mais fácil e linda

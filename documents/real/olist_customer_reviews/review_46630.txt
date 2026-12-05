@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7afb34a55fee792585830fc0509d1fe
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+lannister é legal, mas essa loja terceirizada tem um prazo de entrega de quase 1 mês. Afff...

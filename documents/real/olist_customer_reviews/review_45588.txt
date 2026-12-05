@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 705de20d99bad1d33f30357181b9e9ad
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei o produto muito pequeno, e o material fraco.Como os produtos do baratheon são de ótima qualidade deixou a desejar.

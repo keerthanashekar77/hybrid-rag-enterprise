@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4544b707c2c9583440b3ea50b0fc3a6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo.
+
+REVIEW COMMENT:
+O produto chegou no prazo certo, mas não veio dentro da sua embalagem original conforme mostra a foto na compra, vem com embalagem de tester, a tampa veio toda torta. Parece produto chingling,.

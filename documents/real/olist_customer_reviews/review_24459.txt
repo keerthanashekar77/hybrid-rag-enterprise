@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3955f590b7e19ddd367c089f1268bc17
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lannister show!@
+
+REVIEW COMMENT:
+Produto otimo muito pratico

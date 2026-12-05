@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a8549fdcb090e418620dd6b7bc7ca10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei
+
+REVIEW COMMENT:
+Muito bom o trabalho de vocês, tudo rápido ágil e com dedicação aos clientes, amei obrigado

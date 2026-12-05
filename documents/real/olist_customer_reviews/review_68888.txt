@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9def7a5fa150d19b1aaa252828db8df9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi comprado as fronhas e foi entregue no prazo determinado e estou satisfeito com o mesmo

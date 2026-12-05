@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9272fabd5bfa9acee9ae3fd87af61a0a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou igual estava descrito, ótima qualidade, bem bonito e excelente acabamento, recomendo.

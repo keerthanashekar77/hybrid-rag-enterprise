@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37171240b533064451dd9e3f15e36c9e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+A luva não presta
+
+REVIEW COMMENT:
+Utilizei apenas duas vezes a luva e simplesmente a luva tá rasgando totalmente

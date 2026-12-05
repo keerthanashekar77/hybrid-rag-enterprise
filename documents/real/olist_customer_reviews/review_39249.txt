@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f99260ff704e2093540102a797c0a7cb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Daria 5 estrelas se a entrega de ambos os produtos fossem juntos! Mas entendo ser entregue por fornecedores diferente! 
+Satisfeita

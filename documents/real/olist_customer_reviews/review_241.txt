@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55b5a2fb966c36bed46f082ad6062914
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o meu produto não chegou... segundo o rastreio está parado em Ribeirão Preto sp...

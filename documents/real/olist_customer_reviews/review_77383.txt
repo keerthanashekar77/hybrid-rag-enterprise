@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5bdd8ef3c0ec420232e668302179113
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto não veio completo
+
+REVIEW COMMENT:
+Eu comprei dois produtos tais como: testador de cabo de rede Rj45 e RJ11 e um pacote com 100 conectores Rj45. Só q no pacote da entrega estava o pacote com 100 conectores e de 50 quero o testador

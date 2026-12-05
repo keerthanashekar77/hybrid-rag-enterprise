@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad761416833aee13e3c6c8b579d72f96
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto mas no rastreamento consta que foi entregue no dia 28/03.
+Aguardo posicionamento quanto ao ocorrido.

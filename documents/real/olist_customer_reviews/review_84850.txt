@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1762d149a68887991734edbe6df5f15d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois itens no mesmo pedido um chegou em 5 dias muito rápido o outro demorou 15 dias

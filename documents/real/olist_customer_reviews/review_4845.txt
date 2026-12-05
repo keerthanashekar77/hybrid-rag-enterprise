@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fa15cb7c33ccdab600d84fac69635de
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+muito bom
+
+REVIEW COMMENT:
+Ele ligado é perfeito. mas se fica somente na tomada e nao liga o ar, ele da um cheiro de queimado.

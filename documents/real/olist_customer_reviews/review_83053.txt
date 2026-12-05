@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a571da00e7b58c32fce2e6eb560dbde
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Só não gostei das fragrâncias, bem enjoativas e doces.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e10384d6572f58ba12c848b91299f39
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não recebi um produto
+
+REVIEW COMMENT:
+comprei uma garrafa térmica e uma capa de colchão e não recebi a capa, já tentei entrar em contato mas não tive retorno.

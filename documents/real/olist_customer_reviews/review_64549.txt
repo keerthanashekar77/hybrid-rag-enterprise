@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37032037a9594be86de78211bab2e548
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 travesseiros e recebi apenas 1.
+Estou aguardando receber o outro.
+Favor verificar o que aconteceu

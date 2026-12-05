@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3dae6feef971cab19fbe93fb8d14eb13
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto como na foto, e chegou em perfeito estado, bem protegido e bem antes do prazo. Excelente!

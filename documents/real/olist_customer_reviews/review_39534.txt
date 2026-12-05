@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7efa8c532a0dd4aa1027b9b6d21d993c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eu recomendo
+
+REVIEW COMMENT:
+O produto molfix é ótimo.
+Que comprei mais direto com a loja.
+A loja americana é excelente.

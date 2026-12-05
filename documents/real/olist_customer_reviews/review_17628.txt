@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d5f9657103294db1e017f49a5e06c50
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendaria mas com resa
+
+REVIEW COMMENT:

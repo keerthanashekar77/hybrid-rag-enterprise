@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bb1efeacab943b0b5364e7121fbcd62
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gosto muito dos produtos 
+
+REVIEW COMMENT:
+Fiz quatro pedidos, só recebi um, pois os demais foram cancelados,no entanto o valor do boleto veio no total da compra.1.293,38,comprado 30/04/18.Estou aguardando envio do boleto no valor 179,40 obrig

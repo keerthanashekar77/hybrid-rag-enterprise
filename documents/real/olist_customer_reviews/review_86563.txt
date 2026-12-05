@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46305152468c40eab4e76930746d4ab1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto ótimo! 
+
+REVIEW COMMENT:
+Gostei muito do produto, porém deveria mudar a maneira de embalar. Veio bem protegido por plástico bolha, poderia ser em caixa. Assim mesmo super recomendo. 😉

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eafb515f2cbb10b7de674ea74296f619
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo 
+
+REVIEW COMMENT:
+Chegou antes da data. Já usei .

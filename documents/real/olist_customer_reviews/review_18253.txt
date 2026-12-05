@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a644293b3539f7e7876ab0b4536b320
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nota fiscal não enviada
+
+REVIEW COMMENT:
+O produto foi entregue. Porém não veio a nota fiscal. Como faço para ter recebê-la?

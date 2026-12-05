@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44a7b71ff4db304382a32b229441b281
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Super Recomendo
+
+REVIEW COMMENT:
+Otimo produto, entrega perfeira

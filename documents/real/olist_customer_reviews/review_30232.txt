@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b9906348a4044ff73ce3034e9c8b7e9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Além de ter uma prazo de entrega muito grande, mesmo ao fim dele não recebi o produto.

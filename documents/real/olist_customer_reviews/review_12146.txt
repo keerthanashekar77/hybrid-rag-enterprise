@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95e6053477d7169c64e6a34a3e329cb7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi e foi cancelaf
+
+REVIEW COMMENT:

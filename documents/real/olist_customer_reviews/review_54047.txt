@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf0037905499198f0e5f888208d275cf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez tem nome lojas Am
+
+REVIEW COMMENT:
+Melhor loja do Brasil

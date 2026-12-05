@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85463a351122352816fc7a395489cd0e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+***
+
+REVIEW COMMENT:
+Entrega rápida, antes mesmo do esperado, porém, a entrega veio incompleta, uma vez que comprei dois itens e me foi entregue apenas um;
+Aguardo por uma solução

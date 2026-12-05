@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd6822aef9479a47f192820b4a22dd96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 10
+
+REVIEW COMMENT:
+Amei , chegou bem antes do prazo a boneca é linda , minha filha está super satisfeita.

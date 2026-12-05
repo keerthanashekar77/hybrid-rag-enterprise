@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0029b358d3f226b1a759efa559b61af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega expressa 
+
+REVIEW COMMENT:
+Compra efetuada no domingo, entrega feita na terça, eu nem esperava, me surpreendeu.

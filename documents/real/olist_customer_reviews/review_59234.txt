@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 184caad9d2255768d98251b3715e8e8d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Um cubo muito bonito
+
+REVIEW COMMENT:
+O cubo é legal e a entrega foi no prazo.

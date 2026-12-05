@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cb8c91adbd919548af46374c1c03c0e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora na entrega
+
+REVIEW COMMENT:
+Só acho que o tempo de entrega é muito longo, poderiam melhorar eu não compro mais devido o tempo de entrega.

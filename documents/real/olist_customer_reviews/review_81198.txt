@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ea264e36baf2f2275cdcfbd1b96a4aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ENTREGA
+
+REVIEW COMMENT:
+Até a presente data não recebi minha compra. Exijo uma solução URGENTE.

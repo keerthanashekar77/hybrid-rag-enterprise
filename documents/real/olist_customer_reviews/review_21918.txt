@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f20546433de334abe46b79336ead4b8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu produto veio com uma parte com defeito. Se trata de MDF e um lado da tampa veio quebrada.

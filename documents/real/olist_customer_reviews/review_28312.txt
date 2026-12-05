@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b3950b933fe73d96ce4359a1caf38ea
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+A bolsa e boa.
+Só o trocador que é muito pequeno.
+Recebi antes do prazo de entrega.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 855ae4582654ba4a199f982c721df826
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu gostaria de saber quando irei receber o produto. A informação que tenho, através do site dos Correios, pelo rastreio, é que o produto foi atingido por um INCÊNDIO no posto em FORTALEZA-CE.

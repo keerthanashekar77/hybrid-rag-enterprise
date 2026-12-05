@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7e9d1102c74fbea13db18cf2208fe3f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente logística. 
+A única situação negativa é que eu fiz a compra de dois produtos e cada produto é enviado em dois fretes diferentes. Cada produto é um frete.

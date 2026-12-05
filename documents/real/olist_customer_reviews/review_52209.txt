@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb93e1cf85b4a7ca753e6b6bca9cb1bf
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei do produto!
+
+REVIEW COMMENT:
+Gostei do produto, chegou antes do prazo. Só não sei 5 estrelas por que veio com um pequeno defeito na parte superior da carteira, mas que não afeta o uso.

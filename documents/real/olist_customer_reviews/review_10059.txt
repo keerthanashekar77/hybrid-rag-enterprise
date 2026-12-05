@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f35013d66cfcbe79e1bcedd6fb914278
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Quero o estorno 
+
+REVIEW COMMENT:
+Não recebi o produto correto

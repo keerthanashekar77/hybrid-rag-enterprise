@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85bc57a3e811daa04557aabba27f535c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo sim!!!
+
+REVIEW COMMENT:
+Fui muito bem atendida, recomendo, entrega no prazo . Vou continuar comprando nesta loja. Sempre com boas promoções.

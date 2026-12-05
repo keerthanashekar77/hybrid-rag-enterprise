@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc6e9624c0238056251784cf956cd10d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+produto bom, apesar de sr 80 agodão e 20 poliester, mas fica lindo na cama recomendo.

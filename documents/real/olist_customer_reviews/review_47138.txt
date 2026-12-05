@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ec6e451a636b410f15897c0a67582b1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou rápido, porém não veio o sabor que eu havia escolhido inicialmente. Mas o vendedor entrou em contato comigo informando e eu concordei com a troca de sabor. A NF veio com valor errado.

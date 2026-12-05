@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c161187ab4f2133d752f8a028b51f74e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+Bom dia, consta no site da lannister que recebi os dois produtos que comprei porém ainda falta o quadro do leão.
+Rastreei e tbm consta entregue mas não foi.
+Quero o meu quadro!

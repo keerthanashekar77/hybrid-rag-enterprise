@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 013a98b3a668bcef05b98898177f6923
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+os produtos comparados form entregues antes do prazo.
+Mas o valor do frete esta muito alto.

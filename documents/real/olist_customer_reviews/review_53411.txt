@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bb21adc611ec6709cf108492c166a18
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+As entregas não deveria ser pelos correios ,o correio na deixa na casa da pessoa ,eles deixam na associação. 
+ Então pra mim fica muito ruim.

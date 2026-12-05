@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93670a5c977fd8e687b42178388d9ce7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto com defeito
+
+REVIEW COMMENT:
+Fiz a instalação como dizia no manual, porém o aparelho não funcionou.

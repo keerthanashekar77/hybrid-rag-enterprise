@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9fcece01e53f6127dfe56deebac3329
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não era o que esperava
+
+REVIEW COMMENT:
+Achei a capa muito fina e com caimento simples. Pela foto achei que fosse mais acolchoada a capa e não é.

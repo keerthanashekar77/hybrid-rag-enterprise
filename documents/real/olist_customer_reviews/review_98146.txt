@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d646d163f7d7fceab2954628f695a033
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto faz o que promete, a entrega chegou no prazo, entretanto a loja não emitiu a nota fiscal.

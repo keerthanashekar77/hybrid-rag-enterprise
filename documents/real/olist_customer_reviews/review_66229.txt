@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 846115786f1191946815c3b270d72d9c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+ótimo atendimento,infelizmente o produto é frágil, recomendo que tenha sempre um de reserva.Essa compra foi exatamente por esse motivo.Não temos no Brasil nenhum porteiro que funcione sem dar problema

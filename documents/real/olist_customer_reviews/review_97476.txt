@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b54861ba91f988d9f961bdcd1a9a2026
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação
+
+REVIEW COMMENT:
+A empresa não deu retorno aos e-mail enviados, não entrou em contato para falar a respeito da entrega, no entanto não restou outra alternativa se o não o cancelamento da compra.

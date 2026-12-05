@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cee1a87ab4ea96b3259a9e2d1f02589b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 10
+
+REVIEW COMMENT:
+Chegou antes do prazo gostei mais do que Eu esperava capa muito boa gostei excelente

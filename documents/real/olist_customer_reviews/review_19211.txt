@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1887d0f6362cc8dd05b9c7764fe627b7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acharia muito interessante que ao colocar o nome do cliente deveria ser utilizado o nome completo

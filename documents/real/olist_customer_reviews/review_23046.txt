@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9dd9a8cfc84d41422b687402ab4619b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Confiança e Segurança nas compras, produtos entregues antes do prazo, estão sempre bem embalados.

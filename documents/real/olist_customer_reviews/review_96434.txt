@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5dadfc0f0df0edb5369672f81eb7095
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vaso é bonito,mas nao vale o preço!Muito caro para ser um vaso de plástico!

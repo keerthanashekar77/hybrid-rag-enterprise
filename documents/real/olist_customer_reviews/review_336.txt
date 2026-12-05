@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a848ecb46fe108b35dd5bd7bf4fdddca
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Qualidade ruim!
+
+REVIEW COMMENT:
+A capa protetora não é exatamente o que eu esperava deixa a desejar no tipo material e na qualidade.

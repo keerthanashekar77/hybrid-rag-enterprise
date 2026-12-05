@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d9e3c3c7f0f3ba8a8fa3db2f1211ceb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A princípio fiquei preocupado com o longo prazo de entrega em dias úteis, porém ele chegou um pouco antes.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e32209bcb9c95a291a1a0e971df14bdb
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega rapida
+
+REVIEW COMMENT:
+Produto bom com entrega rapida mas veio 1 cabide quebrado.

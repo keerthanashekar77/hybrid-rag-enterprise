@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d0940a8f5fba47562bb14cd97dfd6da
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pós-venda deixa a desejar
+
+REVIEW COMMENT:
+Difícil comunicação com o vendedor após a compra do produto. Foram duas tentativas de compra. A primeira resultou inexitosa e foi cancelada sem explicação. Ainda aguardo pela segunda compra do mesmo..

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c1e94ae4c4305fa26db7da2d6749b36
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto é bom, porém não resolveu o problema do ronco. Lembrando que não respondi em tempo por que não entendo de computador

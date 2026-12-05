@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87b21a3c8c5c692b05dba19b9350a544
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não chegou
+
+REVIEW COMMENT:
+Eu comprei dois pendentes o simples e o duplo mas entregaram apenas o.simples. Eu estou aguardando a entrega da outra mercadoria

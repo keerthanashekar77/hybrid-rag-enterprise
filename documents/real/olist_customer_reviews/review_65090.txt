@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ebce4ad057096fca374d43a261707b6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto ótimo
+
+REVIEW COMMENT:
+Veio com uma lateral amassada, sugiro trocar de transportadora. Infelizmente, não fui eu quem recebi. Mas o produto parece de ótima qualidade. Foi uma excelente compra.

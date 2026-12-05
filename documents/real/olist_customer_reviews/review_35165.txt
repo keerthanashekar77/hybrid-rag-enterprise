@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7349428ccc1c563f452b351a461aeb09
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+aguardando solução
+
+REVIEW COMMENT:
+recebi a encomenda em prazo record, porém comprei duas unidades e recebi somente um, já encaminhei um e-mail para a loja visto q não encontrei num de telefone para ligar, acredito q será resolvido

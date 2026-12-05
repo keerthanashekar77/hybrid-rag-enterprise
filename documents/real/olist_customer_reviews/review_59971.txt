@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a8f0c1255003a0de7fd484dbab75fdb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Com relação ao prazo de entrega tudo bem. Com relação ao produto, não sei, porque ainda vou consumir.

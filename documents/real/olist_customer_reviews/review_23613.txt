@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e8899387e52fb6a10ae971c69eb09bf5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tenho como avaliar se ainda não estou de posse do produto. Qual a previsão de chegada?

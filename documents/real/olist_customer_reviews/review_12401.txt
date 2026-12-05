@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c43de9faa95d5014569aa1ec9ac83554
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+pontual na entrega
+
+REVIEW COMMENT:
+produto foi entregue conforme pedido, isso é muito importante para uma realização de uma nova compra.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52888b8403ad3056c4f04bd686f5bd61
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue antes do prazo combinado, muito Bom!. só tenho uma reclamação, me mandaram o manual de montagem do produto diferente do qual eu recebi

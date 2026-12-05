@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: caaf47e44c959a733f8665acac275e69
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Vidro estragado
+
+REVIEW COMMENT:
+Veio com um vidro estragado

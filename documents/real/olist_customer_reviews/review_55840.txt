@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93a0f08dc580109e5b1b94f73b728d60
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja até mandou uma cartinha escrita a mão me agradecendo pela compra. Que bonitinho :)

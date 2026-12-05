@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b91ca0418b6f2ae549bb6f356eee80cb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Insatisfeito
+
+REVIEW COMMENT:
+Foi enviado o tamanho para cama de casal (1.38 x1.88) sendo que comprei para cama tamanho queen (1,68 x 1,98). Já solicitei a troca.

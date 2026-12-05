@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec01061fb5f4ee5c6f97b1f7a53f9d0a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom, só que eu não gostei porque no anúncio diz que a bobina é de cobre, mais não é, é de alumínio, tem que levar a verdade certo.

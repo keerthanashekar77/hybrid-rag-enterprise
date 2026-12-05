@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01b538a0b1a9eeecdfbc03223190e4bf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que demorou muito pra chegar pq alguns produtos que comprei depois chegaram antes.

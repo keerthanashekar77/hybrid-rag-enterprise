@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd3fe5e02ede895e3b2c8290d2fb7d3e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Produto bom e luja confiável chegou antes do previsto tudo certinho loja Boa

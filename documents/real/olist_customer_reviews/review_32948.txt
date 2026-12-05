@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 223f078a123f6e7b1374cc086dabfa69
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto 
+
+REVIEW COMMENT:
+Não recebi o pedido completo. Minha compra eram 3 pendentes e veio somente um na caixa, porém a nota fiscal veio dos três produtos.
+Até agora ninguém respondeu meu email da reclamação.
+Aguardo.

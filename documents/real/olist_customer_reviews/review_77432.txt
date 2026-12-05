@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d7ef227c3cb5f6a3fc62c0beb5e11cd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+- Luminária de Mesa pelic
+
+REVIEW COMMENT:
+otimo produto muito bom veio tudo certinho chegou antes do prazo previsto... Parabéns Lojas lannister...

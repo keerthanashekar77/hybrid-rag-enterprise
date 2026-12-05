@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ec006ca1c696a42b47b941983aa2cc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pediu um prazo longo e alterou a data de entrega, depois de muito tempo disse que não tinha o produto e não consigo cancelar A compra, quero que devolva meu dinheiro

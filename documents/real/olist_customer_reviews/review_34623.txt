@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a0c442614599b83a064e2889049712c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não utilizei o produto por enquanto avalio a integridade da empresa em cumprir com o contrato. Até o presente avalio como ótimo.

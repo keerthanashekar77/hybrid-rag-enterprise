@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c63d42eaa9f87b513dcf03cce7097bea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Jose Edicarlos Alves Dos 
+
+REVIEW COMMENT:
+É uma ótima loja para compra vocês estão de parabéns

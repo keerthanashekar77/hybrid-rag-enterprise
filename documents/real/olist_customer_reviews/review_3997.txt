@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 407408433ee2a9ed77984aa5a06e2b2e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto compacto, atendeu as expectativas, e como sempre entrega antes do prazo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cf9278559172d523d1fbcf08988418c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Meu produto ainda não fo 
+
+REVIEW COMMENT:
+Ainda não recebi meu produto.

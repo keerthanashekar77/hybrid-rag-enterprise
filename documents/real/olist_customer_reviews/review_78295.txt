@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6e7d19f0fe4b6df00f3e0389d859e44
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto chegou conforme o anuncio, apesar de 2 dias de atraso, compraria novamente

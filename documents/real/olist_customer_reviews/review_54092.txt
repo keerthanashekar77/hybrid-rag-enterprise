@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43d33927e13df71f3cf0e5782b0ff7c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pendente aramado
+
+REVIEW COMMENT:
+Adorei o produto! Recomendo.

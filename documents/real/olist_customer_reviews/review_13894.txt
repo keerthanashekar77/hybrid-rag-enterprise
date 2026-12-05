@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81935e523702224d87bc6b915f51649e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Encomenda não entregue
+
+REVIEW COMMENT:
+Bom dia , o produto não foi entregue e no rastreamento ainda colocaram que não tinha ninguém em casa. O que é uma mentira, porque ficou gente em casa o dia todo. Espero que seja entregue

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05c7aa3928dd1b25667ba59cdc277505
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 2 quantidades
+
+REVIEW COMMENT:
+Bom dia, comprei 2 quantidades do produto e me entregaram somente 1. 
+Preciso que entreguem a outra por favor

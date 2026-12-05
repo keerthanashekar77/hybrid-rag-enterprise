@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a85ad381ff410bb40159e498feb30a13
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+cobertor
+
+REVIEW COMMENT:
+produto inferior ao esperado.
+Desejo devolve lo.

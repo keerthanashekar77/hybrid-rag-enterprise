@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e653b4a7f0bb2a7ccb47b3d4385a6535
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A foto do produto é jogo de tapete com tunel... porém o enviado NÃO FOI COM TUNEL.

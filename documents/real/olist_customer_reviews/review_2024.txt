@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c8b765ca02b8c8f1bdc3e8491d8c079
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O pedido não foi feito no dia 03/7, como consta neste formulário.
+Até que o produto seja entregue, não tenho como recomendar a loja.
+Há que aguardar.

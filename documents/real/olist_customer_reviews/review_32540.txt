@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43b2cd469a6cee268b9be121cbaf17ba
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega errada
+
+REVIEW COMMENT:
+Comprei dois kits de costura recebi um e a nota fiscal dizendo que tinha dois! Como pode?

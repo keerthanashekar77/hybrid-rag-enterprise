@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bca8bef56cc32e6f9374350f671f7229
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega muito rápida
+
+REVIEW COMMENT:
+Não usei o produto ainda, mas pareceu um pouco frágil.

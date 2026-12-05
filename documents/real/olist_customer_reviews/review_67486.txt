@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e668b4a7dee7f7ceea60324b812ed5e5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não avaliei com 5 estrelas em razão de ter vindo produto diverso: era vermelho e veio azul.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cedd3810c91978ce10125e88bb42e4d0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendadissima
+
+REVIEW COMMENT:
+Por se tratar de produto referente a saúde e saúde não espera ,agradeço aos profissionais envolvidos.

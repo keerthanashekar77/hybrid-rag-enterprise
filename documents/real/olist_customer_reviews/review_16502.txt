@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a71ea3784516335d7d333ed70db7caf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não foi entregue
+
+REVIEW COMMENT:
+Gostaria de saber como vai ficar minha situação, pois o produto não foi entague

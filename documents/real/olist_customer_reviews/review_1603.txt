@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 25a93076658202368073fb3697a3f4ef
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Troca / devolução
+
+REVIEW COMMENT:
+a experiência de compra on-line e a entrega foram boas, porém o produto não atendeu às expectativas e estou tendo dificuldades com a troca /devolução.

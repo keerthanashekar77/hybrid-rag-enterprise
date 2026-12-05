@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab2789e683e9edeb0f07462e642c5ad4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Talvez devido a greve dos caminhoneiros, ate agora nao recebi o produto.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66eebf0e266f975af04450e28dcadbf1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Produto errado.
+Descrição dizia com Bluetooth e atendia ligações de até 2 celulares. 
+O produto que chegou não faz isso, não vou trocar para não me incomodar mais, azar...

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2777d11affc76c7163a6c3e0e739aa56
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega não foi completa
+
+REVIEW COMMENT:

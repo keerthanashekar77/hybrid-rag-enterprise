@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 943dc313319b98a46f1aa70d59b68715
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo sim
+
+REVIEW COMMENT:
+Recebi apenas 1 kit de quadros. Estou aguardando pelo outro kit.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ded456690bcb2ffd4def86541479037f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pedido em espera 
+
+REVIEW COMMENT:
+Recebi um email informando sobre devolução do produto, porém desconheço essa solicitação não foi eu quem fez. Continuo aguardando a entrega dentro do prazo informado.

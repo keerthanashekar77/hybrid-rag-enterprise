@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94fade3ce4aef6f9a24bb31e0ff03edf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+tudo ok
+
+REVIEW COMMENT:
+so o preco que nao foi bom, encontrei o memo produto 300% maisa barato.

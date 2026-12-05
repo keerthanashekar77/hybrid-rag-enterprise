@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fd1b3c4396fe3d19067623fca845f03
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega super rápida, veio bem antes do prazo estipulado! O produto é maravilhoso, atendeu todas as nossas expectativas e foi super aprovado pelo baby! Valeu!

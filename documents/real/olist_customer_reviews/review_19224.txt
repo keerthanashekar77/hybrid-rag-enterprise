@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69a416ca37d8dcf85093a41ddc92fcd5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente, o produto veio errado. Pedi chocolate e veio chocolate amargo. Mas o produto é excelente.

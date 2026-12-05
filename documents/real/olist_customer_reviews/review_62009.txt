@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12212c72d1bc207ff5bb823d711dbe88
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+Sempre compro nas lojas Américanas e até agora não mim arrependi.
+Recomendo sempre.

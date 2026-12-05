@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 491bc4b36d8fa1a8c03c68bb9ea692d5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Efetuei a compra de dois produtos, mas só recebi um e o status foi registrado incorretamente como entregue.

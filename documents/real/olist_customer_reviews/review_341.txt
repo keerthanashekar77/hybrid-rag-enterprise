@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67274e3826cb110f3d0cb45f33c2275e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Insatisfeito
+
+REVIEW COMMENT:
+No site o produto parece ter melhor qualidade de material e acabamento.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc0cb35623426de0611d0d45c4ba4f04
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Como ainda não recebi.
+
+REVIEW COMMENT:
+Como ainda não recebi o produto, que me informaram que chegaria até dia 29/05, vou aguardar, após receber farei comentários. Por isso não recomento essa loja, mas vamos aguardar pois a nota já chegou.

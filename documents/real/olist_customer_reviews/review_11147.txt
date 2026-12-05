@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 777e12368d3bb5d1b085cdbc60c6f910
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom custo x benefício
+
+REVIEW COMMENT:
+O custo x benefício compensa quando comparada a caneca com o tamanho da almofada (que é beeeeem pequena). No todo, o produto é bem fofo.

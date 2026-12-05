@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 199303a694a579a221dd258585150f89
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Atenção!
+
+REVIEW COMMENT:
+Foi a única loja onde encontrei o kit completo e montado, mas a peça veio muito mal embalada, a caixa chegou totalmente rasgada e a ponta do eixo apresenta defeito de fabricação que tentaram mascarar.

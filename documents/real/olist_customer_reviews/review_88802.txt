@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36a5fd80b9f8ee414ac234368584a876
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi enviado todo riscado mas deu para perceber que a loja nao teve a preocupação de enviar um produto sem avarias.. então devolvi..

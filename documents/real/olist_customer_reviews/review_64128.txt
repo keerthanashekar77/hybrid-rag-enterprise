@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79782533a7f3400f4ec7ab41028b40f7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recebido na data prevista
+
+REVIEW COMMENT:

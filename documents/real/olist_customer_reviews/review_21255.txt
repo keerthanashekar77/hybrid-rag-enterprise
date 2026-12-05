@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3e80ce79cc543e78b626ae391d7ee5a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+problemas na entrega
+
+REVIEW COMMENT:
+infelizmente essa compra não foi bem sucedida

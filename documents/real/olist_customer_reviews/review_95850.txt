@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b57b3958cf9a3e784bef1df23bc9b9fa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Capa muito boa, atendeu as necessidades, o único problema foi a falta de informação sobre o paradeiro da entrega. Só foi informado que os correios estavam com dificuldade.

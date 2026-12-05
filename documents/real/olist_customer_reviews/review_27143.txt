@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76947ee86f94611940effa93c62ccdc0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa do produto veio violada e não descrição da compra não informa que o cabo usb não vem junto.

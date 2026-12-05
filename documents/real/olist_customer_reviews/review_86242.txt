@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1b62a5d2ca100631325506820830ec2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito bom, porém não coube o meu notebook apesar de seguir as medidas informadas na venda. Demora na atualização das informações até a entrega.

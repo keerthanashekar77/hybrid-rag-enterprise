@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c417c63bbe2c89c232d187e7bb1aaf9b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo!!!
+
+REVIEW COMMENT:
+Comprei dois produtos no dia 17/08 previstos para o dia 14/09; Um chegou no dia 23/08 e outro 24/08, fiquei muito contente com o prazo de entrega e com os produtos, q vieram de acordo com o solicitado

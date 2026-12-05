@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12e1495369c542f003eb3ca480f924e3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O status da entrega foi mudado para "produdto indisponível", sem nenhum aviso por e-mail ou contato do fornecedor. Como anunciam um produto que não está disponível???

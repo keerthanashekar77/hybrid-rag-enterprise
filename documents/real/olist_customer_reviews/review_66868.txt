@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8114f17241723311fd349c747e151b0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A Câmera, pelo preço, supera expectativas, e já precisei dela para provar situação de trânsito, foi crucial.

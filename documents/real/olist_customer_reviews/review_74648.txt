@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89632ab0ec088829b4e3338a772f80b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto, parece ser resistente e ficou lindo na cama, dá pena colocar lençol em cima. Amei!

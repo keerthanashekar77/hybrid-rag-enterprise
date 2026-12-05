@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1b3dc829876d87a130808b76d5bacf7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só assim a coisa vai pra frente .
+Fazendo a coisa correta .
+Parabéns ....

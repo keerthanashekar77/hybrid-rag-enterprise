@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3409538db935345d2d9bf4e77cd2a5d3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+esperando e precisando...
+
+REVIEW COMMENT:
+ainda não recebi meu pedido...não sei se é culpa do parceiro ou transporte...

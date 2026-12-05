@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3ca9704b9f6ef0eb0c40f669da0d873
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mercadoria nao veio conforme pedido, com certeza erro na hora da conferencia e agora
+Q transtorno

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0896eccb8187d6b1738ce4a3a1add1b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom sim
+
+REVIEW COMMENT:
+Só não consegui se tem infra vermelho

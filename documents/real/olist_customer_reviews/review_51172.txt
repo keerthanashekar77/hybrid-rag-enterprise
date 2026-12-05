@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2356da144f2eb45c2d226126cd72245f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto corretamente dentro do prazo.
+aparentemente produto Original mesmo.
+não testei sua qualidade de impressão ainda, mas aparentemente não terei problemas.

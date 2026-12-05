@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccbf44556216d2ad81b039514a0d8877
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Negativo
+
+REVIEW COMMENT:
+Referente ao pedido, é 2° vez que vem falando. Pedi tres n°s 5/0/7 só veio o 0/7.

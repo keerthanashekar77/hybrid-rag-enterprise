@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7467c036faba658648aa0f437a1bc62
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto excelente!
+
+REVIEW COMMENT:
+Material bom, ajusta muito bem no joelho. Chegou muito antes do prazo estabelecido.
+Estou muito satisfeita!!!!!!

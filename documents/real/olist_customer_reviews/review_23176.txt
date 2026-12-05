@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0805ef7875f007ad8ae7f5179c939667
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+A colcha é muito bonita e destaca bem na cama.

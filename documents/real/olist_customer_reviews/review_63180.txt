@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a2de98201596f294c0d11b01a0100a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja muito boa
+
+REVIEW COMMENT:
+Só uma sugestão, saiam por favor da logística doa correios, pois o serviço que eles prestam é um lixo. Quanto a loja nota 10 o produto e o que eu esperava

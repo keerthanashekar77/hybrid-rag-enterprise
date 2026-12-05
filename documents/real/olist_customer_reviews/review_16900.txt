@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93c244c6bb63cafcde3117a2b2a5e151
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Embalagem horrorosa
+
+REVIEW COMMENT:
+O produto vendido pela targaryen chegou em uma caixa de papelão, embrulhado com papel de jornal. Produto sujo que necessitou de limpeza. Um absurdo. É triste ver as lannister com parcerias tão ruins.

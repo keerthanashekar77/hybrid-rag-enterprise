@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 883be96e55d6e19b2ceef5cdd735d8fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Instisfeito
+
+REVIEW COMMENT:
+A imagem do produto induz ao comprador, a impressão de tamanho grande do objeto, mas é muito pequeno e ainda, realizei a compra de dois cobertores, porém acabei recebendo somente um.

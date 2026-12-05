@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3fd7b46e6db1b2d7094ad6a73685ccc5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois de muito atraso na entrega, resolvemos cancelar a compra e ter a devolução do valor depositado na nossa conta corrente. Porém, depois de mais um período, o que recebemos foi a mercadoria.

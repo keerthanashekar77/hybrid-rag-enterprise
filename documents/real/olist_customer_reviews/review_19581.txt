@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21e668861c7c6205d1e20ce7b24fae41
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Desrespeito com o cliente
+
+REVIEW COMMENT:
+Falta de respeito com o cliente

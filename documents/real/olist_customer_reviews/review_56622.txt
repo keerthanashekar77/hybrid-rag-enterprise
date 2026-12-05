@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9378f7fb4dad9527f338b16cd75fc196
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar da embalagem ser da HP, o cartucho não era original. Além de possuir erro de grafia (Cian em vez de Cyan), o formato do cartucho era diferente e a impressora não o considerou original.

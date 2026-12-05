@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c24a00c414738de9ee6121f179ebba9c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A versatilidade e a logística são componentes da equipe do baratheon.
+
+ Muito bom.

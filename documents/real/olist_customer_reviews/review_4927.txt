@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48805bfedbbbfe75dabe602c05eae895
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+capa de bicicleta
+
+REVIEW COMMENT:
+a cor azul da capa é bem esmaecida e na foto era bem viva, de resto, tudo ok,

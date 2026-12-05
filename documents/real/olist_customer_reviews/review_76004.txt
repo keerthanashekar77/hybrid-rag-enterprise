@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5a2f330a53172144cc43fba697c2e8f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+nada em desabono
+
+REVIEW COMMENT:
+recomendo

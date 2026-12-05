@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72720cd963d6632b6d378ca9baca8963
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado 
+
+REVIEW COMMENT:
+Comprei esperando um produto original e com selo do inmetro. Recebi 3 bonecos que são claramente falsificados, com embalagens amassadas e sem selo do Inmetro.

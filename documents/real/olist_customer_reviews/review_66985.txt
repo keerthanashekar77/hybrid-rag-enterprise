@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad0601d72c6f5d20f194290cb517e6e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim, produto incorreto
+
+REVIEW COMMENT:
+O produto veio com tamanho diferente do solicitado, ou seja, tamanho 56 no lugar do 38. A empresa está demorando muito entrar em contato para que eu efetue a troca ou o cancelamento da compra.

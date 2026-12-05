@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d62a17b3c34827259aa27647123f551e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+CHEGOU MUITO RÁPIDO!!!!
+
+REVIEW COMMENT:
+Comprei no sábado e recebi na quinta, bem antes do prazo! Produto maravilhoso deixa a cama bem mais confortável.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51355c5169d0324db651913ef8121f8c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto no dia 16/03/2018.
+Ocorre que, ao abrir a caixa esperando encontrar duas capas de notebook, conforme a compra que realizei, eu só encontrei uma e ainda um produto de péssima qualidad

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c0fcacf7cf12e9d0e8ea049d6285141
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Compramos tres unidades e foram entregues apenas duas unidades. Aguardo solução do problema!

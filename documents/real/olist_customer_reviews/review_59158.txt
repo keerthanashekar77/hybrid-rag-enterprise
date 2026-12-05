@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 255a21c87a4a96bae0476d10dd3800e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue em menos de uma semana. Estranhei o tamanho mas ficou perfeito para o local de instalação. As peças separadamente não são tão grandes, porém o conjunto é do tamanho informado.

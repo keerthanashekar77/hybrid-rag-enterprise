@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b9d2b13802cfc504efc515be768ee0f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+mercadoria entregue 
+
+REVIEW COMMENT:
+Ainda falta entregar uma colcha de cama de casal.
+um dos jogos de lençol não foi o mesmo que escolhi.

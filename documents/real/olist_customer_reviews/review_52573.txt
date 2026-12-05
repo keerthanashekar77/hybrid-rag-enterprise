@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 76437a7cb17e400752d72fe54dd85c77
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo atendimento
+
+REVIEW COMMENT:
+assim que fiz o pedido observei que tinha pedido o produto errado e na mesma hora pedi o cancelamento do pedido mas ñ tive resposta da targaryen, ja fiz mas de 10 pedidos de devolução mas eles ñ respondem

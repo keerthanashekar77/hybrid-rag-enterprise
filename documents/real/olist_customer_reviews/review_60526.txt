@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ebda53ca2099f67effa601eabefe5db
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+reomendo
+
+REVIEW COMMENT:
+foi muito bem atendida produto entregue no prazo e correto

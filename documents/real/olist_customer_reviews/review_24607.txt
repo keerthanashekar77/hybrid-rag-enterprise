@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edcba1bf22c77c87ed44ca2402d92efa
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Postagem fornecedor bem r[apido, entrega pelo correio demorou, não foi culpa do fornecedor..

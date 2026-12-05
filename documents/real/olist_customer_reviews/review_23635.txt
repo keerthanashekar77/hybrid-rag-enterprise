@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ad720f90855a1b905286d8a59dd0aca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO NÃO ENTREGUE
+
+REVIEW COMMENT:
+Gostaria de saber pq o produto não foi entregue. Gostaria de uma solução

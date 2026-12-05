@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f858c47e49820f3f6c7a8bf4d68d490
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Saias de cama
+
+REVIEW COMMENT:
+Produto mostrado no site é muito diferente do que recebi. O que recebi o tecido é muito fino e estreito.
+Estou muito insatisfeita com o produto.

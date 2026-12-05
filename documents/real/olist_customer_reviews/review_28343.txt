@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adaca9317c371ba7096be58316138384
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo perfeito
+
+REVIEW COMMENT:
+Nem parece Brasil, antes do prazo e em perfeitas condições!

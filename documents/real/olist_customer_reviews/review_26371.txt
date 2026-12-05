@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb1a3c0954dacb5159740856bd53a3ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou com a embalagem em péssimo estado, faltando componentes para montagem e danificado, nao recomendo.

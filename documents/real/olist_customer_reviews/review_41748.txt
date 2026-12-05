@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66e9e616cd0bcd26b05c6b4694016939
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+super recomendado
+
+REVIEW COMMENT:
+Prezado Senhores ainda não recebi minha mercadoria

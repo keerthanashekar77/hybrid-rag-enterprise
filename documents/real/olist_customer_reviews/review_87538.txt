@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d6e82d895f71ace96e14e85f57bcdf7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Produto chegou muito rápido! Entrega antes do prazo, faz apenas um dia que estou usando, até o momento está funcionando bem, porém faz um barulho desagradável e enjoado. Não sei se isso é normal...

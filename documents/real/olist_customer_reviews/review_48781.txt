@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8200c0f5298c25d0c51f66b1c63b6ebc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi somente dois dos três produtos, e veio primeiro um produto que nem tinha o código de rastreamento, como tinha o outro código de rastreamento fiquei tranquilo achando que chegaria o restante no

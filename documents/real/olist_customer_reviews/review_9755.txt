@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 078db7c551c5b6a107ba6d586a13f14d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendedor e produto
+
+REVIEW COMMENT:
+Vendedor pontual e o produto satisfez minha expectativa.

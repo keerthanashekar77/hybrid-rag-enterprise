@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d812dbfcae5778a9864fae0dfe22d9c9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Atraso na entrega do prod
+
+REVIEW COMMENT:
+O prazo para entrega era dia 14/05 e até agora não chegou. Uma falta de respeito com o consumidor. O numero do pedido nem sequer aparece na relação de pedidos no site lannister.com

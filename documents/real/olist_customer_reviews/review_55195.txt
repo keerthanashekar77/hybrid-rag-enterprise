@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ab1853460522b70139bf63d6715f4c2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+SATISFAÇÃO
+
+REVIEW COMMENT:
+O produto é bom mas não deu certo com o espaço que desejo iluminar.

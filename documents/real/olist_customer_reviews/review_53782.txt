@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d1b16176c5cba495de3f14a538f5ec1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A luz da lanterna é forte, ideal para quem pedala a noite. Possui 3 variações de iluminação.
+A buzina é tem o som ideal para alertar os carros ou outros ciclistas e possui 5 variações de sons.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dfa0b68ab249dcab78fb4046b7f3050d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Têm que melhorar
+
+REVIEW COMMENT:
+Não recebi o meu produto colágeno

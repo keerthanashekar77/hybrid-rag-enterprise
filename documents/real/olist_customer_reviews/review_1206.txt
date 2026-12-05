@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b170f1243a620b65504157b83f69a2e0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Friso lateral onix
+
+REVIEW COMMENT:
+Otimo produto

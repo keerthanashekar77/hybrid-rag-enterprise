@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da647e80e38239a2e8f026b3f011c8af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio é muito bonito, prático e funcional. Bem leve. Gostei muito! 
+A compra foi feita sem problemas e a entrega ocorreu muito antes do previsto!
+100% satisfeita!

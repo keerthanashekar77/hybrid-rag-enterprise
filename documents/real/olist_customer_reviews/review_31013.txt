@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 557e7ed9b11b0dd74545009ef0c7a74c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Compra de boneco mineceaf
+
+REVIEW COMMENT:
+A loja disse que entregaria em 8 dias entregou em 22 dias

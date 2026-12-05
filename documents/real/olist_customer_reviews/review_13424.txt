@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60243a953c19e3606e7757264ea2ad3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não Gostei da qualidade do produto, muito fino as peças das toalhas, pessima qualidade.

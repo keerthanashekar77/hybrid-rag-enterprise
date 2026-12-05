@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52f8732e6b72c0e21fa23aa1101c88ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ju
+
+REVIEW COMMENT:
+Muito bom compra com vocês

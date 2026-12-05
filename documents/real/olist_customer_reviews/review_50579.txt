@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a333d6edad2cf5efe368d9a457c27fe7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vendedor nota 10
+
+REVIEW COMMENT:
+Super recomendo o vendedor, o produto chegou em 4 dias após o reconhecimento do pagamento. Produto igual ao descrito.

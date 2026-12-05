@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e9c655f89ac314e5a2d5fe87c63df1d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito legal
+
+REVIEW COMMENT:
+Produto ótimo entrega antes do esperado

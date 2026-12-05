@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdbab0ead1d866c97b54f7fbb3629096
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cartucho preto funcionou corretamente na impressora, mas o cartucho colorido veio sem tinta amarela. Como devo proceder ?

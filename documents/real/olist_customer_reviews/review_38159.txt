@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2942d9a01a44f073aeff5f1a68e8761e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+aguardando produto.
+
+REVIEW COMMENT:
+Peço por gentileza que vcs agilize a entrega deste produto.

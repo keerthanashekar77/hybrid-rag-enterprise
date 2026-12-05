@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cfad4578fbb3e63a43013da4edcf479
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Papel de parede 
+
+REVIEW COMMENT:
+Recebi o produto antes menos do prazo de entrega. Produto de ótima qualidade

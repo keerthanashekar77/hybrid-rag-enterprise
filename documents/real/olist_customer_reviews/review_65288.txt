@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26c032093452825fab1ef0adcde581ac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Revomendo
+
+REVIEW COMMENT:
+Entrega antes do prazo, produto exatamente como está na foto, de qualidade, recomendo.

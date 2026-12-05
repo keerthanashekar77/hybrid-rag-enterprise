@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c905768040f5d51c3cccf00256ddcd3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+Super recomendado o relógio. Atendeu em tudo minhas expectativas. E a entrega chegou bem antes do combinado. Estão de parabéns.

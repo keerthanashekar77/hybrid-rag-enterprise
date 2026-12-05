@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c862d307944b0dd344a6e4310a345564
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A bolsa e muito bonita por fora
+Mas dentro não tem forro 
+E é bem fragil

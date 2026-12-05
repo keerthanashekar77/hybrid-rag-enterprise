@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cc21285010bbdedb27bdf5995367df5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Erro na entrega
+
+REVIEW COMMENT:
+Recebi produto errado e não consigo retorno da loja! Continuo sem meu produto!

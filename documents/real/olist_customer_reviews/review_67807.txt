@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f17270c61aed8f1df00b8dfff634d06e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Funciona bem!
+
+REVIEW COMMENT:
+Funciona bem, mas os botões são altos e mais duros que o original.

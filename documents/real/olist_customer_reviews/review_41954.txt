@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7e1e46af92704b1c2e1924de96e7479
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Sem recomendação
+
+REVIEW COMMENT:
+Está faltando receber um produto: Pulseira Masculina de Couro Caveira Couro Legítimo + Pedra Preto 20

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df89c4a0456584e2878310de66fc9fec
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+TUDO 100%
+
+REVIEW COMMENT:
+Produto chegou como combinado, dentro do prazo e bem protegido. Recomendo.

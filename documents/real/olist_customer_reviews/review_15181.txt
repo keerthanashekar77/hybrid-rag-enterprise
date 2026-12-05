@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c832b5c447f450474f8470737f7e580
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendaria
+
+REVIEW COMMENT:
+Pedi 2 produtos iguais.. Vieram corretamente, porém um dos produtos veio sujo, sem o plástico na escovinha de limpeza, como se alguém já tivesse manipulado/ usado. Fiquei bem descontente com esse fato

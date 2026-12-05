@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f03980d2c3fd228857ee4af323e301a1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi meu produto, nem sequer alguma satisfaça. Tive que ir atrás pra saber o que havia acontecido.

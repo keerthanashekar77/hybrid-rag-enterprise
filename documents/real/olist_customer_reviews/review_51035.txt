@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8eabb0219281482f84013cbc8a4e5364
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Mochila emojis
+
+REVIEW COMMENT:
+Mochila linda reforçada, entrega foi rápida

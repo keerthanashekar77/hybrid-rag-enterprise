@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a11cb431739ce0d512e8a8e96654722f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssimo 
+
+REVIEW COMMENT:
+produto veio errado, fiz todo processo para fazer a troca. me deram 2 dias para me responder e nada. liguei e pediram para esperar. amanhã vence o prazo pra devolver ou trocar. vão me obrigar a ficar

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 470a0f13c7dcaed98920bf6dd918e09f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+****
+
+REVIEW COMMENT:
+produto bom, porém parece desfiar com facilidade.

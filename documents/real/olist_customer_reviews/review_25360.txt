@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6145367b8875991548124ffeb6d11d3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+as cores não corresponde
+
+REVIEW COMMENT:
+comprei o produto pela cor ilustrada pelo site da loja americana, no site mostra ser preto http://prntscr.com/jkx7hr quando o produto chegou aqui veio todos com a mesma cor, tabaco http://prntscr.com/

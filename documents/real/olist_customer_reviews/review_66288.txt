@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb80c358a1e10aa7f1d55a1739720ea7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssimo
+
+REVIEW COMMENT:
+Comprei uma marca e veio outro bem inferior. Já pedi p devolver. Estou aguardando.

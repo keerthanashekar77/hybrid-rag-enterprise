@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c64790d2002c1c29cc6890a8123fb222
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Por enquanto foi tudo perfeito, o produto chegou direitinho e espero que funcione, isto é que não apresente futuros problemas.

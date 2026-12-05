@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 620d254bc4b9c32cda7b908de600926a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação em relação a d
+
+REVIEW COMMENT:
+Está mercadoria foi pedida duas vezes por engano. Pedi o cancelamento de um deles, porém não foi efetivado e não me deram resposta. Resultado estou com 6 peças idênticas do produto.
+Fiquei indignada.

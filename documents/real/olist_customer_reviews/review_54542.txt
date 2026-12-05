@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c2bc0e5935dcca29a9e0cc2e5236a13
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao Recomento, vendem produtos indisponivel no estoque. Depois temos que esperar a boa vontade do estorno.

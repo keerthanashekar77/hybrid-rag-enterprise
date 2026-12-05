@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e6d2d54826e3dc0cf96b86f6d029dbf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só descobri que o produto não chegaria em casa depois de pagar pelo frete, tive que ir buscar no correio.

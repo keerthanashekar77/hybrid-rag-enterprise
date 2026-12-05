@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c61956e742b7b9e644a1f4ed0f6f941d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Mas perece que ele distribui a energia e a velocidade cai se há mais de uma porta em uso

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 11a9088002b4fdb9c21827b2b585dcf7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega faltando produto
+
+REVIEW COMMENT:
+Eu comprei dois produtos, um adesivo de parede e um estoscopio, só recebi um produto, o esto, falta o adesivo e está constando como recebi no site

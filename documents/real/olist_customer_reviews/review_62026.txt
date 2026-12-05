@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b6906ad8ffc10ced26f9f5850aabea27
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega
+
+REVIEW COMMENT:
+Ainda recebi o produto,já passou do prazo estimado e paguei o frete

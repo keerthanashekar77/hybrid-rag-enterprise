@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61685f5d646af5b5f7fbba31e885c7ec
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma cortina veio com defeito e a outra a cor é muito diferente da demonstrada pelo site,

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 673eb223ff385f5a14396580692d36ed
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Razoável 
+
+REVIEW COMMENT:
+Demorou muito para chegar!

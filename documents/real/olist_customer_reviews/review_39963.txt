@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0e57db4a4a6ef32aa28911d1c07df81
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+RECOMENDO SIM ESTA LOJA
+
+REVIEW COMMENT:
+como sempre produtos suber bem embalados ,entrega ate antes do prazo tudo perfeito super recomendo o baratheon

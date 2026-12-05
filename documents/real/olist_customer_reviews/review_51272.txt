@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e305bce2589552e505f2db43aaef669
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi apenas 1 pacote
+
+REVIEW COMMENT:
+Boa Tarde ! 
+
+Segunda vez que escrevo, comprei 3 produtos no mesmo dia, o pedido foi faturado separadamente , e da loja em questão , recebi apenas 1 produto e deveria ter recebido 2 produtos.

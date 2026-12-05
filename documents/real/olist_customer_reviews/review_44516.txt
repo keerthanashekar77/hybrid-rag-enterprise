@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27dd4347486e954e77b2f577f6388819
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio bem embalado, não sofreu nenhum dano no trajeto. Veio conforme eu havia escolhido.

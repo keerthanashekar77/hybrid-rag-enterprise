@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e766fdb8a5d5379df4c5faab13ce762
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gosto de comprar na lojas lannister. pratico rápido e o produto chega antes do prazo de entrega.
+Recomendo.

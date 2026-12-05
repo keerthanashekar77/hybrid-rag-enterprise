@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3af2af4c9e5b37fbf3379cfd6d45b01
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue bem embalado mas com atraso, postado no dia previsto para entrega. Não testado ainda.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48e7f3b7aa6ee2bbdd92ab84674fe4e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quando recebi o email para ir buscar o produto na agencia do correio, ele ja tinha retornado ao remetente, ou seja tem um problema de comunicação ai.

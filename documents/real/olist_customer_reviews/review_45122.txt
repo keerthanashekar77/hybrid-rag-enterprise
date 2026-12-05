@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49948abfb7336062720db01329a38578
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Impressionante 
+
+REVIEW COMMENT:
+O pedido foi entregue um dia após a compra. Acho que isso nunca aconteceu comigo. Muito bom.

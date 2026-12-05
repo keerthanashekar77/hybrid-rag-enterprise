@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d607893abaf69faeb1313f7cacfeca1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos mas, ao chegar aos Correios com o código, entregaram-me apenas um dos itens que eu havia comprado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e1280399c65455d35233b8e0144d883
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade do prod
+
+REVIEW COMMENT:
+Produto de péssima qualidade, o teflon solta com muita facilidade na hora de cozinhar, são extremamente finas, em uma simples lavagem de louças você consegue amassar as panelas, não recomendo

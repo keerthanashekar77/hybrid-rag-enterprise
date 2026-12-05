@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72652c482c51119a0a338edba23e0027
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Demora na entrega 
+
+REVIEW COMMENT:
+Eu recomendaria sim á joga devido a demora na entrega não compro mas no site , só comprarei na loja fisica.. Ainda não recebi meu produto estou muito insatisfeita com a demora.

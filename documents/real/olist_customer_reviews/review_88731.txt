@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fcbc88015c88c1a14d4b8ec35ea8ed7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lindos produtos
+
+REVIEW COMMENT:

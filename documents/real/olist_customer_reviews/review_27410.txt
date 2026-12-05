@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3e1cd5b453de646c076ea5da017da13
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto entregue errado
+
+REVIEW COMMENT:
+Foi entregue um cartucho colorido 901 no lugar do Preto 901 XL. Solicito orientação para a troca do produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf650037c918409bca8e5e67ee7dcfbe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Relógio ruim
+
+REVIEW COMMENT:
+Propaganda enganosa lá na descrição diz que o relógio é isso e aquilo que é bom e tal mas na verdade não é nada disso além de tudo a cor que eu pedi foi dourado e veio uma cor que não é Dourado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55a0842ea8508da4c9ef096cbac8bfef
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Muito bonita a estética do produto... Designer bem legal, espero que meu irmão goste, pois achei linda.

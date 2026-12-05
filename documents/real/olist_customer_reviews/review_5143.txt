@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0c266a6e7730621db921798f5bb9447
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto nas cores erradas
+
+REVIEW COMMENT:
+Apesar de ser entregue antes do prazo combinado, o produto veio nas cores erradas! Comprei na cor cobre e veio um dourado e outro cobre! Não adianta entregar antes do prazo se estão mandando o errado!

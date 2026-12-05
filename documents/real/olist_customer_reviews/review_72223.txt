@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5ee9c8a7edd714067ee2db82c6da589
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falha na entrega 
+
+REVIEW COMMENT:
+Comprei dois produtos e só entregou um.

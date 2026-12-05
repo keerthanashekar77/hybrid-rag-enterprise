@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b10fb9234ad5eba5cbc090ddd8950c6d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Progresso 
+
+REVIEW COMMENT:
+Melhoria contínua

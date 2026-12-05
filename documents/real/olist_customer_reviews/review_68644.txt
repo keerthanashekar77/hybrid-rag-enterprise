@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b667484df2bb8bef1e61788f1c7556f5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atendimento rápido sem burocracia fiz minha compra pelo telefone o atendente tirou minhas duvidas a compra foi rápida e a entrega com um prazo de entrega dentro do que foi estabelecido

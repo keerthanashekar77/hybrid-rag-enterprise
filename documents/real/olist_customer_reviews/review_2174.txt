@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8631b34c3dfdad3833c611007f62455
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto bom 
+
+REVIEW COMMENT:
+O tamanho é pequeno e percebi depois que no anúncio não dá destaque as dimensões do produto. Deixa a desejar

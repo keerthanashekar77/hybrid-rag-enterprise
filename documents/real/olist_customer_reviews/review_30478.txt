@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acbb76e6b32badc4a60b1262b6a34c81
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A única coisa chata é que eles cobram frete e não entregam, tive que retirar nos correios.

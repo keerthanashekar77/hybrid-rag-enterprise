@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2db65679ff1d05444ec29ab329f8ae82
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo certo, como sempre!
+
+REVIEW COMMENT:
+Tudo certo, como sempre!

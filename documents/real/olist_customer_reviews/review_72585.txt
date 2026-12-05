@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 518a27a223dd20b3d2030d2a5d9574e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde.
+
+Recebi o produto sem funcionalidade e solicitei a devolução.
+
+Mas não estou tendo retorno.

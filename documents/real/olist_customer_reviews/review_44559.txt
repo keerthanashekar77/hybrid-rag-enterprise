@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05fb9a42b233b4fb63dcaec6fac364a1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vendedor sério, produto de ótima qualidade, chegou uma semana antes do prazo estimado. Nota 10.

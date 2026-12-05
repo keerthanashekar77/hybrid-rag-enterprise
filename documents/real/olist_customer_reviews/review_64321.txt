@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1dec11386bca25ac9f2eb159feccd7ca
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina perfeita
+
+REVIEW COMMENT:
+Chegou antes do prazo e eu Amei. Logo logo vou comprar outra.

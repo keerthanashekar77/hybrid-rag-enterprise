@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ecd4d06af8d5179eb36b73b96f88f2c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+Amei veio tudo certo muito lindo eu recomendo para quem for comprar valei apena!

@@ -1,0 +1,31 @@
+
+DOCUMENT TITLE: Inventory Monitoring Policy
+DOCUMENT TYPE: SYNTHETIC PROJECT DOCUMENT
+ORGANIZATION: Fictional Demo E-Commerce Company
+VERSION: 1.0
+EFFECTIVE DATE: 2025-01-01
+
+1. INVENTORY MONITORING
+Inventory levels should be reviewed regularly to identify
+products with low availability or unusually high demand.
+
+2. REORDER REVIEW
+Products approaching their reorder threshold should be
+reviewed by the inventory manager.
+
+3. STOCKOUTS
+Products that are unavailable should be flagged for
+replenishment review.
+
+4. DEMAND ANALYSIS
+Historical order quantities may be used to identify demand
+patterns. Historical sales do not guarantee future demand.
+
+5. DATA LIMITATION
+The Olist public dataset does not provide a complete live
+warehouse stock ledger. Do not infer current stock levels
+from historical orders.
+
+6. IMPORTANT
+This document is synthetic and is provided only for academic
+project testing. It does not represent an actual company's policy.

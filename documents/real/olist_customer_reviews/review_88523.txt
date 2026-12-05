@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61898b3ad4d51459e014bc6d4c2e7166
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Show de bola
+
+REVIEW COMMENT:
+Produto entregue antes do prazo, recomendadíssimo!

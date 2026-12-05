@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d5abe7999d76d1fb6237d3677706af0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa loja, excelente atendimento, entregou no prazo, porém um dos produtos apresentou violação, o pior é que derramou mais da metade do creme de hidratação. Embalagem de transporte fraco, melhorem!

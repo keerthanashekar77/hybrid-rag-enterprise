@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea71c8751c47c442f142dc340867918b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não no produto porque veio com defeito, mas não vou trocá-lo. As mercadorias não são revisadas na empresa que o vende. No caso, no lugar da tecla nº 7 tem o número 4, ou seja, 2 teclas nº 4

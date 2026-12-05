@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b57194733d4f66438a34574e9055b32
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Foto diferente do produto
+
+REVIEW COMMENT:
+Foto diferente do produto, quero a troca ou a devolução do dinheiro

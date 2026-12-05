@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69cb0d195f5c4d7f9d4a13bfb8d65600
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+capacete
+
+REVIEW COMMENT:
+Estou aguardando a troca do capacete.

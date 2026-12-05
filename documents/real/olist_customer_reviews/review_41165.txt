@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8361deaa04792e29663dbeace2dad89d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto diferente
+
+REVIEW COMMENT:
+Foi enviado um produto totalmente diferente do modelo de anuncio! Nada resolvido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9edb54bb4120f4f69c7b036cedbc5a6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa loja
+
+REVIEW COMMENT:
+boa loja

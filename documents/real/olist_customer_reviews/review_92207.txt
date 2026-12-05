@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94d402dc4fcc5e6ba5e95e4d7b777238
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei 
+
+REVIEW COMMENT:
+Gostei chegou dentro do prazo

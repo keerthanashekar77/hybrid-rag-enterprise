@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87bad102fdebff40d7f35773874f5c5d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não chegou no prazo 
+
+REVIEW COMMENT:
+Não recebi. Passou o dia de entrega.

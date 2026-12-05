@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c66b4d4c8665330b53721d0f84feed9d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PROPAGANDA ENGANOSA
+
+REVIEW COMMENT:
+Não enviaram produto conforme o anuncio.A targaryen anuncia um kit e so te enviam um produto

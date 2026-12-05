@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 306853b36db7e021935becc988e4fef8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi dentro do prazo, só que houve um problema, as rodas da frente do carrinho não encaixa, não segura, ela cai quando levanta o carrinho.

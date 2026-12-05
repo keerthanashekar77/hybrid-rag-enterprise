@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f38ae8b796d52858ed18b394908209d8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atraso absurdo na entrega e não respondem o motivo do atraso deixando vc sem saber o que fazer.

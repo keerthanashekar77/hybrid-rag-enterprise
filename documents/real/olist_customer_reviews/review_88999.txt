@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e1857259e2b652b8dbdceca9ee2321f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo otimo
+
+REVIEW COMMENT:
+O produto é excelente.. já experimentei de outras marcas mas o da optimum é o melhor. Recomendo a loja! Todo processo de compra excelente!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f04bac535b51d50ba5a22cddc3a52ff
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não fiquei satisfeita.
+
+REVIEW COMMENT:
+Geralmente, compras desse tipo, escolhemos o produto pela imagem(cores, estampas e etc).
+O fato é que não chegou o que eu tinha escolhido e não me informaram que poderia vir outra estampa.

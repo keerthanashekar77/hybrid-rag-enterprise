@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 439e088d80f64c9fb6491a96e37d7ed7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ponto positivo e negativo
+
+REVIEW COMMENT:
+O produto chegou antes do prazo. Isso é muito bom! Mas tenho uma reclamação a fazer. A embalagem do produto (lata) veio amassada. Não apresentou nenhuma avaria no produto, apenas na embalagem (lata).

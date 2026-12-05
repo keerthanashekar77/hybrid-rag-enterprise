@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eea6beb3e8f3a7eafaf03ea844ae6021
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Ainda aguardando o produto chegar.

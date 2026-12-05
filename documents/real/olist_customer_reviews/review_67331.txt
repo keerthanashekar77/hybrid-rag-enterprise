@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ecb666eda6d2ebb9348dfc65c32252c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pneu muito bom, foi entregue dentro do prazo e veio bem embalado tudo ok.

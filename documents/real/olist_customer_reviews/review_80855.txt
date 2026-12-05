@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2fb18b13a1be48e919574ffb28831cc8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adega veio quebrada e fornecedor não retornou contato! Tive que cancelar o pedido

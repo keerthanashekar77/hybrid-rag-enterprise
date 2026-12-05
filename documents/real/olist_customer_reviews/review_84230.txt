@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6624907a0776d1385446872873d5fcf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo lugar pra comprar
+
+REVIEW COMMENT:

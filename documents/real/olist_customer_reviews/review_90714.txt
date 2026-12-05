@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04c0dac88714e8ee1ca2c0254cab2a22
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sabonete para mamadeira
+
+REVIEW COMMENT:
+Ok

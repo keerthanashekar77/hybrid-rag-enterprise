@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 919baca007d9525b6668c18f79a33197
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi meu produto
+
+REVIEW COMMENT:
+Não recebi meu produto e ainda não respondem meus contatos. Horrível essa loja

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04d49c33fa60bbc46ab8514d0811d0e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Surpreendente
+
+REVIEW COMMENT:
+A qualidade do cubo pelo preço me impressionou, recomendo muito

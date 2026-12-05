@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc61a8a634ed495116b2ce1fc8d1a1e1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A minha avaliação é Muito Baixa..., pois, ainda NÃO RECEBI A MINHA COPRA!!!

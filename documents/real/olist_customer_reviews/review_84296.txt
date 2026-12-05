@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f7ce3efe568a5e57290a9fa3e45b1f5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito enrolado. Já liguei para o stark, ficaram de me retornar em dois dias e até agora nada

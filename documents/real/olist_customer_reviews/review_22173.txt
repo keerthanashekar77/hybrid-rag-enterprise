@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21d010a46099888da9e0d57e48d5a0f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Perfuração da camêra fora de centro, além de não cobrir as bordas contrário a descrição do produto, deixa de cobrir cerca de 1,5 mm ao redor da tela.
+Não recomendo.

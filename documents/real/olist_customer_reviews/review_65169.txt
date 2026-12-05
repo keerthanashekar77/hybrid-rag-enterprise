@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cab0843cb15d0cab47c402e5ec63d22
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otima
+
+REVIEW COMMENT:
+produto melhor do que eu imagina perfeito, otimo acabamento, super recomendo... a entrega entao foi muito rapida chegou muito antes do que o previsto..

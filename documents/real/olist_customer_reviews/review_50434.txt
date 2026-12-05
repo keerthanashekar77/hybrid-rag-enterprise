@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b5685de8123bd5d22f75055f38b6cf7e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi antes do prazo e o produto veio corretamente, fiquei em duvida quando ao conector se encaixar no notebook, mas foi o correto mesmo. Recomendo

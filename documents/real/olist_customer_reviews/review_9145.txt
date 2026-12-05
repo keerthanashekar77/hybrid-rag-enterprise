@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ca4b3b797fddd6288abcd726e5669e3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa serventia
+
+REVIEW COMMENT:
+Insatisfeita c a entrega, pois paguei o frete. É tive que ir retirar na lj dos correios.

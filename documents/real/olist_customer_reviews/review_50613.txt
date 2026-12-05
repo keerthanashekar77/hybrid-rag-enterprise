@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a37c2a63fa3597713318ab40e3495de
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+targaryen não entrega.
+
+REVIEW COMMENT:
+Produto ficou aguardando retirada e nem fui notificada por telefone. O certo seria eu receber em casa, pq se Netshoes e Posthaus sempre me entregam, pq targaryen não entrega? Não entendo isso.

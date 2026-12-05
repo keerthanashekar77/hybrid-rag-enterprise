@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48ac32ed1e21461290225e95370ff81e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O preço da loja é ótimo, porém não tem opções de afiação maiores e NÃO ACOMPANHA OS PARAFUSOS E BUCHAS

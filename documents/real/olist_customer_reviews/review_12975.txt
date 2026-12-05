@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99056b576413d18b9d5a28061e133dc9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo certo. Entrega ágil
+
+REVIEW COMMENT:
+Tudo certo. Entrega ágil

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cfa852b36d4337ce761694088ba477d8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Mesmo site com 02 FRETES!
+
+REVIEW COMMENT:
+É preciso que ao final da Compra, junte os produtos e cobre apenas 01 frete. Paguei 02 fretes de 02 produtos (Tintas EPSON)

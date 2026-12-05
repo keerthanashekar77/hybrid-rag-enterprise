@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51de77120c854253873cebe912d4d46b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Insatisfeito 
+
+REVIEW COMMENT:
+Encomendei 2 produtos,só chegou um!

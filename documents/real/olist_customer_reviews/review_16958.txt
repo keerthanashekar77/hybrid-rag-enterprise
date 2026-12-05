@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c8e60a3e496cdf773216fa56215dd47
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+MANDARAM O PRODUTO ERRADO
+
+REVIEW COMMENT:
+Não recebi o que comprei, mandaram outro produto e não consigo contato para trocar pelo correto ou cancelar a compra.

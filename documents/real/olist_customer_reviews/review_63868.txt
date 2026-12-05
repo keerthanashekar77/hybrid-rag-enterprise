@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fae3a27fae556e4943abf630277a6efc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cumpre o que promete 
+
+REVIEW COMMENT:
+Os produtos foram entregues mais rápido do que o esperado. Espero que toda compra seja assim.

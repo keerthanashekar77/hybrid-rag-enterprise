@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f684cba1286ba5b549d75dd493e599f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei no dia 29/11 e a data de entrega deveria ser 12/12, porém até hoje (14/12) a mercadoria nem entregue para transporte foi. Preciso de informações corretas sobre quando receberei.

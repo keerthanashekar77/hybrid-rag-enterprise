@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf2b1b5aa5205a5c2e895d05702ba9fd
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega no prazo
+
+REVIEW COMMENT:
+Controle funciona muito bem na minha TV
+Todas as funções
+Parabéns pelo trabalho

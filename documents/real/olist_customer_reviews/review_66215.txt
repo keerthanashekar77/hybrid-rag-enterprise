@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c844ef91766997bb8837db54617f605c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto no prazo porém a nota fiscal foi extraviada, gostaria que a empresa disponibilizasse via email ou mesmo no portal lannister

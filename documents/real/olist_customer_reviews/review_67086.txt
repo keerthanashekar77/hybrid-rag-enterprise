@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2b2e646f2556658e3d06c53ee0465153
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Faltou 01 produto
+
+REVIEW COMMENT:
+Comprei 03 cadeiras, foram entregues duas cadeiras (palito) a cadeira rotatória ainda não foi entregue....

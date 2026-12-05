@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb40a144b2a39d4d5111f04b9a57ca92
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO CHEGOU C AVARIAS
+
+REVIEW COMMENT:
+Até o momento ninguém retornou minha solicitação de reembolso pois a película veio quebrada !!!

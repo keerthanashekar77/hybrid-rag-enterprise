@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7a8ec3f633e448f2e6a8e76622eeb9f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja correta
+
+REVIEW COMMENT:
+Gostei do produto. Dei de presente ao meu esposo. Ele adorou. Produto muito bom.

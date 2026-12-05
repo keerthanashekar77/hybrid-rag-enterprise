@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc0198f5ae1390929c3106becf240aae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito lindo!
+
+REVIEW COMMENT:
+Adorei as barrinhas. O tecido é ótimo e as barras são bem bordadas e delicadas.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b6e439f8ebc7348898173190aec97e0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+loja cumpriu o prazo porem o produto é muito pequeno

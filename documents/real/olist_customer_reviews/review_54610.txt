@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe94f63f2f4d326a6da25bfe07ffaf93
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o carregador, mas ele veio com defeito. Não está carregando o celular. Como realizo a troca?

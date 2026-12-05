@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ace889082238720c827037211d2510f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Cartucho com problema
+
+REVIEW COMMENT:
+Não recomendo. Produto não funcionou e veio numa embalagem sem proteção.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af99e2024c32e91db8bd36c7508ba102
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+PRODUTO VEIO INCORRETO
+
+REVIEW COMMENT:
+Comprei um modelo e veio outro. Espero que troquem por o produto correto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 962d7424fa1ac4663ef72969ce322fd8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto não estás sendo reconhecido pela impressora , ou seja não consegui usar o produto e solicitei a devolução.

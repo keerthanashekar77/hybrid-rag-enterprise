@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ed35bba35070885f6e0ff68cefe670d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+lindo 
+
+REVIEW COMMENT:
+mesinha linda e perfeita

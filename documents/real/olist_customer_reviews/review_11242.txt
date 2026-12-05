@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93dceeb33abaa33342dc05f8a495f2a7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Otimó, produto veio muito bem embalado, dentro de vários plasticos bolha, chegou antes do prazo!

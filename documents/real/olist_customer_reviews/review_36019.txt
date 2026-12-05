@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41cb3bd1d36812fb4ffa52d34ba8eb21
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+No prazo e de acordo.
+
+REVIEW COMMENT:
+Ótimo produto, de acordo com o ofertado!

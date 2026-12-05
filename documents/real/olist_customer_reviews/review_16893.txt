@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0f8258a486cbbdd64c2fe207a1960f3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Garrafa térmica 5l
+
+REVIEW COMMENT:
+Produto entregue dentro do prazo conforme especificações.

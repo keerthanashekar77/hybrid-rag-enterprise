@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f88deb3b305ef3a9060b25c62d01bb2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só tem uma questão: a empresa que entregou não foi boa, entregou em lugar errado. A sorte é que a pessoa que recebeu foi honesta e ligou e pediu para buscar.

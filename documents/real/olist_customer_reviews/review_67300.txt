@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea34eae68a8f3d0332107c30b071c7a9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+estou tentando devolver 
+nao é cetim
+propaganda enganosa
+duro e aspero

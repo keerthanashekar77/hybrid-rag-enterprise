@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a465a6d5ac23c4a20c1dd7e542352106
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei somente porque não tenho pressa, porque o prazo de entrega os produtos está muito alto.

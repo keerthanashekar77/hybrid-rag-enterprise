@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eef74475f10dcef7d91f261873e054fe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Obrigada pela presteza da loja em atender ao meu pedido. O produto foi recebido e já está sendo usado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43d1fe9178de269c073056a519bac11f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com avarias
+
+REVIEW COMMENT:
+Recebi o smartphone faltando componentes na caixa e com a lente da camera traseira arranhada. Parece que o produto já foi usado. Após mais de trinta dias de espera o produto vem em péssimas condições.

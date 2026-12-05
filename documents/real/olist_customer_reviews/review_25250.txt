@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f6ffbfd74a55bd9bac8c39ea1e0b48c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo a todos
+
+REVIEW COMMENT:
+Otimo. Entregue bam antes do prazo contratado

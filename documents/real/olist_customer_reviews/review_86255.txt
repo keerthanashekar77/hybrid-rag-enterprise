@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b904f1d4eae5c3b0b494496e96606528
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+profissa
+
+REVIEW COMMENT:
+surpreendente.

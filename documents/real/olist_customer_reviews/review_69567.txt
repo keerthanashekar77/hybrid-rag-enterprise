@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 758480e19da5e5b47ceb7318a5ca77fe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora em fazer uma troca
+
+REVIEW COMMENT:
+Pedi para que trocassem o produto por causa da voltagem e ainda não ganhei retorno

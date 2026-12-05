@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a33e332399ed231007a28d4fdac21158
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O controle remoto não funciona direito. Utiliza-se uma vez e depois não funciona mais.

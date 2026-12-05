@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6acd035a11603d3f61a37185f681a5c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Papaleguas
+
+REVIEW COMMENT:
+Simplesmente show do milho.

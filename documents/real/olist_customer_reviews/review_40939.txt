@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d274c6fec283184db0a84729351bf6cc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Samsung x MXT
+
+REVIEW COMMENT:
+Comprei um controle remoto Samsung, e assim veio na nota, e recebi um da marca MXT. Como está funcionando vou ficar com ele. Espero que eu não tenha problemas.

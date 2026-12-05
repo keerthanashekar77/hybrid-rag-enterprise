@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 292362d65fdd556daf473eaeaa487a06
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não cumpre prazo
+
+REVIEW COMMENT:
+Não cumpriram prazo de entrega e nem avisaram o atraso.

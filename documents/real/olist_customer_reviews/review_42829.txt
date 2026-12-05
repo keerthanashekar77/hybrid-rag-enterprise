@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07723291efda5721921a779f58cd3946
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cor amarela bonita, simples e sofisticado, mas a lâmpada leva alguns longos segundos para acender totalmente, e às vezes falha, tendo que religar. Espero que não queime logo. Não recomendo pelo risco.

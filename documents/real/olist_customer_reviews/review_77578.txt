@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da606ec845c4d88420f977fc45aef3bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra deste produto para me foi satisfatória e estar com o mesmo preço das demais lojas no mercado. Poderia ter um preço mais atraente.
+
+Att,
+
+Francisco

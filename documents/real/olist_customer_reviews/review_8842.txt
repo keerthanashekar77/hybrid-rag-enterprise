@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7df3fcf1165828f7300fe1816834530e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Apesar do produto não ser exatamente turbo, carrega o celular de boas
+quanto a entrega e o prazo, tudo perfeito

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba1c50f3276668478a6d911c6a085a3d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+mercadoria nao entregue por conta dos correios. Desde 09/03/2018 esta no deposito dos correios.
+aguardo contato da empresa para tomar providencias

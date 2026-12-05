@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 560ad6968b170544b8533cfba50e8bfa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto e o baratheon foram ótimos porém o produto ficou preso nos correios dependendo de segurança, enviaram para o CDE local e eu tive que ir buscar. Eu paguei pra ser entregue em casa.

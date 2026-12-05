@@ -1,0 +1,31 @@
+
+DOCUMENT TITLE: Employee Conduct and Workplace Policy
+DOCUMENT TYPE: SYNTHETIC PROJECT DOCUMENT
+ORGANIZATION: Fictional Demo E-Commerce Company
+VERSION: 1.0
+EFFECTIVE DATE: 2025-01-01
+
+1. PROFESSIONAL CONDUCT
+Employees are expected to communicate respectfully with
+colleagues, customers, suppliers, and business partners.
+
+2. DATA CONFIDENTIALITY
+Employees must not disclose customer information, business
+records, financial data, or internal documents to unauthorized
+individuals.
+
+3. SYSTEM ACCESS
+Employees should access only the systems and records required
+for their assigned responsibilities.
+
+4. CUSTOMER INFORMATION
+Customer information must be used only for legitimate business
+purposes and handled according to applicable privacy requirements.
+
+5. INCIDENT REPORTING
+Suspected data leaks, unauthorized access, or security incidents
+must be reported to the IT or security team.
+
+6. IMPORTANT
+This document is synthetic and is provided only for academic
+project testing. It does not represent an actual company's policy.

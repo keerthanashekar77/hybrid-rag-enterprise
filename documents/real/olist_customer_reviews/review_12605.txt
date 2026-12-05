@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38e2829123a2bd1cbe111564824d0abb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cara, sem palavras esse serviço, me prometeram o produto em um dia e chegou duas semanas antes

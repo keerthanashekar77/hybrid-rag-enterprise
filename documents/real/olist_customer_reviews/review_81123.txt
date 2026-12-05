@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35e836760fcb033c916131ff094d1d21
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente bom, bonito gostei muito atendeu as minhas expectativas, fiz o teste pra saber sobre prova dagua, tudo ok, eu recomendo nota mil.

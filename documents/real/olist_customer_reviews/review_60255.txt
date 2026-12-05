@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bd13580e951063d19e99e60bc4d1492
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto faltante 
+
+REVIEW COMMENT:
+Só me enviou um produto de dois comprados no mesmo pedido ...

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4dcec44106e7301b362ee4b771b7ff3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vcs precisam melhorar
+
+REVIEW COMMENT:
+O pedido se tratava de 5 frascos de oleo de linhaça, veio 1oleo de coco. Se não tinha os 5, não deveria vender.Estou a 2 dias tentando contato com por e_mail e ninguem responde. Por telefone e imposs

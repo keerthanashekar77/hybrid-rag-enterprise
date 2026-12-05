@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c537dcd8b3ea902501cfa7610144a641
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Todos querem vender pela Internet, porém a entrega está uma porcaria. Nada chega. Tem que pagar transportadora.

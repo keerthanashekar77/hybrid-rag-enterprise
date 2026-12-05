@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df8c077268f7f3baaac0892eb3143642
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de saber sobre o meu produto pois já passou prazo e eu não recebe o produto ainda e já estou pagando a segunda parcela sem sei estar com produto !!

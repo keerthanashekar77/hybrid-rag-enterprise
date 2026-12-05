@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5528ba50898b536ac11c799ba9eef5ac
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não gostei porque tive que sair do meu trabalho para ir busca o produto nos cordeiro 
+Porque eles não fizeram a entrega.

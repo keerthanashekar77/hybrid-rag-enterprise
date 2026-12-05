@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7851b0e7d1a57f3a39d5e805307f72f9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido enviado com antecedência e produto super bem feito. Qualidade da encomenda e embalagem 100%

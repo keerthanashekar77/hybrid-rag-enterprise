@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a411c43a42ddb752d87534a423d043a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Exelente
+
+REVIEW COMMENT:
+o melhor banho que tomei foi com esta ducha, excelente

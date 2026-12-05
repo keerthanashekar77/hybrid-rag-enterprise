@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31e20f393d978aab31a2c05963f156a3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pode melhorar 
+
+REVIEW COMMENT:
+Atrasou bastante tempo

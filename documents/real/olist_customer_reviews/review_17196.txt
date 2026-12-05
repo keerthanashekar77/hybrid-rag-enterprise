@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 626389ec53cbe508339cbc2ad3a4787b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cuidado com a voltagem 
+
+REVIEW COMMENT:
+O anúncio não diz nada sobre ser 220V. Me lasquei!

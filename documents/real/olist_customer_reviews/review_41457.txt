@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c3cc41d9fad33476cbf842592458f36
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue na data prevista e o vendedor não me informou os motivos da demora para a entrega.

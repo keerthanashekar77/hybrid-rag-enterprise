@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 832a1a932cc75d80eed688d84730c5b8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega super rápida 
+
+REVIEW COMMENT:
+Produto veio correto e entregaram no dia após a compra, mesmo com a previsão de 7 dias.

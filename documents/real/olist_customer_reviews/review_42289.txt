@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 697c9a80085fcb5f4532d540fbf73e43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero trocar
+
+REVIEW COMMENT:
+Qútero fazer a troca e estádemorando muito

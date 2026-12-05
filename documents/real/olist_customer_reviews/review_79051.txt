@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52dad0f7bc913b9f6bee5df584adeffb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade errada
+
+REVIEW COMMENT:
+Dia 06/06/2018 efetuei a compra de 2 capas cases e 1 HD externo.
+Dia 12/06/2018 recebi apenas 1 capa case e na NF que acompanhou a capa case consta a informação que foi enviado somente 1 produto.

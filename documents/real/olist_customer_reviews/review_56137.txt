@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 053228d082dcc4c3730e511ecd4c9fa0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+O produto é bom, porém não chegou em minha residência. Precisei buscar nos correios.

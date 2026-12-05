@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0dab99a238b965b106fea183eccaee3b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Relógio bonito, design moderno e resistente.
+Apenas o ponteiro de temperatura não veio funcionando.

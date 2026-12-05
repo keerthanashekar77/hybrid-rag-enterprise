@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 180935cf02d9456075076eeaa57cdb70
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido retido nos correios e se eu não abrisse solicitação na stark tinha ficado por isso mesmo. Falta acompanhamento do fornecedor para resolver o problema sem que o cliente tenha que interferir.

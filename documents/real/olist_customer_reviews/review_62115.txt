@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 214a1170088762989ff5bf58d3e8dff2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Fui enganado
+
+REVIEW COMMENT:
+Fui enganado por um produto similar ao da bosch....nao prestei atenção na hora de comprar...quando foi minha surpresa ao receber e vi que era um produto similar...se fosse pra comprar um produto desse

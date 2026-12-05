@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed6f828ab9f3f7383d3ba2115000bf34
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo, produto bom e loja responsável, demorou um pouquinho, porém, essa falha é dos correios(pra variar)

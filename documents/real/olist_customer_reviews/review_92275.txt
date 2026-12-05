@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 80fbdf1b4754726acfa023f81805a91d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+prateleira continental
+
+REVIEW COMMENT:
+O produto é bastante resistente, de ótima qualidade. Foi entregue antes do prazo...

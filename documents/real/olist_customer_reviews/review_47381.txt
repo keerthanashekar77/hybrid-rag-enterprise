@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbe1de9b04777a1c1bf05fd0aeebde9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto via telefone, e no ato da compra o produto estava disponível. Após a compra fui notificado que o produto estava em falta, agora estou sem o produto e ele foi creditado na minha fatur

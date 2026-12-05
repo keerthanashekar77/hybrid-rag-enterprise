@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 946f3e7b0d6366f4485b948f11d01ee5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+O outro produto não chego
+
+REVIEW COMMENT:
+O aspirador não chegou

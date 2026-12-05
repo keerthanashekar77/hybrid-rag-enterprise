@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7792e68d2b059a30e1393cf164f9adf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do produto ser de loja parceira a entrega foi rápida. E a boneca é linda: macia, gostosinha, muito legal!

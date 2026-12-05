@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a13ca44eb6a81849dac4aca572b5694
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Luminaria pendente, material bom resistente e leve.
+Instalação super fácil, a luminosidade e excelente.
+
+Ficou linda!

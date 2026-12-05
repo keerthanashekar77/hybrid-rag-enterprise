@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb44e4ed3e78403652d50fcf506de1ba
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não gostei
+
+REVIEW COMMENT:
+A capinha não deu certo pro bebe conforto da Cosco. Não recomendo.

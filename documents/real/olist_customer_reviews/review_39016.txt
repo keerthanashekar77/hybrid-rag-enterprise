@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b27565cc48efbd53ada61fe61bb9c2a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do produto, mas a entrega pelo correio é ruim. Deveria ter entregadores próprios

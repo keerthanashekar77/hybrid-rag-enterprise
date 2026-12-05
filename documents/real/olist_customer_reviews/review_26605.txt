@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f0d655ffe806d4ab4ade36bbaa8e71e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda não tive a oportunidade de experimentar o produto para avaliar a sua qualidade. Mas o mesmo chegou dentro do prazo determinado e bem embalado.

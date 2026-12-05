@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38df543e1956e91a0b4ee89c4a49dbf3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto solicitado foi entregue com algum atraso mas em perfeito estado,Muito Obrigado.

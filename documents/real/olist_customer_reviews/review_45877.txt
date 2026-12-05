@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c503f01e35a4c24abaa34ddaa0c2b3ff
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega dentro do prazo,porém o produto veio diferente da foto,um tecido muito leve e fino!

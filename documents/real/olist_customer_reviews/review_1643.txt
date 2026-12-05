@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f0f7dc2419ca55c30f76a386584b9980
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+BOM
+
+REVIEW COMMENT:
+De forma geral o produto é bom, porém, som sai muito baixo o que torna produto em um produto de média qualidade.

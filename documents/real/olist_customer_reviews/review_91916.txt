@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67dfef90831fae7aa3b82e90e93ed02a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tamanho do Produto 
+
+REVIEW COMMENT:
+O tamanho poderia ser um pouco maior pelas referências que aparecem de tamanho.

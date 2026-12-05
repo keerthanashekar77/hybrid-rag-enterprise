@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ae5e030d89d7b67c836e475fd6724e7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima
+
+REVIEW COMMENT:
+Site confiável e satisfação por sempre me atender no prazo até mesmo antes do prazo.

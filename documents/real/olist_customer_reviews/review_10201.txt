@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d85e7bfbf3642aa30c49c490a914d140
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+tomar cuidado
+
+REVIEW COMMENT:
+não veio uma NF com o valor total da compra.

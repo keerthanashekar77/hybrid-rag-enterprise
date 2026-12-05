@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fda06c4d014e1f00378d6f6e1d46cd1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssimo atendimento, não entregam no prazo, sem qualquer tipo de satisfação ao cliente. Horrível!

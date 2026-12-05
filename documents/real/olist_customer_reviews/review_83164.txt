@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c37d7a7de99233fd6490a1c09ba0404
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo 
+
+REVIEW COMMENT:
+Entregou dentro do prazo, mas o tamanho dos 
+ dedos ficou restrito, e o 
+ material poderia ser de maior qualidade, a parte do punho poderia também ser mais longo !!!

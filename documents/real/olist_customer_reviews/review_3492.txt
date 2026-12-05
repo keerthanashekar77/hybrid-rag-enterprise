@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20e297eefc937e9b79e2cf97e9faddf1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+5
+
+REVIEW COMMENT:
+Só acho que devia enviar logo o produto eu sempre compro ,mais dessa vez meu produto ainda não chegou.

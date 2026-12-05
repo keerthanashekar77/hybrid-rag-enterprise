@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d75367da6a5ef6a395dd2657abee2602
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+baratheon arrasou novamente, entrega produtos excelentes , de qualidade e dentro do prazo.

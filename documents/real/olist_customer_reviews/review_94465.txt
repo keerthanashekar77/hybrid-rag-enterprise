@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fd9362a40211b8ab54154b0f8f7a657
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou clareza quanto ao tamanho do papel. Comprei como tendo .53x10, e na verdade tem .60x2,50. O papel é bonito, mas em brilho.

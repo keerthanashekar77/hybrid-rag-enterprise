@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d744f890bf27c2aa635c5d82b2ca0c8a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Aguardando 
+
+REVIEW COMMENT:
+Comprei 2 produtos , chegou 1 somente, estou aguardando os pendentes, obrigado

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78b1c0f489ac4c36072ce8ebdedbfa3d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nicho de parede
+
+REVIEW COMMENT:
+Ótimo 👍

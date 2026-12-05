@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0eb90012b8c41dfd386552415c3b1760
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otimo resultado
+
+REVIEW COMMENT:
+a capa muito boa mas a pelicula horrivel

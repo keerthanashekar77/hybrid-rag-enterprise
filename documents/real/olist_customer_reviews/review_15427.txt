@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eddf1b58726e1b53c010f681422195fc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei a bateria interna para samsung Galaxy A5. O produto que eu recebi não foi o que eu comprei.

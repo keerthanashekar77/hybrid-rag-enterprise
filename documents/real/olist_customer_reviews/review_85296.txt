@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91dd5af14efa32795fa00503841506c5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não tenho certeza
+
+REVIEW COMMENT:
+Produto demorou a ser entregue. veio muito mal embalado e ainda não e original

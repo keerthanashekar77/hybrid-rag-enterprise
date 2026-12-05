@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d17168fed59b987a3b0f2b7d2be18ca4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito obrigado a stark produto de exelente qualidade, e chegou antes do prazo, parabéns.

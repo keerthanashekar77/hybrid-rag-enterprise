@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc71fadaf0eef0d0e2a297673099ab5b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente produto todos os detalhes do personagem, muito lindo mesmo excelente vendedor entregou tudo certinho

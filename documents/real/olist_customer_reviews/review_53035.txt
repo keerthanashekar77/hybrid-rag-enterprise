@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0b3f7f3d068cffc29d9dfc97fecd016
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue antes do prazo. O produto é ótimo. A mochila é muito bonita tem vários bolsos. Gostei muito do produto.

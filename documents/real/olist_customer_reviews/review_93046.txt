@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14cfc006132ad861a3d1b6c7bb9fd8a6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima experiência
+
+REVIEW COMMENT:
+Não recebi o produto e ainda não foi ressarcido o valor pago!

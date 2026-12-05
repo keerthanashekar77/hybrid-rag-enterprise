@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21dfb91aa3e9fa351ae6f12da1c53fb9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora o produto tenha vindo correto, passou 10 dias do prazo máximo de entrega. Como a entrega foi feita pelos correios, poderiam ter encaminhado mais cedo, para que não houvesse esse transtorno

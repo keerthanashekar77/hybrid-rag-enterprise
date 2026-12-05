@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e047cffc6007a32bed61812f7a9ba04c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sem surpresas, tudo foi entregue dentro do prazo e como encomendado. Faltou um ítem que faltou no estoque mas esta dentro do prazo.

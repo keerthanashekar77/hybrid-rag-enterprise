@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7dc55217695a2ec178b513fa24188247
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei que o prazo oferecido pela targaryen foi longo demais para uma mercadoria leve e pequena.

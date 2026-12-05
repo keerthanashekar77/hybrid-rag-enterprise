@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d33c379ff2539cb31da19fefc2c1d23
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto não foi entregue conforme anunciado, já foi comunicado as Lojas lannister por e-mail, estou no aguardo da solução da não conformidade.

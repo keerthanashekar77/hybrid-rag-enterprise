@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2fbbd87fea5a8b236b00e5b274b143d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto bem mais caro e recebi um outro produto de valor bem menor e totalmente diferente do que comprei

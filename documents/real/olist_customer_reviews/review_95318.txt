@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a43233e3aab4afcc9b0160f77dfadd82
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Película de vidro substit
+
+REVIEW COMMENT:
+Na primeira entrega a película de vidro veio trincada, após contato telefônico com o fornecedor encaminhei um e-mail com a imagem do produto e a Nota Fiscal, o produto foi entregue sem defeitos após 4

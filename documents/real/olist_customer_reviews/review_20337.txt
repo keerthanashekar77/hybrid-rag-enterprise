@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb44d0c37f5fcc456bbaefd9aef6adb8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O status de compra aparece no site das lojas lannister como ENTREGUE, mas a entrega foi INCOMPLETA!!!
+O Cartucho de Toner HP 125A Preto - CB540AB
+NÃO FOI ENTREGUE.
+Como proceder????

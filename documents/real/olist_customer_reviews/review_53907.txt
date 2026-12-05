@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0aa0e99afe6f6dac845326a854690fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+então,mesmo o produto sendo entregue no prazo,ele ainda teve uma demora de quase 15 dias

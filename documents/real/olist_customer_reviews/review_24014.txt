@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f54d24153f5e05580fcdc548bc1d1e89
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente o produto veio com defeito de fábrica e já acionei a devolução do produto

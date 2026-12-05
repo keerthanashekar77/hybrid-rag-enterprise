@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09859a28d56f326d009da66f7d02e99d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+RECEBI PRODUTO ERRADO
+
+REVIEW COMMENT:
+Comprei um varal de chao de 300,00 e recebi 1 modelo que custa bem mais barato, a empresa nao retorna e-mail e nao atende telefone e o stark nao se responsabilisa pela transçao feita no site deles

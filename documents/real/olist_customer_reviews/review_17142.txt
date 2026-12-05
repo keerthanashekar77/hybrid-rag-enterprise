@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: baec85e7fa005a17b89b8bf93300cb5f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eles não entrega 
+Péssima loja 
+Não recomendo 
+Quero meu dinheiro de volta

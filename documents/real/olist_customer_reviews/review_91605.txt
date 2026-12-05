@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9832d7b61b00846e220960f82ab95fe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente
+
+REVIEW COMMENT:
+achei a entrega muito rapida, comprei no mesmo dia um celular nas lannister e ainda nao chegou, a capa chegou primeiro. foi excelente o prazo de entrega, compraria de novo nessa loja. obrigada

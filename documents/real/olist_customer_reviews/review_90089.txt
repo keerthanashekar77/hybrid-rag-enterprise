@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c1ebc9152c8f7fc85ac1bb07017becd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso do Pedido
+
+REVIEW COMMENT:
+Como podemos recomentar essa loja se os senhores não consegue cumprir com os prazos estabelecidos por vocês, essa foi a minha primeira compra e também será a ultima que farei.

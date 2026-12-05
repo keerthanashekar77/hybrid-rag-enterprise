@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 140f3f5e8668adb28164b2718f2d309b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto superou as expectativas, ótima qualidade, recomendo. Frete um pouco caro porém a entrega foi feita mais de 10 dias antes do prazo. Muito bom.

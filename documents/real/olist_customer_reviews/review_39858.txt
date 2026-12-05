@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddf2697b0c774f17d443112b787af490
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo ótimo
+
+REVIEW COMMENT:
+Grande , cabe bastante coisa!

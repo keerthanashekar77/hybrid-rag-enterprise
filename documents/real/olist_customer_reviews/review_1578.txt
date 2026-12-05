@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 10251ca016384afb8d4954da5fb3b419
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom cofre
+
+REVIEW COMMENT:
+Cofre com bom espaço interno e prateleira para facilitar a organização. Bom produto.

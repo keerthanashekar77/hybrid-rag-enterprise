@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a4c7db3bf41a4d09d2a5166346366be5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Embalagem e Entrega
+
+REVIEW COMMENT:
+Produto bem embalado. Entrega demorou mais que as concorrentes, porém foi 2 dias antes de vencer o prazo.

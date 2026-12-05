@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0745201fea5d6f4aabd42e92a7d3b3b6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+As Lojas lannister sempre surpreendem, vendas perfeitas e entregas efetuadas antes do prazo previsto.

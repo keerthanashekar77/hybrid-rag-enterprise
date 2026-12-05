@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fe32da158d0f7c1adb336ad3b69839b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+bom vendedor
+
+REVIEW COMMENT:
+Menor preço que achei entre lojas fisicas e virtuais. Ainda não usei o produto, porém, veio em perfeito estado.
+
+Unica ponto é que como comprei 2 caixas, tive que pagar duas vezes o frete.

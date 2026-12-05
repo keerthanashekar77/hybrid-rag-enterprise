@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82984749eb983f9f558a003b3fc693f7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de ótima qualidade. Entretanto, no site tal produto parecia ser mais peludo. Contudo, loja e produtos recomendados.

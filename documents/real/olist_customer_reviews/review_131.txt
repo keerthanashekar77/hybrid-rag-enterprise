@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f25ddb6cd62d720a5d91fff80467930a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega atrasou
+
+REVIEW COMMENT:
+A entrega foi dividida em duas. Não houve comunicado do loja. Cheguei a pensar que só haviam enviado parte do produto.

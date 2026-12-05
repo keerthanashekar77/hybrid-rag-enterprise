@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bca45e92990f2f54a8aed374b160f2e8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto de na qualidade 
+
+REVIEW COMMENT:
+Recebi a película e ela veio toda lacrada, porém no momento de colocá-la estava com problemas, riscos na tela e falta de cola em torno, ou seja, produto de má qualidade.

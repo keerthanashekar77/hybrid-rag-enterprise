@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 403607f34876d4bb53d5184c2282e59c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo
+
+REVIEW COMMENT:
+Produto de excelente qualidade,entrega bem antes do prazo. Cabe muita coisa na bolsa,promete o que cumpre, além de ser linda.

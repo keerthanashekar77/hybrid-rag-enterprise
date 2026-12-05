@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c4b050b03674a68df8780c156a1e117
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+NÃO GOSTEI DA COR 
+
+REVIEW COMMENT:
+Não é da cor do anuncio. Ele é cor de rosa. Não gostei.

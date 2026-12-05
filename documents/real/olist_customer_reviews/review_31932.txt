@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0a3f2251346c62e270f1680cbac775d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nao recebi certo
+
+REVIEW COMMENT:
+O produto que recebi veio incorreto

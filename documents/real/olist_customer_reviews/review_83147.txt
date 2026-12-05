@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c6c5c881336bcec2d8c89cb05184a81
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O quadro que comprei junto com o relógio não chegou.
+O relógio foi entregue sem o quadro.
+No aguardo,

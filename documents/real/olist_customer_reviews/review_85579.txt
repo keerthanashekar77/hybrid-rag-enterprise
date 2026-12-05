@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbc1c19f8bd4df6a9271d408ce48c776
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Produto bonito. Tecido não é muito bom e veio rasgado em uma parte da costura, mas de um modo geral está ok com o preço.

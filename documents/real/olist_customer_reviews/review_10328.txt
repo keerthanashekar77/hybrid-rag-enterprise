@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d35f8dc1aab5eb262bfb16db16fccfa5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+sim recomendo
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af7558c4c999c1d5de328e39a9ff53f3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto, só que o mesmo não foi um produto novo, e sim recondicionado acredito que ele não tenha sido testado, quando substituir entrou em curto, então tive que comprar um outro.

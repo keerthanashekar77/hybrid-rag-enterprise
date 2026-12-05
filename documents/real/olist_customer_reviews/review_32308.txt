@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c79c732612d7d2041da78796e91baeac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao funciona telefones
+
+REVIEW COMMENT:
+produto nao funciona,, nao consegui entrar conta por telefone da empresa que me vendeu, fala telefone nao existente. estragou minha impressora o produto q foi me vendido.

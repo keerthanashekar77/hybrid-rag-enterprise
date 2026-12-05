@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86c0e519ffee48220503670fac236e1b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu problema foi com os correios. O carteiro esqueceu ou não conseguiu entregar no dia e lançou como entregue, porém entregou efetivamente só no dia seguinte. lannister e loja parceira tudo top.

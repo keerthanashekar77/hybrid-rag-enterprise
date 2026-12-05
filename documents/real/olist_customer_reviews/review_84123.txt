@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3256d0b41fca9e8892884ca21306c59
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom.
+
+REVIEW COMMENT:
+Sobre o tamanho mais específico. Faltou algumas peças.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6eec967cffa8ad455dbdf0d5b797f912
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Perfume com alteração
+
+REVIEW COMMENT:
+Sobre a loja nada a reclamar o produto achei diferente do que eu tenho

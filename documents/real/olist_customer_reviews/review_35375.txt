@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 86f338c63b1a96a85a977708315c90a0
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+demora na entrega
+
+REVIEW COMMENT:
+O pedido saiu de sampa foi pra sao Gonçalo, ai foi pro nordeste depois voltou pra sao Gonçalo...enfim mais de 30 dias.......

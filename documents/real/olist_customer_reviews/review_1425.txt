@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f82746601c1969d00d63e14a786f322d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Mercadoria conforme foi pedido. Chegou antes do prazo. Recomendo!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e04f0de943db189301c0d84b50e76e1d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Confuso 
+
+REVIEW COMMENT:
+Fiz um pedido e veio outro modelo.
+Deixa a desejar um pouco a interesse do consumidor precisei entrar em contado com o site não consigo

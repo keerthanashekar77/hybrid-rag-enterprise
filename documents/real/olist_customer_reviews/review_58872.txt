@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 574f906eedf477adaf3507222887d81f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de respeito
+
+REVIEW COMMENT:
+Falta de respeito e total desinformação com o cliente. Além da omissão total da stark. Uma vergonha

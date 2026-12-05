@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f7474d5eab299f291d474286d5272ca
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom.....
+
+REVIEW COMMENT:
+O produto pelo valor ok apesar de já no primeiro dia de uso a Correia soltou.....

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9546aa638d07ac340a91c59b0b2dee96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto!
+
+REVIEW COMMENT:
+Além de um ótimo produto o prazo foi insuperável!
+Entrega em 4 dias!!!

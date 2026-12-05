@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d1cf8b48f855eab4eddfa96b2c61ec8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega super rápida , produto exatamente como pedi , tudo lacrado e certinho.
+Ótimo..

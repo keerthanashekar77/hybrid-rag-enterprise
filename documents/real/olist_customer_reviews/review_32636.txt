@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60fedd48f279e3f0ce27e48d6d7b895d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega no prazo 
+
+REVIEW COMMENT:
+Só não Gostei do sistema de Rastreamento antes você via a todo instante e agora só atualiza depois das 18:30

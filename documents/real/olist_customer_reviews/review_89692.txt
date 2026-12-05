@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d12cad0b8ea6cca0ee8d2d4f4105cee1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Facilita bastante pra quem não quer gasta só com chapinha danificando o cabelo

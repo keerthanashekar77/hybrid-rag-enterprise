@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbb38f33f44df110ef060767b70bdfa3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tinta não é original
+
+REVIEW COMMENT:
+Não recomendo a loja, estão anunciando tinta original Epson e não é. Uma falsificação quase perfeita. Revoltado devido a tentativa de ludibriar o consumidor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d062811114a1d4fa25eeb314ae05bb1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito 
+
+REVIEW COMMENT:
+Produto de excelente qualidade. Tamanho adequado.

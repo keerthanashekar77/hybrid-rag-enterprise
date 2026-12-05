@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da53145615b1d679fc6a9f3121d8bd85
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto NÃO 100% igual.
+
+REVIEW COMMENT:
+O suporte que comprei na 1ª compra gostei muito, por isso resolvi comprar mais um para dar para o meu irmão.
+Ocorre que no site mostrava o suporte igual ao da 1ª compra, mas quando recebi o produto,

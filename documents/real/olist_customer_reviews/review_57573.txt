@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3579ad4440247fd01709d8583ae2c137
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz o cancelamento porque tiver plobema na entrega,mais ainda não devolveram o meu dinheiro.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0229b2e398fde4545d32b5bb232973ad
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Eu quero saber cadê mprod
+
+REVIEW COMMENT:
+Eu só quero saber cadê meu pedido que não chegou ainda ? Pois já venceu o prazo

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41d3c3f700ca5ccd7c9068d16f4a4821
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue dentro do prazo.
+A capinha tem boa qualidade e macia não alterando mto as dimensões originais do aparelho semelhante as capas de boas qualidades de concorrentes como a Apple.

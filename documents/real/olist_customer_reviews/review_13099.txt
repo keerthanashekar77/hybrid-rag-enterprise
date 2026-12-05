@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2b05b43011210214069c513de56b6b0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadê meu produto? Acabou!
+
+REVIEW COMMENT:
+A compra desse item me lembra uma música:
+"Não era amor era: C I L A D A"

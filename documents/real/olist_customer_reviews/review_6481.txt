@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 772c351a74ac46cb09d3733ed52c8058
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Comprei dois e recebi um
+
+REVIEW COMMENT:
+Posso dizer que é a segunda vez que compro pelo stark primeira vez entregaram antes do prazo e tudo certo agora comprei duas luminárias entregaram uma só.

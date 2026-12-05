@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e86c9bfc5e5cce878c7d0c2419927cd7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dessa vez a culpa foi dos correios,ele se atrasaram deve ser a tal greve deles

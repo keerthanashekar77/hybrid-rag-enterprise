@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13d519be7e5206509a15e017ab923f71
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Cores diferentes
+
+REVIEW COMMENT:
+O produto é ótimo, mas as cores diferenciaram das da propaganda do site, porém gostei destas cores também.

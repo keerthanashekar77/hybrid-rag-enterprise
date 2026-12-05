@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ce6115708c300fbcc79f7886d0163ec
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+A loja é otíma
+
+REVIEW COMMENT:
+O produto não me parece muito bom mais a loja eu recomendo

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a335d9250509602da8eebcf766e1ddb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Porta temperos
+
+REVIEW COMMENT:
+Chegou bem embalado e no prazo. Recomendo o produto é o vendedor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc8e7d66422ec37c6fa1cd4f6d29a85a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mercadoria não entregue 
+
+REVIEW COMMENT:
+Sinceramente, não indicarei a ninguém!!

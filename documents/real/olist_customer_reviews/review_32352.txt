@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d0b7c65e71700ed5fe8ae8d2baac37b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+de tres produtos somente um foi entregue quero saber por que falto dois e esta dando e status entregue

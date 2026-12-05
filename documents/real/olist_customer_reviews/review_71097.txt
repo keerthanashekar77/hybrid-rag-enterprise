@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2fbf5b0affccbe063b648b85eb6480a8
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei do serviço, recomendo 😊só não chegou no prazo mas com 2 dias de diferença porem aceitável.

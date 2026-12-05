@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae97799b02696e7937ea854ed542d015
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto veio com um pequeno defeito, mas nao tenho tempo para troca terei que ficar com esse.

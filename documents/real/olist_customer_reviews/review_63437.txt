@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bd99e53cba81bfc30dea95659b864e7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Led queimados
+
+REVIEW COMMENT:
+Um relógio veio com alguns leds queimados.

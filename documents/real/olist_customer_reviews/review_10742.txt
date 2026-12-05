@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64108ebb55ecc7f1a9a4477c5b0624f4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Frete
+
+REVIEW COMMENT:
+Achei o frete muito caro, pois fiz duas compras conjuntas.

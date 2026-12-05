@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ba1c0a51a27e3c9c621d7128ba44a5a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+3
+
+REVIEW COMMENT:
+Faltou uma unidade comprei duas unidade e recebi uma empresa não é confiável espero um esclarecimento...

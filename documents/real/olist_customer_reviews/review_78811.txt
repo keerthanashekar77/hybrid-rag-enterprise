@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 49b9d47f2bb04361f15cf1537390dd60
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu não estou muito satisfeito com o meu produto pois pela pouca quantia de ilustrações eu pensei que era um produto diferente e quando o recebi não éra o quê eu esperava, coloquem mais ilustrações.

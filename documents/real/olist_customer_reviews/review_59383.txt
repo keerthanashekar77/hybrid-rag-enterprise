@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a84c0dc9f5ad55bac8d9847b9556719
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Só veio uma cortina
+
+REVIEW COMMENT:
+Não recomendo está loja ... pois eu comprei duas cortinas iguais e só me mandaram uma e na nota veio com quantidade de duas... já liguei para a Americana e questionei estou aguardando uma posição

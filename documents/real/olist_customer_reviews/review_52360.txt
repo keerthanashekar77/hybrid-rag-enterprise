@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fa41cdbfb5a42afeb905dbc0dde893b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+termômetro de forno
+
+REVIEW COMMENT:
+embora tenha recebido o termômetro de forno, o mesmo é muito diferente da foto apresentado. 
+Mesmo tendo a informação q as imagens são ilustrativas, sugiro q sejam mais fiéis ao q estão 
+vendendo.

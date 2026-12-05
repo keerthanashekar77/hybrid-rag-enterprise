@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 942456653f776d428a6107bb73f7780c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Jogo de panela 
+
+REVIEW COMMENT:
+As panelas sao bonitas a mesma cor da foto porem achei pequenas mas sa boas

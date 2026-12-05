@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d07691d1f5e176e6f813a87eb0dc00c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois cartuchos 60XL HP preto veio perfeito mas o colorido acusa vazio vou tenta solucionar o problema com o site.

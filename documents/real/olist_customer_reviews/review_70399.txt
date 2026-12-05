@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8871d60cf4ec81490da7658b25c1c04
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Produto com baixa qualidade e resistência.

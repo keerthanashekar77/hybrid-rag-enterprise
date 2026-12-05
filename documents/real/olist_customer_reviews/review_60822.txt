@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 024a74550cdbd36c0fe3955fc9e2bcf0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto
+
+REVIEW COMMENT:
+A capa carteira veio correto,mas a película de vidro veio menor do que o aparelho.

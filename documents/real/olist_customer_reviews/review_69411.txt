@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 791d454dd290baaf30d599c6183d7489
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto estava sem estoque , recebi o vale compra mas não consigo abrir para ver o codigo. Favor verificar e enviar novamente.
+Obrigada

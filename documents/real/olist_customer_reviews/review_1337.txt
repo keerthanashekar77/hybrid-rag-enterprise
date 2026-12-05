@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8721b9f395286c3b43ff47a250ad40a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado 
+
+REVIEW COMMENT:
+Pedi duas carteiras. Uma veio com defeito e outra veio errada, ñ é a q pedi.... pedi reembolso e creio q isso correrá bem.

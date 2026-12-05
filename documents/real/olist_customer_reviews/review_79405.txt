@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a80679a6e63e622b23f79decee7187d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Custo x Benefício Otimo
+
+REVIEW COMMENT:
+Cadeira fácil de montar, confortável. A entrega é um pouco demorada, mas mesmo assim chegou antes do prazo.

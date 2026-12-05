@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c4d9abe48221137e67e9d01a442df13
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com a pulseira descascada, paguei pelo frete e eles enviaram via Correios resultado tive maior transtorno para retirar nos Correios e quando fui ver o produto com defeito.

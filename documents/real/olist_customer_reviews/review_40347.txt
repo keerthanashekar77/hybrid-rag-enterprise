@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3db589726a9b7179c7aa92b6b6e477e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Devido às informações insuficientes e poucas fotos e detalhes, acabei comprando um produto de que não gostei. Ele é muito grande e não atende às minhas necessidades.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53525abf5054043e8c142bcb76170605
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei o produto
+
+REVIEW COMMENT:
+Produto igual a foto super recomendo a entrega achei q iria demorar pela situação atual da falta de gasolina mas me surpreendeu foi rápido todos estão de parabéns as lojas lannister e o fabricante

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3971a8d658593643c85790cb67105832
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto oferecido no site não tinha em estoque. Só fui avisado dias depois. Paguei o produto.

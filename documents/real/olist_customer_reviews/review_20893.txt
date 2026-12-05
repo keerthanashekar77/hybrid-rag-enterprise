@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1770ee9dc600eccda7bfb6c56562b91d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa ofereceu o produto e não tinha disponível. Muito transtorno. Não indico!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cee7c304d30da21674177c8c988774c9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cliente de muitos anos, as Lojas lannister sempre prestou-me um atendimento excelente. Nao é novidade.

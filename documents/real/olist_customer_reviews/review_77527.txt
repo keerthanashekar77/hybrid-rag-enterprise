@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9faeb9b2746b9d7526aef5acb08e2aa0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi apenas 1 unidade 
+
+REVIEW COMMENT:
+Recebi apenas 1 unidade solicitada, deveriam ser 2, inclusive foi cobrado e consta na nota fiscal. Estou tentando contato com a loja a 4 dias. Informam que vão me mandar por email o contato do fornece

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be86cd9f96e674ebdbb586454780a1ea
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não é igual ao mostrado na imagem anunciada. Estou esperando o tablet chegar, caso não caiba direitinho na capa, vou devolvê-la.

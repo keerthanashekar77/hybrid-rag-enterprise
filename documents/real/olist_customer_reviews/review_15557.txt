@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d03428478ca1e760e9c5898acc54665f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Casio feminino 
+
+REVIEW COMMENT:
+Esse veio correto. O primeiro não

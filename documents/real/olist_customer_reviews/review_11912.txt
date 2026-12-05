@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04f1689642ed3c3e45244d4f7b2fe731
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Estou com problemas
+
+REVIEW COMMENT:
+O produto que veio não é o que eu comprei, inclusive a nota fiscal veio em nome de outra pessoa, e não consigo contato para resolver o problema

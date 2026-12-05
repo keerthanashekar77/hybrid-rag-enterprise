@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9be3bd4137c70d60cecf190a92fb9808
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+atraso
+
+REVIEW COMMENT:
+Com atraso, até agora nada de notícias!

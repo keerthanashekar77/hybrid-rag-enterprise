@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cdcc6a10b38eb298efc7496c36329752
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo...ameii...nota 10
+
+REVIEW COMMENT:
+Entrega antes do prazo, produto de primeira excelente...cores perfeitas iguais comprei.. enfim me tornei cliente. Comprarei mais vezes. Obs. O frete poderia ser grátis..fica a dica

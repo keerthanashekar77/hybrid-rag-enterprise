@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6b37cfa2d17a760c682701046e18e91
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Troca
+
+REVIEW COMMENT:
+Vou precisar trocar o produto porque a cor da lâmpada está errada.

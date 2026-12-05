@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e0ce3f44bcfc81171be7c5362887b80
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssima qualidade do produto, hoje (13/07/201/), usei pela primeira vez e a já esta descosturando.
+Quero que os senhores resolva este problema.

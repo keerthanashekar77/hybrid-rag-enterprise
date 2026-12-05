@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dc2b85f0ddea6ef19805bc5d4d599c53
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Frete
+
+REVIEW COMMENT:
+Paguei o frete até a minha casa e tive que retirar nos correios

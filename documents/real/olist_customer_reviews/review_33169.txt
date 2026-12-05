@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 854f8cb8dacdc3abc4cce7a7df6fcc1f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quero cancelar e não obtenho nenhuma resposta em todos os protocolos que abri.

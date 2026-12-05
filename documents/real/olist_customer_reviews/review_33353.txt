@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07dc1dc61c5ee9a1387069fec64b6663
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Chegou antes do esperado.
+Muito bom comprar e receber as compras tão rápido. Inclusive irei recomendar as lojas lannister para meus pais, pois eles vão precisar fazer compras para as ferias na praia

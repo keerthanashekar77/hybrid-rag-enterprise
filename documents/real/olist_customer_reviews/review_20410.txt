@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0550cddd79cea841641e17c802d9c403
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Melhor que esperava. Ótimo projetor 
+Excelente acabamento e ótima projeção.
+O produto entrega rápida,em 4dias exceto final de semana recebi em casa.
+Me encontro feliz e satisfeito pela compra.

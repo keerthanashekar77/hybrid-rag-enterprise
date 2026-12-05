@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c91b29576f970b27d90f5b214c88283f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Melhor pós venda da história. Me ligaram para falar que não tinha a cor que eu havia solicitado e ofereceram soluções. Foram super gentis e o produto ainda chegou antes do prazo. Muito bom.

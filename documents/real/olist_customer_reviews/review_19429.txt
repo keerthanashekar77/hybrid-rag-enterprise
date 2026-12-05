@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c8b55fb57c1225d199343bbc1ab6ee0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A marca cassio sempre foi excelente, estou aguardando a chegada do produto para fazer a reavaliação do Revendedor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c3c5fb92600fb7f21312551fc1ee21e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Produto recebido muito antes do prazo de entrega e custo benefício excelente, as poltronas são lindas.

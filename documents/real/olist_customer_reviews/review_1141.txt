@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6c5d1e03493316b72304f07834a03325
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregou no tempo .
+
+REVIEW COMMENT:
+Sem pontualidade não da satisfação ao cliente.

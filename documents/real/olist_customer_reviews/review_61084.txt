@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9704b8f76b77e74be19dd79d9371b6b4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto está em outra cidade. Não tenho como retirar.paguei frete para ser entregue na minha casa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a38e4cbdd87e8c456ad46a0c668a5c19
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+qualidade discutivel
+
+REVIEW COMMENT:
+A qualidade do produto é discutível, mas pelo preço até que dá para encarar.

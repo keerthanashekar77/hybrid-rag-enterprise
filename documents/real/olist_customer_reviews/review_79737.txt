@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f82857f5a738c96bb40a551c4c0bb40
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Avaliação prejudicada. 
+
+REVIEW COMMENT:
+Produto ainda não foi entregue !!!

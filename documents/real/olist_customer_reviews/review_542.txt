@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a50a23ee8e09f54388b66da19c633bc4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto entregue difere do pedido
+trata-se de um produto inferior!
+Gostaria que fosse solucionado o problema!
+Não estou satisfeito com procedimento!

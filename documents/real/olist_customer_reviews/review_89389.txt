@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd73324057cc65cae5776cf4bc9ff56f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O anúncio gera uma informação ambígua dizendo "caneta de metal", chegou uma caneta de plástico. Outra coisa, tanto a caneta quanto o chaveiro chegaram riscados.

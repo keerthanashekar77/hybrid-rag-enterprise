@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b44b36e6b69be34f58753d3b56d24001
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Comprei o jogo LEGO Movie (ps3) e recebi LEGO Batman (ps3). Total falta de descaso com o consumidor. Já reclamei via stark e ninguém entrou em contato para solucionar.

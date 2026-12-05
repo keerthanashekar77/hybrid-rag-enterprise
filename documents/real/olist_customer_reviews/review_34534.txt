@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 267519bdbe13b2f237af57f3f1b86a9e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicitei um produto e me enviaram outro, foi devolvido conforme orientação do vendedor mas ate agora não fui ressarcida do valor pago, uma vez que a compra foi efetuada com cartão de credito.

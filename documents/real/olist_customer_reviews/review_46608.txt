@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 901a84df9454849d20d02683117105ac
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto muito bonito
+
+REVIEW COMMENT:
+Mesma qualidade de oticas que cobram do dobro a 10x mais por modelos equivalentes. Verde azulado, com astes de cor sólida e frente um pouco translúcida.

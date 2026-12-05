@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 60a348897e04524c8ab3287426da6417
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pagamos o frete para a equipe da entrega não nos entregar no domicilio. Tive que chegar super tarde no trabalho para me deslocar até os correios.

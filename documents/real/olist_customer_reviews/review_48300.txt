@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 382b28c2f9fa93f5bb38c304ea11d6fc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+cumpre o q promete
+
+REVIEW COMMENT:
+Já sou cliente a muitos anos, é uma empresa séria q tem compromisso com seus clientes, por isso recomendo.

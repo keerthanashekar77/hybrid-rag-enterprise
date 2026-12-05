@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b6291ce14ed6c6cd2df883635e6c704
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Alegaram não ter o produto para entrega,acho que deveriam ver antes de colocar na venda de tem ou não o produto

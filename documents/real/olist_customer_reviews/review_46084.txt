@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1ea13fc1406243e6f6134582bf1bbc5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega conforme prometid
+
+REVIEW COMMENT:
+Tudo bem e antes do prazo. Achei o robô maior do que eu imaginava mas a entrega foi ótima.

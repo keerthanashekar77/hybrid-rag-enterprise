@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cd10c551ff0a0d5c0e5839bfb766219
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Veio faltando uma peça. Tampinha de fechar o local que ficam as pilhas.

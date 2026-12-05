@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 034afd1b074e35a1d1dcf70c4a5641b5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja é muito boa, porem neste caso, só recebi um dos itens do pedido e ainda não tive resposta da loja

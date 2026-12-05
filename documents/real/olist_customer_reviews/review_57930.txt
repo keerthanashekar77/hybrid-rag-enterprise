@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4d6d01b8368046a6fab4c973f283769
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou antes do prazo, mas veio com o pé direito traseiro levemente menor, o que faz com que fique discretamente "cambaleando". Contudo, recomendo a loja por me manter sempre informada.

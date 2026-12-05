@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 492bed007520827cbed51959e4ce4385
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto é diferent
+
+REVIEW COMMENT:
+Recebi o produto, porém veio da cor errada.

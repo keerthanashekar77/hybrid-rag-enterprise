@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ca01767c49571ed5701f01124f6540b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto paralelo vendido como se fosse original. Quero devolver. Prazo de entrega de 20 dias uteis é excessivo.

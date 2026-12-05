@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd3c2f37b535d300e61e63b029edfd20
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto deverá ser entregue no end fornecido, contudo, no Horario das 8h às 14h, põe se tratar de órgão público.
+Grato.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e49e7ce1471b4693482d40c2bd3ad196
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Troca de produto.
+
+REVIEW COMMENT:
+Preciso trocar os copos pois vieram errados. O produto que eu pedi foram 2 copos do liquidificador Philips Walesa código RI 2044 na cor PRETA e vieram outros.

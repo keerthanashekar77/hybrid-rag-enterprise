@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91d95fd4dd24e83041031228370438b9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Segunda compra que faço!
+
+REVIEW COMMENT:
+A capa aderiu bem no meu Redmi 4x, recomendo!

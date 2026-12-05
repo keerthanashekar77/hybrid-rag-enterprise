@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da6d090f46627439b85ff58686e17188
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já comprei muito no site da lannister.com, mas de repente o frete ficou muito mais alto dos demais concorrentes.
+Ex: comprei 02 fogões no Extra, por conta do frete da lannister está maior.

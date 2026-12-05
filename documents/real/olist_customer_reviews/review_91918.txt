@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c21b52965ab8bbc3d27579c093386807
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá! 
+Achei o valor do produto adquirido um pouco mais em conta do que em outros sites e lojas físicas. 
+O produto foi entregue antes do prazo estipulado e sem nenhuma avaria e em perfeito estado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cc90ba7cdaf9aa16996e79713f8c671
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto
+
+REVIEW COMMENT:
+Ainda não abri, pois é presente e vai ser aberto na quinta-feira, se tiver algum problema com o produto avisarei.

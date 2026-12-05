@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dedd7e73279ba745515b492ca31eb5a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cortina é realmente muito boa, corta totalmente a luz. Interrompe um pouco a ventilação mas nada que deixar o ventilador ligado não resolva. Em todo caso, vale a pena comprar esse produto!

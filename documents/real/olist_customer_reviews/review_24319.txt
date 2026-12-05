@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 54a05520cf3e089ebf5dd8575f9ac38a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom Vendedor, recomendo
+
+REVIEW COMMENT:
+Excelente vendedor, super pontual, entregou até antes do prazo.

@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b89851145dc1888ce963c2e7da8ce7be
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Senhores boa tarde!
+Informo pelo presente que o produto acima citado não foi entregue até a presente data.
+Att,
+Adnailde

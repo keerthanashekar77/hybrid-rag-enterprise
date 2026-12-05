@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06fc554a38ed6385ac2b121049b5cad5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionada
+
+REVIEW COMMENT:
+O produto chegou quebrado, a caixa estava como se tivesse sido aberta diversas vezes!

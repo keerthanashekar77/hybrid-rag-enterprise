@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74f5cfdfc86cca4b0ca48d0c310bc6ed
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou no aguardo do contato da empresa, pois a metragem do tapete veio incorreta.

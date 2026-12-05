@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3e938ff8401d2ab65793e034f9f2a95
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Saia
+
+REVIEW COMMENT:
+Muito bom! Adorei p produto e entrega super rápido

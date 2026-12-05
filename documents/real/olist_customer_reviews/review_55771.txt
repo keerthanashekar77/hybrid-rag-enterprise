@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82e4be23c247d0fe56f0fb757a26ccd4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Ainda não posso avaliar o produto pois não usei. Achei que servia em qualquer válvula mas vou ter que comprar uma. Fora isso, o produto foi entregue até antes do prazo previsto.

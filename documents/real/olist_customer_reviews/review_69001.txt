@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b34f3de23ae790473c7e4ef6ac0b1f1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto fora de especific
+
+REVIEW COMMENT:
+Produto fora da específicação.

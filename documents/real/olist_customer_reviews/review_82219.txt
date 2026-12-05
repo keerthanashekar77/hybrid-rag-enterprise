@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4637ca194b6387e2d538dc89b124b0ee
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Avariado
+
+REVIEW COMMENT:
+Recebi o Diario do Bebê c um pequeno rasgo na contra capa e varias paginas amassadas. Gostaria de troca-lo. Obrigada. Andreia

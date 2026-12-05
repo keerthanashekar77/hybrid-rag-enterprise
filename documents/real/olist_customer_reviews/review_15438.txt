@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a0b592d4d6082de8155698ca49c6345
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Rápido
+
+REVIEW COMMENT:
+Chegou super rápido. Comprei 4 produtos. O que não entendi é que cada um veio em uma caixa separado. Poderia ser na mesma. Achei desperdício. O mesmo produto e embalados separados.

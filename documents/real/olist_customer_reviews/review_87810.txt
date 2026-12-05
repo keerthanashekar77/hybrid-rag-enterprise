@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c624cc88e5e978973852915f3d798c8e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Quando vc compra pela internet, espera qualidade, pontualidade, e produto perfeito. Pois foi isso que aconteceu, estou muito satisfeito. Obrigado.

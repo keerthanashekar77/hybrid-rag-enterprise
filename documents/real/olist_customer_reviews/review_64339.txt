@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72eee104bc08e3498017c9c02b2ae1dc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto maravilhoso 
+
+REVIEW COMMENT:
+Produto maravilhoso lindo demais é ótimo custo.entrega antes do prazo previsto.parabens baratheon com esse é o 13 que compro relógios maravilhosos

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b9e5dc0b6090b81377610cfbf719c10
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja confiavel
+
+REVIEW COMMENT:
+Entrega rápida e acertada.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27bab736dc987e1f35c6d4140797618f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único ponto a desejar foi em relação ao frete. Eu realizei o pagamento do frete, porém tive que retirar em um posto dos correios.

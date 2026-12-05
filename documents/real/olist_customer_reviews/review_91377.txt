@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c570fdfe7c52f1a15c7f002b4dc46f6f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Indico esse produto
+
+REVIEW COMMENT:
+A entrega foi feita no prazo , o produto veio bem embalado , porém o carregador não vem com o selo da Anatel e quando conectado na tomada não te permite mexer no celular. Deveria estar no site e caixa

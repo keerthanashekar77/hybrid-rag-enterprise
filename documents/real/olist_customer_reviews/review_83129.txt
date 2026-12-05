@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14b01335f19b97fce1437168032ae388
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+faltou a almofada cocozinho, na nota consta o produto, mas o produto NÃO foi entregue

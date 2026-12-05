@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee9a7a0f0c0446da13006eebdfa5e0b1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue apenas a película, mas o vendedor mandou uma carta junto explicando motivo. Porem, a película nao serviu, e to tentando contato com o vendedor.

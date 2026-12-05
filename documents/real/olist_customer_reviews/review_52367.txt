@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05fb90958eaf5f1c3287acf11060525e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não recomendaria pois não estou com o meu produto e a loja não fez nada pelo seu cliente

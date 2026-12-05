@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63c48765fa94402191d6ee15174b335d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Imaginei que a madeira fosse um pouco mais grossa, achei muito fininha, mas é lindinha.

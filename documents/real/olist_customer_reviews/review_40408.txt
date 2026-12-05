@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ed96ba7a198e5f00ff7c88f85ee2c17
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja sem as mínimas condições de atuar como revendedores, não se preocupam com a logística ou seja saber se o produto chegou ao seu destino final.

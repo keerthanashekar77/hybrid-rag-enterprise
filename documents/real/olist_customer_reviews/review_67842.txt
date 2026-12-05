@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9ddf4a39b3954edb7d4d84471f3229ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+É muito bom comprar nesta loja!
+(Só que os Correios não enviou aviso para que o objeto fosse retirado)

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea6fee69d30e159d8b44c26bd3d8de26
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A bolsa é simples, mais é bonita. 
+Chegou bem antes do prazo. 
+Tudo ok.

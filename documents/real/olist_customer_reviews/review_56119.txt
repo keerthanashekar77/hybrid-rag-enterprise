@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d33001bff4242b0f9abf0eae4692fe54
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+EMBALAGENS 
+
+REVIEW COMMENT:
+A embalagem bem diferente do anunciado,sou acostumada a comprar esse produto nunca tinha recebido com essa embalagem.

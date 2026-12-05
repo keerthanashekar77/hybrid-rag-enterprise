@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21d8497f62e0a7a9a219af444cbd2b28
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadeira
+
+REVIEW COMMENT:
+Nao recomendo pessima qualidade,ja veio com o assento rasgado a parte branca encardida de tao empuerada que veio paguei o frete caro e nao recebi em casa tive que ir busca.

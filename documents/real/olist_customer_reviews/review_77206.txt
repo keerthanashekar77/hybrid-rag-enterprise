@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a65d018a7a1122b4312c742d7107e021
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+O produto chegou antes do prazo, porém veio bem sujo e manchado.

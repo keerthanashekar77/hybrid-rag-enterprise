@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6cd6f2a2537414f83cadc49e6e02e3f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei a capinha, mas a película de vidro veio errada, bem menor que a tela do aparelho.

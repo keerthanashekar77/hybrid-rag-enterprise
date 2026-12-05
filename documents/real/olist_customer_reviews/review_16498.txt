@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2c23632c81a919fa705b182eb5bf55e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo 
+
+REVIEW COMMENT:
+Adorei e lindo 
+Recebi ontem dia 29/06 
+Ainda não instalei 
+Mas de aparecia é muito lindo

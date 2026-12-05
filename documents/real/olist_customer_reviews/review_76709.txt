@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b4ff1c8f1d6e97ccd8e3ff14b4a663d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito ruim
+
+REVIEW COMMENT:
+Não entrega.

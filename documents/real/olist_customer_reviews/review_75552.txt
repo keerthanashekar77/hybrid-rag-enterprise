@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 558b411669d1eaae0ee5ec3186559cce
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Avaliação
+
+REVIEW COMMENT:
+Bom dia! Ainda não recebi o produto mas pelo rastreio vejo que o problema está nos correios.

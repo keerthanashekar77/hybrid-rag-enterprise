@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 097c6926697b318e2e49c0d92843211a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia.
+Na verdade queria o mesmo medicamento só que com laranja amarga que já havia tomado.

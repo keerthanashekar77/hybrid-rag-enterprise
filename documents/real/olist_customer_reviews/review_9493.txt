@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 546bb10cd086a577f9bbb4027d79c0f2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia. Gostei de ter comprado nesta loja, recebi o produto no prazo e lacrado.

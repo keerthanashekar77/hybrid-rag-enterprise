@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06addb9b5cc9c47e661a6eed12276418
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Além do atraso do produto, veio sem manual de instrução e como sou leigo, tenho de me virar para instalar o transformador

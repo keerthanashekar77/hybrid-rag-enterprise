@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ecb7b84b78466108b99fb193e6898d5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+parabens
+
+REVIEW COMMENT:
+sempre bom o tipo de competência que vos apresenta aos clientes

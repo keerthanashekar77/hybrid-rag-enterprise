@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbb8b95a779702d51ecf6fa530a997d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto que não estava disponível. Sugiro que revejam o site a cada hora para evitar este tipo de transtorno.

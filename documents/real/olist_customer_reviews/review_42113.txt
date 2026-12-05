@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89d37adb3389844ab085bbd81f541f00
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+produto bom 
+
+REVIEW COMMENT:
+Produto muito bom porém não ganhou 5 estrelas porque veio com uma pequena falha de fabricação. Mas no geral é um produto muito bom...

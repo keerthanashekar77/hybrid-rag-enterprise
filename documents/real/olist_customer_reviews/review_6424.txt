@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a8ead05c1fec9733ff10c379faa4e59
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+A mascara veio com um pequeno defeito na estampa como se tivesse derretido, so não devolverei porque se trata de um presente
+Que a loja confira os produtos da próxima vez antes de envia a seus client

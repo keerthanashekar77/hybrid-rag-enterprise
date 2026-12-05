@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc228341a432574ff5641358fba213c9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Odor ruim 
+
+REVIEW COMMENT:
+O produto apresenta um odor muito forte.

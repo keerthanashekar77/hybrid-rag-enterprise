@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8258256a5491a4e80cbc6e6d15362318
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega Danificada
+
+REVIEW COMMENT:
+Produto chegou danificado, com rachadura no corpo da fonte, entretanto funcional.
+Mas o fato do produto chegar dessa forma, demonstra que o vendedor nao tomou os devidos cuidados no envio.

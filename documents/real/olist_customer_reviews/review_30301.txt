@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ecb32442c4d437bedbe97a717ae5c0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Relógio muito bonito e funcionando bem. Ficou perfeito na sala. Recomendo o produto.

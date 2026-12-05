@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ee0dd09094bb9568b06bc1ffbe9f4ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+um serviço pessimo 
+
+REVIEW COMMENT:
+comprei dois produto só chegou um

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 525c4dbcaecd35a5fac2e4053589df08
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega lenta, frete caro e com prazo alto, já se passaram 5 dias do limite, somando 25 dias de espera e ate agora nada.

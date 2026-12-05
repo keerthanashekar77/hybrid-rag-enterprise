@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37998721893fc9117c5d69637031b515
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Má relação com cliente
+
+REVIEW COMMENT:
+Nao fui informada da tentativa de entrega, meu produto retornou ao remetente e a lannister.com não tinha noção do acontecido. Busquei informações nos correios!!!

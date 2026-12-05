@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15f29653eecf60489d5e04389f448526
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+8
+
+REVIEW COMMENT:
+p0ntualidade.valeu.espero continue eficiente

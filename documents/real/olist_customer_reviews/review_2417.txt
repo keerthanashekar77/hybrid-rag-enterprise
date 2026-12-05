@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08f5487befe25744feabb3203a4dc09b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Indo para 2 meses da compra e até agora nada do produto. Simplesmente péssimo, não recomendo.

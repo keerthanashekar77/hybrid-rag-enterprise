@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35b0513eaf7a477cdb93469b7b4a3d6c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto 
+
+REVIEW COMMENT:
+Em um primeiro instante fiquei satisfeita, pois o pedido chegou antes do prazo, mais quando abri a caixa o pedido estava incompleto. Pedi dois jogos e só veio um. Gostaria de uma resposta do site.

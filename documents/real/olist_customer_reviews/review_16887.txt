@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 793c05f561c41e8fb6599c92be8d0afd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recebi o produto, pois não havia mais deste no estoque. Assim, espero re-embolso na próxima tarifa do cartão de crédito.

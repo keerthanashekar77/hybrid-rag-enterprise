@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c11c997259391d3bd0a950a34e7e5222
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Empresa lixo
+
+REVIEW COMMENT:
+Produto danificado e não aceita devolução ja estou abrindo reclamação no reclame aqui e se não obtiver resultado abrirei para lannister também .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de86d7a1250c84c7845795cdcf16a9ad
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Gostei do fone
+
+REVIEW COMMENT:
+Gostei do fone, se cocneta fácil ao celular, bom som.

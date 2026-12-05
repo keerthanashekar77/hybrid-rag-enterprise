@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e437a323d90b04581fd8418d4afcce4f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu tive problemas com o pagamento com cartão internacional, eu gostaria que esto não aconteciera

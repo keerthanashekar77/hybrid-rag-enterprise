@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f885037230ad5460192a6a2c609af8d9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pessimo o produto de má qualidade, tecido horrivel, não é igual a foto.
+\não recomendo esse produto

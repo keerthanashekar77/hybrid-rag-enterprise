@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef87b14cd30d2df42c047bc6724fa9ae
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega dentro do prazo p
+
+REVIEW COMMENT:
+Tudo certo com o Produto e entrega, porém a nota fiscal que acompanha o produto foi colada no pacote com fita adesiva sem a proteção do saquinho plástico e ao tirar a fita a NF ficou avariada.

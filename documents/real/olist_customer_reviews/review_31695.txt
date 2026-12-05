@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68b702d14874f15452c6b09eefe17ed2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Produto original. Entregue o código e o Office foi baixado da página da Microsoft. Fácil instalação.

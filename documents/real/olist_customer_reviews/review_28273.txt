@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3fa8bf19ae531c5ef5ae2264ca360dc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Só limpeza leve
+
+REVIEW COMMENT:
+O produto só serve para limpar poeira e pelos de animal e o ruim é que o cabo fica soltando porque a rosca veio sem encaixar direito

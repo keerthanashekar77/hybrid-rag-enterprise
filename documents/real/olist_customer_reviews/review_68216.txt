@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2645c2a65c62e9c18bf2a83d10203b6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Material fraco
+
+REVIEW COMMENT:
+Produto frágil

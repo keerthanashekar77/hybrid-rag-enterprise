@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a4408332d5a4d37e075056a8b46d59e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu havia feito um comunicado q não tinha recebido mas houve um mal entendido .
+Correu tudo bem
+Obrigada

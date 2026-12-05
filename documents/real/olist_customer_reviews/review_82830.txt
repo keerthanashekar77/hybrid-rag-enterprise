@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24cee263ae15271412b77854eb10b840
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O terceirizado falou que não tinha produto em estoque, com isso a compra foi cancelada e ainda não recebi o estorno do valor no meu cartão de crédito!

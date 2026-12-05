@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a25b9ed9a3a53f53489c105482625129
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problema
+
+REVIEW COMMENT:
+Infelizmente tive um problema com o aparelho,e o mesmo terá que ser feito troca.

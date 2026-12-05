@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3cf90d04a286c1ea16f5700dbc764fff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo custo beneficio 
+
+REVIEW COMMENT:
+Muito bonito! Qualidade excelente pelo preço... recomendo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df2fc7ba1ed5d8b9defb1d67ded57fb5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+baratheon OK, loja OK, Correios OK, produto foi útil, por que comprei para meu cachorro

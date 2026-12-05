@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e356148aef41329b41d13a234a0402db
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio com defeito 
+
+REVIEW COMMENT:
+O produto veio com defeito. Solicitei a entrega e não obtive nenhuma resposta.
+Horrível

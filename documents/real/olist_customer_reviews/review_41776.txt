@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7dbe7b520d00d04a3f695cd91e904980
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou aguardando até hoje o recebimento do produto. Parece problema com os correios, mas não é certeza.

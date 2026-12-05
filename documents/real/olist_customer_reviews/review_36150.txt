@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6709606f3773c59d8bed53c0d9bb614d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Luminárias
+
+REVIEW COMMENT:
+O produto veio faltando uma unidade, e ainda não consegui entrar em contato com ninguém para solucionar o problema. Gostaria de saber como vai ficar agora?...

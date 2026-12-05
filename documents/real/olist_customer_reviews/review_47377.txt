@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22ce839b4cf363dd05a5cde6a91e53de
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido veio quebrado
+
+REVIEW COMMENT:

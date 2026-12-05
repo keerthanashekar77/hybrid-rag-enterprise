@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b3aaef8e7908ab350a9de73399ca846
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+super recomendado
+
+REVIEW COMMENT:
+Foi entregue rápido meu pedido, já comprei outras vezes pela lannister e nunca tive problemas. Recomendo.

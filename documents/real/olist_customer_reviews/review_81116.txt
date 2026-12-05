@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f153c3049d1a1a368e43348928a8047
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+paguei 2 e recebi 1
+
+REVIEW COMMENT:
+Comprei 2 remedios e me entregaram apenas o1. Preciso dos remedios

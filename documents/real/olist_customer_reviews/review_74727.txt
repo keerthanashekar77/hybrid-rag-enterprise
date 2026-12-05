@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf2b932d25c7f902faa52f469b89c1c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+LINDO!!
+
+REVIEW COMMENT:
+Super leve, porem nas fotos aparenta ser um pouco maior. Pequeno e lindo!

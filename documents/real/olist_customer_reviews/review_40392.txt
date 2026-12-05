@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1df53a4660846754f7bf67df104f6de
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+mais ou menos 
+
+REVIEW COMMENT:
+é uma ótima opção de compra, porém as ultimas coisas que comprei ainda não chegaram, nesses pontos precisa melhorar, mas, nem todas foram assim

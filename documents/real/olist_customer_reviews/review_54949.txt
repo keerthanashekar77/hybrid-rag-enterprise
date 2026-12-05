@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81432ca9258f8686f124fb774cefa7c3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto ok
+
+REVIEW COMMENT:
+Produto ok, no entanto a cor é ,mais escura que a da imagem do anuncio.

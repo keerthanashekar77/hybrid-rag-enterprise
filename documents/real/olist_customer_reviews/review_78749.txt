@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b5c76c2c9615b42e0c2b7efb11b60d7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto chegou certinho, porém não veio os parafusos e presilhas para realizar a montagem. Eu tive que comprar à parte para terminar a montagem.

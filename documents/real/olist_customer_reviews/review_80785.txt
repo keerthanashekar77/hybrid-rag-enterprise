@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef7e4d318e5714c1e8e07e97c981ce36
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tenho do que reclamar, só gostaria que ligassem antes para avisar que estaria vindo entregar o produto, pois chegou bem na hora que eu estava saindo de casa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87bad43228f375c518a80fd2cdec8e17
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+sempre presente
+
+REVIEW COMMENT:
+competência comprovada

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 767ed97fc7b0133058b858a89951972a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não veio a garantia 
+
+REVIEW COMMENT:
+Sem garantia, vou levar numa loja pra saber se é original

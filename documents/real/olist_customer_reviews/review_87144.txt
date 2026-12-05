@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c23b694adb7d7d7438e6d33f3d6c8ce8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Objeto com pequeno defeito mas que fornecedor já está enviando outro sem ônus.
+Obs.:fornecedor super prestativo me posicionando através de e-mail.Parabéns.

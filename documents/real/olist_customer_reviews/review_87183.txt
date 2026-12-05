@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcf380438c697a895901151d7a333c5c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cartucho parece igual/compatível, mas não encaixa perfeito na máquina. Conferi o pedido e os códigos e estão corretos, a falha é de encaixe. Por sorte encaixou noutra máquina que usa o mesmo tipo de

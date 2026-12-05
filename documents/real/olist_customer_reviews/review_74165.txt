@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d0df06d018f93a2c4be0637e728843ba
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar do controle ter todas as funcionalidades do original, a qualidade do material é bem pior. A foto é diferente do produto.

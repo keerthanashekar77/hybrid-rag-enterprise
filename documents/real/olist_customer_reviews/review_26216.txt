@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cc53a4aa9a5a0f2c0ff6559260fb1d4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Após 45 dias da compra, o produto não foi entregue e não consigo informações sobre o motivo do atraso nem previsão de data para uma nova entrega. Já fiz 5 contatos sem sucesso para obter maiores detal

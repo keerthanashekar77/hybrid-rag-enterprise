@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b54c56c2a6be822cfdd5a7eff24add0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o meu produto.
+
+REVIEW COMMENT:
+Eu, já paguei e até o momento não recebi o produto, estou aguardando, disseram que chegaria até 26/04/18 , mas até o momento nada da entrega.

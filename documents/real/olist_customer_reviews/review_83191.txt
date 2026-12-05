@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd81fccdeffb11e33de701e2c53c85c6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra de um pendente 
+
+REVIEW COMMENT:
+Eu amei o produto, ele veio exatamente como na descrição, ou melhor 👏👏 prazo de entrega correntinho, antes até da data! Ameiii, super recomendo

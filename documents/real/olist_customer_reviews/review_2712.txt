@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 836f9b5adb4fe06d8980fb71fa06b691
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PÉSSIMO SERVIÇO 
+
+REVIEW COMMENT:
+Já solicitei a troca porém até o momento nada. Enviaram o produto errado e agora informam que a troca não pode ser feita.

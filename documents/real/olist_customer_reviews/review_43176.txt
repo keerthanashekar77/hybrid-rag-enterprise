@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96483030ebe9ba32808037bfadaa1119
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Adesivos amassados
+
+REVIEW COMMENT:
+O adesivos chegaram amassados. Vou ver se quando aplicar normaliza.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b53daded44cdc3c3f3e1962c34ebdbf2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cabeceira solteiro 
+
+REVIEW COMMENT:
+Chegou antes mesmo do previsto.. amei a cabeceira melhor do que esperado

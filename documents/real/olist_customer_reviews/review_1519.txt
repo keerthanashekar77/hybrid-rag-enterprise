@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fde182213914d24ed0bb9d4b02371a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega feita com sucesso
+
+REVIEW COMMENT:
+Entrega feita e o produto é o que eu queria, muito bom!!

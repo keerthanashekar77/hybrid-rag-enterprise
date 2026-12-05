@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9f308c243d53135de5a481bf3a9cb86
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois de 20 dias da compra nenhum sinal da encomenda. Já reclamei e não obtive resposta

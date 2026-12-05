@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 473827dcccc5dc6888a85e17f4965ed4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado 
+
+REVIEW COMMENT:
+O produto que comprei era um tapete higiênico de cão com 90x100 por motivo do meu cachorro ser de grande porte e foi entregue 2 de 50x60 .
+A nota fiscal emitida deixa bem claro que está errado.

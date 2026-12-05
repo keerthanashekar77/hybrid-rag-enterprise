@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 135abbc3c51d35902766fc491caf6418
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Jogo de palavras cruzadas
+
+REVIEW COMMENT:
+O produto chegou em bom estado. Estou satisfeita.

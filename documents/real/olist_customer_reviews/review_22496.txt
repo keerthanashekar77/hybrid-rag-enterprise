@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 001ab0a7578dd66cd4b0a71f5b6e1e41
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja rápida na entrega. Só houve um incidente pelo fato de não vim o produto escolhido e sim um similar.

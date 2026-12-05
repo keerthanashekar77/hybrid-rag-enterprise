@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62419df94d06b6b6bf72229e1acbf3fb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+tudo otimo
+
+REVIEW COMMENT:
+conforme colprado

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe7b0ea37e5952dd4b891cb81ccdfeb8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa compra.
+
+REVIEW COMMENT:
+Sempre compro na lannister e nunca tive problemas. Entrega sempre antes do prazo.

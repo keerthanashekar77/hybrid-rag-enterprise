@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96acc057158c055d3508b8379df12cea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo perfeito!
+
+REVIEW COMMENT:
+Muita rapidez e ótimos produtos.

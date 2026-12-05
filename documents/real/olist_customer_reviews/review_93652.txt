@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 206dc2e3ed3121cb9271e8922d9650b3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é ótimo e veio bem acondicionado, mas houve contratempo na remessa. As lannister mo informaram, mas a loja parceira, contatada por e-mail duas vezes, não me respondeu. O caderno veio enfim.

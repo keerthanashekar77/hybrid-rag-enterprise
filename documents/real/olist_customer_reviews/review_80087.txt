@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f11d5bb456a331aa3df2a83c1bd4af85
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo com qualidade. 
+
+REVIEW COMMENT:
+Fiz uma compra Para xá ultra 3223 mas feio outra ficou apertada.

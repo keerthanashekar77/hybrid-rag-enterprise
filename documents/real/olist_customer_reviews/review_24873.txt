@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 286799f6e867edeb5b42441294e8ce90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bonito, como esperava!
+
+REVIEW COMMENT:
+Adoramos e coube certinho em nosso sofá

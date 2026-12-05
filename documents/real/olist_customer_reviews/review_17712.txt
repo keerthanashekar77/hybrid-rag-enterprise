@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a00e6f85d3ec7f1d81197fba0052db04
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimo
+
+REVIEW COMMENT:
+Até o momento, não me dizem nada. Isso é péssimo p a americana. Trata o cliente pessimamente mal.

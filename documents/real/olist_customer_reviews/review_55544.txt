@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6efb320b35e0ec4002d7425572316b3f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma cadeira realmente bonita, fácil de montar, achei um pouco fraca as rodinhas! Mas pro meu uso, o custo benefício foi positivo!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aafa435d6e4fc6b6bbd3f62a49ccafc1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja enviou o produto dentro do prazo, devidamente embalada, sem avarias.
+Entretanto, no anúncio não há a informação de que a bateria era usada.

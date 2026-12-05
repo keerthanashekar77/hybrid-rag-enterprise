@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f071a8534fb6805fa6ec902f04219e4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nao era o que eu esperava
+
+REVIEW COMMENT:
+Comprei o relógio todo preto, com fecho preto, porém veio com fecho prata, e comprei com nome MVTM escrito dentro do relógio, veio sem o nome, na foto fecho preto, e com nome MVTM, não veio assim

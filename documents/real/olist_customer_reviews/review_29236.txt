@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1469262ec8414d0e3f821bda79cf14cc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não entregue.
+
+REVIEW COMMENT:
+Até a data de hoje não recebi o produto pago há quase um mês.

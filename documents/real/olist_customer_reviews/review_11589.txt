@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe1a5360c2abc136a4ff63ddb09a33b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+fone ótimo
+
+REVIEW COMMENT:

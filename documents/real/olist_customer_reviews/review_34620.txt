@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a0e76ba55e310fd24657a1f532b97c1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Aguardando
+
+REVIEW COMMENT:
+É a segunda vez que compro o mesmo produto, a primeira vez a compra foi cancelada pois a loja não entregou o produto, dessa vez continuo esperando

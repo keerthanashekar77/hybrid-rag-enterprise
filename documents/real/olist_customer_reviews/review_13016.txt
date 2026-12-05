@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d28c55560d42abc3d1b0070a87151e6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Chegou muito rápido. A bolsa é de muito boa qualidade e tem um tamanho ótimo pra viajar.

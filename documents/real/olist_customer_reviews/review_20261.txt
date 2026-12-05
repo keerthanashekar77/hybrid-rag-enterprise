@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f4870bf4008a2351a4855a865c454c7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sim eu recebi o produto, porém não retirei da embalagem pois minha casa está em reforma e não quero sujar. :)

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 923c72c5c8bc167cdab01dbd3de020a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ainda aguardando
+
+REVIEW COMMENT:
+Eu ainda daria mais um tempo para responder, devido ao transtorno da greve dos caminhoneiros, mas as Lojas lannister ficam me questionando através de e-mails para saber se recebi. NÃO recebi. Pronto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fbf721837a9b13e4cb71778b5326a00b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito útil!
+
+REVIEW COMMENT:
+Maravilhoso acabei de adquirir mais espaço em meu armário!

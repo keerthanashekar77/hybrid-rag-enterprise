@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b34ad58b81cd238099ff8a4bc5ff84de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Compra e entrega de morin
+
+REVIEW COMMENT:
+Compra por internet fácil, rápido e confiável. Entrega antes do prazo previsto. Agora falta iniciar a tomar as cápsulas de moranga, e aguardar os benefícios anunciados.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0f2f8b0523207a13f02225bc812ed23
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível
+
+REVIEW COMMENT:
+Cancelaram a minha compra um dia antes da entrega, liguei para a lannister e os atendentes não sabiam o que estava acontecendo, uma bagunça, agora estou esperando para ver se vai ser cobrado

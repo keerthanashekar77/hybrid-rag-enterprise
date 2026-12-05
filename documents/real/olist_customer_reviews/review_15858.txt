@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e1d1de0ffc6127b3fbda09aba9fe9b4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+TD certo
+
+REVIEW COMMENT:
+Falta testar em quadra mas aparentemente TD ok

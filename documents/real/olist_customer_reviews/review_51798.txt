@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8eada63874f4ad83911e6c388521ba9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Qualidade do produto
+
+REVIEW COMMENT:
+Achei o material muito frágil, esperava melhor qualidade do produto.
+Comprei recentemente um produto similar que motivou esta compra, mas infelizmente não foi o que eu esperava.

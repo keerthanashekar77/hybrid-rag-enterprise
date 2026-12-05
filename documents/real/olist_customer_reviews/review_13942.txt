@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e433edc92cb5e3ae5515301b3309e303
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Esta entrega veio correta mas outra compra da mesma loja veio incompleta e o cartucho era falsificado

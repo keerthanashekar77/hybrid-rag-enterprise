@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d190601c7afe54080287732ad2b95941
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Que demora para chegar
+
+REVIEW COMMENT:
+Demora na entrega
+Frete caro
+Não tem uma satisfação.
+Fiquei insatisfeito com a compra poderia ter comprado em uma.livraria.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca2c921a5b9d60eba417d106c724c6f6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Por se tratar de um produto de simples transporte e ter o valor do frete maior que o valor do produto. E desestimulante a compra

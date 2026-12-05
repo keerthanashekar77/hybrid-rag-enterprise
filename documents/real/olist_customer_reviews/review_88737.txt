@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccb493a84cad1ba5ce523d205f00d987
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo com restrições.
+
+REVIEW COMMENT:
+Minha primeira compra veio incompleta. Parceiros da lannister devem prestar mais atenção ao separar os produtos.

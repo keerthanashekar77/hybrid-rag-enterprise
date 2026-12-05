@@ -1,0 +1,4 @@
+question,sql_component,document_component
+How many orders were delivered and what should managers do when delivery complaints increase?,orders,customer_service_policy.txt and Olist reviews
+Which product categories have high sales and what inventory guidelines should managers follow?,order_items and products,inventory_policy.txt
+What is the average review score and how should customer feedback be handled?,order_reviews,customer_service_policy.txt

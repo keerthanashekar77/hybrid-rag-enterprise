@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fa6f30389819ea6543a643faf9ad7e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Extremamente Satisfeito
+
+REVIEW COMMENT:
+O produto chegou bem antes do previsto e o cuidado e a qualidade do produto são impecáveis.

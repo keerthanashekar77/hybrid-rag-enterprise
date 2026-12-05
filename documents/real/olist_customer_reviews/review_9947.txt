@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d7394529f217471379930f10b4237a2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Falta produtos 
+
+REVIEW COMMENT:
+Olá, o pedido chegou incompleto estou aguardando chegar o restante dos produtos conforme o pedido no ato da compra. Falta o Carrinho de bebê do kit. Só veio a Base e o bebê conforto. Estou no aguardo!

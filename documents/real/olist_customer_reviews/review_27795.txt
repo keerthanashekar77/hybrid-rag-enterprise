@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 646484e2931fb5d965e847f865fbc26a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nao consigo contato para 
+
+REVIEW COMMENT:
+Nao consigo contato para pedir de volta meu produto uma vez que falaram q estaria disponível ate o dia 5 nos correio o qual voltou dia 2

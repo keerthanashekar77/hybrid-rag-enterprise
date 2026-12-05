@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e9fb88ba8cd6b5d1e4812dbe24d2e893
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de qualidade, só achei que a cor fosse azul é verde, fiquei satisfeita com o produto. Obrigada

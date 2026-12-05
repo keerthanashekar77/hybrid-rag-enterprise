@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c885b285dce307562d7f4caae89c6dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não estava disponibilizado. Penso que as Lojas lannister acabem perdendo clientes com isto, como eu!

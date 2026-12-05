@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96b997b56a825e2b32a0436cc656b435
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tapete é como descrito, porém veio no tamanho errado. O pedido era 2x2,5 e veio 1x1,5

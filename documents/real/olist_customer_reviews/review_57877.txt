@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d9222bcb9fbdafc453620f32f6fb996
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+regular
+
+REVIEW COMMENT:
+material inferior ao esperado

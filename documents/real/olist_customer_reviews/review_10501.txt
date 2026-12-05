@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d39ad9ed7c8e172c6d6652a7480c7dac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Estou satisfeito com produto adquirido e o tempo de entrega mesmo com a paralisação dos caminhoneiros.

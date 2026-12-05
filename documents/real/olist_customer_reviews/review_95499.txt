@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fc714d903314beff16d93bd2e75f612
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demora entrega 
+
+REVIEW COMMENT:
+mais de 30 dias para entregar um produto pequeno !! É demais !

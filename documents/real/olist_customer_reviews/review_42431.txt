@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51f35f39bf5cf70713cb1354b2616e07
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendaria!
+
+REVIEW COMMENT:
+Gostei muito da máquina de algodão doce da Inovamaq, realmente produz o anunciado e quanto a baratheon gosto muito da segurança e confiança de receber no prazo.

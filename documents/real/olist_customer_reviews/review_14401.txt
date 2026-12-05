@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f54752d5e157d03feb75bb1320f30ac2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+5
+
+REVIEW COMMENT:
+Achei q era um produto mais é outro

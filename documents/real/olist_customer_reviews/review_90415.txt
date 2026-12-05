@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06d9e69034388abf6da64378e10737b8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou um item
+
+REVIEW COMMENT:
+Pedi dois tapetes, mas só chegou um.
+Estou aguardando chegar o outro.
+Espero q chegue logo. O q devo fazer???

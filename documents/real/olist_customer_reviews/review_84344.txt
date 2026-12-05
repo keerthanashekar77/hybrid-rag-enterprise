@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6cbb7541cec244760660574cd04791c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O fone não é original LG, e veio faltando componentes.
+Só avaliei com uma estrela porque o sistema não aceita "zerar".

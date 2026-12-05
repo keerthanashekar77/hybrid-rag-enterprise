@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 823b6da4cafa14bb8a5374d408ce0fbf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso - Cartão SD
+
+REVIEW COMMENT:
+Enviei um e-mail refente ao atraso de envio do produto. Obtive uma resposta falando que a estimativa de entrega é do correio, porém, o objeto nem foi colocado em transporte ainda!!!!

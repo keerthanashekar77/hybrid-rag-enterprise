@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24bb40ee9b9b6fc1cf2392a93aff4f6e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Não cumprem os ´prazos e ignoram a expectativa do cliente.
+Falta profissionalismo.
+Impossível recomendar.....

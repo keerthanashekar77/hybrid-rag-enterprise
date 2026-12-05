@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01d2fc3e47376926a97ae795036db093
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto chegou violado
+
+REVIEW COMMENT:
+Minha progressiva chegou violada, além não estar lacrada veio com a quantidade de produto à menos, faltando mais ou menos 200 ml.

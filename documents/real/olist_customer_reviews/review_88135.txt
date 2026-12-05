@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7df4e046ace6ef86712aba299dd8526b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não chegou correto, mais vcs foram muito eficiente em solucionar o problema, e estou muito satisfeita, sim recomendo essa loja,

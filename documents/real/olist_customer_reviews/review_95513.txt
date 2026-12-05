@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 756a455615f1d5b5c586b29c2ba67a89
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Capinha do celular
+
+REVIEW COMMENT:
+O produto chegou tudo corretamente.

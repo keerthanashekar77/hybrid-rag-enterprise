@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c8c848f0ae6345dce75efde3c535160
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A saída do cabo, mini USB não é a que eu esperava. Preciso de um cabo com saída pra Samsung.

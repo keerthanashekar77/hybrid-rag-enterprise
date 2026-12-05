@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ea1f20d81136864e6e10ac9cce17901
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora do carai pra mandar o pedido. Daí fiz cancelamento da venda, to esperando um feedbeck.

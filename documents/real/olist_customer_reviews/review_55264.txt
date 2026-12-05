@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42cba4864b46e647175a24df49b1426a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+NAO RECOMENDO
+
+REVIEW COMMENT:
+Pedi o produto na cor preta e veio na cor branca. Estou esperando uma resposta da empresa(LOJARIOPRETO) para troca do produto na cor certa ou devolução do dinheiro.

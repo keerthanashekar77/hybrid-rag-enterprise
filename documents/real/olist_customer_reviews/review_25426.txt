@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cf64ae8137941a44a6300e23b7e25f1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+A impressora acusa como cartuchos falsificados, mas a impressão está normal.Não sei se realmente são originais.

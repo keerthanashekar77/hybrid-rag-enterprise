@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf1703dbac3ae0d4e32706265f36d200
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+UMA PORCARIA 
+
+REVIEW COMMENT:
+Não recebi minha mercadoria... sem informação, resposta Nada nada... ..

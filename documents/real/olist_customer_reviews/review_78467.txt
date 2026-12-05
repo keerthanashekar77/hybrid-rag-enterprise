@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0bf144db6ca7ef970a25b6a720947622
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Reclamação
+
+REVIEW COMMENT:
+Oi, recebi só um produto...o que tem as flores vermelhas...o outro não veio

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a19d3fedf94faa61bd1358631200e748
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom 
+
+REVIEW COMMENT:
+Bem pequeno ideal p levar no carro

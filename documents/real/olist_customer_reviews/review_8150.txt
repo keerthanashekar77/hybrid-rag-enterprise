@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: deeed712c83b155989e7ccf569ecc9c3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfação garantida
+
+REVIEW COMMENT:
+Farei outros pedidos

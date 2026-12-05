@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec451fb3a1ee5782fef4937473a9ffac
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou sem nota fiscal, ainda não instalei, portanto ainda não posso dizer se está em condições de uso.

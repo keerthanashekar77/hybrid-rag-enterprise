@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9d42d3c4b0b357f92488c43be786520
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Relógio falso
+
+REVIEW COMMENT:
+O relógio recebido não condiz com a foto do anúncio. Creio que o relógio seja falso! Entrei em contato com a loja mas até agora não obtive retorno.

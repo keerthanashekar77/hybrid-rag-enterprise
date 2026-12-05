@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3446ae06c997834544dd978e2c4cf7c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega antes do prazo 
+
+REVIEW COMMENT:
+Adorei meu relógio chegou antes do prazo e tudo certinho ..😍

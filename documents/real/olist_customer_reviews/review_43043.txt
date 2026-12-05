@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b13c77c64a9a956500cbf1a9a23798d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não passou confiança 
+
+REVIEW COMMENT:
+O fornecedor e a nf é de São Paulo, o produto veio do Paraná, na nota fiscal veio na descrição de 4 perfumes de 75,00 cada, não descreveu o que eu realmente comprei, um perfume Dolce Gabbana de 300,00

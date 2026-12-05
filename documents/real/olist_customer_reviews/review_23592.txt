@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd79fe34d2fd6389d56e726bfc0bff4f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Diferente da foto
+
+REVIEW COMMENT:
+Bom dia, o produto tem embalagem diferente da foto, mas confirmei com minha amiga e ela disse que era ele mesmo. Então poderiam atualizar a foto.
+Quanto ao produto é EXCELENTE

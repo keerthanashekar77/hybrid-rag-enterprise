@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2846eb8607ac61c072c49f8c3d928691
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelentes!
+
+REVIEW COMMENT:
+As mamadeiras Philips Avent são ótimas, fortes e resistentes. Recomendo a todos os papais e mamães com seus filhos! Produto entregue antes so prazo e em perfeito estado!

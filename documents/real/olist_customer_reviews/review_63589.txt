@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 873c916c2bff3ea61a59f7bf7f0879c2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tablet
+
+REVIEW COMMENT:
+Recebi o produto usado estou tentando trocar porém sem êxito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c47dc6fcedbf35d7a69bfb400a3dec69
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto acusou que não era original, porem por enquanto esta funcionando perfeitamente.

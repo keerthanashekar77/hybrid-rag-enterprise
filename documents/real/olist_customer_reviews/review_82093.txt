@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e514f06a55a990840cf3f7131b45f55
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+Estou aguardando uma resposta, pois minha entrega foi entregue parcialmente, esta faltando uma luminária.

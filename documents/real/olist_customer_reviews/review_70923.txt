@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 343c79502b5f394194fbf53ba4a561c1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindos!
+
+REVIEW COMMENT:
+Os copos são lindos e chegaram antes do prazo.

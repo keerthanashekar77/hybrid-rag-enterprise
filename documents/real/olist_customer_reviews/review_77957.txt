@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e634ef64a41599a3ddcd8bcef955e364
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto chegou com uma prateleira amassada. Fora isso é bonita, aparentemente resistente e firme.

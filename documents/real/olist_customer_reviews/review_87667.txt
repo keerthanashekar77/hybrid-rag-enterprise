@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c224eb700e9dd039606fbfd1ca725f5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Estou com um problema
+
+REVIEW COMMENT:
+Comprei esse cabo e o monitor g2460pf e n estou conseguindo atingir os 144hz do monitor, preciso de suporte.

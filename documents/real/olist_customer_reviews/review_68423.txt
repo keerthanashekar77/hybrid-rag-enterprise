@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2179922b1506749061ded19fb85a12d6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A bolsa é de boa qualidade, bonita e versátil ao dia-a-dia. 
+Além disso, a entrega foi super rápida.

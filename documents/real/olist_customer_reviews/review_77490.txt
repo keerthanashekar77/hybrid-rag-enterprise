@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 48c37ee80e51a60b382e320467cc9d37
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+Eu queria lençol branco, mas não existia, então comprei azul. Depois de realizada a compra, disseram que nem o azul existia mais então me sobrou o bege.

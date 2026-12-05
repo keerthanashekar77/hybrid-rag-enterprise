@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 893898b048df9dfeafedf2c86eb5037c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto como solicitado, mas o prazo é ridículo, se eu fosse buscar de bicicleta chegaria antes!

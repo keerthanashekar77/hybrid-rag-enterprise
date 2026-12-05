@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0bb961fd58668c43ce2c6f3a77d2a8fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma cortina de presente para minha mãe, mas veio outro tipo de cortina inclusive bem inferior e alguns produtos que eu não precisava. Só não devolvi pq minha mãe gostou da que veio. 😏

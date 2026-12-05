@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aaf899ac4389cbf67485784ac38fce72
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+A entrega foi realizada corretamente, dentro do combinado. O produto veio perfeito e em condições de uso.

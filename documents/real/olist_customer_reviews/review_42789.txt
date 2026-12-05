@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e4dc51447faa970879bb120932eebb6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Depois que efetuei a compra. Fui informado após alguns dias que não havia estoque do produto. Mas mesmo assim agradeço o ótimo atendimento.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b0dd307838694a75cf71bf19c41a98cb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Este produto foi entregue correto, mas ainda não avalie sobre sua funcionalidade.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69e43c38d7f53b87baae3045be7517b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Como sempre o stark entrega bem rápido, antes até do prazo previsto. 
+Recomendo sempre.

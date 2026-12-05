@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa1ad0a29c6a88101f0eb2e1504eb9ba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom, chegou rapido a mercadoria, bem antes do prazo estipulado, a única coisa é que faltou a chave de ajustar as rodas, não veio na caixa, deve ter caido no caminho, caixa estava pouco rasgada.

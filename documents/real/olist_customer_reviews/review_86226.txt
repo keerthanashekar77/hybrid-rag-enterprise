@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a91e629d7c60ee83c467d41250528cc5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Deixa a desejar
+
+REVIEW COMMENT:
+Comprei um produto caro, que chegou com defeito. O relógio em questão não fechava o feixe. Tive que levar para arrumar. Não recomendo lannister online mais.

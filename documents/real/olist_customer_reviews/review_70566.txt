@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a1ff79efed81178cd6303f7704e96da
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bonito
+
+REVIEW COMMENT:
+Produto bonito e bom porém na descrição tinha que ter o tamanho achei que era maior e é bem pequeno.

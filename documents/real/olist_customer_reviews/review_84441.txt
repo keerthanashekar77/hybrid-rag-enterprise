@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 37ee401157a3a0b28c9c6d0ed8c3b24b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido Incompleto
+
+REVIEW COMMENT:
+Comprei o total de 13 capas para tablets e infelizmente só recebi 12.
+Encaminhei um e-mail no mesmo dia, e outro hoje e ninguém me retornou.

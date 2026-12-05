@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42aab2305332f1fc30ae6f03acfa1bad
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Cancelamento de compra
+
+REVIEW COMMENT:
+Solicitei o cancelamento da compra dentro do prazo de 07 dias (conforme rege o código de defesa do consumidor) e o cancelamento não foi efetuado, produto não entregue e o pagamento não foi estornado.

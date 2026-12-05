@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45f323ee344dfe76bcd78bc41c962c91
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Relógio não entregue 
+
+REVIEW COMMENT:
+Comprei 2 relógios e entregaram apenas 1. Aguardo posicionamento da loja qto a isso ou estorno do valor no cartão.

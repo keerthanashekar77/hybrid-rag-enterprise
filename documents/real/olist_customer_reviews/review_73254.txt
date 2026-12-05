@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcc6a4fcf6e0cc5de15fefccafb07ed7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Relógio invicta 
+
+REVIEW COMMENT:
+Não me entregaram ainda o relógio invicta que eu comprei era pro dia 06/06/18 e até agora nem uma satisfação me deram

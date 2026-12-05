@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f9bce13c005ed8b257d26c484455d58
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade 
+
+REVIEW COMMENT:
+Não recomendo essa loja à ninguém, pois já fiz o pagamento da primeira parcela e até agora não recebi o produto

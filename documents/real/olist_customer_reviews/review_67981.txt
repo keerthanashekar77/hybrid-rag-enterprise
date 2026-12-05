@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06f4b63a078dd3d2ca46e379c2ab419e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto, dentro da data. Porém quando fui abrir, percebi que o lacre tinha sido violado e estava faltando a bateria do apresentador. Mas como não conferi durante recebimento...

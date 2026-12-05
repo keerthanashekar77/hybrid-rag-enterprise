@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2499ab8c0f7060efb2d80d1870716aeb
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não recebi
+
+REVIEW COMMENT:
+P Correio ainda não me entregou o produto

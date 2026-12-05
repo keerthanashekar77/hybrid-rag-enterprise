@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67108cb298a177e412fffded667043fc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Até agora não consegui fazer esse troço funcionar.
+testei vários programas e nada, não reconhece.
+Meu carro é um Santana 2001.

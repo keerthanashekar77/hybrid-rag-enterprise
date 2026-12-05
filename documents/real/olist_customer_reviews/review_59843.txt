@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 957835fcdd687e80443310e35eb113b9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Otima
+
+REVIEW COMMENT:
+Muito Agel com a entrega obrigado

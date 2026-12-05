@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eaab306c6d995d32606b73651e619bc8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Não muito satisfeita.
+
+REVIEW COMMENT:
+Gostei e chegou no prazo,mas ,ruim que eu não olhei que marca era o produto e me surpreendi pela qualidade. Pois pelo valor poderia ter uma qualidade melhor.

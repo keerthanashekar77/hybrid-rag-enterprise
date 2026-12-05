@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 901db8b5147279a8318455a65fcd653e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já é o segundo email me perguntando se recebi o produto, uma vergonha, pois vcs nem sabem se entregaram.
+
+Não recebi nada e nem me contacataram para falar o motivo, apesar de eu ter reclamado divers

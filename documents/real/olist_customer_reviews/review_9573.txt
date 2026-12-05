@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 11120fb91d0191b1174ea4e37043ff39
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Problema na nota fiscal
+
+REVIEW COMMENT:
+Gostaria de saber pq recebi a nota no valor de 14,20 se na realidade nao foi esse preço q eu paguei?

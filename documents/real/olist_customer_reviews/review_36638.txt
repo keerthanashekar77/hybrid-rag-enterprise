@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe1466a3d7546b7ae29bcd953b472339
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não presta bom atendiment
+
+REVIEW COMMENT:
+Acredito que o problema esteja nos correios mas o fornecedor não entra em contato para resolver a questão.

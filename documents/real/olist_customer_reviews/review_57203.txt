@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71359a053b02802c8974b69049cec60a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tudo correto
+
+REVIEW COMMENT:
+Boa embalagem e produto.

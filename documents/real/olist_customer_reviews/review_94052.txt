@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8999cbe9107b9b5f08d0901aa10dbb67
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+sim, recomendo, no prazo.
+
+REVIEW COMMENT:

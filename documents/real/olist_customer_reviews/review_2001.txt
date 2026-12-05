@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56805b4cf0ebc9cd9f7619783cae47e3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+PRODUTO DIFERENTE 
+
+REVIEW COMMENT:
+Recebi uma escova de outra marca.
+Não consigo resolver o problema.
+Péssimos atendimentos das lojas lannister e parceira!!!

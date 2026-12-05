@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f4b0ddd513d7769508eb4277f029bbf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Razoável 
+
+REVIEW COMMENT:
+É bonitinho, a base é de plástico. Pelo preço poderia ser um pouco melhor.

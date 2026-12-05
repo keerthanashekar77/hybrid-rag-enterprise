@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1147937e588f3e556bf8b1d57bf4881
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+tablets quebrados
+
+REVIEW COMMENT:
+alguns tablets de bcaa vieram quebrados, diminuindo a qualidade do produto

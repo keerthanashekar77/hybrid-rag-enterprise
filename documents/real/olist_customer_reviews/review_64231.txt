@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0159c6355a4e32f6ac68d838e2228150
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomento
+
+REVIEW COMMENT:
+Produto entregue, fim de semana irei montar.

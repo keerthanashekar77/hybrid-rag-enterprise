@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fec03fce725fff481779aff4be805d8
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Sob análise
+
+REVIEW COMMENT:
+Comprei 3 produtos e só recebi um.
+Não recebi nenhum contato da empresa para falar sobre a falta dos outros 2 produtos; se vou receber, ou não.

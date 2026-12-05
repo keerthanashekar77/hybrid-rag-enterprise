@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d6960313e1efe2dbdc3ce9efc796024
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Nome incompleto 
+
+REVIEW COMMENT:
+Recebi no prazo e tudo ok, porém não constava o sobrenome do comprador na embalagem, oque dificultou a entrega do produto pois os funcionários da agência não sabiam de quem se tratava a encomenda

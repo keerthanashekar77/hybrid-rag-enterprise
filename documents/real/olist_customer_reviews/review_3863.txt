@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3f3bca7aa8753f3fa88d29cc593f101
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O único problema é que não estava especificado o comprimento dela. A cortina é muito bonita goste só um pouco curta

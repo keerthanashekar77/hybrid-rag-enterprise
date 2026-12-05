@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9fa4232de4a87398cfab2a5bcbecc56
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Primeiro porque demorou muito para enviar o produto , utilizando da estratégia de alongar o prazo de entrega

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68490c57a7a7ef7602fec9765720fc48
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto divergente 
+
+REVIEW COMMENT:
+Adquiri o produto c rodízios, entendi q fosse c 4 rodas de apoio no pé. Porém recebi o gaveteiro sem as rodinhas, com o apoio dos 4 pés estáticos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ff5b0acaf838e06bba2881e7ea4a474c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto Frágil 
+
+REVIEW COMMENT:
+Lindas peças, porém muito frágeis.

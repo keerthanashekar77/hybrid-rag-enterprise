@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9db7e953006c9303b92dea9d91878bc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Meu pedido foi solicitado no dia (30/11) e a previsão de chegada era até dia (26/12) porém ontem dia (15/12) no início da tarde meu produto chegou. Tudo correto!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ae97f48d1e1624e8baae4a3faee4837
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+confiavel
+
+REVIEW COMMENT:
+Sempre compro nas lannister

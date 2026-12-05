@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73ef343c9dbf2f6d45362c9bc150f4b7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tudo ok
+
+REVIEW COMMENT:
+Tudo ok

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87c1c6290f9a38a66bae906e0d230d3d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Defeito 
+
+REVIEW COMMENT:
+Relógio apresenta sujeita na parte interna.

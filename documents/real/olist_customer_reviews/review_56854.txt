@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7bda50539ea6db7dbafdd8ef17ed726e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá boa tarde! O produto não encaixou chegou sem algumas travas e não encaixou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d09cfbc4fad0ff520925e4b6d6c4b75
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bem atendida pela loja
+
+REVIEW COMMENT:
+O prazo da entrega aconteceu conforme combinado. O produto é bom é deixa o quarto elegante.

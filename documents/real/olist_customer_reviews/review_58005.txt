@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4fe029b4292cdd3bafb346882c545af
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega perfeita
+
+REVIEW COMMENT:
+O produto veio todo bem embalado e serviu perfeitamente no meu 208, recomendo!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ba8503668408d9c4b89795726cb7f4e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falso
+
+REVIEW COMMENT:
+O cartão que recebi é falso.
+Começou com a cor do cartão que não era a mesma da foto site. o celular e Pc não reconheceram o cartão. por fim, descobri que a sigla do prodt. É para uma capacidade meno

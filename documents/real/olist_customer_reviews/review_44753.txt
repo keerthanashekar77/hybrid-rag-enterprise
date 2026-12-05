@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f90cbbae872c312d21619dbd02ab3a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Realizei dois pedidos na mesma compra.
+No site já consta como entregue mas ainda não foi recebi um dos produtos.

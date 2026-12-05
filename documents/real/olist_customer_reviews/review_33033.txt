@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8de5dd99d488cbaf9ecf38e08c08be10
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Desconfiada
+
+REVIEW COMMENT:
+Veio tudo do kit e dentro do prazo. Mas tenho a impressão que é falsificada a progressiva. Tem cheiro, cor, textura e rótulos diferente da original.

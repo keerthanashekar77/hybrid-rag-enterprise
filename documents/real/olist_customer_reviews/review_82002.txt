@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 263deb0d1a35645df1f371bfaded4589
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só não gostei das informações do site não estarem sincronizadas com a situação do pedido, isso poderia ser melhorado.

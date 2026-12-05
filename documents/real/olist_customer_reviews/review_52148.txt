@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 891e419a9019fb81b67212a708cb5f83
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A loja ofertou o produto por um preço abaixo do mercado.Depois que realizei a compra, a loja liga cancelando a compra.
+Não cumpriu o valor da oferta que anunciou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1dc2fa22dbb160db9eb90923718fd0c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos foram adquiridos em 26/02/2018 e prometidos para até 21/03/2018. Portanto, não cumpriram o (longo) prazo.

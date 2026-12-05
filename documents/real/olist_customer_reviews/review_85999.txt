@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eea2accc32d4396720d4e727986af0b5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Envio a Jato
+
+REVIEW COMMENT:
+Recebi o produto muito rapidamente. Enviado por Sedex recebi no primeiro dia útil posterior a compra. Recomendo muitíssimo,

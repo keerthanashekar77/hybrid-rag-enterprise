@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84f40c055bf1ed329fcf2f4ec4e9e9df
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+sim
+
+REVIEW COMMENT:
+O Produto não veio na cor escolhida (Estetoscópio Littmann Cardiology IV Burgundy 6153), e sim entregaram um cor vinho...o que faço agora
+presente para o dia dos pai

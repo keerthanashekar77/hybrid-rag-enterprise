@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9bddf07b813124e63282b716df591c36
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problema
+
+REVIEW COMMENT:
+Comprei 3 unidades e recebi apenas 1.

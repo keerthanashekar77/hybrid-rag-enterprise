@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3c3a7ba1b89f8248dbb8e42813efad5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 cartuchos e entregaram apenas 1 deles.
+Esta unidade está disponível para ser devolvida.
+Preciso do reembolso do valor correspondente

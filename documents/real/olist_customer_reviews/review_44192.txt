@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a098e4e3159f7d2618ce9617622973b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto demorou demais pra ser entregue.. um mês!
+A embalagem não é a do produto e sim de outro modelo.
+Ou seja parecia produto de mostruário réplica
+O relógio veio configurado hora e outras funç

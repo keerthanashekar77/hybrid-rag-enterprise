@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0834ece62641e0d8cf5da3a070f4195
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ainda não conferi
+
+REVIEW COMMENT:
+deixo em branco sobre o produto correto.
+vou abrir amanhã

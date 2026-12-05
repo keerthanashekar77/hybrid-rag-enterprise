@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6fc0defa454343c0a0224f4397b84cf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima qualidade!
+
+REVIEW COMMENT:
+A capa mais parece um grande saco de lixo do que uma capa para carros! Horrível e péssima qualidade! Não recomendo!

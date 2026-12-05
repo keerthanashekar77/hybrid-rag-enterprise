@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04064f81e71399939f72222d7c701c47
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Estou no aguardo 
+
+REVIEW COMMENT:
+Estou no agurdo do meu produto

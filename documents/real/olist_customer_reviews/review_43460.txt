@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d441cd7f8afccef29e5a0c8e3021d0de
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Papel de parede show
+
+REVIEW COMMENT:
+O papel de parede é exatamente como na foto. Vem com os utensilios para realizar a aplicação, ainda não apliquei, mas gostei muito do produto

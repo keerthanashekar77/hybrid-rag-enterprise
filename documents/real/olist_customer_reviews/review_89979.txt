@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71394edb269e67b8431cc1c355cc53df
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo"!!!!!
+
+REVIEW COMMENT:
+Não recebi o produto conforme o combinado!
+Comprei dois kit e veio somente um!

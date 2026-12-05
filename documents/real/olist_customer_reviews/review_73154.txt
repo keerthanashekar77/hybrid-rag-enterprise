@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa07fc0f496d65986abc9044683b8800
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou tentando ligar, mas não consigo. Meu produto chegou antes do prazo informado, porém veio com rachadura, quero trocar.

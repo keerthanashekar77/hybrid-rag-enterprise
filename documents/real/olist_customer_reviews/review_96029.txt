@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d673513c79ca55525c1a535452b4b6e4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Estou aguardando 
+
+REVIEW COMMENT:
+Quero saber o que vão fazer, se vão devolver o dinheiro ou reenviar o produto e não tive uma resposta

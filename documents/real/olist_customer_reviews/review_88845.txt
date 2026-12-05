@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68f82154935d1b6e794d1bc0225c5f0a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom e entrega rápida.
+Preço não agradou; comprei por necessidade e falta de tempo para pesquisar outro fornecedor.

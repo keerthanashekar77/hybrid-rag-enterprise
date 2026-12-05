@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 102ea4043e0c7b678470f26f0a726e57
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade mas que não serviu em minha cama. Já fiz a reforma (pensei que fosse uma saia e não um tecido interiço) e ficou bonito. Prazo para entrega muito demorado (30 dias)

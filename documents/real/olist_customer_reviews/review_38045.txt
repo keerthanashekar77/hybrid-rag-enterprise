@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94824ef603c1020f90aeabafd81bd704
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi rápida. 
+Porém achei a qualidade inferior ao anunciado. E portanto o preço achei caro por conta da qualidade.

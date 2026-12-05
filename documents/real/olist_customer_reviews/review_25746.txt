@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb37932de0ff192d4c2a5054de38bca1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótima entrega antes do prazo ,mas a garantia estendida não veio
+E os meus dados estão incorretos

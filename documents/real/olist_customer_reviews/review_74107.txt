@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f75d10ef288341085a1387de1052dfb7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei quatro cadeiras, estou pagando e recebi só uma cadeira.
+Aguardo o envio urgente da outras três cadeiras, ou vou cancelar o pagamento.
+Detalhe: foi enviada nota de quatro cadeiras.
+Aguardo.

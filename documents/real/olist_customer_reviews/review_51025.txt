@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eeb88a7ba20489b8f9ccb934f50d13d2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eficiencia
+
+REVIEW COMMENT:
+O material é de qualidade.

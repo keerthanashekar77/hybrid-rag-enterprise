@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 448f2134b405628295b62b343cac4d01
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo, com restrições
+
+REVIEW COMMENT:
+Para uso caseiro, pois o material aparenta ser frágil e não acho que suporte em festas grandes.

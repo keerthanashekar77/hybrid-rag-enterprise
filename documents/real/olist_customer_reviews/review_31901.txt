@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf5d7dcf1c4473152f3cf16bb9e6584f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Satisfeita!
+
+REVIEW COMMENT:
+Recomendo este parceiro. Entregue bem embalado e antes do prazo previsto. Só estranhei não vir com um "panfleto ou manual" ilustrativo com especificações/descrições do produto.

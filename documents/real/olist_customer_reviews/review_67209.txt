@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adac885fef6aa7cf2ae87956f4eb74c6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+demorou muito para ser entregue, quase 30 dias, a logistica melhorar

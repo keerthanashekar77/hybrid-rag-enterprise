@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a267276cd5ace781320f1239bb2f413
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz um pedido com dois itens: um álbum + um conjunto de folhas ( para cartas pokémon) avulsa. Só recebi o álbum.

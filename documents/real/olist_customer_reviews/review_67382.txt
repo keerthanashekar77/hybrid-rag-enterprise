@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63a19e889b69e5ef9ee2b2e646509051
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio com defeito , estou tentando efetuar a troca e o sistema diz problemas com conexão , tente mais tarde ! Tento mandar email e tbm não vai ...

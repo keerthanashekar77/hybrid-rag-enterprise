@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00b1861aeb89afa498404c684148a619
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+falta de mercadoria
+
+REVIEW COMMENT:
+Esclareço que a entrega veio incompleta faltando 01 capa de chuva. solicito providências.

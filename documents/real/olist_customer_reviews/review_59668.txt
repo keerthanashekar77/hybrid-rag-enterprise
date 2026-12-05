@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e8b358ee10c7f0194a7a017f1334dfa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+demorou mais de 1 mês para efetivar a troca de cuba quebrada e envio de peça faltante

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e35b67f3b9778766f35d9d6e11af1761
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou no prazo e em perfeitas condições.
+Mas achei o produto com uma qualidade inferior do que esperava.
+Produto vem com nota fiscal e manual, é original, mas é fraco.

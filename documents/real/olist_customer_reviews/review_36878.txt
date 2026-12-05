@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2d65cbc20a4d7cbdbda0bc41b1e228c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Pedido Incompleto
+
+REVIEW COMMENT:
+Meu produto foi entregue parcialmente, falta 01 produto e consta no status que foi entregue.

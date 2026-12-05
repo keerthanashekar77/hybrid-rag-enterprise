@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 55f305618744bee9d9287fa844807280
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelete
+
+REVIEW COMMENT:
+Compra feita com sucesso!
+Estou satisfeita, recebi o produto muito antes do previsto e foi exatamente o que estava no anúncio. Parabéns!
+Até a próxima compra.

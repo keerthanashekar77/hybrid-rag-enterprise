@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 820f4524bac68867cfa6f10ccff3c452
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto de péssima qualid
+
+REVIEW COMMENT:
+Já solicitei a troca do produto, por defeito, informação diferente do que veio, avaria...

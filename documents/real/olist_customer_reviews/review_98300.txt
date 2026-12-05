@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae2268b7be14ac244c81a598e338a356
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um dos produtos chegou com atraso, mas fora isso sempre que peço chega tudo direitinho.

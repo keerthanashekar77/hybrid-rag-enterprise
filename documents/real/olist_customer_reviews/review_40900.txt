@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9bc6265a0fd5fd74e4c1db0ee72d753
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Após esperar mais 15 dias, enfim chega encomenda, comprei um produto com a quantidade de 1.000 ml,
+Recebi um com 300 ml.

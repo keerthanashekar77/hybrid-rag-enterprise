@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc96d9386fbde750e2b3f97c57b9e270
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O aparelho é bom, de fácil manuseio. Ele só é chato para configurar. Ainda não regulei ele todo, mas o manual é de fácil compreensão. O interessante é que esse fornecedor testa antes de enviar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 912a714073cf7bcaa2673fce2ec99d6f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foram compradas 2 cadeiras, porém entregue somente uma. O vendedor ficou de verificar e não retornou.

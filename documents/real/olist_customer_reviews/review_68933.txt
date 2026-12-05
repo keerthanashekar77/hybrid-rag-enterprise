@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 717255f43d5c9b702e9bc8c7d03a82ad
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo parcialmente
+
+REVIEW COMMENT:
+Eu sofro de uma dor muscular no ombro esquerdo e no pescoço também lado esquerdo já fiz vários testes com o referido produto seguindo o que manda o manual porém até o momento ainda não obtive sucesso

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8831de8421ce05d880cb13b8610f9c3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ótimo produto péssima ent
+
+REVIEW COMMENT:
+O produto é excelente, cumpriu minhas expectativas , porém a entrega paguei caro no frete e tive que buscar nos Correios uma falta de respeito, quero meu valor do frete de volta , estou aguardando !

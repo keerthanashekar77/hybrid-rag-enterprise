@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4a4641b9e4409b16a31dd61760e89cc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A única queixa é que não tive atualizações do status do produto. Gostaria de saber melhor as fases até ele ser entregue pra eu poder estar esperando. Fora isso, tudo certo!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5c779fe97ca0728706f50c0de89a2d6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega 
+
+REVIEW COMMENT:
+Realizada com sucesso, achei os botões duros mas tudo bem.

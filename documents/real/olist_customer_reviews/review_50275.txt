@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6f4552718815a4804aec218dce78af3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+muito bom
+
+REVIEW COMMENT:
+paguei o boleto duas vezes queria saber se recebo meu dinheiro de volta?

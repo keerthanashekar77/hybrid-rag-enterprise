@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95fb0a173e3c0b9389ab50a9eb673b58
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pendentes
+
+REVIEW COMMENT:
+Entrega rápida, produto bonito

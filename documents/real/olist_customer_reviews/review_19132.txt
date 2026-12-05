@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f2d05c96527e5387958a97d0ffe6fff
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo!
+
+REVIEW COMMENT:
+lindos

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 934e266bc66e8ed5bba8266dfde60175
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto pirata!
+
+REVIEW COMMENT:
+Quando instalei o cartucho de tinta, a minha impressora indicou que o mesmo estava vazio, e apresentou a mensagem de erro "!" em cima do marcador de nível da tinta. Já solicitei a troca.

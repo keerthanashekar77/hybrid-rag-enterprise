@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6f30b59ca40f5851d931d146ef6868d0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto
+
+REVIEW COMMENT:
+Faltou a grama

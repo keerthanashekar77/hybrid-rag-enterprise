@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c70f2b99096bd1c7b05eede8e860fc8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sensacionalmente Recomend
+
+REVIEW COMMENT:
+O produto é realmente sensacional. Aprovada a compra! Minha filha amou!!!

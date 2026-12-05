@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ca4ab73a0c2d4de618eb92c404e1f092
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue antes do prazo estipulado, embora tenha apresentado problemas em um dos controles remoto. toda a fiação interna estava danificada sem condição de uso. Foi necessário reparo técnico.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d02a5a29d82eed1f82be00c04745ea7c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Foto mais real
+
+REVIEW COMMENT:
+Estava quase tudo perfeito, exceto que na foto parece ser uma coisa e o produto físico é diferente!

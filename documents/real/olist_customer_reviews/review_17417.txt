@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 587e32dd528769d669d539531d32aeb5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não compre
+
+REVIEW COMMENT:
+Vc paga um frete caro e não entregam na sua casa.

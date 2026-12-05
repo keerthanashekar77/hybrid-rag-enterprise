@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c62746805b3e3593801b7880cd85c8f5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+frete
+
+REVIEW COMMENT:
+E quero o meu dinheiro do frete de volta, você paga o frete e tem que buscar no correio perdendo tempo e dinheiro se não vai entregar por que cobra frete eu vou ao procon.

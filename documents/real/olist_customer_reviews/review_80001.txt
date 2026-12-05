@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a34ee4377977a9fb56e0f98a503f0dda
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue bem antes do prazo, com a embalagem correta e ainda veio um brinde ! Gostei muito.

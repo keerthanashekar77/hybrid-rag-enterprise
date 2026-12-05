@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3dbc128d5a3af3b8a2560a67f42ff442
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto diferente da imag
+
+REVIEW COMMENT:
+Na imagem é Cola Premium Black de 10ml e foi entregue Cola Elite Glue Black de 05ml. Compro muito no site das lannister e essa foi a 1a vez que me senti lesada, enganada.

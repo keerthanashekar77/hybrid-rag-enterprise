@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 22c7d5e040008a3a92511cde8f592f06
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Recebi o produto no prazo, gostei muito de compra no site da lannister, só que desta vez o produto veio com defeito e também não gostei do material por isso pedi pra devolver a compra.

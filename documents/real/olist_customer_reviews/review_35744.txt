@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e0fa429a12bc8105554270a3a52ce97
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Squeeze Cantil Inox 750ml
+
+REVIEW COMMENT:
+Squeeze sensacional! Mantém a temperatura por muito tempo. Além de bonito, tem um acabamento impecável! Recomendo.

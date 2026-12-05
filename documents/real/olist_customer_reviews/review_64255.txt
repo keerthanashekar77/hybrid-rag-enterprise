@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8651a94589a7baddf5213b1703c98ad6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atrasado e com defeito
+
+REVIEW COMMENT:
+Produto chegou atrasado, mal embalado e faltando um Ilhós.

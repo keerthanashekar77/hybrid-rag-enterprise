@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c05e92bb9bfed43c6e5b6d3723fbcc2f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto não chegou
+
+REVIEW COMMENT:
+Olá,
+O produto retornou para o CD, vou receber um reembolso?

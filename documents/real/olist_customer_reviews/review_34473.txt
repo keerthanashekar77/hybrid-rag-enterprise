@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91260d5d88d51354a02afecbec80995a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo essa loja, sim; mas sabendo que efetuei uma compra de uma fonte para notbook, solicitando 19v e recebi 18,5v. Reclamei e sequer obtive respostas! Agora, já não me interessa mais esse assunto

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2e6ee1ed2d7f2f36b05d234983bd7a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhoso!
+
+REVIEW COMMENT:
+Tô completamente apaixonada, loja super responsável e confiável!

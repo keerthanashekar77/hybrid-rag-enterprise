@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5cafde3fdf1a583c0a5d7fdc7b526ad1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom acabamento
+
+REVIEW COMMENT:
+Não instalei ainda

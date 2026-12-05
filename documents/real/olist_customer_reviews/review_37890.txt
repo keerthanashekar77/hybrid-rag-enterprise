@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 952b0fbb4e6916733377e53f96398051
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega antes do prazo !
+
+REVIEW COMMENT:
+ produtos com embalagem intecta

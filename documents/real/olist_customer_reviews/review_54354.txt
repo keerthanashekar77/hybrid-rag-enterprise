@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a971cf0a515e6051941bd05ff3efc0d7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Zenildo
+
+REVIEW COMMENT:
+Eu recomendo aos meus amigos porque fui bem atendido na compra e na entrega tudo 0k

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6042aab766ef2c352f7b2aae4e1f9290
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo. Mas solicitei o reeembolso e vou fazer a devolução pois o produto nao confere com o mostrado no site, não tem o nome do mickey dentro e a xícara esta mal pintada.

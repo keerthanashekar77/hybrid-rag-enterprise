@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6ace9f71dee0013cc1f49942b5279b0c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só tem que comprar um pequeno adaptador, pois senão ela fica um pouco inclinada para baixo.

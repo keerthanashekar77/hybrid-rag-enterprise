@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2bda88ec797456b974f810a84814028
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto entregue 
+
+REVIEW COMMENT:
+Muito lindo, nem imaginava que fosse mais lindo que no site de compras. Estou satisfeita.

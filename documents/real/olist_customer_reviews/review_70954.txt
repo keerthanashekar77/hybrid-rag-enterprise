@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9ac97245b38bb678929cfbe68a37a5a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+sem problemas
+
+REVIEW COMMENT:
+produto conforme anunciado.

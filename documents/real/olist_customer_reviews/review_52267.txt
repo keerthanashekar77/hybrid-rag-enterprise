@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 912a3bbff3a8f1111bad251a57063042
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Desidratador
+
+REVIEW COMMENT:
+Testei e gostei. A escolha dos alimentos, a espessura do corte e o tempo no aparelho influenciam no resultado. Kiwi, mamão, banana, maçã,, morango e uva apresentaram bons resultados. Goiaba não ficou

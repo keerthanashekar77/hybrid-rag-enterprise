@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 651f02528e2e297f3d28dca2f4c09a51
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Poderia ser melhor
+
+REVIEW COMMENT:
+Quanto ao produto, nada a reclamar, mas a targaryen que entrega demorou bastante em seu procedimento de separação e entrega do produto, comprei outro produto junto de outra empresa e chegou bem antes!

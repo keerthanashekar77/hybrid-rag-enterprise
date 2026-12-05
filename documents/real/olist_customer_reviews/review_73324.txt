@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17b46a3118a454c177670b24a615932e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega rápida, ótimo produto, porém frete caro tendo em vista que no Mercado livre o frete do mesmo produto é grátis.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12d25d7a8e7c08f437b1d6129cce93ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ameiiii! Aparelho maravilhoso, fácil manuseio, ótimo designer, imagem muito nítida. Obrigada ;)

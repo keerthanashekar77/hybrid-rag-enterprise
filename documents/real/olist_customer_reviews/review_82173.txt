@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4a4bf6614444d2e3a7c20a87106ddc97
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Para melhorar tinha que trocar a forma de entrega, pois o correio prendeu minha mercadoria pra mais de 5 dias em duas de sua agencia.

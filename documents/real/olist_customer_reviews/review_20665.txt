@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 04a2349771026865337d7e70a2ae0af4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto aparentemente funcionando. Deixando somente a desejar um temporizador, regulador de temperatura e manual de uso.

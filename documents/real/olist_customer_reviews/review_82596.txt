@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b795d09b919a4a470aa20cf886186273
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ainda ñ tenho opinião sobre o produto, mas o serviço de venda / entrega foi excelente! 
+Apenas podia ter opção de correio mais acessível, custou 1/3 do valor do produto. 
+Obrigada!

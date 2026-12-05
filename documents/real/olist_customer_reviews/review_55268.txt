@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9877e15acab7084c36ddb2cdc47cbc5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+acho uma safadeza o jeito que vcs trabalham.
+comprei a mercadoria e ate agora não recebi

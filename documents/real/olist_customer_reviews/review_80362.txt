@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a31fbd130ab869e3edde0fa6549993de
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto muito bom, com acabamento perfeito e muito confortável. Vendedor muito bom, com entrega feita no prazo e com o produto conforme pedido.

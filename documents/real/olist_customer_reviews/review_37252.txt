@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6260b8b7e35f7b2163df6a9eb133a072
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dos aquecedores. Não sei porque a compra foi dividida em duas entregas.
+Pois foi feito em um só pagamento
+Até agora só um foi entregue.
+Portanto confirmo a entrega 01

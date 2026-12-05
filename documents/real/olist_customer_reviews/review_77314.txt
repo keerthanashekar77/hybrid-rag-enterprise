@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8dca7901c45e1525ad654814a7db9eea
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+relógio bom e bonito, porém a pulseira as vezes tem dificuldade de fechar direito.

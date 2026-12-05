@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 834b943d0967a4138b4d2b3874c6037f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O tecido da capa esquenta muito. Valeu a compra do travesseiro, mas a capa poderia ser de algodão ou tecido mais confortável no contato com a pele.

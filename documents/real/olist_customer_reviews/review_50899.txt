@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 24fe7dc3b99f55e3d45f8d3d4c394811
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não posso culpar a loja, porém é deprimente não receber até o momento a encomenda por culpa dos CORREIOS.

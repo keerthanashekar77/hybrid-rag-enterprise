@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0830f0655920234ddca71663beb629cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Péssimo o prazo de entrega,compro porque preciso,meu trabalho depende de agilidade e não ficar esperando a vida toda.

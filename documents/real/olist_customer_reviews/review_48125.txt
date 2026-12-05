@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 171d4e3d9d9ef65b03328734b287170b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cor do produto no site é mais claro que o produto físico! Parece ter diferença no tipo de tecido!!

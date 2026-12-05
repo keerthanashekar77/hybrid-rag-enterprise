@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e2771718083a9e281c9414a5b055fcf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Luminaria sobrepor led 18
+
+REVIEW COMMENT:
+Ótimo produto

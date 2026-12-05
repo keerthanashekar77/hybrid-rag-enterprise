@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41b39e8a2374f3afc0e36d2bbc2de799
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei, pois não chegou devido alguns problemas. 
+Quero meu dinheiro de volta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c344961ac6be05910dfb619e443ca671
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou em tempo hábil o pedido, gostei da eficiência na entrega, veio dentro do prazo de entrega.

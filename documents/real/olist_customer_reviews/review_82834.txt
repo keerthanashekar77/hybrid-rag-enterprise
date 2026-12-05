@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6ad9ae898bc6bc0f0ac50109d8e45cc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto de ótima qualidad
+
+REVIEW COMMENT:
+Excelente, vale a pena investir, o produto é de alta qualidade e a entrega super rápida. Eu recomendo.

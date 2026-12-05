@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fae8533726bd31cbcb92d9bdcaf5e92f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+cartucho veio queimado e não conseguem resolver meu problema

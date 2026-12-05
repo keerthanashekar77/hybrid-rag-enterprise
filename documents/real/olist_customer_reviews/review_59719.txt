@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 883915e4c377d6f9192fad3ae5d4374c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só que nao cabe sacola de supermercado conforme falado na descrição. Em geral um excelente produto.

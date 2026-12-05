@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf8a4a06e137d7ac5db32cb925d6aaa6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parcialmente entregue
+
+REVIEW COMMENT:
+O produto é de ótima qualidade e de ótimo custo benefício, porém comprei duas unidades e recebi só uma.

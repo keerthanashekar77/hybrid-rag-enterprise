@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b865e2a136f1f12fb4fcc46a1188d1c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cheiro horrível 
+
+REVIEW COMMENT:
+O produto é bom, mas tem um cheiro insuportável de cola de sapateiro

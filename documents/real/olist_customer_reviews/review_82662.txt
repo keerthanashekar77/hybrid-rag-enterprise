@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dbea19894046e3141b3de68811a7c958
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Incompleto
+
+REVIEW COMMENT:
+Infelizmente, a embalagem do produto chegou violada. Estou aguardando reembolso ou envio do restante do produto adquirido.

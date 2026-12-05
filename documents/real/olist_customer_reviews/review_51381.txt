@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f8bcc599bf25aa16aa67fd4ebf895dc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+comprei dois potes e só entregaram um. Até agora não resolveram meu problema.

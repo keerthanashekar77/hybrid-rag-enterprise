@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ccceb1115420e37ee333461047ee22b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os panos são lindos e o tecido de qualidade.
+A entrega foi no prazo.
+Recomendo! Nota dez!

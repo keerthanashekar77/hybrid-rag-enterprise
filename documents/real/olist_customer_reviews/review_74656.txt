@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6db84e80e54c938d5112dbdd6494b7f4
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recebi o produto
+
+REVIEW COMMENT:
+Não recebi o produto, e tento entrar em contato e não consigo sair do atendimento automático

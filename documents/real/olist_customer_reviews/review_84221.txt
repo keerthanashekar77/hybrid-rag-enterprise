@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b02f2888891cd431e71f2f0a9a85e7b8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom e pratico.
+
+REVIEW COMMENT:
+ Otimo produto pro dia a dia.

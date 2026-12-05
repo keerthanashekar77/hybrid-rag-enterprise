@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 156254aa58b87bb7bad0f9e82f9bd5f9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Olá, o produto veio com o conctor faltando. Por favor, podem me enviar? 
+
+Aguardo.

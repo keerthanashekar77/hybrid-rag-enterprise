@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb91c3b36fbe9aa9873d12ffb7371942
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei 2 caixas de lente de contato. Uma de -0.75 e outra de -1.25. Apenas recebe a de -0.75. E na nota fiscal estava discriminado os dois produtos. Mandei email e até o momento não responderam

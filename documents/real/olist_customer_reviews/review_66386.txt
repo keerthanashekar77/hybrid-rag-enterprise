@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f25f425c1627a369f769d91d56c3da67
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Recomendo
+
+REVIEW COMMENT:
+O produto veio na caixa original, sem qualquer proteção, o correio durante a entrega rasgou toda a caixa, e ao testar, constatei que somente um dos fones funcionava. Pedi a troca.

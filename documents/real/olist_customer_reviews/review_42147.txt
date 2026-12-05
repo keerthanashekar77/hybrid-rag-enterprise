@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a653bb2e2418fd13d746e3639879aa83
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota fiscal
+
+REVIEW COMMENT:
+Boa noite
+O único problema foi que a nota fiscal não mostra o pagamento do frete, que deveria.
+Grato.
+Gilson

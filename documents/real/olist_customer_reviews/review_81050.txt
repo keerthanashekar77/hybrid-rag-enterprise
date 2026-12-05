@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9b690be37895a83c71501e629e0c2ec
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto pequeno
+
+REVIEW COMMENT:
+Gostei da loja, da qualidade do produto, da entrega, porém apesar de constar na descrição o tamanho do notebook, o meu não coube. A pasta ficou pequena e não fechou.

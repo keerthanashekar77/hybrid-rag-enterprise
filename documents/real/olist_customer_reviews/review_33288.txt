@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f9023a84ef9e64c87bc7c1970da5680
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi as mercados conforme exposto no site e chegou bem antes do prazo estipulado. Recomendo!

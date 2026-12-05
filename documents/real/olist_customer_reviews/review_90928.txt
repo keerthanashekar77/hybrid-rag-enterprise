@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3290f39297b8a329b033a77a8ed856b2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo
+
+REVIEW COMMENT:
+O porta chaves é lindo e bem acabado. Super recomendo.

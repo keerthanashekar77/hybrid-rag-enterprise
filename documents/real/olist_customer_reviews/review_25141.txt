@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43ffc9065f8cc9f90df31987043188d1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Suporte para instrumentos
+
+REVIEW COMMENT:

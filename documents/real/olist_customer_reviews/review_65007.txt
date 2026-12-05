@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51f5cd4115244a4860823a80bea0307e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O cartão de memória não funciona. No celular ele aparece como corrompido e no computador ele nem é reconhecido.

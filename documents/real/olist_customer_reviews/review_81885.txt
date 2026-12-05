@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dcb36b511fcac050b97cd5c05de84dc3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota dez
+
+REVIEW COMMENT:
+Obrigado pela atenção. Lojas lannister perfeito em tudo.

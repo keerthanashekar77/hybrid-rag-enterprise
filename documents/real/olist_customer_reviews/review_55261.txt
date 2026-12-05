@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d23bc376aeb971eadf9129860f03c047
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita com a rapidez.
+
+REVIEW COMMENT:
+É a segunda vez que compro e não tenho nada a reclamar, entrega realizada antes do prazo previsto e corretamente. Parabéns!!

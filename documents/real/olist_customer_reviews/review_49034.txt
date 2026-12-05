@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09b9364d966593e51c1edead847fd220
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima!
+
+REVIEW COMMENT:
+Comprei dois relógios, um Relógio Feminino Bracelete Dourado Strass que chegou com defeito e outro Relógio Feminino Bracelete Flor Com Pérolas que ñ chegou, mas consta como entregue.

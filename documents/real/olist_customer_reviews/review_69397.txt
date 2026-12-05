@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32fb9842a1e575a59a048b0f5b471d94
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é bom! Tem uma qualidade media, mais pra alta, recomendo pra iniciar e também pra decorativo e perfeito, vem com o suporte pra colocar na parede.

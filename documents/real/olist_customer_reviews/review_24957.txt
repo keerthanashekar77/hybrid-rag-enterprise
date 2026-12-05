@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23233c7048bb0dcf2c4f0554a258fd82
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Parceiro de primeira
+
+REVIEW COMMENT:
+Muito rápido na entrega. Produto bem embalado e de acordo com o anúncio.

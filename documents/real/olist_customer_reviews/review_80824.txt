@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3058f418c175f89b5dc680bcb5634ab1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfação
+
+REVIEW COMMENT:
+Negativo

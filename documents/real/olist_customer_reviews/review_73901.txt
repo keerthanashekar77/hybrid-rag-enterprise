@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 219e223faa8b8622006bc6242a1bf011
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou dentro do prazo. Qualidade compatível com os valores pagos. Poderiam melhorar a embalagem de envio, mas faria novas compras tranquilamente.

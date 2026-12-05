@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5965bbd72c3ca0d9634419437ca53897
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Anunciaram o produto no site, depois de comprado e pagamento aprovado, cancelaram porque não tinha em estoque!!!!

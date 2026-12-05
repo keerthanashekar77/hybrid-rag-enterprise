@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 615d69cac226ded6b44842350797744e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo, mas tenho um produto que está me dando uma dor de cabeça do caramba para chegar. 
+Espero algum retorno.

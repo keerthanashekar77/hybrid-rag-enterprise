@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5990719adf4d9d93dd602a9e14879bc3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em nenhum momento o anúncio/vendedor, fala que o produto não é o verdadeiro.
+É genérico, uma imitação barata sem efeito.

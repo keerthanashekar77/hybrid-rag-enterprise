@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4587cee7619ccea5e9958dd64fe2db8e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom produto, frete caro
+
+REVIEW COMMENT:
+não acho o frete dessa loja online barato , dependendo do que for não compensa comprar online porque o frete é absurdo , é mais caro que o valor do produto . não recomendo loja pelo preço dos fretes .

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a07137b5e914d5a3b1270f7e3687e4da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+perfeito
+
+REVIEW COMMENT:
+podem comprar muito bom facil de limpar

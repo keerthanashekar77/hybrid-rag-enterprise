@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6ac44bbece0129b596dfc21aede3c20
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi ainda. 
+
+REVIEW COMMENT:
+Entrei em contato com o vendedor no dia 16 pela última vez e disseram que era problema com o correio. Até hoje nada.

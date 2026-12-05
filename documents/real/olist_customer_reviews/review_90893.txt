@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91894a6bee2407fdec8f29441d75541e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto errado e demorou muito para entregar, nem acho que vale a pena pedir o correto por causa da demora.

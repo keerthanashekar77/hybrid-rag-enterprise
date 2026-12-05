@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c05959bbcc139450377c258a39f80602
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faz mais de 30 dias que realizei uma compra e não recebi o produto.
+O status do site só informa que se tem problema na entrega, quando tento ligar na central também não tenho sucesso.

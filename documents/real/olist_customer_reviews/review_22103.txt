@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ffd4172b5df0c16bbd973c196b09bcd9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já faz 1 mês que fiz a compra e ainda não chegou, não consigo nem rastrear. 
+Espero que resolvam meu problema.

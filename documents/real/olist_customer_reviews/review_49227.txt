@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0493b5f35d3ee7b1f7e2d98ad782820b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Comprou levou !!!
+
+REVIEW COMMENT:
+Sou cliente satisfeito, nunca tive problemas com essa loja; lannister parabéns a toda a equipe...

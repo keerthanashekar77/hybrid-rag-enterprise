@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4dcf81f76e3af4f8740d2b3c159a453d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei pequeno o relógio 
+É melhor postar foto no pulso para melhor ideia do produto

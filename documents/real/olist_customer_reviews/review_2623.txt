@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da0686c22c00de36d95422798bdd9cde
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto está até hoje na unidade do correio em Cajamar e não chegou em minha casa. Estraviou?

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64e1395d7ea3914c0f8a6706849e73ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando peças
+
+REVIEW COMMENT:
+Meu produto foi entregue porém está faltando peças, comprei dois jogos de 30 cabides cada e só recebi 28 cabides. Por favor, providenciar entrega do restante.
+Aguardo providências.

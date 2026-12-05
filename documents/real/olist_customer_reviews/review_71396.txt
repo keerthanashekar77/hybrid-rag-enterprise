@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3870b955884ebd4ac62ddb02b2ff255
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+demora muito para entrega do produto. 
+Ja comprei outras coisas no site e tudo ja veio mais a comprar dessa vez mais de mes.

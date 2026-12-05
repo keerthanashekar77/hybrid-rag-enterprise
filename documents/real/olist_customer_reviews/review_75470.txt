@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 735cd7df0237de24454fd5b5b4195515
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+comprei um perfume e fui bem atendido ,
+recebi no prazo e meu perfume eh otimo 
+recomendo a todos

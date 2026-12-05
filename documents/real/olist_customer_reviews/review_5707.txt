@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5388e2708f398a221ce222e9ba8ef02f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Gostei.
+
+REVIEW COMMENT:
+O produto veio desbotado, um aspecto de produto velho e pouca qualidade, no site parece ser lindo. Caso tivesse visto o produto antes com certeza não compraria.
+Não recomendo.

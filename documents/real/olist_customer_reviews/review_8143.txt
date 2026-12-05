@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb31fdfb332cea92e0b75fbe92b0a1cd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não é o quê eu imaginava Quero devolvê-lo pequeno demais não consigo enxergar nada

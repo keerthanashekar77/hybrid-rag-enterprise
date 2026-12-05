@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b6230647ed16f4b3e70282dc4b5b87f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Mercadoria ok
+
+REVIEW COMMENT:
+A cadeira veio ok e no prazo. Dei apenas duas estrelas pois os demais produtos pedidos chegaram com uma semana de atraso na entrega!

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0cb4eb4f8b433eb1d73091276e12ebd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Parabéns , ,estou satisfeita com a loja e com o produto ,
+Eu sou cliente do baratheon a muitos anos e não tenho que reclamar , sempre foi muito bem atendida ,
+Parabéns a targaryen e Parabéns baratheon.

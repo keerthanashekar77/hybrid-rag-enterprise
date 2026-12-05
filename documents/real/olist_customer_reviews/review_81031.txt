@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3fc2e32bfc88b2bf0e9d7437503d82dd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Maravilhoso! Faz um pouquinho de barulho mas faz bastante fumaça!

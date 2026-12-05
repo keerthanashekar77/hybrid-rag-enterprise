@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8deb64b979ba1e9e5325ca8427efec4f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Otimo produto
+
+REVIEW COMMENT:
+Otimo produto chegou até antes do prazo venho perfeitamente pode confiar loja de confiança

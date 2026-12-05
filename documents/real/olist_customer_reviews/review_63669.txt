@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23c312ca9f0242a48a95e5643bee2645
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido 
+
+REVIEW COMMENT:
+Recebi parte do pedido. Somente o whey. A creatina não veio. Mandei email perguntando sobre o ocorrido e ano tive resposta!

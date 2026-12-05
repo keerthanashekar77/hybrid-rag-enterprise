@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 905fc82a3f92ee92e5084172bf337840
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Pelo preço o produto está ótimo. Material não é de ótima qualidade, mas é bem bonito até.

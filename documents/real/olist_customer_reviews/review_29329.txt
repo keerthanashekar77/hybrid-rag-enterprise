@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7659a1c749ab19031d8e957692aa114d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quero devolver meu produt
+
+REVIEW COMMENT:
+Veio faltando não era o que eu queria quero devolver

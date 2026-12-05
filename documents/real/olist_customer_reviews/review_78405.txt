@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df90edc2d012375fadf5be70b1b6ddc9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue embalado, tudo certo. Chegou antes do prazo. Boa qualidade .Deu perfeito na minha King. Gostei demais.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecc1f5f885620b17543f01bf228ccd0a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Carregador não funciona 
+
+REVIEW COMMENT:
+Desapontada com o serviço de compra pela internet das lannister. o carregador não pega em nenhum celular

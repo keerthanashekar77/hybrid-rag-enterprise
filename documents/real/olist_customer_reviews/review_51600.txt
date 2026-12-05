@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9bec732ab454a0aa8d04a38af127a23
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Incrível que pela primeira vez que demora pra entrega de uma compra minha, porém acredito que tem uma razão, eu ainda não recebi esta compra.

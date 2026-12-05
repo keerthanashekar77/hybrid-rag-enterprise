@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d9cc2a706027666e20ffb8e008de464
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+embalagem em excesso 
+
+REVIEW COMMENT:
+tudo certo com o produto. Mas a loja exagerou na embalagem. Muito plástico e papelão. Cade a preocupação com a sustentabilidade?

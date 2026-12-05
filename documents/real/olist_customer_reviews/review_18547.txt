@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1d03262cf81d5151e15a73bbde8e22e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Além de não ter sido frente grátis, teve um prazo muito longo de entreg, quase um mês

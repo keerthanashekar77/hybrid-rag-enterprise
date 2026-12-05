@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6b2afa6b02c9f066002cfdab6d53080
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é ótimo e foi postado na data. O atraso na entrega foi culpa dos correios, que não vieram entregar, alegando que não tinha ninguém. Depois entregaram o aviso no último dia. Quase não recebi

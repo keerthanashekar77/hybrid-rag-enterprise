@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cc9c93cc397ccf52de57fda56c36c03
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois jogos de toalhas e recebi apenas um, porém na nota fiscal consta os dois. Como vou receber o outro jogo? comprei um vermelho e um tabaco, recebi apenas o vermelho.

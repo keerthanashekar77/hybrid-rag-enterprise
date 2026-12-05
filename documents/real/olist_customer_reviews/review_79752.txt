@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4c40026e751f9603f58fa3b332c937b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Comprei uma capa para um Note de 14" e recebi uma capa de um Notebook maior. Como faço para receber o produto que comprei?

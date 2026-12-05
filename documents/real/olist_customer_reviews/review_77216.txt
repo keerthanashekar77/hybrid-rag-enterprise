@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 27cccab59c02b5c742ec003898dfabec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima e desonesta
+
+REVIEW COMMENT:
+Me entregaram um produto diferente do que eu queria, com cor e tamanho diferente. Estou muito insatisfeita e não comprarei mais !!!!!!!!!!!!!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58028d410e59d118cb0db94a3b2ac293
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+luminária faltando
+
+REVIEW COMMENT:
+eu comprei 2luminarias, so que vocês só me mandaram 1 luminária, mandei um email pra vocês falando do meu problema, so que até agora ninguém me enviou nenhum email me dando explicação!

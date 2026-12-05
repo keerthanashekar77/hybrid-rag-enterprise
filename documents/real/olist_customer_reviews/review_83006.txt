@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b6f330815f08dad6be6165da6699e3b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo. O produto é excelente e recomendo a todos, muito prático a atende bem as minhas necessidades para uso doméstico.

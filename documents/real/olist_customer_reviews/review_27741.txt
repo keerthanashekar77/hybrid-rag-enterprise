@@ -1,0 +1,15 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e6a006d997a8902ad7c42ec5719963b7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prezado senhor,
+
+não recebi o produto no qual já paguei.
+Favor retornar URGENTE!!!!
+
+Elói.

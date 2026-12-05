@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3468d6a2c7586711e9952242898aad4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+falta de produto e quebra
+
+REVIEW COMMENT:
+Faltou 1 produto e os que recebi 1 veio quebrado

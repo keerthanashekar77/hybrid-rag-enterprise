@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 71ae442d46d1764c665ba4c9e3073864
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ruim
+
+REVIEW COMMENT:
+pedido efetuado e pago em 06/08/2018, e ainda não entregue

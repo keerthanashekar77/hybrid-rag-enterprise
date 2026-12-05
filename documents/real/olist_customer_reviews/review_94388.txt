@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3ee95a310b51d1715ed8c16b7cd3ffe
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só quê o ponteiro do segundo não para. Não sei porque geralmente ele para

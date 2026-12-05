@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e213fe5e5d434ebe5a527624543c0ee0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Zero
+
+REVIEW COMMENT:
+O produto chegou com defeito é o site da lannister é péssimo pra trocas, suporte péssimo !!!!

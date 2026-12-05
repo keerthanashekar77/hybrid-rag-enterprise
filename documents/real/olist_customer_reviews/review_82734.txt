@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa7de3e55c7d7ca3a98315decdc0d244
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo o produto e a loja, mas o relógio veio solto, o que me fez ter certeza de que não é original. Apesar disso, é perfeito e lindo.

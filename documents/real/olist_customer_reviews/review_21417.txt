@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14ca875b00d9cb1dccb7149f17a31fdc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+muito possitivo
+
+REVIEW COMMENT:
+sinto me muito seguro comprar na lannister seus parceiros cumpre com o anuncio parabéns ao funcionarios.

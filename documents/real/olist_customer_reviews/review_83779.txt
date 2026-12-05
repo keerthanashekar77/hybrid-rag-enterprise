@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29cd5bdaa8ca1890a2688d40839043c1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom o cumprimento do prazo. Só deveriam avisar que o produto viria em dois envelopes e datas diferentes. Mais ao entrar em contato por email fui logo informado.

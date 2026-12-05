@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7a9713d1c8b02fbefa580bd0edc2756
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Melhor loja para se comprar. Produtos em perfeitas condições e chega antes do prazo.

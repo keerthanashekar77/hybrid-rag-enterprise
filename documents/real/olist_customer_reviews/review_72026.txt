@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b4ba3cd652dda7ec4b796a7982f326e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um dos pes da pelúcia veio com uma mancha escura de sujeira. No mais o produto está em boas condições.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0814daa4d12a646aeb73c429d5852f4d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+cortina de blackout normal.

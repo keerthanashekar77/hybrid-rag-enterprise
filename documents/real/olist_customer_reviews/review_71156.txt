@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a640fed02512517d0d460c194a02f23c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falsificado
+
+REVIEW COMMENT:
+Cartao que veio não foi o da foto, não era classe 10, além disso é falso, no teste que fiz em um aplicativo, não aparece marca e a capacidade do cartão é diferente,não funcionou nem no cel nem no comp

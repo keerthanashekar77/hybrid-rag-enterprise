@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdc9432bcb0ae280a4c907798cc1234e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente, entregue antes do prazo, a bateria veio descarregada, mas nada que depreciasse a compra.

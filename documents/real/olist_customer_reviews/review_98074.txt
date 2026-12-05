@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 427bdcc4eb03caf53fde12f57a84d443
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Recebi somente um cartucho de 3 que pedi, agora necessito saber sobre o frete?

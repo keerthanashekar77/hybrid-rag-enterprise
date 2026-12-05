@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d57370d053b938c6dda99e5b72ad270
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto demorou muito para chegar.... além disso as imagens na internet não deixam claro como é o produto real.....fora o frete que é muito caro.

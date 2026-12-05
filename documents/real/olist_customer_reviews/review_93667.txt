@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc4b1551a6fb2346fc87b5879402dbf2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não comprem
+
+REVIEW COMMENT:
+produto e baixa qualidade pelo preço. Não gostei.

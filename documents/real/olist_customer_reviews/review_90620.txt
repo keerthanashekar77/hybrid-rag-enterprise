@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d19792edee7b2cc1d094d869461abf3a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ganesha 
+
+REVIEW COMMENT:
+Atendimento muito rápido, super simpática. Na verdade eles estavam em falta do Ganesha mas a peça da Lakshmi que peguei no lugar é muito linda e ainda ganhei outra peça de brinde. Recomendo.

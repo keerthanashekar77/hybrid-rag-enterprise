@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cadb75b4ce8646d41b77eff5faa5d300
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+nota mil...
+
+REVIEW COMMENT:
+Muito bom....

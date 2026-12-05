@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fbef147dd3264b3b8764ea9ecdc462f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tabua giratoria
+
+REVIEW COMMENT:
+Super recomendo!!!!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67cb060da41114f8464b736e9e49058e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei uma escova de cabelo elétrica e me mandaram um aparelho de massagem, produto totalmente diferente do que eu pedi!

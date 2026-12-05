@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a2346612cba6473e86fcab758bc0964
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Avariado!
+
+REVIEW COMMENT:
+Produto veio avariado/quebrado, nao me deram bola, pois nao reclamei em 7 dias...

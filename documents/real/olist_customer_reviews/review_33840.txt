@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 67b5c82e01dc9ea4d82fbd3d51e41bae
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sistema péssimo para fazer perguntas... Nada de atualização sobre o produto que você comprou e não foi entregue na transportadora.

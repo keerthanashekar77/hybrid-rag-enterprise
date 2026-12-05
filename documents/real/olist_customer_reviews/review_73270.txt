@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bc159c29e3f54a9f2d4d2bdaa45b5df
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom.
+
+REVIEW COMMENT:
+E uma ótima plataforma de compra

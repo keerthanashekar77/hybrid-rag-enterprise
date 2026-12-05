@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41656e5eacc8e9cc1efe1609ea2eb0ba
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+chegou faltando produto
+
+REVIEW COMMENT:
+Comprei duas luminárias uma amarela e outra vermelha. Só chegou a amarela. Está faltando entregar a vermelha. O status do pedido já tá como entregue; não quero ficar no prejuízo.

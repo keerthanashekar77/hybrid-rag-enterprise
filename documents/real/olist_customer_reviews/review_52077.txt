@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b150b9b90a70a0313138f20db412321f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento
+
+REVIEW COMMENT:
+Foi solucionado o cancelamento do produto e o mesmo me foi entregue. Já tentei entrar em contato para recebimento do código de envio. Mais não obtive resposta.

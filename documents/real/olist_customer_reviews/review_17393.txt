@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b552bf4c093b6c4804fa08eaee94a786
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+A loja parceira da stark distribui um bom material e envia o produto no prazo. Entretanto, os Correios é que atrasam na entrega. Seria interessante mudar de transportadora.

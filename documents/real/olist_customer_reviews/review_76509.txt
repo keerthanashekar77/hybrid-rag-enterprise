@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c9fe4c12f56411725fc69bc8685adb5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O controle, por enquanto está na expectativa que tinha, obrigada pela entrega rápida!

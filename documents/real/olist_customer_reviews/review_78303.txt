@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16c96dd4350d02d1890b8b7fd141da9a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Terceirizada perfeita
+
+REVIEW COMMENT:
+Comparando com outras compras na plataforma stark, a loja ?targaryen? foi a mais rápida e eficiente na entrega.

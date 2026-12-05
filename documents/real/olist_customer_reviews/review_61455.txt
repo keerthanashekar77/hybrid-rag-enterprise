@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 778d6f8f92b218606a82dc5d2f5221e2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou muito chateado com a minha última compra no site,hoje já é dia 26 e ainda não recebi meu produto.

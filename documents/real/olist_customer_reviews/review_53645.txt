@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 74b1932a11b0d28d122ee5572b5ea7d1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não posso indicar a loja de ainda não recebi o produto. Estou no aguardo da entrega

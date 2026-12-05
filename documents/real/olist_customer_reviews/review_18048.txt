@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b016e83fc2a89900d779cb964fe867fd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não é o esperado!!
+
+REVIEW COMMENT:
+Produto bem diferente da foto.poderia ter sido embalado com mais proteção.pois chegou meio riscado!!sem falar na demora da loja parceira para fazer a postagem!

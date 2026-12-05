@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51c7735438088dc983751f683f652995
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue correta e rapidamente. Já foi testado e aprovado. Sugiro reforçarem a estrutura plástica, principalmente da torre da manivela, para dar maior firmeza ao movimento. Obrigada.

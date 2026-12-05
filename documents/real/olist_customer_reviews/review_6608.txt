@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dcbec508f4fc195063833b2054995d32
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+6
+
+REVIEW COMMENT:
+Eu não tenho notícias do pedido anos do se e o correio da minha cidade

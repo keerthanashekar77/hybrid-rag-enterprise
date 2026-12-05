@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fc7fe1bc9c28e87c8d77a28aefb97f4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto foi parcialmente entregue, até o momento não tive nenhuma satisfação do fornecedor.

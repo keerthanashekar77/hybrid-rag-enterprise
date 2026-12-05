@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6059478a309e15a15a6addd6587a0df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom! Excelente!
+
+REVIEW COMMENT:
+Gostei muito da compra dos quadros! A entrega foi rápida, e os quadros foram exatamente como estavam na imagem!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee92bc34f8de7fa0c865952a83834964
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto bom
+
+REVIEW COMMENT:
+O produto chegou bem embalado, sem problema algum, é leve, esquenta rápido, compraria novamente. O único problema foi a entrega, demorou cerca de uns 20 dias.

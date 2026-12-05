@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c04bd0a98a1ddaf5a3899c6065bd8e9b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja recomendável 
+
+REVIEW COMMENT:
+O produto veio bem diferente da foto no quesito cor, bem apagadinha.

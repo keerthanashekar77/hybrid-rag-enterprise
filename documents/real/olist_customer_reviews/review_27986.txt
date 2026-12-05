@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3a9533be7d4d89807905327d3d9a90f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+crítica
+
+REVIEW COMMENT:
+as toalhas são ásperas e fininhas. Bela propaganda enganosa

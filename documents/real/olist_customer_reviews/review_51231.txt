@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c16e485cad605e6180b08e988e5b5bbb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Pontos negativos 
+
+REVIEW COMMENT:
+Gostei do design do relógio porém veio sem a caixa e jogado na caixa do correio, na minha opinião cada detalhe é importante principalmente com a fidelização do cliente....

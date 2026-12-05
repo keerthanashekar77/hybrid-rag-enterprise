@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8a6ba331df6f7b1106abbc30489c428
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi meu produto
+
+REVIEW COMMENT:
+O meu produto ainda nao chegou!!! Desde 17/04/18 nao houve mais nenhuma atualizacao!! E o prazo estimado pra chegada do meu produto venceu dia 30/04/2018. Enviei vários emails mas ninguém responde!!!

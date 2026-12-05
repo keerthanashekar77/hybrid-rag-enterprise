@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b68ddeb97ddf4e9a2aae5ca84590a596
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+péssimo
+
+REVIEW COMMENT:
+30 dias para entrega e nada, segundo os correios ainda não chegou na cidade de entrega, a desculpa será a greve dos caminhoneiros, porém ela atingiu apenas cinco dias do prazo estipulado.

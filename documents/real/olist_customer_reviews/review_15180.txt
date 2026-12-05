@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb469bc8a14b598d891a004c34546078
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um controle remoto de um modelo específico e me enviaram um "controle universal" que não funciona no meu aparelho... Não recomendo...

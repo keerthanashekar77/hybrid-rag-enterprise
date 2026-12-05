@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ae0851b6ee221c9db69aa800b869e3f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Há uma grande dificuldade em contactar o fornecedor para resolver qualquer problema.

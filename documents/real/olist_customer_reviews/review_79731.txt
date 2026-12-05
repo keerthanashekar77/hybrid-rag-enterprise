@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f126df05a309c7dfe7ab136cb03ae08
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Decepcionou um pouco
+
+REVIEW COMMENT:
+Se eu não fosse tão fanático pediria meu dinheiro de volta..Cores fracas e apagadas..a imagem ficou boa..mas as cores são fracas e apagadas...

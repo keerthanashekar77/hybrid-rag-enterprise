@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 79c25882bf9157a3e38e7edb7c3a7286
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Espetacular o prazo 
+
+REVIEW COMMENT:
+Chegou muito antes do prazo limite, parabéns a equipe!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5007ef2d1751857fb87921606c3c617f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito 
+
+REVIEW COMMENT:
+A empresa deveria testar produto antes

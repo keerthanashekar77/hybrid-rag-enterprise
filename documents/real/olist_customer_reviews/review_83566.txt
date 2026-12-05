@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a95233889b00b4d7f6e1469e15bbeb1d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido incompleto 
+
+REVIEW COMMENT:
+Recebi meu pedido incompleto, embora a nota contasse os 2 produtos conforme a compra e pagamento, dentro da caixa só havia 1 dos produtos comprados. Vale salientar que a embalagem não estava violada.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08d8b17740615b3cbe884f58173de3c1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o problema foram os correios q devolveram a encomenda p Salvador, levou o dobro do tempo

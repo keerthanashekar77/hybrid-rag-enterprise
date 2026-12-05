@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58cc4646b6b5a706c9314c302ae00714
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrivel
+
+REVIEW COMMENT:
+Recebi um produto diferente do qual eu pedi

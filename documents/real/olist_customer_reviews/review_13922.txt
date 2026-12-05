@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb3d8a1cca3468a5e99f78eaf49bce40
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta do produto
+
+REVIEW COMMENT:
+Fui comunicado que o produto estava em falta, não o recebi a compra precisa ser cancelada.

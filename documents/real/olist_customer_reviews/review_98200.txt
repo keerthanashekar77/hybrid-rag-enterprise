@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03f83b59e7c7355647462745b18119f1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto em si é bom, mas a entrega deixou muito a desejar.. Entregaram em sim a do prazo

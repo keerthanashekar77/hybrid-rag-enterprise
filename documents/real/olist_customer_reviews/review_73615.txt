@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 120142f868b25baf05430c42ed963a99
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+muto bom!
+
+REVIEW COMMENT:
+Entrega muto rápida,produto bonito e na embalagem, otima qualidade.

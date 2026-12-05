@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a796b64b820d098a93b2f1351cd1e59
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Mediana
+
+REVIEW COMMENT:
+Parecia ser boa no inicio, mas ja expirou o prazo de entrega e não tenho informaçoes sobre o produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3caf494d4c5d2bd8d542138e316ad680
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao foi entregue
+
+REVIEW COMMENT:
+entrei em contato com a targaryen por email e eles falaram que nao vendem kit higiene pra mim entra em contato com lannister pq eles so vendem a bolsa

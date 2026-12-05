@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99d3564705b8fa6e354dadabe49e8c28
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns. 
+
+REVIEW COMMENT:
+Exemplo de competência.

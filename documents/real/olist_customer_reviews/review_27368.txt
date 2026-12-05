@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa14b8f4567fef1be1a8912ca010f1c7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Falta um.produto
+
+REVIEW COMMENT:
+Não recebi a capa De sofá. Estou aguardando e não estou informada de quando virá

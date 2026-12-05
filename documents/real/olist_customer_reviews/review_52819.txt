@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1db212a53e1922f5a77f524426250b8b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina de qualidade
+
+REVIEW COMMENT:
+Esta cortina é de excelente qualidade por um preço justo. A entrega da lannister, com sempre, no prazo

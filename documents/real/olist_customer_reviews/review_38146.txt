@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59c6d70603e4c4447067afb1291d725d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto quebrado
+
+REVIEW COMMENT:
+Produto quebrado

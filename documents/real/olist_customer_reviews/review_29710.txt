@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fcb8aa0e937269c1e87318bfc217d018
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Apenas uma observação comprei 2 unidades do mesmo item e paguei dois fretes. 
+Se fosse itens diferentes ou maior que necessite de fretes diferentes ou datas de entrega diferentes poderia entender.

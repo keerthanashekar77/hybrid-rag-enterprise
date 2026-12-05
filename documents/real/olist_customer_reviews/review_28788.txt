@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8698bce49d9222fa1a1b4cfb3cba3ef
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto correspondeu às expectativas, e chegou bem antes do prometido. Minha criança não pára de brincar. Aliás, essa não foi a primeira compra na lannister, e sempre fiquei satisfeito!

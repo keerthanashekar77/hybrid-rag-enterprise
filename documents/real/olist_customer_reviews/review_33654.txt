@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b002cdf5888b0cb1d98500e23f77453b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Assento plástico veio fora de geometria e furos de alojamento dos parafusos fixação não coincidem com furos da estrutura metálica.

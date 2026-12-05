@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a0ef54626e4c3b75d3be7d92dabe9fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom 
+
+REVIEW COMMENT:
+O produto chegou antes do prazo estabelecido
+Porém o mesmo não era como parecia nas imagens da propaganda.
+Mas já serve para presentear.

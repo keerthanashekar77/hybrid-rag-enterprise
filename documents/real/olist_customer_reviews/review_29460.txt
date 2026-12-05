@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2a5c45b004d16284b462d61b46ed1460
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+recomendo 
+
+REVIEW COMMENT:
+chegou muito rápido,faltou apenas o certificado de autenticidade, que necessário caso precise utilizar a garantia.

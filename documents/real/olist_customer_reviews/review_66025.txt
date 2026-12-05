@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5c5b9b21c9e6cf7fd83d3a386607760
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora o status do meu pedido esteja como entregue, não recebi nada e não consigo maiores informações

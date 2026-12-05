@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 653c9c1e34a477a23a4577b8682f4746
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+FALTOU ITENS
+
+REVIEW COMMENT:
+Eu pedi 2 itens da compra e me foi enviado apenas um

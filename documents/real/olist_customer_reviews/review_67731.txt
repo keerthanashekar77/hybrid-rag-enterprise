@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c5e0415bc4c4c089aa772c9387e0f8e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+FALTANDO PRODUTO
+
+REVIEW COMMENT:
+Dos itens destacados, não recebi a saia para cama box. As toalhas foram recebidas.

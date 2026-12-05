@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75adb6f5207887f03b547194819216fa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Gostei bastante do mouse, é bonito de modo geral e bem leve. Porém, achei o material bem fuleiro, aparenta quebrar facilmente, mas funciona bem.

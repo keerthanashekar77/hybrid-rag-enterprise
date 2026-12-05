@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50428fc6ef58fd5cebf433ef7f06be0d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Queria saber qndo o produto vai ser entregue, pois já foi pago e nada até agora...

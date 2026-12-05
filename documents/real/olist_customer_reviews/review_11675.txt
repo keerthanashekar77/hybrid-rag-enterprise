@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4516c79ac42f6a567bf4d1209eba2b33
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na imagem parece ser uma lâmpada maior e na verdade é a menor e na descrição não vem informando qual tipo de lâmpada.

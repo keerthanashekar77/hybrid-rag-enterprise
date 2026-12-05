@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 342505ef4323f0572eda009be6080f6c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Já mandei 3 e-mail, pois no status do meu pedido, consta a informação de que não tem o produto em estoque, mas no mesmo dia, recebo e-mails de oferta, onde consta o produto que comprei,

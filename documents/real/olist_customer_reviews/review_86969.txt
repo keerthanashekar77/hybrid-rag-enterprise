@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 584f220e644d75e103f1e3a2f7a192cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Efetuei o cancelamento deste pedido e ainda não recebi estorno. 
+Se nao me retornarem vou acionar o procon.

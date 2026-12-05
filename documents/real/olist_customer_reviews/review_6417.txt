@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cad1cf90acc3870d982eafa58b9a657
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cartucho Tinta HP
+
+REVIEW COMMENT:
+Chegou dentro do prazo.

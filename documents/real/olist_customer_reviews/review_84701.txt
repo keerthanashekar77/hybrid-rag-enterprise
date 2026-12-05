@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a37f8312a0547362c60345cc4cb0f8f2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O parceiro do stark mandou o item em perfeitas condições e excelente tempo na entrega! Gostei demais do produto e da loja! stark esta de parabéns como sempre!

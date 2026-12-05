@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1004139d05100b9f27b8eda1b40b516a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez e eficiência
+
+REVIEW COMMENT:
+Entrega antes do prazo previsto. Parabens

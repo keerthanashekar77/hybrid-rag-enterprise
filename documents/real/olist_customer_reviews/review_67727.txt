@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38fd5de0bdcbb66b8c100656463bc730
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima 
+
+REVIEW COMMENT:
+Sempre muito confiável.mesmo com o prazo mudado devido a greve. Tudo foi informado.
+E chegou antes do prazo

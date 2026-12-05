@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 503b1d55537c749ca776d67d0d765cf9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+não consegue falar com o vendedor quando tem problemas, não tem numero de telefone para entrar em contato, um lixo

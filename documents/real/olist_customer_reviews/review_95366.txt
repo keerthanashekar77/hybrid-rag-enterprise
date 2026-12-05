@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12c35b9467a007081f7b545b5f8fb15b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Errado e com defe
+
+REVIEW COMMENT:
+Comprei um cartão micro SD que não veio igual o da descrição nem da imagem, e o pior é que mesmo assim não funcionou e veio corrompido. Estou no aguardo de uma resposta para troca.

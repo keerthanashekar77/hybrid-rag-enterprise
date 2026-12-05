@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2d3e5a5b56149b36e4df4dedd8648f5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto poderia ser melhor .Os encaixe não afirma, poderia ser melhor pintado. A entrega veio antes.

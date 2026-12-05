@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b305608c98ca66ced71cde019aba8e9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+descrição do produto erra
+
+REVIEW COMMENT:
+a descrição do produto estava errada e não consegui usar o produto ,pedi o cancelamento fazem 15 dias e ainda não obtive resposta

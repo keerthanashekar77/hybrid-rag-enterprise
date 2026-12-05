@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8abd0f2c3a61336c2ee97b2785175332
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Loja recomendável
+
+REVIEW COMMENT:
+Geralmente uma boa loja, mas ainda estou aguardando o produto para melhor avaliar.

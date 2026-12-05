@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7f9c9ed8383be0c7514a7672ffdfdbe
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+o casaquinho é ótimo muito lindo! Pena que ficou pequeno mas já pedi para trocar por um maior

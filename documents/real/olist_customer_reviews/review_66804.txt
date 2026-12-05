@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 615915458e5cdf8939ae422e043ca879
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Muito atraso na entrega 
+
+REVIEW COMMENT:
+Comprei um produto no qual já estava precisando e o mesmo demorou a chegar em minha residência. Comprei outros produtos e outros site bem depois de ter feito essa compra nas lannister e chegaram.

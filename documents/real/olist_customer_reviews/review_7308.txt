@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6c07510a39cbc557247e18f069d38a3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Pelicula quebrada
+
+REVIEW COMMENT:
+A pelicula de protecao da tela veio quebrada ao meio

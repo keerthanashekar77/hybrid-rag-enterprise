@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14fda766f6a1e0a37886b3e8fcf8bde1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto bom,porém não oferece muitas opções para celulares,o meu veio com um pequeno defeito mas para uso em computador funciona muito bem.

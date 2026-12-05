@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba874dd7cf834e16c5bbf9c2c1b4eee7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+uma empresa que cumpre com prazo
+Espero que continuem assim,visando sempre o melhor para os clientes!

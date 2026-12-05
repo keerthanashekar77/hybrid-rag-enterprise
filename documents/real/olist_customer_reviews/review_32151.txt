@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1d144d26ac5d54930d851aebfe6889e4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou corretamente. Pude acompanhar a entrega pelo rastreio do pedido. Deu tudo certo.

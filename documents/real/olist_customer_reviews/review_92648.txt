@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9eaa4a76558ca828580d82dec38cca9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bonito mas pequeno
+
+REVIEW COMMENT:
+O cesto é lindo e decorativo, mas esperava que fosse um pouco mais largo. Ele é fino, nao cabe muita coisa. 
+Quando comprei procurei as medidas mas nao encontrei.
+Mesmo assim recomendo, porque é lin

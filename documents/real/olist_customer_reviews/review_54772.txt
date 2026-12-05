@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ea1dbdc60b26f5ec122e844a3f114f7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+houve erro na entrega do produto. Espero que tudo se regulariza para poder mudar minha avaliação atual

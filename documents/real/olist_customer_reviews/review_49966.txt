@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c38655d217f80fb8ad2c39a7c0a816b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Termômetro de forno
+
+REVIEW COMMENT:
+Otimo produto para quem cozinha e precisa controlar a temperatura do forno.

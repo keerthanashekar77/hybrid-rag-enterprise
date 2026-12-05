@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f35998ab9e335d4bbce362585565265
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Adesivos mal feitos
+
+REVIEW COMMENT:
+Os adesivos vieram cortados de forma errada.

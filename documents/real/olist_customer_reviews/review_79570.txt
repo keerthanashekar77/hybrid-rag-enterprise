@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df5097a15b08e55f820169e963f6fd2c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 02 e só recebi 01
+
+REVIEW COMMENT:
+Comprei 02 balanças e só recebi 01. Mandei mensagem e nada até agora.

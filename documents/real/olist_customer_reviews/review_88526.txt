@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7dbad6a19140585d000bbc6e1e11168
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta mais compromisso
+
+REVIEW COMMENT:
+Espero mais dedicação nas proximas entregas

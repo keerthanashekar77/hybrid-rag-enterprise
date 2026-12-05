@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 84f58fa486ce5cc8fcc701d211e80749
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Mercadoria errada 
+
+REVIEW COMMENT:
+Minha bolsa de caçamba veio da Ford ranger ao invés da frontier

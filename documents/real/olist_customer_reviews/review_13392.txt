@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3c630824cefd356b7289838656c9cdbc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Adaptador USB 2.0 Wireles
+
+REVIEW COMMENT:
+Um ótimo produto!

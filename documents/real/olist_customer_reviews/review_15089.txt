@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 92ad41ab284aef4e8500e91e427ba943
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Faltou maiores informações sobre o encaminhamento do produto, e-mails sinalizando em qual parte do processo estava. Mas de resto ótimo produto.

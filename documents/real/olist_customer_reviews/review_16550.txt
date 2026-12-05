@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdfb66d87e905833548d15ef7f08ee60
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi efetuada antes do prazo. Entretanto, o produto não chegou em perfeitas condições. Amassou um pouco na tampa. Eu esperava que o produto fosse um pouco mais resistente, mas é aceitável.

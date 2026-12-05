@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d249476ca7de9b29cfa25d9bb8f3e05
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de falarem muito qto à problema de entrega com a loja lannister,no já experiência sempre foi boa.

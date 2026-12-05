@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 299a083b6bd82294402dfa7d0df9980c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi enregue dentro do prazo, e de acordo ao que comprei.Super recomendo esta loja.

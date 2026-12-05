@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba2a82359a00bf0bd1f5ae32527a5a40
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente vendedor
+
+REVIEW COMMENT:
+Comprei 3 unidades. Todas entregues no prazo e dentro das especificações anunciadas.

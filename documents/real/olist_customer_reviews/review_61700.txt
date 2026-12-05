@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c55cdae2f69a79de4fe44a6437391c64
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película não é de vidro, é acrílico, portanto não corresponde ao produto ofertado

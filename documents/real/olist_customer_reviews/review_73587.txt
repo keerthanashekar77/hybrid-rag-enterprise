@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 371a5e62da258e95c3cf015f28350f06
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora muito a entrega, e vc paga o frete é muitas vezes tem que retirar nos correios.

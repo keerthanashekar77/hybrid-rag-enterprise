@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ccf6ee1044ab9f8ec63953f1f2a708d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Pois bem, como acima citado o produto foi entregue errado, incorreto, veio um relógio feminino ao invés do masculino: Relógio Masculino Casio Digital Vintage DB-360-1ADF.

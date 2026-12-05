@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90b22de691552b213f33c2a25c74c413
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria muito que me enviassem de novo o produto porque ele foi roubado , não queria ficar sem ele!

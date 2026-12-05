@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf2f7a16704936db1686ba2711614520
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto muito bom
+
+REVIEW COMMENT:
+O produto foi entregue dentro do prazo estabelecido. Utiliza uma bateria LR44 mas já contém 1 na embalagem (comprei 3 por R$ 10).
+Captação excelente e cabo muito longo.

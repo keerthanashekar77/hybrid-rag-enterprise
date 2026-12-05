@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2e9f87abd0b9cb4737c51a8ed7a4097d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rocomendo
+
+REVIEW COMMENT:
+Produto entregue dentro do prazo e sem avarias.
+Recomendo.

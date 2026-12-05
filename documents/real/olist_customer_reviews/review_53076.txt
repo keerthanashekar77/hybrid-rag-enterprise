@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e73a3d4003ea03e955b2fba57e2dc79
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio faltando mercadoria
+
+REVIEW COMMENT:
+Essa semana recebi o produto, mas não veio completo, veio apenas 1 frasco , sendo que no anúncio dizia 3 frascos. Aguardo posição da empresa. Porque até agora não tive nenhum e já entrei em contato

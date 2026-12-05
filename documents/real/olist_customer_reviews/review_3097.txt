@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2fb37826cdb8f506242e4dabb544e516
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendo o fornecedo
+
+REVIEW COMMENT:
+Recebi produto diferente do que comprei. Comprei luminária branca fria e me entregaram neutra.
+Trata-se de produto para instalação em meu cliente e vou perder o prazo para entrega do serviço.

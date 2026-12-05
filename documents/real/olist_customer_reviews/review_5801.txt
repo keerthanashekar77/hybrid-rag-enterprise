@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4460329ef6417ef6f526adae51f4a7ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Tapete nao serve
+
+REVIEW COMMENT:
+O tapete n serve no renegade

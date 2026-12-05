@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c7b067d8096220dcce7d81962a34f8ea
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de ter recebido o produto em tempo hábil irei devolvê-lo por conta de um cancelamento que solicitei e não fui atendida.

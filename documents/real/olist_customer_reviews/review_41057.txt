@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ce188fdc7fb58e72c2adeedc6419827
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+O produto teve um pequeno atraso mais chegou e muito bom eu recomendo!obg

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b293643d38b49d3f824bc6be2fece99e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atendeu minha expectatica
+
+REVIEW COMMENT:
+Loja ágil e produtos entregues conforme combinado! 
+Recomendo

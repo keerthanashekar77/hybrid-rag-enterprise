@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6b24cf0591948a0a949ee51131cb78ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente. Rápido, boa memória, excelente processamento e uma perfeita relação de custo benefício. Além de muito bonito e design moderno, fino, chegou após quatro dias. Muito bom.

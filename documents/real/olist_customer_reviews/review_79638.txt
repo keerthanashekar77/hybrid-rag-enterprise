@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 484216e35682c86df2d5548a94d08cbb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregou o produto que está em desacordo com o anúncio. Comprei um produto e entregou outro. Já reclamei. Nem a lannister e nem o vendedor se manifestaram.

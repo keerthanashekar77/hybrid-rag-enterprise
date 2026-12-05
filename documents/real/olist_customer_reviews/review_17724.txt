@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c19c55592299c2b3c838a4b77b639ed3
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Uma loja que só pensa em pegar o dinheiro do cliente, mas não entrega mercadoria.

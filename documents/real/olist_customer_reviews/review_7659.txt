@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e6582156af0035606a446213730ca65
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+LANERNA DIFERENTE
+
+REVIEW COMMENT:
+Uma lanterna bem diferente para uso geral.

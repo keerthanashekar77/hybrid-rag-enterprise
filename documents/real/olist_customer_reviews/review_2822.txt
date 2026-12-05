@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4decb358ab08877ea0febfd7d1112a98
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Couro sintético de qualidade bem razoável. Produto cumpre o papel, que é basicamente dar uma proteção ao tablet, mas não tem a qualidade de capas Targus que você encontra no ML, por exemplo.

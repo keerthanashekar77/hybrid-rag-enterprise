@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da4632747be8764c78f197a0d83b8d71
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Simples
+
+REVIEW COMMENT:
+Funciona como casinha para o meu coelho, mas é muito simples, sem acabamentos bem feitos. Parece feita de qualquer jeito, com os grampos e os parafusos por fora. Não traz instruções para montagem

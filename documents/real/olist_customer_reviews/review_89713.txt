@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ab7de78c72f664992f3171d28974c87
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto é MENOR do que o anúncio diz.
+E veio sem a Nota Fiscal. E o link que recebi por 
+e-mail para acessar a Nota Fiscal não está funcionando.
+Favor verificar.
+Aguardo.

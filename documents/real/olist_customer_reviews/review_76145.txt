@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83dbd41b4ce2547156c5b288e6fa7e9d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nos dias atuais não possui admitir que demore tanto uma entrega tão simples.
+Vamos nos agilizar gente.

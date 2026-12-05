@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5839a2f55ef25b35fe1f167612acf405
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto está com defeito
+
+REVIEW COMMENT:
+mousse não faz espuma deve estar com problema como faço pra trocar. Nao compre se nao trocarem o meu

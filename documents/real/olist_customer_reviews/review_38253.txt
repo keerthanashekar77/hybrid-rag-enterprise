@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 890f5964e17264069a75405d83bbce38
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom, mas com falhas de desenho, pois não cabem 60 (sessenta) garrafas normais de vinho. Tem espaço de altura menor em algumas partes.

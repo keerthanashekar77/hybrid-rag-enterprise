@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a7b59b9cddabc898f2cc56389b5fbc1
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+3 falatando produto
+
+REVIEW COMMENT:
+esta faltando 1 unidade

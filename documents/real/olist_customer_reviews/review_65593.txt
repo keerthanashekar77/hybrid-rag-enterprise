@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57ac42b13ab9e5c23733ab0911b2e7dd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nunca tive problemas em receber encomendas. A primeira vez que acontece de não receber a encomenda.

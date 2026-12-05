@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0f407a849b857359cf7e72ed6348298
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Chegou antes do prazo previsto para a entrega, 
+Material excelente, nao faz barulho ao apertar para mudar de canal, e ainda me enviaram 4 pilhas para o controle.. amei... obrigada.

@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34d03ba192ebfee7bb55fc8ebd151245
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa noite, quando liguei a peça na tomada estragou aos 10 minutos.
+
+Aguardo solução 
+
+Att

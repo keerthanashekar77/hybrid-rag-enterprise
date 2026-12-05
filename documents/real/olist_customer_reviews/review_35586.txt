@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad33ed1fc2b45e7f714e3cec25e31334
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimos 
+
+REVIEW COMMENT:
+Até aqui tenho comprado e tenho sido nemm atendida nada a reclamar

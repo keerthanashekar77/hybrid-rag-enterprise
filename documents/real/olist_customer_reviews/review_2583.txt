@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 89812ae1f27bd0baa142a3aa9ab5cb49
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Qualidade pior que camelô
+
+REVIEW COMMENT:
+Comprei uma pelúcia do Creeper Minecraft e a qualidade é de loja de 1,99. Quando se liga para o SAC não se consegue falar com ninguém.

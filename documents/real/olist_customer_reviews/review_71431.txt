@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d996bbec62b68df7d6b45c2f04ff1d7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Qualidade baixa mas serve para o que eu precisava.
+O tecido é beeeem fininho...
+Loja entregou antes do prazo.

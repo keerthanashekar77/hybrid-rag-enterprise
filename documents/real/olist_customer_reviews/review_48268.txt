@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8713d288ea779cd5feda7c95e80abc74
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+dez
+
+REVIEW COMMENT:
+Ótima

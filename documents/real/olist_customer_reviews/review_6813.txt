@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b7867c80a94b0b3e95293f637d913dbd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na minha opinião, esse vendedor corresponde às expectativas do cliente. Eu recomendo, nota 10

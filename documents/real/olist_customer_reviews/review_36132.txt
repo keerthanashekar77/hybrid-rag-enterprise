@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: eb3e609122ff22d02d5a59b00537e936
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto, ótima qualidade e entrega no prazo. Recomendo o fornecedor. 
+Antonio Jair

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6e92a04973cb201200ecb4d6f82bb5bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sempre comprei nas lojas America as, essa é a primeira vez que aconteça essa demora na entrega.

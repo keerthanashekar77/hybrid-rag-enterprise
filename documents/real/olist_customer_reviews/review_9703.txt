@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d6f2f3cd249678b19ac473c2e38bee9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente adega!
+
+REVIEW COMMENT:
+Adega rústica e simples de montar. Excelente!

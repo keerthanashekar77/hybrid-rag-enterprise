@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 01f3ed0a20c6db39216985812a092bea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Chegou hoje
+
+REVIEW COMMENT:
+Excelente embalagem. Ainda vou testar o produto.

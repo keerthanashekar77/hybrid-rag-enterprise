@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83fb83d45702e06d5d5ddbcfd0b8d2a0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO COMPREM COM A LOJA 
+
+REVIEW COMMENT:
+Fiz o pedido em 30-04-2018 e paguei no mesmo dia o valor do produto. É até hoje 09-06-2018 (mais de um mês) não chegou o produto em minha residência. Vou ter que acionar o órgão competente.

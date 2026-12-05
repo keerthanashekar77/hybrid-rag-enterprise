@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a19a5d98ef17292dcfde648851d16aa5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ORIGINAL
+
+REVIEW COMMENT:
+Muito bonito é pequeno e discreto e original, com manual em todas as línguas vem funcionando bem. Não tem luz (já sabia) e tem alarme de hora em hora e na hora desejada, enfim é tudo de bom!

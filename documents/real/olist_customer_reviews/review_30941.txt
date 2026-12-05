@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09dcf31f117fe39a78c3a166109c07df
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom demais!
+
+REVIEW COMMENT:
+A entrega do produto veio antes do esperado. A qualidade do mesmo é excelente, recomendo a compra dos produtos e a quem lê, desejo a mesma sorte que eu.

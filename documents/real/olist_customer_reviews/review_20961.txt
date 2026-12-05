@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf4e2fbc22f6efdf6c5988003626bf48
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ainda não recebi o produto, mas sem receber o produto, a avaliação fica "furada".

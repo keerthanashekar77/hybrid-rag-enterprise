@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fa7d9917a1ee1293fb2207496213d1e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei dois produtos. 
+Este foi entregue no prazo.
+O outro ainda não foi entregue e o prazo já acabou.

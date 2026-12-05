@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b5de0076d26726a10d457e57b93ff25
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao recomendo o produto
+
+REVIEW COMMENT:
+não há descrição do produto algum e recebi uma cortina de plastico

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb393211459aac00af932cd7ab4fa2cc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não gostei
+
+REVIEW COMMENT:
+Comprei um relógio, e quando chegou, me deparei com uma réplica! Em momento algum me foi informado que era réplica, e se eh soubesse não teria comprado.

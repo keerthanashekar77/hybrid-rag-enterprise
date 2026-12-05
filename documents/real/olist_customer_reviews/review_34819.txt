@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: abbc50a1e07d19c76cbcf0b649796bb7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+É similar ao original
+
+REVIEW COMMENT:
+O canivete dá umas travadas para abrir e fechar, com o tempo pode melhorar. Não é o original, mas parece ser de boa qualidade. Use o YouTube para ajudar a montar para não dar problema

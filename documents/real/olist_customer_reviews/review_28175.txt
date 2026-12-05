@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef71772d55431467890fda2f45c7bdde
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um tapete de 3.00 x 2.50 e me entregaram 2.70 x 2.50 estou aguardando retorno da empresa para devolução o que ainda não aconteceu . Isso gera uma série de transtorno .

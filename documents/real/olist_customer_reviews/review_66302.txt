@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ded6a13b2bbe76839104c57159463b3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo sim
+
+REVIEW COMMENT:
+produto foi recebido de total agrado grato arthur

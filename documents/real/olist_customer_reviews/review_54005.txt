@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b8f4e6b287baa7c5914f2ddbceee6a8b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa ótima, pontual, profissional, me ligou para saber se tinha certeza da compra, pra ver se tinha certeza se era esse multimidia mesmo que encaixava no automóvel, só senti falta do controle.

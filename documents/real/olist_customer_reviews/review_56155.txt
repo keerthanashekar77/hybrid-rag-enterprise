@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 612122563fa653c20d2ee959472a96c9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só fico muito triste por não ter o cartão da loja, pois eu compro e recomendo as minhas amigas comprar também

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab6e1678559b60b6e6a7db4837d6664d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pedaleira plataforma
+
+REVIEW COMMENT:
+O produto superou minha expectativa. O prazo de entrega foi antecipado em 7 dias. Já instalei e ficou show.

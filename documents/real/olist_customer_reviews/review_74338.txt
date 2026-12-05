@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69a67f0ee0c09223e7bbd96233f1d322
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+material mt bom
+
+REVIEW COMMENT:
+gostei do formato e da qualidade, espero que dure também, aparentemente material muito bom, recomendo

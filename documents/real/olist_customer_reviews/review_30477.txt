@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adca0458be5f212699c94312c6bd9779
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Free duplo
+
+REVIEW COMMENT:
+Compared lenses de grass differentes.. Ai me cobraram 2 taxas de entrega' e me entregaram em 2 caixas diferentes... Burrice do sistema q saiu cara... Mas foi entregue corretamente.

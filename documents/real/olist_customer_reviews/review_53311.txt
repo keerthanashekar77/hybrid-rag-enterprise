@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08b450b388221bfe5472ed23887a7564
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto anunciado é diferente do entregue. No rotulo no site diz: zero lactose. O produto possui lactose.

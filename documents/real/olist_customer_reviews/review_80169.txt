@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 15360da03a0a021fc0e712a2d11f3020
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto, mas foi muito mal embalado, sem proteção entre a fita adesiva e o capacete, até agora não consegui tirar toda a cola grudada nele.

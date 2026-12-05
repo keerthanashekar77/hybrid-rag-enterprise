@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5a4102c4979beb7f062d7ad384cdac0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado
+
+REVIEW COMMENT:
+O relógio é falsificado, bem diferente da foto anunciada. O preço não vale o produto.

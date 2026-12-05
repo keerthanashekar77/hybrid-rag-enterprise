@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 328ca55e2f1c5493e39c0f3f96156367
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom serviço
+
+REVIEW COMMENT:
+Bom serviço de entrega.

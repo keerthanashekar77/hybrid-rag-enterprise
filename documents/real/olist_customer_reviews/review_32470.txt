@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e560cc6069dbeeb38995174a47c13674
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi a segunda vez comprando o mesmo produto, sendo que na primeira o produto foi extraviado pelos correios e na segunda houve problemas com erro de informação no rastreio.

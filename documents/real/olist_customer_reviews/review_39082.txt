@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a632507614b292ff5f60b5282ba78df1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o produto veio com um defeito, uma mancha que não sai. não tenho tempo de mandar devolver e receber um novo.

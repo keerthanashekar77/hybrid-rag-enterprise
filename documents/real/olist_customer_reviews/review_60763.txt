@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac00b2ff2ee93f4ac33b64cd6b656ab4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Numeração muito pequena, o G parece um P!
+Quanto a loja, tudo de bom!

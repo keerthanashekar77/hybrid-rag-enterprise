@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccd9ab6d617068dfcefbe49e1322c878
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A caixa do produto amassada, parece que algo pesado estava em cima. O olho esquerdo está frouxo dificultando e muito a visão. Solicito informação para devolução e troca do produto.

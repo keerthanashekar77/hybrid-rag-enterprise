@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 233d763b10db673443077fb3090dfb37
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto razoável
+
+REVIEW COMMENT:
+Produto ficou aquém das minhas expectativas porque é menor do que eu pensava ser.

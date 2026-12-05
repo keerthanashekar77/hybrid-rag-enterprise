@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c35fae60290d46aa0431b8c887c3a8c7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de comprometimento 
+
+REVIEW COMMENT:
+Comprei e as cores vieram todas erradas e escolhe com tanto cuidado e veio td diferente não compro mais pq ate vc tentar e conseguir trocar muita dor de cabeça

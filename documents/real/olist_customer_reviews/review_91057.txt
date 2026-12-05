@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f46d8920524f004a5819d1e715715135
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto excelente... principalmente pra quem é alérgico a pouco e ácaro fácil de higienizar...excelente qualidade.

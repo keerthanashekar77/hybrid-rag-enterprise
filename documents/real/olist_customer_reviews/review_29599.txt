@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a84d8311ec3bc442b8e2413a6b770c6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto entregue errado
+
+REVIEW COMMENT:
+A voltagem que pedi era de 220...E não 110 como veio

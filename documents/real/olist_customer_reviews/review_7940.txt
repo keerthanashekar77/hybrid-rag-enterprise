@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 206c42ab534ffb0c5ec97f00f86070ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto na quinta (19/04) e recebi no feriado (23/04) pela manhã. Além da entrega rápida, veio em perfeito estado.

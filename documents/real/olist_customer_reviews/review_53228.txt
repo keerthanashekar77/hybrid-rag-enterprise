@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59dc078740135e14b746b30b397545f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto erredo
+
+REVIEW COMMENT:
+Recebi o produto erredo

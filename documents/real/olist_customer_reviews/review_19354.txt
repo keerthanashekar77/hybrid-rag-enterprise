@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b646f4623174f3e9187b98335f3ff218
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei o produto da embalagem que apareceu no sit . Porem me enviarao o produto com outra embalagem. No qual nunca vi a mesma.

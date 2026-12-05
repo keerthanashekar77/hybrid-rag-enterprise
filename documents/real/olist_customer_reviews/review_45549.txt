@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a7ff25f0e4f6914216004204460f5797
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionada com a compra
+
+REVIEW COMMENT:
+O produto foi entregue com atraso, o pior não foi isso, o mesmo chegou solto em uma caixa suja, tive que usar "panos" para limpar a embalagem antes de abrir. A sujeira me deixou indignada!

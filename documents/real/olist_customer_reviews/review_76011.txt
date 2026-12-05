@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adf3d602a987dfaf1a76aed5aee37407
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Me mandaram outro produto
+
+REVIEW COMMENT:
+Comprei o produto de uma cor e me enviaram de outra cor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6be0e40ad5ed600b9e6b90fb9f58ba3a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi Errado
+
+REVIEW COMMENT:
+Pedi o Pure Seduction e veio o Love Spell.

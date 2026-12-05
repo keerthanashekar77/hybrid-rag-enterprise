@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 199e57082aefc964e7135792059718a9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregas e muito demorada
+
+REVIEW COMMENT:

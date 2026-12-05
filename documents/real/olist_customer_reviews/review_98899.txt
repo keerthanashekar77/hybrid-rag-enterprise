@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4f11c536ca6b0a28ea1c7583d6a5df63
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insatisfeita
+
+REVIEW COMMENT:
+A cadeira veio com defeito de fabrica, uma solta para encaixar as partes em um lugar totalmente errado. E fora isso um pe veio com um pedacinho quebrado e a capa plastica branca do pistao veio rsagada

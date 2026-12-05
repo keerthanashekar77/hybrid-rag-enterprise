@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 63e6167831e2896f74d9227af41b1431
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu comprei das lojas lannister mas veio na embalagem do mercado livre, o que me deixou muito desconfortável.

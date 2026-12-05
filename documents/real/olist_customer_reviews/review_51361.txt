@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 705c73692cee1d4b25042f00e09d7688
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a loja é boa mas o produto deixa a desejar pois ele vive travando se abertos muitas portas usb

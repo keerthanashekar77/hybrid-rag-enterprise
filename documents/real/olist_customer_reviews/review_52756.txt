@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b574a73b303733045a8adad4c30d7add
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto chegou
+
+REVIEW COMMENT:
+Eu recebi mas nao vi q o acabamento era de plastico muito fino

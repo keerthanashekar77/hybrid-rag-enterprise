@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56c79c2be1ceff5839d56e340e847833
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bebedouro
+
+REVIEW COMMENT:
+Bom dia ... comprei um bebedouro vermelho metálico... é recebi um bebedouro Rosa... obs... meu cachorro é macho...

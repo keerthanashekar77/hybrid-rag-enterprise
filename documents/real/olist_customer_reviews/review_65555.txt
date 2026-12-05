@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f254096e9b44caa1eeb5852c743cbcdc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo procuto
+
+REVIEW COMMENT:

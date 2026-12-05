@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd9ab4c3632ba0320014ad633ea52470
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Erro de entrega
+
+REVIEW COMMENT:
+Comprei 2 relógios e recebi somente 1. Assinei a entrega porque imaginei que viriam em duas entregas separadas, porém quando abri na nota fiscal estão os dois. Espero urgente uma posição.

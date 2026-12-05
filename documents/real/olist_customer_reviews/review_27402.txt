@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2395fd4999715780712fd089ccc57d50
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo correu muito bem. o que não entendo é o preço muito mais alto do que começou a ser cobrado pelo mesmo produto no dia seguinte.

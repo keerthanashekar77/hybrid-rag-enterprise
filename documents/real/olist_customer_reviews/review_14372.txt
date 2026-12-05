@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b11b5fa23629054214fa15a68c0cfe73
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Falta um quadro
+
+REVIEW COMMENT:
+Dentre os sete quadros que estavam no pedido, um deles não chegou. Gostaria de resolução e receber o produto. Aguardo retorno.

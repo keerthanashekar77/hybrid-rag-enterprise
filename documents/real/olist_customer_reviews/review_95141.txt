@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bad9804e1f16ed9115e1373a6d5fb3fd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+amei, material excelente
+Embora esteja uma pendencia com as lojas Americana 
+Não é porque houve um Deslize que vou dizer que é ruim

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3a2f6c8a6fb28bb010f660ca61dd606
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue no prazo combinado.
+Fiquei satisfeito com a compra.
+Desde ja agradeço aos envolvidos no processo.

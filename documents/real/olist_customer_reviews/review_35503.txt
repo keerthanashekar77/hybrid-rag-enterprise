@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cbf75447931e3dbc3c38893fa41a6fb
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei o acabamento muito simples, overloque apenas. Não tem bainha nem tem um indicador para marcar o meio do sling.

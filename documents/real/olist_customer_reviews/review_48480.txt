@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44b243b9ac18357e1388b0459d54af02
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estava ancioso para receber o carregador, porém apareceu que o fornecedor não possuía o produto, sendo que já havia pago por ele. Achei um desrespeito comigo como consumidor.

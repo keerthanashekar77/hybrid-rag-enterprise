@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8cd6746056efc30726855e09ce26a776
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+entrega dentro do prazo, cadeira muito bonita, conforme anúncio, muito satisfeito com a compra.

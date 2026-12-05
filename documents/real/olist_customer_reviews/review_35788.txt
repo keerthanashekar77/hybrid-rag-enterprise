@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 824fa8179b9911d58831e0b09eedde13
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estante chegou muito bem embalada e no prazo. Mercadoria conforme anuncio. 
+Gostei

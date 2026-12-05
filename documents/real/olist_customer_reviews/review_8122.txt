@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d4b428354090e5b6a8663c4c17976ac9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio certinho, xícara bonita e a caixa também ! Acho apenas que a xícara poderia ser maior. Ideal para tomar cafe

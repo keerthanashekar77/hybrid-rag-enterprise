@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d42eb0f5a0a60cb5b96a044a3fb4668
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom Produto
+
+REVIEW COMMENT:
+Produto funcionando perfeitamente. Plástico seco/frágil, no primeiro tombo quebrou a "carcaça", mas segue funcionando. Bom custo benefício.

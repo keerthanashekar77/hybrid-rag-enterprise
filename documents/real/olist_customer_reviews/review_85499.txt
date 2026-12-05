@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 347b03aea6fd08c3bd68e2b30a3fe3e3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Relógio bonito. Entrega no prazo. Só não entendi sobre o frete, a loja não cobrou na N. F mas o baratheon sim.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73aaa4d549aa39d83b85021685fd5d72
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Capinha encaixa super bem no aparelho, material de qualidade. E chegou bem antes do prazo.

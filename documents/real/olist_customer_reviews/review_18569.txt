@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c6fa4d79455e9a037cc62611a4b4f6a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não sei porque as lojas insistem em mandar os produtos pelo correio! Todos atrasam.

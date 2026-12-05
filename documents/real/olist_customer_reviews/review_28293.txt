@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4374672f40f26ec3646cdc22c5f57733
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fui muito bem atendida. O produto chegou antes do prazo e em perfeitas condições.
+
+Grata
+Nataila Vasserman

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2783c53d2a4ed4dcbfe014ba257abf8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto ótimo, porém com uma folga na Led, mas fora isso estão de parabéns,!! Gostei muito!

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2cc014ee51b0ca758fa72abdc54d199
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo
+
+REVIEW COMMENT:
+Data de fabricação ha mais de um ano e meio
+Data de validade para daqui quatro meses

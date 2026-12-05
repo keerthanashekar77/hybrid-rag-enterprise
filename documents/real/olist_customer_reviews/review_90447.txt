@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 41d2688e10edaa4f87b2dad7aada4865
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto muito bom! 
+
+REVIEW COMMENT:
+O produto é muito bom. A entrega foi bem rápida. Apenas não gostei da forma com veio embalado, a caixa amassada, além de não ser a caixa própria do produto. Porém o produto em si está ótimo.

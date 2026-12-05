@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cf6d45bae6017043952a20f3457379fd
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde, o produto demorou a chegar. Se vocês enviassem via transportadora particular cumpririam o prazo, uma vez que os Correios está uma bagunça.

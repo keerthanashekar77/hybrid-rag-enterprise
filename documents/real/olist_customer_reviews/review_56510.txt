@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f3824e1120311a6dd631dc92334fb0da
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+quatro estrelas
+
+REVIEW COMMENT:

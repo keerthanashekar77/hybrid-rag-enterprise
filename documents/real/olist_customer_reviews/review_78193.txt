@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d65ecd2eaff130dfa5beaec6aeb82d5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto riscado
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95a93f965d3c6328db39978e83ffa115
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pessoal, o imã não colo o suficiente para aguentar o peso de um celular. Tive que usar outra cola mais forte.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bdf9c2bae94a8aed4105d0206d1e77a6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não foi entregue no tento estipulado e o codigo de rastreio está totalmente desatualizado.

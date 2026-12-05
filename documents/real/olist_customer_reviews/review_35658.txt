@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cc3506c6d4d61a98dc64418c1026d0e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+péssimo *
+
+REVIEW COMMENT:
+mercadoria super atrasada e nem satisfação

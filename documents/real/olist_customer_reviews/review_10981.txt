@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65d1e226dfaeb8cdc42f665422522d14
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi comprado em 10/10/2016, não chegou e agora recebo esta avaliação perguntando o que achei. 
+Muito insatisfeita!

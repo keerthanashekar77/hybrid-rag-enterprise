@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c504f1f5fd54cc8398d57dc0da49de01
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao tinha o produto e ja respondi o questionario, ficaram de devolver o valor

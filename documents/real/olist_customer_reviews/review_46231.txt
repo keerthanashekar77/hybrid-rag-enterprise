@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 605cb018bbe790a8132db79998de4eab
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A compra realizada ainda não foi entregue. Estamos aguardando um retorno do vendedor!

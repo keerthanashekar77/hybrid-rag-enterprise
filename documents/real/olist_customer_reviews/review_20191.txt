@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 925d3e6a309173b4f3fae2ce8c50118e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei as toalhas muito feias, na foto pareciam brancas mas são gelo e qualidade bastante inferior.

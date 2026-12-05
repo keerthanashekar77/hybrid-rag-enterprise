@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31ead8e6ffdcc849b1a720ff40d5b724
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preciso saber onde encontra-se meu produto. O qual já ultrapassou o prazo de entrega.

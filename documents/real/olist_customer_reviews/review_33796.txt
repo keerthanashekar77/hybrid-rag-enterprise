@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 51cab0235fdd0e37f744024696d8e66a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+acabamento
+
+REVIEW COMMENT:
+o produto funciona ao que é proposto, posso até classificar como semi-pró! Mas deixa a desejar o material de acabamento da boca moagem, um metal poroso de difícil higienização.

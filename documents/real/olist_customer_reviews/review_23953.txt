@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 351c9272da4d3af9d74d3b30ee84cdde
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um quite de tesouras fio navalha, mas não recebi o modelo que foi escolhido pelo site

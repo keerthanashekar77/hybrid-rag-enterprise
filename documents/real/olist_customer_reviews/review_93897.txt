@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2f62d489455bae79172e60f9eb0a9cea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei bastante do produto. A loja, muito profissional mandou muito bem embalado.
+Gostei bastante, parabéns!

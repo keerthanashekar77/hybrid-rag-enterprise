@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c3a0c1d7e9d92523cfe3bfad809a439
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio nos conformes, melhor do que eu imaginava, entrega foi antes do previsto. Muito satisfeito com targaryen.

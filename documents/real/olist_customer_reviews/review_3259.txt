@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9fcf074ecd6df19f51f6fc30b6a33161
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bonito
+
+REVIEW COMMENT:
+A Luminária é muito bonita, atendeu minha expectativa. Chegou rapidinho

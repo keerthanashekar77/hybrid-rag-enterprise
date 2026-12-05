@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9b21580d9a140962daa66b493fa50248
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+LINDISSÍMO!!
+
+REVIEW COMMENT:
+Se eu soubesse tinha comprado o maior,pois ele é um belíssimo quadro.

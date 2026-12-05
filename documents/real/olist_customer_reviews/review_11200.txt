@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fd0d8a359529c8fc086392d5b309d9ba
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Faltando item
+
+REVIEW COMMENT:
+Fiz uma compra como de costume e para minha surpresa veio faltando um jogo de lençol. Paguei em boleto e agora nao consigo nem reclamar pq o site tb não facilita.

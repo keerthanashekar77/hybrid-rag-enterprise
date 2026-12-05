@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e1ab5408ec0c9ece6adcbb661b3a901
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+Não veio o mesmo produto referente à foto no momento compra !

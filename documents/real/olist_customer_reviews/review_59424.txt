@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 75782ab140cfc2ce9f07f0b6390e32c2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito estranho,foi o fato de receber
+O produto em duas vezes,sendo o pedido feito em uma só vez.
+Mas tudo OK.

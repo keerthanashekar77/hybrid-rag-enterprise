@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9caecc41dc2d3c623aa7b362611fdd2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Mal feito
+
+REVIEW COMMENT:
+Produto mal feito, torto, com as soldas mal feitas.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 33ab0cb68dc067249bec9f7360d03d88
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não consigo contato com o 0800, enviei mensagem comunicando mas não me responderam. 
+
+Produto com defeito

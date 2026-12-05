@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 837a2b3fdf1af32fbddaedb82e8251fb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei. 
+
+REVIEW COMMENT:
+O produto é muito bonito, boa qualidade, o preço é bem acessível e chegou bem antes do prazo.

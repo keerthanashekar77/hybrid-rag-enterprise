@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce79ae0eb1e344fbf19835147efc64e4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Amei o meu coberdrom
+
+REVIEW COMMENT:

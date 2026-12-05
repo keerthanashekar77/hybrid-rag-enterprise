@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23152da25fd8a3154b39fea912376a07
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Nota fiscal 
+
+REVIEW COMMENT:
+Então,o produto veio corretamente, mas a nota fiscal veio com um valor muito diferente do que foi pago .
+Paguei no total 95 reais a nota veio com valor de 8,00.

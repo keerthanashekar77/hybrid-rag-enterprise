@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da47d890709778a462778fa7598ad3d9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo, com ressalvas.
+
+REVIEW COMMENT:
+A tela da câmera não vem com nada protegendo, por isso chegou com alguns pequenos riscos, mesmo sendo NOVA. A bateria também dura pouco.

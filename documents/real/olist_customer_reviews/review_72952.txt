@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9dd2fd0bc65b8d4b92ff4ab91cab5b28
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cesto super lindo! Parabéns! Melhor do que eu esperava. Apenas a entrega atrasou. Mas o produto compensou!

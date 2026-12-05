@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acaaf1ded8aad100b7760b0ba16aad86
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio em perfeito estado e está funcinando adequadamente, porém vem com muitos APP,s e com isso sua memória interna veio muito cheia, necessitando deletá-los para poder instalar o que deseja.

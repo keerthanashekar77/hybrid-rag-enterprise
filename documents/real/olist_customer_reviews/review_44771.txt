@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e2ff126f1e0eccce95474029d18617c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto antes do prazo e superou minhas expectativas! Quando compramos pela Internet sempre há um temor de não ser o que estamos vendo, mas foi melhor do que o esperado. Obrigada!

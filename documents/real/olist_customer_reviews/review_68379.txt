@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20e2af2e88f87028e067d8f71a7ea84e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega nota 10
+
+REVIEW COMMENT:
+Entrega feita bem antes do prazo estabelecido, super recomendo.

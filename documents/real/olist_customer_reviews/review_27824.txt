@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1755f2445de4dbedff7644056e446759
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito! 
+
+REVIEW COMMENT:
+O produto veio com defeito, funciona só de vez em quando, pois na maioria das vezes, ele não le o cd, ou o drive nao é reconhecido, e quando isso acontece, faz um barulho diferente e alto

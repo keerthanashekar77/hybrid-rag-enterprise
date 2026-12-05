@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0dd15079372ce401518ac26321947143
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Suspeito
+
+REVIEW COMMENT:
+Já tive um Skullcandy do mesmo modelo, a qualidade era inigualável, detalhes de acabamento perfeitos, experiência sonora agradável e potente, principalmente no destaque dos graves....este não é Skull.

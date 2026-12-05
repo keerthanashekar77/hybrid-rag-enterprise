@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26492946caba5024f4d5e99dbdf4514f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto danificado 
+
+REVIEW COMMENT:
+Infelizmente recebi o produto que é uma solução p unhas roídas com o frasco vazio e danificado

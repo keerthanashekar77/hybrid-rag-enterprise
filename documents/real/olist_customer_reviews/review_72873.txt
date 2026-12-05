@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46da9ca70ba869541332f73b43acad1e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+Produto com boa qualidade, mas no encaixe dos botões de volume não encaixou os botões, tive que cortar os encaixes.

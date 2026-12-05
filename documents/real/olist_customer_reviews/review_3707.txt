@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9de639fbe29fc86910cece0466b7b2d0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A Luz é bem forte e o relógio não perde a hora com queda de Energia (teste com 12h)

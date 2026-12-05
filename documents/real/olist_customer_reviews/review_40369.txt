@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 457acb24534ad6018f8a35441a118afc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito lindo
+
+REVIEW COMMENT:
+Recomendo a colcha e linda!

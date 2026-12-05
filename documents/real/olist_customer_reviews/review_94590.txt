@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f46198db9ff29316c3d930efbef08666
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demora para entregar o produto => comprei dia 06/03/2018 => recebi dia 09/04/2018. A loja foi correta pois entregou o produto, mas a demora foi muito grande.

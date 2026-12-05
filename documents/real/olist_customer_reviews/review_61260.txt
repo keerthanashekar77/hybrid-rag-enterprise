@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc3471af826ef5a2d49ddea3b33634b9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto porem não gostei ! Ja solicitei devolução mas ate o presente momento nao tive retorno.

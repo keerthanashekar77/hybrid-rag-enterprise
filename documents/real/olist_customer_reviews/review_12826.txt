@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c54125146b0e42fbe85ada6802c51f30
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Vezzo não é mais o mesmo
+
+REVIEW COMMENT:
+Com a venda e a entrega, tudo ótimo. O prazo foi menor que o estipulado, mas, infelizmente, o perfume já não é mais o mesmo. Fiquei uns 15 anos sem comprar e a fragrância mudou. Que pena! Ficou comum.

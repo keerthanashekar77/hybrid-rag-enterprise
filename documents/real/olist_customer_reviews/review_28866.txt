@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1190543041e25468b0370ddae215f01d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Pôde confiar
+
+REVIEW COMMENT:
+Parabéns para loja pela rapidez,eu recomendo muito

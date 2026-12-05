@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 330f4c4ce3d46e9f892b06e6f0bc9aad
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Com exceção do preço do produto e do frete, foi satisfatório o atendimento.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5370a96022220f889db213211b32740d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Recomendo pelo prazo de entrega e valor. 
+Mas o adesivo do produto não veio com o selo 'camaleão', como alguns que já comprei, deixando margem quanto à qualidade final.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c80cc9af6bd1c32747e2f79bc4ad031e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+compra cancelada pelo ven
+
+REVIEW COMMENT:
+A compra foi cancelada sem eu ter solicitado!

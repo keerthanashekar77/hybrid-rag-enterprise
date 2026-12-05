@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9544da84a1f36efaf61504e2fbed951a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa qualidade
+
+REVIEW COMMENT:
+O produto chegou de acordo e tem boa qualidade. A estampa não é igual a foto e sim todo preto com visor transparente.

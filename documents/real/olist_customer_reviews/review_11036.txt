@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e0a395430b20ee676be812c714b1ba6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Travesseiro de pescoço 
+
+REVIEW COMMENT:
+Produto muito bom, confortável,

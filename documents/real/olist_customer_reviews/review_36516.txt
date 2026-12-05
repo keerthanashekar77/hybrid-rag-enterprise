@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 85897c1837af1ba410fee4573c3f16de
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+ótima
+
+REVIEW COMMENT:
+Nota mil no prazo de entrega, porém nota 01 na qualidade das tintas.

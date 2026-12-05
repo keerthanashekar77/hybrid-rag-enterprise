@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5c8cd93d3a115eb002c7d3c40ab4fe36
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu apenas pensei que o relógio era maior, mais gostei bastante mesmo assim.

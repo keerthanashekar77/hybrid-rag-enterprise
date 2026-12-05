@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa3c3fa4aaa5d4ca8cdfdd7daec909bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+EXCELENTE
+
+REVIEW COMMENT:
+Muito Rápido a entrega. Paguei o boleto no dia do pedido e no outro dia o produto já estava em casa. Triciclo muito bom! Conforme o esperado.

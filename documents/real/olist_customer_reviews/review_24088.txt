@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 469a7494ad77aec29dcd9958164ecfda
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Médio 
+
+REVIEW COMMENT:
+Não recebi na cor que estava no anúncio

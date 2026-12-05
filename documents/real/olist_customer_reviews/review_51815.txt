@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8843eefca185666dee09101b9507b49
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nao recomendo 
+
+REVIEW COMMENT:
+muita demora para enviar um produto, demorou muito para tirar uma simples nota fiscal e enviar o produto que inclusive não chegou !

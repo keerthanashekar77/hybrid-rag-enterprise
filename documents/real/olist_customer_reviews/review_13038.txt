@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 72520be5b5b4c32b2ada295436e4472e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mais do que o esperado!
+
+REVIEW COMMENT:
+Produto absolutamente bem embalado e na caixa. Pelo preço achei q seria uma réplica, mas não é. Levei em uma relojoaria e o profissional me assegurou ser uma peça original como as q ele msm fornece.

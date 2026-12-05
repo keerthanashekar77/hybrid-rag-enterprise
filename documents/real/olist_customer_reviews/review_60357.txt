@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a50f3e03765e8315c06a23e128aca380
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns
+
+REVIEW COMMENT:
+Produto bom e entregue dentro do prazo, comprei para minha mãe de presente

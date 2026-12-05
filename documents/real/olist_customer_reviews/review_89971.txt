@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1c4bd62e77652a8a266a0b0f1b49b0da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto excelente
+
+REVIEW COMMENT:
+Como sempre as casas lannister entrega seus produtos com muita pontualidade e no prazo correto,,,, parabéns casas lannister

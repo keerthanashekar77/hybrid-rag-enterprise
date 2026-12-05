@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21139f7690512f960e095144356dbaa1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Relógio casio
+
+REVIEW COMMENT:
+O relógio é muito bonito. Não me agradou a empresa.
+O produto não veio bem embalado e faltando o manual.

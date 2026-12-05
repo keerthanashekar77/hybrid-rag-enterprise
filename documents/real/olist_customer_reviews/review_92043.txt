@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1282867904225d219a5ec3f1251a5fce
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei bastante da agilidade, porém não recebi a nota fiscal do mesmo. 
+Aguardo retorno. 
+Obrigada!

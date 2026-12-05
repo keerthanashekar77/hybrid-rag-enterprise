@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 213ad5719ed8d1e0192c3c129b76a34c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega e tudo veio em perfeitas ordens. O único problema é que o prazo demora mesmo. Demorou cerca de 14 dias para chegar. Tirando isso, nota dez a todos os envolvidos da venda.

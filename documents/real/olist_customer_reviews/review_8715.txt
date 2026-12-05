@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9f159ecaaa3dff842ad66c4ce03e64c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Consta no site como produto entregue no dia 18/01/2018, mas na verdade o produto ainda não chegou.

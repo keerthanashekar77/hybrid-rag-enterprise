@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8eb725aada1a0c4ee389c877da70d60d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recebi mas não testei
+
+REVIEW COMMENT:

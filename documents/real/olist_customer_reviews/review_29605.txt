@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 672240472a9a48838f902ff436aab4bd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+2 pedidos e só 1 veio
+
+REVIEW COMMENT:
+Recebi só 1 de 2 pedidos com o mesmo rastreamento,estou no aguardado para solucionar esse problema.

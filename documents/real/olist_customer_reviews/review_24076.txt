@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a9be36ffd78382f9ac518945e909636
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pior compra que já fiz 
+
+REVIEW COMMENT:
+Produto do camelô... 100% Paraguai
+Pior compra que já fiz na internet.
+Anúncio não condiz com o produto.
+
+Quero devolver...

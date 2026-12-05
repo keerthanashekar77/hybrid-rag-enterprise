@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea9215d79709bb4917f0d0976eb91d17
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo!!! 
+
+REVIEW COMMENT:
+Comprei um cartão Micro SD XC I Classe 10 e recebi um microSHC UHS-I Card, que é inferior. A imagem utilizada no anúncio ou é p/ enganar o cliente, ou o produto errado foi enviado de forma proposital

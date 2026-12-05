@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d8fb797beb3bc5099a065c4db4a4d8fa
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom
+
+REVIEW COMMENT:
+Produto muito bom, porém o modo de por no braço poderia ser melhor, vem elástico e curto...

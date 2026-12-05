@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4c480567d1db63cffddc552638c35d8f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na nota veio descrito 4 produto sendo que quando abri veio 3, espero que esteja a caminho

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0576822a11b3068cce2e3c8551e4e327
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio aparenta ser de qualidade inferior aos relógios da marca Casio, e não veio com manual em português o que demonstra que é importado.

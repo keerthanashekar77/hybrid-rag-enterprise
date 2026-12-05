@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab1a70d5cd14419a6f2c2aca5ee8a79b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cadeira não chegou
+
+REVIEW COMMENT:
+Fiz a compra dos três itens, porém a cadeira até hoje não foi entregue, estou no aguardo de uma posição urgente!

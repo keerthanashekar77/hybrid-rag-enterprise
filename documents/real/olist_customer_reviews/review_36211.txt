@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fa0372b06bb8a9e774500bd29dab06e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto errado
+
+REVIEW COMMENT:
+No dia 6/8 recebi o produto. Como era diferente do tamanho solicitado e a qualidade abaixo da esperada solicitei o cancelamento. Até o momento não recebi nada a respeito do cancelamento.

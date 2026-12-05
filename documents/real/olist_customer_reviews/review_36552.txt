@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc4867a61bde1254dbbf346ce5f30d22
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+A rapidez sempre eficaz
+
+REVIEW COMMENT:
+Como sempre a eficácia , da entrega não tem o que disseram .
+Então estão de parabéns ...

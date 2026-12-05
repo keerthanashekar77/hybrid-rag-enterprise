@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 066bcda20b88b5f4d4870b32a387f822
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entrega no prazo
+
+REVIEW COMMENT:
+Muito boa essa loja, não atrasa o pedido os produtos vem certinho...

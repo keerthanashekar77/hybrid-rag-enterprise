@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8590303527208d2ea0f2eb752ae074a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto com defeito
+
+REVIEW COMMENT:
+O microfone não está funcionando. Tá com um som muito baixo e estranho. O que fazer para utilizar a garantia?

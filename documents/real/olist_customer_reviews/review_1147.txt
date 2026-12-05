@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 628365400ec276cda9dbce783340e906
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeito com a compra
+
+REVIEW COMMENT:
+Satisfeito com a aquisição e negócio.
+Entrega no prazo, com produto bem embalado, com a Nota Fiscal, caixa original, garantia e manual do usuário.
+Primeiras impressões o relógio está em perfeito.

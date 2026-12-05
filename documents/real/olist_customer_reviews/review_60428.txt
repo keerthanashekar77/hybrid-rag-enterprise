@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a61e700a88111a17f8158f275c06631d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+cartucho não original
+
+REVIEW COMMENT:
+a impressora identificou os 2 cartuchos como não originais, as impressões estão com desempenho inferior

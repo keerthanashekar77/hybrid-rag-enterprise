@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc6014a7596f64eb97713e00e2c9f7c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+1
+
+REVIEW COMMENT:
+Produto chegou danificado, solicitei a troca e foi negada, não teve outro jeito a não ser cancelar a compra.

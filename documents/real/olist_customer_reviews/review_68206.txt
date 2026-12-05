@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 249ff875b152ea3c750e1d42cfee893a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto nao foi entrege
+
+REVIEW COMMENT:
+Compra foi feita no dia 17 e ainda não recebi o produto.

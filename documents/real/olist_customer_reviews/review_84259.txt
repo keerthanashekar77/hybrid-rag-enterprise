@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 751161aadc4b3f4e09ace1f4ea2c146a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedido atendido parcialmente. Comprei três produtos, mas somente um dos itens foi entregue .

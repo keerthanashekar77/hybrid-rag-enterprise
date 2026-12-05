@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 747674a4b8b96ff3a901d54e528c9059
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relógio 
+
+REVIEW COMMENT:
+Produto lindo só precisam prestar mais atenção na bateria. Já chegou vencendo

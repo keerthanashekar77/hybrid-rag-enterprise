@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50dfd1d8502e5ef282d85dd49cee6db5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vendedor Horrivel
+
+REVIEW COMMENT:
+O produto teve o pagamento aprovado 1 dia depois do pagamento, porem o vendedor esperou 6 dias depois para enviar faltando apenas 1 dia para vencer o prazo de entrega e o produto não chegou ainda.

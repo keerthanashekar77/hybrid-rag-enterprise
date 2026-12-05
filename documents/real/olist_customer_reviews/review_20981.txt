@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e1d97aa676ca543b36d9961958831cf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou cerca de uma semana e meia antes do termino do prazo, porem meus pinceis vieram amassados e é evidente que alguns pinceis não são da mesma linha, já que possuem cerdas diferentes.

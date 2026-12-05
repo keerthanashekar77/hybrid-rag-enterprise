@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad1b24e31eda83c8bf2123f3961f588a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo a loja, infelizmente a entrega esta demorando mais que a previsão estipulada!

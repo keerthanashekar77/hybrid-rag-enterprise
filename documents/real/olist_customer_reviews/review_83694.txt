@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8f33d31c2e4218814fa61caecbd724c2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só fico triste por não receber o produto em casa e ter que ir retirá-lo na agência dos Correios.

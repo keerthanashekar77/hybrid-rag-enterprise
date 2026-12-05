@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c83eba0508195fff1529210cfe30385a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Achei total desrespeito, pois depois de vários dias apos a compra informaram q não tinha mais o produto, mas o q parece era q estavam cobrando muito pouco pelo produto e desistiram da venda.

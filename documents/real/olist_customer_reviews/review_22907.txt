@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd9629bd5c3db3606ff891c6314be67a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nao bom
+
+REVIEW COMMENT:
+produto não é bom

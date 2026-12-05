@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9540c8c39b1ba6b1d92483e4bfc9759e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto veio defeito
+
+REVIEW COMMENT:
+Produto veio torto na ponta onde medi

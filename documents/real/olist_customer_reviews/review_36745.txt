@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: acdfcbe0149e3453b90ae4da5a27dfd3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+excelente!!!!!!
+
+REVIEW COMMENT:
+Nota 10 para lannister e targaryen!!!!

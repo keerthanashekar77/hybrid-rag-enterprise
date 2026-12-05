@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61a2711ad11ba20c846596b053d61fd0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto bem antes do prazo estabelecido. Com boa apresentação e bem embalado. Ainda não coloquei para funcionar e testar seu desempenho. Pois, recebi hoje dia 09/01/18.

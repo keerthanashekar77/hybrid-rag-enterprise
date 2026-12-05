@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2ff08c0c7d631b32eb1040d9fb73161
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não teve o cuidado de envia a mercadoria de forma correta veio em um simples envelope.

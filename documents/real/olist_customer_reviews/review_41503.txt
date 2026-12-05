@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 664a44899f2e94b4b928c781547d7bee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os cabos diferentes do produto comprei cabos novos mas não funcionou como efetuar a troca?

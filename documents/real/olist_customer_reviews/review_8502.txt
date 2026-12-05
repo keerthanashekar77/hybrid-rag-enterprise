@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e1d33832d930d453a3a329a0fa4c604
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia! 
+Não quero aqui colocar a culpa na loja porque sei que o problema está nos Correios, mas quero solucionar meu problema.

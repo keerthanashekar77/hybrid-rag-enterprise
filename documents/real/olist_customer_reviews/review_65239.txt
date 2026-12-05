@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36eff6fb1038c819d2f3fcbdbbc36df1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Tesoura 5.5
+
+REVIEW COMMENT:
+Excelente qualidade.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e1c037b1854670dd27cda995f9b11e2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não Entregou o Combinado 
+
+REVIEW COMMENT:
+Comprei este nobreak com 6 tomadas e me entregaram um de 4 tomadas que é bem inferior referente ao preço, estou tentando contato e não obtive resposta vou recorrer ao Procon.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5b11ad967b9d5763b6f2417944c07f57
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Relógio 
+
+REVIEW COMMENT:
+Mais de um mês para chegar

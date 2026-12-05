@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0fb0e71d92a103ce203e4b32be458d9b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Facil troca
+
+REVIEW COMMENT:
+Otimo produto e de fácil substituição no aparelho. Demorei nem 2 min para troca

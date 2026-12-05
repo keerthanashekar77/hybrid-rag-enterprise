@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0a8c5b9536ee81202e0c08ffd9abee4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns 
+
+REVIEW COMMENT:
+Parabéns pela rapidez da entrega.

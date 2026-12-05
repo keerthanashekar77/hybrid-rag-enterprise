@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ecf3b698544882e2539712b1c598093
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta atualizar o status do produto com mais precisao pois o status do produto estava com uma data tão distante e sem novidades na entrega que eu já estava com vontade de cancelar o pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f11b670018cde48868c96b03c4d3d1ce
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+entrega
+
+REVIEW COMMENT:
+Favor procurar utra transportadora...Correios sem qualidade.

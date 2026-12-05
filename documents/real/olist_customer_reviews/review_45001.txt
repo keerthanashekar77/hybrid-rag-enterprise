@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5af267e0e81330ccb7db9a0e9bff5075
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Nota 10
+
+REVIEW COMMENT:
+Gosto muito de comprar online pela lojas lannister sempre com um atendimento excelente nota 10.saudações.

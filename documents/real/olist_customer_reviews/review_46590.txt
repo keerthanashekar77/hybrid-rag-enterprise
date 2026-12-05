@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ddde14c0021be582f5f7b9ce86b901d5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou conforme solicitei, é o prazo de entrega para o dia 26/09 chegou dia 13/09

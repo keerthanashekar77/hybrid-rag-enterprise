@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 397e335a89983e6eba9313c4a8f65e4b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom, sem demora.
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59c0d4b067270f98e28b82c5ce59db9c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto entregue rapidame
+
+REVIEW COMMENT:
+Produto entregue rapidamente, o produto corresponde com a imagem ilustrativa, tanto no modelo quanto cor.

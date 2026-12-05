@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd83ad740dd309ac88da603852ef428b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Formidável
+
+REVIEW COMMENT:
+Até o momento tudo formidável

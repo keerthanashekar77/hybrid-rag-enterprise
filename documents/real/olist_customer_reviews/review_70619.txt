@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a7ca38e787a31a356329fad4b45ac35
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não foi nem emitida a nota fiscal dentro do prazo de entrega, quero cancelar meu pedido !

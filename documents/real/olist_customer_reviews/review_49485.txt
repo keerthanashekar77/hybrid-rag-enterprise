@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50f3744f49a3eebbef56210a31a6d365
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi duas cartas pelo correio avisando que o produto seria entregue e até o momento nada foi entregue.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 349b3940d239cbc995c0664d87629d93
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atrasada, mas valeu a pen
+
+REVIEW COMMENT:
+Atrasou mas chegou certinho. E o produto é de ótima qualidade!

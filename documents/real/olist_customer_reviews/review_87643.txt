@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78462cf509142618ab317d7106e8919d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom, mas tem problemas
+
+REVIEW COMMENT:
+Muito bonito e com ótimo custo benefício, mas veio com algumas costuras soltas

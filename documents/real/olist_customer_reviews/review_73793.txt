@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 13c0912d87323337b72e40da4eea8e7a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou muito rápido, em ótimo estado, só achei pouca a proteção dentro da caixa, mas ficou tudo ok. Lojista altamente recomendável.

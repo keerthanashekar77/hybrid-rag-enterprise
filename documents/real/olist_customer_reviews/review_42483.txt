@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61bd5e1a7364522ba03a89bd9f2bb51e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Tranquilo
+
+REVIEW COMMENT:
+Produto de acordo com o anunciado , entrega rápida , gostei.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cb123d857949246d3e5f1c532280c023
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepção
+
+REVIEW COMMENT:
+Pessima loja. Vendem recebem e não entregam.

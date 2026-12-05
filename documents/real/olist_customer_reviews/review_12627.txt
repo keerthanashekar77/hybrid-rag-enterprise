@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7dad8386882370f876c81ad68341014c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Violeta Cup
+
+REVIEW COMMENT:
+Entregue no prazo. Produto excelente!

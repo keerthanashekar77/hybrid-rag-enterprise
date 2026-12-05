@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6ec769c796ea963843da58718ada694
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de informação
+
+REVIEW COMMENT:
+Não recebi informação sobre o produto que parecia estar perdido no transporte.

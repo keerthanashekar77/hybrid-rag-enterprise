@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c81e6aa6ff35dc1927f3002b02c7066
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Consta como entregue na data de ontem ao meio dia e quarenta, e nada foi entregue

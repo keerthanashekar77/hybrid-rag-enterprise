@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 59c51bdf0c3270d962625e5ebbe22fb1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+pefeito
+
+REVIEW COMMENT:
+semdetahes

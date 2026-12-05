@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e83de4d40102eb9d76e227fdafff7548
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo sim!!
+
+REVIEW COMMENT:
+baratheon tem produtos lindos e de ótima qualidade!!!Parabéns sempre!!!!

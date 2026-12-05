@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 813580ab673df29946d1c252fe231f9a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei um produto em que no anúncio mostra ser uma película com bordas arrendondadas e chegou errado. Espero que seja reembolsado. Esperei tanto pra chegar errado.

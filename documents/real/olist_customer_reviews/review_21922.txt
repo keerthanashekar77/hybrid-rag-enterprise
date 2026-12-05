@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56b5b289cf267ee095bfd1f77406e924
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto 
+
+REVIEW COMMENT:
+Recebi antes do prazo, a cortina é linda, exatamente igual a descrição, mesmo tamanho das especificações, ótimo custo beneficio, super recomendo

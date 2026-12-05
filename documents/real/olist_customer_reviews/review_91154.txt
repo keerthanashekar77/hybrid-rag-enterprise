@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9091cd1d6e36cfcebc8b01aab81eff8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prazo não foi cumprido e não tem nenhuma informação para ajudar.
+
+Quero cancelar a compra.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 982477fb4aaaa4ce97851852d2a28e90
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou bastante, mas chegou direitinho, pelo menos aparentemente. Não veio com falhas, nem com nada faltando e aparenta ser de boa qualidade. Tive problemas com a entrega e fui muito bem atendida.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 97a33ff36dc6cc655389de50726ee49a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+O cesto que comprei é assim como na foto. Gostei e veio bem embalado. Demorou pra chegar, mas por conta da greve acredito eu.

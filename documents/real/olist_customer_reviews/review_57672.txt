@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b876459be8cda353e0830b7ce970e067
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Difícil avaliar 
+
+REVIEW COMMENT:
+Fica difícil avAliar se ainda não recebi o produto

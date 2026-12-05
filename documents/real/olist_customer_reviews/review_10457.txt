@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8092a1edb9b302ea942c2671edf4737c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto com alguns defeitos e nao foi entregue a tesoura 5.5 e sim 6.0.

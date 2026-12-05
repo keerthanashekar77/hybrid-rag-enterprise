@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8349a1bfa0cb940e2505005041c3fede
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+7
+
+REVIEW COMMENT:
+Chegou no prazo sem incidentes,exatamente oque foi pedido,a unica coisa q me incomodou um pouco é que assim que efetuei a compra demorou um pouco pra liberar o pedido.

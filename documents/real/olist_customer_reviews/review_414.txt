@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d2fbf76787b9f35b1f3c3835a8a6a01
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Captador Presys Blend
+
+REVIEW COMMENT:
+Tudo ok!

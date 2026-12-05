@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a1e1fb0ef7e9f8fd6a0378ece8a4472
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Controle Remoto não é original e é preciso insistir um pouco nas teclas mas está resolvendo meu problema.

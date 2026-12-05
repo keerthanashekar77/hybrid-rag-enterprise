@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a2774eabce91067c32cfb2813ac902ad
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto nao entregue, enviado um dos itens da compra sem NF apenas com a cobrança, não poderá ser pago e queremos devolver o que veio incorreto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 580603672a21252f21fa8a8b4ca85986
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto diferente do real
+
+REVIEW COMMENT:
+Recebi somente uma. Porém comprei duas. Não gostei da qualidade do produto e não veio embalada com etiqueta. Fica a impressão que é usada. E comprei para presentear. Quero devolve-lá.

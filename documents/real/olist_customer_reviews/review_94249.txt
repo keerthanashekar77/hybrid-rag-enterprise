@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40edd29fcc7f120710d42d0400bc8e29
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Prazo
+
+REVIEW COMMENT:
+Apesar do produto ter chegado no prazo estipulado no site, considerei muito longo. Esperava receber bem antes.

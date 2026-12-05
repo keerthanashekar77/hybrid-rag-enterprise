@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0068468c453d28c8ef3fd089e50a5847
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Antes do prazo, porem tive de pegar nos Correios, pois eles não entregaram em casa

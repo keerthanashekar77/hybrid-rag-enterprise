@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c3e4094adfa71210e702f8e3f90b5569
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só encontrei dificuldade de receber este material, pois tive que ir em duas agencias dos correios para conseguir retirar, mesmo tendo pago o frete para receber em minha residencia.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 65035f2d005e9af22156150a3bde53b2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Otimo
+
+REVIEW COMMENT:
+Não obtive nenhuma resposta sobre o cartão stark

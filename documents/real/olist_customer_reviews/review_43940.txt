@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9f81e8f6c74d99562869844aafbfe0d5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo!
+
+REVIEW COMMENT:
+Tudo certo com a compra. O produto chegou e funcionou direitinho. Só acho que poderiam enviar por carta registrada que sai bem mais barato o frete.

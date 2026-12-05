@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f2b12679297e36967f32d0f6d776a23c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Vale a pena
+
+REVIEW COMMENT:
+O produto veio corretamente. A loja foi rápida e o produto bem embalado, protegido internamente.

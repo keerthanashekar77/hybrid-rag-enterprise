@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7c7dc1f3affc0d38b97ea22a8aeedb82
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima entrega
+
+REVIEW COMMENT:
+Recebi apenas o copo térmico personalizado, mas a placa decorativa não.

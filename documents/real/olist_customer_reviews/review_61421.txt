@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f5833c59dc618d2d3b9072f51195d16
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra dessa bomba em uma promoção, porém depois de efetuado o pagamento esperei durante 1 semana até ser notificado o produto não estava mas disponível em estoque.

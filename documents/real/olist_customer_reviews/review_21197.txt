@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7c983ea77108633138dd0ff5e2fbd3a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto deveria ter chegado dia 03/11 mas nao chegou. Ele continua como no status da nota fiscal emitida. A empresa responsável designava 20 dias úteis (que ja é um tempo considerável).

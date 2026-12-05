@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ef546f6f1165d23cd5134e9c5ab83d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou esperando meu estorno, a compra foi cancelada e não obtive nenhuma resposta é não recebi o estorno

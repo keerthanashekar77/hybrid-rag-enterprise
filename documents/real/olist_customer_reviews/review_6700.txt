@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4d680edbaa7d3d9bed69532957368a03
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pedido não entregue 
+
+REVIEW COMMENT:
+Se não me derem uma posição quanto o meu pedido não entregue terei que tomar minhas providências na justica para sanar meu problema.

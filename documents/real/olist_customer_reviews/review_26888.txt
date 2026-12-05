@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad2cb7174d08a12cbc905429e2027c96
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+10
+
+REVIEW COMMENT:
+A entrega foi antes do prazo previsto, observação : comprei 4 foram entregue dois , os outros dois estão a caminho!

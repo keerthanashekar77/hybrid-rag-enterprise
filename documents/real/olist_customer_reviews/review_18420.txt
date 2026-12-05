@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4da4840a1f38aad712a0857596e24b44
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto parcialmente entr
+
+REVIEW COMMENT:
+Comprei dois jogos de susplat, mas veio apenas um. Qualidade do tecido horrível. Quero exercer direito de arrependimento.

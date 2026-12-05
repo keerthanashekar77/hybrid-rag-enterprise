@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 091c0f9393510fe12cc5409a2601ff22
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+O produto foi entregue corretamente, e até antes do prazo, porém, a sua qualidade é bem inferior ao esperado.

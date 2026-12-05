@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2d1eb7bbca1e89e1ad0b87e339900ae
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Recomendo , porém o prazo informado é muito longo, a entrega foi feita bem antes do prazo , mas acho que deveria estipular um prazo menor

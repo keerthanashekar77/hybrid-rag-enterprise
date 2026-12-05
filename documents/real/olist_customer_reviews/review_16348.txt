@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee24dc874cf2cb44acd098173b7ff240
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Fraca
+
+REVIEW COMMENT:
+Nem uma satisfação ou justificativa do porque da demora, ainda sem receber o produto.
+já é a terceira vez que tento comprar o mesmo produto e não recebo.

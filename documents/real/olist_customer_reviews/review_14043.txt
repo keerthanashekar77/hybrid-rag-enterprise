@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 071d4951a2505f0880cf9db3a48e21f6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto atende para o que foi designado, porem o acabamento dourado arranha com facilidade voltando a cor original.

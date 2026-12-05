@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 678ec27e8a4c8d92384bd0834f21b308
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um parafuso veio com defeito
+Tive que adaptar 
+Deveriam testar antes
+
+Mas no geral produto ok

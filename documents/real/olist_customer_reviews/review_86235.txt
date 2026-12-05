@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d071612bc42212e206ac393b52b1f457
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor não esta cumprindo com os prazos de entrega. Não irei mais comprar nada com o mesmo.

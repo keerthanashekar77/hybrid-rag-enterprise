@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 487e6e67e10e5756f886f5994439c22f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou produto
+
+REVIEW COMMENT:
+Faltou o protetor de colchao

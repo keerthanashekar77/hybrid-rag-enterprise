@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 29446d5a7212cd18dec57e1ba28c2dee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessimamente atendido
+
+REVIEW COMMENT:
+Até o momento não te hoje informação do produto e TB sem resposta dos e-mails que passri

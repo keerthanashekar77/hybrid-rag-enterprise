@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 244eddf1bb79ed749213ea45709f87cc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+o produto nao funciona
+
+REVIEW COMMENT:
+Mandaram o relógio, ao chegar observei que estava parado.
+Conclusão :
+Mandaram produto quebrado.

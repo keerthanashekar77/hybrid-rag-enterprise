@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a53de12ebca1001d93689014bbee020c
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia,
+Recebi o produto, porém ele veio com apoio de braço, o que eu não havia pedido, mas resolvi nao entrar nessa questão. Tenham cuidado na próxima vez

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6fe39cb893dca9cdde3a0d2201cc7c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível 
+
+REVIEW COMMENT:
+Muito ruim!! Embalaram ele dobrado e por isso quando enche ele é difícil desamassar!! Péssimo... Estou insatisfeito com o produto... Desapontado.

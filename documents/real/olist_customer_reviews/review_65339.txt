@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2dcf5497d9dc70e0e723bbc2bd26fe7d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostaria de receber ainda meu pedido. Fazia parte de um presente, mesmo q fora da data ainda preciso entregá-lo.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ac85a0c0cc899fbf1da0f2c83737fb6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio com defeito, a cortina veio com a embalagem violada e o produto estava danificado, queimado.
+Fiz a reclamação direto com a loja e eles ficaram de me retornar mas não retornaram até hoj

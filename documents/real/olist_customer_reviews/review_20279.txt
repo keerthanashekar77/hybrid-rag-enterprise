@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 20d3cca1f6e329c19da781f029eed0e8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cartão SD 64 gb
+
+REVIEW COMMENT:
+Quero devolver o cartão está com problema, não aparece nos meus pedidos esse cartao

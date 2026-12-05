@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 07166782eef2ad2a57e415ec606fa7c3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Loja maravilhosa
+
+REVIEW COMMENT:
+Amo muito , vou comprar sempre .

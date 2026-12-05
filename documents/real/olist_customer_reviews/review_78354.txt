@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a814c3bac8cee558887d1cd73a0696a0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+9 neste produto 
+
+REVIEW COMMENT:
+Comprei preto veio azul porém não está funcionado foi 1 que veio com defeito

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd26f79807cb5e17e470195232bf67d7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio faltando
+
+REVIEW COMMENT:
+Comprei 3 garrafas de vinho veio so duas e agora reclamar como se assinei

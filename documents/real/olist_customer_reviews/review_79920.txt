@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c68d61e0221d10f9ffd722a96a2f10cb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+NÃO RECEBI MEU PRODUTO 
+
+REVIEW COMMENT:
+Não entraram em contato comigo até o momento, só foi emitida a nota fiscal e mais nada. O prazo já passou. E até agora nada.

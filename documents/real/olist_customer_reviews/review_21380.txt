@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05d885b852158b0280c4abe2cd5108b4
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei dois chegou um
+
+REVIEW COMMENT:
+Comprei dois aparelhos e so chegou um!!! Cade meu produto?

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 717b5830932c155c67ba3232934a93c5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Esse item recebi no prazo, lacrado e certinho.
+O item 2 - balança de vidro veio (totalmente quebrado), estou tentando reclamar via site mas só dá erros

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 619bf7daba885f1738bdd8653eacef3a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom serviço
+
+REVIEW COMMENT:
+tudo conforme o planejado

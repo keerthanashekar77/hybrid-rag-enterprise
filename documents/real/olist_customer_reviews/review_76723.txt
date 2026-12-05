@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56ba02ddcb5947d6fe4d7816e623e054
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto avariado, quero fazer devolução, estou entrando em contato e ninguém resolve nada.

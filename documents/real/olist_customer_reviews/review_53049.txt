@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0828ce181ff4d87d201f07043986d0d2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não gostei do produto
+
+REVIEW COMMENT:
+Depois de montado o produto não inspira muita segurança....

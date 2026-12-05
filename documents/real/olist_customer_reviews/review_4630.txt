@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfda4f6e444f936f87738b840f1221e8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confio Muito e Recomendo
+
+REVIEW COMMENT:
+Perfeito como sempre!!!

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e93910bafae4cbaa0f18ae0d66959cc5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendado
+
+REVIEW COMMENT:
+O produto é bom, mas o vendedor precisa ficar atento a qualidade do produto.
+O meu produto veio com um furinho, que parece ser de alfinete, mas que para mim, ficou escondido.
+No geral, o produto é b

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bebe39740e4434a58d1fead1a4d854d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Maravilhosa 
+
+REVIEW COMMENT:
+Superou nossas expectativas, mochila linda , bem espaçosa. Super recomendo a mochila é top!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96099ba3b59c848cb4a6d677c929a136
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrega feita bem antes do prazo final. O frete entretanto poderia ser menor, como pesquisei, se utilizassem uma modalidade de postagem diferente.

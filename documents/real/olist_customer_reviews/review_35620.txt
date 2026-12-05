@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bab231e166587a2e6834a89ab97b32d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Shampoo Loreal
+
+REVIEW COMMENT:
+Eu fiz um pedido de dois itens, 1 shampoo da L?Oréal e um Condicionador Joico, só recebi o condicionador. Quando receberei o shampoo? Obrigada! Adriana

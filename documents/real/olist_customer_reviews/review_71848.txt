@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 450acd2e753be51b02a7db4e9f742b52
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo a empresa.O produto tem preço bom e qualidade,só tive um problema, pois durante o transporte as peças ficaram esfregando nas outras e acabaram chegando raladas em vários locais.Melhore isso.

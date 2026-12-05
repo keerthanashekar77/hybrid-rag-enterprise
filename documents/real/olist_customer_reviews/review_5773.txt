@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 83d8eb18982d706a86805eb80e12e88f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Ruim
+
+REVIEW COMMENT:
+Não recomendo a referida loja

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad5358e0c5bbbde6f15e29855ba10bb5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Regular
+
+REVIEW COMMENT:
+Precisa melhorar no prazo de entrega, deveriam deixar de trabalhar com os correios o mesmo esta deixando muito a deseja.

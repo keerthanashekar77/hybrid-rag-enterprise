@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8b1a95230c9ecbd01c91b80ba1f99a32
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ainda não recebi 
+
+REVIEW COMMENT:
+Loja excelente pra se comprar. Eu ainda não recebi meu produto mais estou sendo muito bem informado sobre o andamento da entrega, espero o êxito da compra o mais breve possível.

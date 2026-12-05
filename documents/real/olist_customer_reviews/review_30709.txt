@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3ae6f437745a33a4fe67a0e350dadf7b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Rapidez
+
+REVIEW COMMENT:
+Adorei entrega rápida e a for tinha e a toalha são lindas

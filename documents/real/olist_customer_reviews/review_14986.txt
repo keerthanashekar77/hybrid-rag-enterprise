@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c304f3e442b44b23d4623712988c3734
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não gostei de não poder acompanhar a entrega do produto porque no aplicativo apenas constava produto em transporte e previsão de entrega, porém não encontrei o código de rastreamento dos correios.

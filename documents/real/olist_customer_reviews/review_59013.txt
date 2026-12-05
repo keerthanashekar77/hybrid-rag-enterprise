@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9dbb47a816e64c6e76b057bbc95fe52d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa que oferece um produto e entrega mais do que o que foi acordado, tende a crescer no mercado. No meu caso a encomenda chegou em dois dias e o prazo era 10. Estou super satisfeito.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 26eb89695b8e32d466d5fa42266eaf87
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rápida.
+
+REVIEW COMMENT:
+É grande, O produto vêm com cor bem diferente da foto cinza x azul. Almofada bem singela.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0c51c7d23c16c36c365b7ae8bbe6782
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+As peças vieram conforme solicitado, porem as medidas não vieram conforme o pedido.

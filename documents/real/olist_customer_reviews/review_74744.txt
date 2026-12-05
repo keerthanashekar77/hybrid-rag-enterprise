@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e932edaa6417ab9aba25187f8e6433dd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Dermacol 4g
+
+REVIEW COMMENT:
+Gostei otimo pra quem quer testar o produto!

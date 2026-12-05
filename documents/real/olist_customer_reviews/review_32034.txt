@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d2dcb01fbc5f4d34251dfc216cb2034
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom 
+
+REVIEW COMMENT:
+Só que eu pedi um cartucho HP original e o que veio não tem slogan da hp

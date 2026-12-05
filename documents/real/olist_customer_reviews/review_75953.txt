@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c23c36327d99027c61ca570921b0fb7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Réplica
+
+REVIEW COMMENT:
+Infelizmente o relógio não é original, achei uma propaganda enganosa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3be2b1040cee4f1c19a48c57ca3d2640
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os correios atrasaram a entrega e a encomenda esta parada la no centro de distribuicao

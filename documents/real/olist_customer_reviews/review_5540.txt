@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9f3eefeba2b707e39dfc81dea76cb3a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Auto transformador 
+
+REVIEW COMMENT:
+Otima entrega .producto muito bom

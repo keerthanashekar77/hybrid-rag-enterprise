@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fefecf93dec36efbfb0155b5db427db6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto entregue com rapidez. Site mostrou previsão de entrega de quase um mês e o produto chegou em 1 semana.

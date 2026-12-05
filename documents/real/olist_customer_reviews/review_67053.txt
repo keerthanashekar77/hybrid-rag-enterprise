@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8666b29dbc635b3a029b1ed84fa8df5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Show,comparado com o preç
+
+REVIEW COMMENT:
+Pelo preço está mais do que ótimo.A costura e detalhes sao bons,o tamanho é bom.Vieram em cores sortidas e não repetidas. São confortáveis de se enxugar.

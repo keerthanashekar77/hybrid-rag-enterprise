@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa0d6d911b362948d8f86f9a703c268b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Em relação à compra e entrega foi tudo tranquilo, mas o tapete, mesmo fazendo os ajustes indicados na instrução, não tem um encaixe perfeito.

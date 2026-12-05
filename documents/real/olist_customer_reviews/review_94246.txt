@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 664141bb6dcd20117425954f2bae35ca
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+óculos lindo, chegou em perfeito estado. Mas não foi entregue dentro do prazo.

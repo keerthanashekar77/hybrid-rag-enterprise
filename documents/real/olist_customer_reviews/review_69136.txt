@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c501bcc74df5ad09bcabd7774b6ae383
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Deu tudo certo. Apenas uma ressalva, a transportadora escolhida. Mercadoria veio pelo correio, na minha opinião, a pior escolha para envio de mercadorias hoje em dia. Qualquer transportadora é melhor.

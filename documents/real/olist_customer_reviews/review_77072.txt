@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ec79ae97ce242a5f1ba6c9aa1dc902d9
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Caixa rasgada
+
+REVIEW COMMENT:
+A caixa veio semi aberta 
+Rasgada 
+Em mau estado de transporte

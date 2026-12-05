@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b417e4ab50fe706033d4fe21c659f3b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+boa
+
+REVIEW COMMENT:
+eu gosto do shoptaime sim recomendaria pois contratempo aconteçe. claro nao e sempre ,pois acredito que meu produto vai chegar.embora esteja tenham entregado a outra pessoa. recebi produto errado

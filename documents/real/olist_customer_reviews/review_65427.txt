@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f9d2e3d2cc060d2d5fbbaef4fba580b1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não cumpriu o prazo
+
+REVIEW COMMENT:
+Esgotado o prazo e ainda não recebi o produto, nem sequer uma satisfação.

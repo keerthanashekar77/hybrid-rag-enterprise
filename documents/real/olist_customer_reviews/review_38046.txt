@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f824b4829cd5241bb5e90df926d9434f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Rapidissimo
+
+REVIEW COMMENT:
+Entrega rapida. Produto muito bem embalado.

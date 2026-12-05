@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a27874560d28be4b067361438e6ac19f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa 
+
+REVIEW COMMENT:
+Produto que eu recebi está com defeito de fábrica

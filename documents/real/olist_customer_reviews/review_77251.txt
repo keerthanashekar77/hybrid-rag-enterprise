@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a3439a449645e880a92b39f3dc8b28f4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue quase 2 semanas antes do prazo final, porém a caixa feio com certos amassados.. mas o produto mesmo está em ótimo estado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d44d3aabe5fd82754ca3b4696cdc90e7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+ BOM , MENOS LOGISTICA
+
+REVIEW COMMENT:
+comprei um relogio de 730e paguei 25 de frete e a loja envia PELO CORREIO E AINDA VIA PAC.

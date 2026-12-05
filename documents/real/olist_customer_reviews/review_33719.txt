@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a35f0b52cacb3c4208d7107bde82f2cf
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+medidas do produto 
+
+REVIEW COMMENT:
+As medidas do produto não estavam devidavemte claras, achei que o produto era maior

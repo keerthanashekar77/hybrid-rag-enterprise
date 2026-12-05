@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7527dc48e587e3cc2071e727f32a2610
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo relógio!
+
+REVIEW COMMENT:
+Amei o relógio, ele só é bem pequeno, mas é lindo! E chegou bem antes do prazo. Comprarei novamente, com certeza!

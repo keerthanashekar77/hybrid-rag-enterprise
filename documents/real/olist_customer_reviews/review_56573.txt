@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b558bf5d439e084e8e7807e55a1b591
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Incompleto
+
+REVIEW COMMENT:
+Comprei 2 kits e recebi só 1.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a22e1b3b7821386e3fbcd6d3c5c6c3c1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssima estrutura, compra efetuada com 1 mês de antecedência e o produto não chegou. Não dão nenhum suporte, a fraseologia é a mesma de que tem que aguardar e o consumidor que espere.

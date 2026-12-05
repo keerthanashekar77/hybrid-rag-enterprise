@@ -1,0 +1,15 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1bb74bdf991ecc937ab8901c6b412a24
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Imagem da imagem falsa 
+
+REVIEW COMMENT:
+Olá não gostei desse produto 
+Não fiquei satisfeita
+Na imagem é uma imagem bem viva
+Chegou a imagem apagada
+E não é tecido mas plástico 
+Não fiquei satisfeita

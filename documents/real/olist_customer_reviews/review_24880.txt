@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c74781be12a00f1e31f7160673c27190
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+atrasou a entrega 1 dia, porem acho que os correios não ajudam, e poderiam contratar uma empresa privada.

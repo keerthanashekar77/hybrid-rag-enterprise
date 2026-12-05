@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 43070b94b6d741a764e8e1ba4a2ea91d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Avaliando se recomendaria
+
+REVIEW COMMENT:
+A cadeira é confortável, mas tem acabamento incompatível com o preço: peças tortas, rebarbas e manchas. Embalagem frágil: chegou se desfazendo a ponto de cair peças da portaria até o apto. Sem manual.

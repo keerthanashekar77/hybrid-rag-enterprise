@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6a14749cdfa97ee01f2fed27c0c8b3a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindo relógio 
+
+REVIEW COMMENT:
+Muito lindo o designer do relogio

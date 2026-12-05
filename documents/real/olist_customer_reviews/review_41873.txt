@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 688777dd259c99e7554f3901ff653a54
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto Falso
+
+REVIEW COMMENT:
+Tintas falsas, embalagens deslavadas... estou correndo atras do prejuízo!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 352d96ca187708670e0f8ec35af10421
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ainda não recebi minha en
+
+REVIEW COMMENT:
+Ao efetuar rastreio consta em trânsito a 19 dias

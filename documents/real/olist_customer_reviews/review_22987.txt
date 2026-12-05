@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4246e30f95848b444d4b0a5e6bf3fdfd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendo 
+
+REVIEW COMMENT:
+bem a compra e entrega deste produto foi perfeita. a targaryen enviou super rapido e bem embalado, agradeço á atenção.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 871bea8f483dd0a0884a96d0e8dc1ace
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Só gostaria de saber porque foi cobrado um frete no valor de R$ 54,40?

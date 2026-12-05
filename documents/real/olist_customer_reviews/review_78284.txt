@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da0f19a3cdfb165aec35e395bf5406ea
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Quantidade incorreta 
+
+REVIEW COMMENT:
+Comprei duas luminárias e só veio uma.

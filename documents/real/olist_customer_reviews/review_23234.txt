@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb01789fc0271409b394c7b283e9dd29
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+targaryen
+
+REVIEW COMMENT:
+Rápida entrega, produto correto. Boa embalagem.

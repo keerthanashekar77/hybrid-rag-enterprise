@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69097064067ca87a7fec01db107c5af3
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Luminária pendente ok
+
+REVIEW COMMENT:
+Demorou muito pra ter uma resposta ou nota do produto, devido aos jogos da copa (segundo informações no pedido).
+Mesmo assim chegou antes do prazo....produto respondeu as expectativas !!!

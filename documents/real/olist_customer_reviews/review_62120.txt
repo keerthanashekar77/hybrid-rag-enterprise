@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f18ee0a409056c8fb31ec0e16fbeb40
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto no prazo, mas edta com defeito. Estou aguardando instruçoes para devolução..

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f6d7bc44eb2d1588b7cb6ac202d63a0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+falta de produto
+
+REVIEW COMMENT:
+comprei dois produtos iguais e recebi apenas um

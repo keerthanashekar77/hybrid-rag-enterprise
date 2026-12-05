@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c2ec803408a0dc72513227acaf96ab43
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Gosto da loja...mas deveriam especificar melhor os produtos...toalhas muito fina..

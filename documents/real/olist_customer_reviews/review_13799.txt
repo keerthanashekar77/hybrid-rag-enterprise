@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fc835bbe9e62085b1e8a5d1556bc6065
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Transformador 
+
+REVIEW COMMENT:
+Melhor do q eu esperava muito bom

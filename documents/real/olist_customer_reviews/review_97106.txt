@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 05fdf5f17c4a8b374e99ed52416d8766
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+bom custo beneficio
+
+REVIEW COMMENT:
+produto bom e barato , atende o que propõe o fabricante, , entrega rapiada e antes do prazo, bem embalado, recomendo.

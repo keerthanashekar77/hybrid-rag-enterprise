@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a85b39b522ebdc78718abeca337444a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não recomendo
+
+REVIEW COMMENT:
+os pendentes vieram descascando, um deles amassado e com o acabamento dourado com defeitos.

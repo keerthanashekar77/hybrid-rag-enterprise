@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 991dc90330a54fbf3461dec5bf8226ec
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+B2W malandra
+
+REVIEW COMMENT:
+B2W ANUNCIA produto que não tem para vender o que compromete a confiança do consumidor na marca.

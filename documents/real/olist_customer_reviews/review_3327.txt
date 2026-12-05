@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50c561609b802ec8d508a9f48c669918
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+reclamação
+
+REVIEW COMMENT:
+uma das bonecas veio sem chupeta

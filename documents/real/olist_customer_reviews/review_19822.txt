@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb2e0a2eb0a7cd9fc655c3fdda628acc
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+pesqusar antes de comprar
+
+REVIEW COMMENT:
+O produto não deu certo no meu veiculo por isso que estou devolvendo

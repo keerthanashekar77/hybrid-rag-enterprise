@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 70a3acb4b096f675be6a2e03e2fb67bd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Me enganaram... 
+
+REVIEW COMMENT:
+Comprei o tapete com a metragem 2,50 x2,50 e me mandaram a metragem 2,0 x 2,50, sendo que no siteo valor dessa metragem que me enviaram está bem abaixo do valor que paguei...

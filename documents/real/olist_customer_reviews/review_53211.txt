@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e1ddde6d32d1576c0f85464c2127c908
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio com o CD quebrado
+
+REVIEW COMMENT:
+Produto interessante deve funcionar em algum carro no Clio 2 não deu certo ,veio com um CD quebrado também mas não vou utilizar,

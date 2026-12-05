@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1290930402d6e29a52dbd6efcab1c3e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de boa qualidade, não acompanha fio, recomendo o fio blindado, para evitar interferência e não acompanha protetor anti vandalismo.

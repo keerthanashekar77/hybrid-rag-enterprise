@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9075ecab41fdbe2edaae75cfb6cb09b2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei da experiência 
+
+REVIEW COMMENT:
+Primeira vez que compro pela loja virtual e não me arrependo.
+Chegou no prazo.

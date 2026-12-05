@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5707d7b7dbb169114a7150ed635fd58a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Produto sem manual de mon
+
+REVIEW COMMENT:
+Gostei do móvel mas é a primeira vez que eu vejo um móvel ser entregue sem manual de montagem. Apesar de pequeno, nininguém é obrigado a saber montar. Eu consegui, mas muita gente pode não conseguir.

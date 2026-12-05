@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5b20c4d4aa379d9215dba07d60c7e24
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+A carteira tem um bom material, mas é muito grande. Bem maior que a foto.

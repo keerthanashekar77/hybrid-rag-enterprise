@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a8860de5c94def4edfddc2f88880b2f
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+A tinta na cor azul veio 
+
+REVIEW COMMENT:
+Apesar da tinta na cor azul ter vindo vazando, perdeu só um pouco de tinta, no geral gostei da compra, recomendo, mais toma mais cuidado no controle de qualidade dos produtos.
+Obrigado.

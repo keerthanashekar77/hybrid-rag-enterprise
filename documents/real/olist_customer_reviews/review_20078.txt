@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccc9547a7a8d9cced273a483d286f737
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito bom o quadro, 
+
+REVIEW COMMENT:
+Gostei muito do produto, perfeito, bonito, preço otimo

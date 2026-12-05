@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66396f37a00b742094e5bb7fa7398ea7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Baixa qualidade
+
+REVIEW COMMENT:
+Produto apresenta clara baixa qualidade do produto.

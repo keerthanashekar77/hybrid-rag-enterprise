@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 387f9402f82c83ab40342b5c6b00a09d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Demora de informação
+
+REVIEW COMMENT:
+Apenas no dia que deveria receber a mercadoria fiquei sabendo que não seria enviada por motivos de defeito e não teriam a reposição do mesmo produto.

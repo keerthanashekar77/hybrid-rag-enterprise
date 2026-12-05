@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d859b40b1d9bb3cdd347358688bc3272
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei esse produto que se dizia ter em estoque efetuei a forma de pagamento tudo ok e dps eles n tinham mais o produto e ate agora nao me falaram nada a respeito, se vou ter reembolso ou outra forma

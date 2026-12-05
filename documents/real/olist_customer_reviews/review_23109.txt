@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bc535ec5ab20f26f4b9dc626fc4f7bf8
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Não recomendado
+
+REVIEW COMMENT:
+Atraso na entrega.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0cf4406688aab4ea5593cc48304e8887
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Satisfeita.
+
+REVIEW COMMENT:
+As vezes acesso o site de uma determinada loja, seleciono o produto e vejo que não é vendido por aquela loja, desistindo da compra. Mas é por parceiros como este que não mais farei isso. Recomendo.

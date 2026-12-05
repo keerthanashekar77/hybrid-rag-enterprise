@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d25ea8a710032b1b66683b23027c0a6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+capa de banjo
+
+REVIEW COMMENT:
+Pelo preço compensa,só acho que a capa deveria ser acochoada nas laterais. Mas e um bom custo beneficio.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aced4ae5d9332b2f1020d42e4718f532
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Tamanho fora de padrão 
+
+REVIEW COMMENT:
+O produto veio conforme solicitado, porém não serviu, por ser muito menor do que os tamanhos padronizados. Preciso trocá-lo por um tamanho maior.

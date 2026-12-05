@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16039d1d033653b9caeed8198b3142da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Desde o primeiro contato até o recebimento do produto, tudo perfeito.
+.Parabéns a todos os envolvidos no processo.

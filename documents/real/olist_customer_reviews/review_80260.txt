@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b92aa81f74ab98a2f1a9cc5659f6edcf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ok
+
+REVIEW COMMENT:
+Recebi. Não sei se é o produto certo pois ainda não abri a embalagem. 
+Estamos em obra e o pacote só vai ser aberto no momento certo pra não danificar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f7040a177f3827f17f94bd8e437869ad
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+To apaixonada
+
+REVIEW COMMENT:
+Amei. O tecido é ótimo e ela é bem firme. Tive que dar um no nas tiras por causa dos meus ganchos, mas não tive problemas. Recomendo a compra.

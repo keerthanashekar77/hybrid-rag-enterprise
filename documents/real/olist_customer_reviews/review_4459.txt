@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f33804414861bfaca84228b749e3085b
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tipicamente carioca. Recebeu em 24 horas e entregou em 168 horas, um pacote com 330 gramas.

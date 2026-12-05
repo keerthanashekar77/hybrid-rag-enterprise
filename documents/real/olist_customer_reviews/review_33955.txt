@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b27e5029dd7bd0891b5da96fa33a93b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+prazo
+
+REVIEW COMMENT:
+apesar de entregar no prazo, este prazo é muito longo, não recomendo, além do mais o frete é um absurdo.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44fb0b3fb29ddaedf3fe5bd4a99e7495
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto Recusado
+
+REVIEW COMMENT:
+O produto chegou a ser entregue, porém foi recusado, poisja havia cancelado por ter comprado o tamanho errado!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 08a19256bfef2a2b1f0fc654723a9c71
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto Velho 
+
+REVIEW COMMENT:
+Produto Velho. Parece que foi recuperado

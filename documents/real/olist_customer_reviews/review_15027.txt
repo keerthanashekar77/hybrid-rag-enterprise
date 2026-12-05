@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5225b8931d3158e7fc05b75d6f48ff99
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o processo de compra e entrega foi efetuado de maneira satisfatória, obedecendo todos os requisitos de uma boa compra.

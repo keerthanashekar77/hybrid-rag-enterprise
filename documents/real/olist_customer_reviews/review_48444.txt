@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4262fe5b2e37af43a440bcfbf4737b6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Um excelente canivete, com ótimas especificações. Recomendo a qualquer um que busque um ótimo canivete.

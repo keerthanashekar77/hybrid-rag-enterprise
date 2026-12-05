@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 636f73118014a54ac2fff02765918f12
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bom
+
+REVIEW COMMENT:
+ficou faltando o das dez toalhas..a de cinco foi entregue..estou aguardando retorno,,

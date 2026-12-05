@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 47c99bccd0e7674a94f97d36e8b00dbc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto lindo e de ótima qualidade. O único problema que tive foi o atraso da entrega, mas isso foi culpa dos correios.

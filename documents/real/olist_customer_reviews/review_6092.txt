@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 652e395eca81cbe843ef95202a101cf0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Erro de produto
+
+REVIEW COMMENT:
+O produto entregue é diferente do produto comprado no site e diferente da foto do produto no site, além disso, não é compatível com o aspirador de pó Electrolux Ergoeasy Titan.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3f8a42c6c50fec78cba08047e46810b0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mercadoria não veio com condições de uso o fio dela feito dorto e uma qualidade muito ruim.

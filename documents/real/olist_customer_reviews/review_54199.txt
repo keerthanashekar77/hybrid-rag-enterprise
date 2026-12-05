@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3b91f44850c174b8360b51fc60460cf9
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Muita demora 
+
+REVIEW COMMENT:
+O prazo de entrega foi longo demais

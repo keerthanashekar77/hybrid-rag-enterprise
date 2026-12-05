@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 552c8124ce312cfc961d6ea0ca4387e2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mesa veio com um risco no tempo, isso me deixou desanimada mas resolvi ficar pelo trabalho que daria a devolução 
+Mas não gostei desse detalhe

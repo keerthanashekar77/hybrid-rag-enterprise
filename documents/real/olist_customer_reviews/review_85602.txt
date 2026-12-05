@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 421bb69fc426ab8530ef85399541a9ac
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Aguardando produto
+
+REVIEW COMMENT:
+Recebi o pedido pela metade !!! 
+Já comuniquei lannister sobre ocorrido e aguardo solução do caso !!!

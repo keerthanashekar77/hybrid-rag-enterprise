@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b36f6a292525ebee68392ea412e750c2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+kd o produto
+
+REVIEW COMMENT:
+kd o produto companheiro

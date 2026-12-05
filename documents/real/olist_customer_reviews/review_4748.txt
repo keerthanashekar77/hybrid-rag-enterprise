@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fb89dbec79bc8b1f0d12165058cb1cb3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Equipe está de parabéns,são pontuais,produto chegou com embalagem reforçada e exatamente o produto anunciado.

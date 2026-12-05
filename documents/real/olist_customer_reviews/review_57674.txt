@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5aa30c6fb7069f850d190ad8cbf80c20
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Repetindo o erro
+
+REVIEW COMMENT:
+Já enviei o aviso para cancelar o pedido, porque como da vez anterior, entregaram o modelo Carway F30 no lugar de Carvun F30, pois faço questão que tenha teleobjetivo num dos lentes

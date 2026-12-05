@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 834780043eaf86f9e26f352161b6dfa8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto era pra ser entregue dia 24 e hoje é 26 e nenhum parecer... péssimo

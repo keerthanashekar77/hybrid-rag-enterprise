@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4fddd85a9d1f46412f6715f5cfbea489
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ainda não recebi este ite
+
+REVIEW COMMENT:
+Não recebi a lâmpada de LED

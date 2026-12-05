@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1deab56eafcb4bec7703bbe7bd25137
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+produto horrivel
+
+REVIEW COMMENT:
+produto fora da minha expectativa

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af4812c0286cb623517321205ffb5d1e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+OTIMO
+
+REVIEW COMMENT:
+Produtos recebidos em 2 dias e funcionando!

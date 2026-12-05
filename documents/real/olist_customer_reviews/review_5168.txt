@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 45eea7503e8d5e369d52ecc3cd27a3fa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+nota 10
+
+REVIEW COMMENT:
+vocês e muito pontual

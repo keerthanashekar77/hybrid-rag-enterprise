@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 665c70dad359d52a11ec77814605ab19
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Problema com a compra! 
+
+REVIEW COMMENT:
+Olha ate indicaria se não tivessem colocado apenas uma peça sendo que comprei 2! Eu realmente espero que alguém resolva este meu problema pq eu tô pagando por 2 produtos e usando apenas 1!

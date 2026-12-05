@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d9264b7ce5f860c5b8d439f2e77bbc40
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pedi uma coisa e recebi outra!!!
+Um absurdo!!! Compro várias vezes na lannister e nunca aconteceu isso!!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d32c8abcdc749f46da62424028a3aba0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto, porém tive que ir até a agência do Correio em Bragança retirar, o que acabou não compensando,poismoro longe da agência e paguei o frete para o Correio me entregar em casa.

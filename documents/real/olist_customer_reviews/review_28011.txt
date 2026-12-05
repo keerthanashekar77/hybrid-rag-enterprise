@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d0e0cc4232165056ade2cc2d2bae530
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Lindas!!! ... Porém mantém a temperatura por menos tempo do que o informado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cc2d3a2d530f28cabf220dad2b59b55
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+gostei
+
+REVIEW COMMENT:
+chegou direitinho

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 434d3eec8dd031c322077fb2452e53a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Caneta tinteiro crown
+
+REVIEW COMMENT:
+Satisfeito 100%; recebi bem antes do prazo estimado; só falta testá-lo (não acompanha o cartucho de tinta)

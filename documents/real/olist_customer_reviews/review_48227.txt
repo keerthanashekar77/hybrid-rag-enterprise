@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ea33cd2abf7b7fd6896e52eeb87c8ac2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa compra
+
+REVIEW COMMENT:
+A compra chegou de acordo com o combinado e com NF. A experiência foi boa.

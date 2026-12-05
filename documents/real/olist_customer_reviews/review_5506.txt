@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd29c320fd584533a33b3e7dd1258611
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima Parceira!
+
+REVIEW COMMENT:
+Boa parceira, meu produto chegou antes do prazo.

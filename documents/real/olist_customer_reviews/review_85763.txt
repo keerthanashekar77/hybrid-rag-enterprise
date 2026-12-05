@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 522a5e4ad2f2d51be25ae597da2b8197
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei 2 produtos veio somente 1 mas no dia seguinte veio o segundo, dentro do prazo de entrega.

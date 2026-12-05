@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0327e521bdeabce73fcf327b2fc94c92
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótima cinta
+
+REVIEW COMMENT:
+Material muito bom. Design robusto . Cumpre o que promete.

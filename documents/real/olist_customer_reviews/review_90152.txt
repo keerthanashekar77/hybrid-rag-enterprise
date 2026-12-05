@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: efd3e6079ebd4d192d41aa488cbc1757
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto mal feito, com rebarbas no alumínio e pintura mal acabada. Não recomendo

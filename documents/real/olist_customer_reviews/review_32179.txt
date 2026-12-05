@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2fceb850b57ede815933d3554ae792fe
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+faixa abdominal
+
+REVIEW COMMENT:
+produto razoável

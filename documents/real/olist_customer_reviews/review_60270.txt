@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a91ddb87adec7ff29a8f3e814df0107b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo
+
+REVIEW COMMENT:
+Supriu minhas expectativas. É flexível e se ajusta bem ao meu celular.

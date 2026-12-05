@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90a5ab921329e3765b29cef31994ee5c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+moringa oliorifera
+
+REVIEW COMMENT:
+Recomendo a loja,entregaram no prazo e o produto veio em perfeitas condições!!

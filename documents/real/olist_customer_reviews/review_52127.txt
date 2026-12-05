@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ffa6925f9e9d85f1da329843f349238
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi Outro Produto
+
+REVIEW COMMENT:
+Comprei Feno Grego, me entregaram Ginkgo Biloba e peço ENCARECIDAMENTE que realizem a troca na minha residência.
+Obrigada!

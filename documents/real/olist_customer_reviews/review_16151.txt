@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba1f99140d4a9799217d7a9d67b8c1f3
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ouve um imprevisto, q o produto chegou depois do prazo, mais em perfeitas condições.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 192a0f41d4f1af20d8ef537a12a2076e
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+muita demora na entrega, levou mais de 15 dias pra entregar e mesmo assim so entregou um dos produtos que eu fiz.

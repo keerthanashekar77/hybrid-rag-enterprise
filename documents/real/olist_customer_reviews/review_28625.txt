@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a37ddd895baf6a663cd42465aa1a1d10
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demora e não entrega
+
+REVIEW COMMENT:
+péssimo

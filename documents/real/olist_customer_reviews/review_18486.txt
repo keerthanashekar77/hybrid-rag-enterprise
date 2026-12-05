@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c3ef96e828b5894ec632ba10985867d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento
+
+REVIEW COMMENT:
+Eu solicitei o cancelamento da compra e não obtive retorno , o produto chegou não e o q eu gostaria , foi uma compra frustrada para mim

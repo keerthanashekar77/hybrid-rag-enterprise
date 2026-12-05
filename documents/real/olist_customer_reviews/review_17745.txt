@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 336a16de6914823ae7487a9023eb6d20
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prazo de entrega amplo demais. Mas comprei sabendo disso. Produto entregue no tempo certo.

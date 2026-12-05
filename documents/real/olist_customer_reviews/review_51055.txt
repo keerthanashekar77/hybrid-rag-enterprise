@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d62ce432bb1d1056c58fc8b58d30d260
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ótimo produto. Entrega feita bem antes do prazo. Comprei no mesmo dia com várias lojas. Porém essa foi a que entregou com o menor tempo. Só a embalagem que deixou a desejar. Papelão muito frágil.

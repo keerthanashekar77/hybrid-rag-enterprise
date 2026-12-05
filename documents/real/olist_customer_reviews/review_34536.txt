@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e3bab59cbada81d5a3df124e0a95442e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Parceiro aprovado
+
+REVIEW COMMENT:
+Mercadoria de qualidade e chegou antes do prazo.

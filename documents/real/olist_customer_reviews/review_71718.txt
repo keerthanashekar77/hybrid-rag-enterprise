@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69c57a5417fc7d21a4eefc51ccb864c0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Solicito a troca do produto pelo pedido correto .
+Produto comprado :Capa de máquina lava & seca LG 12Kg PRATA .
+Produto recebido : Capa de máquina lava & seca LG 8,5 a 10KG PRATA

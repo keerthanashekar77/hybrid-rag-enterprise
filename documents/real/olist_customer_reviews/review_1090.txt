@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e0ef63a06438a4f6dfa047fc41217f8e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sério e Rápido 
+
+REVIEW COMMENT:
+Prestação de serviços de alta qualidade

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e2a04e95ea3fda8f64fc1edeb4e04c34
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Erro de produto
+
+REVIEW COMMENT:
+A capa não se ajusta ao aparelho

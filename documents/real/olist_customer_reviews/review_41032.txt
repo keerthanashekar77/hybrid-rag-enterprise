@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1b2b354adeb38c1c308c915faf7d3288
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei com um pouco de receio por ser um conceito novo de e-commerce, mas fui surpreendido de forma positiva, o pagamento, faturamento e envio da mercadoria super rápido e com muita comunicação!!!

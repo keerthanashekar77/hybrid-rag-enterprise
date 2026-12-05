@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d45eb8b423190d51b78089dfaccc95a2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O stark precisa ver melhor a loja que indica porque recebi o produto (um termostato) em dia, no entanto, sem funcionar. Foi frustrante!!! Espero que o stark faça a reposição do objeto que comp

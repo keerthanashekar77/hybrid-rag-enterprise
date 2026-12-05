@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f15eda4eee582fbfebc330748f24e208
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando produto 
+
+REVIEW COMMENT:
+Foi entregue somente a capa do celular, faltando a película que foi comprada juntamente com a capa.

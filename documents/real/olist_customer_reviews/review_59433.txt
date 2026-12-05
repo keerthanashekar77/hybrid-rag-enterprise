@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5607dd260b59aad9885b4dd7ad29352c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adquiri um carregador turbo Power, mas o mesmo não carrega conforme prometido. Ao conectar o carregador no aparelho, não realiza o carregamento rápido, nem notifica a realização do mesmo. Vou devolver

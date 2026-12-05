@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f5e8dd6f3cfc89bc152991875437aaa2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Fiz a compra de 2 unidades do produto porém apenas 1 foi entregue. A empresa indicou que fez 100% da entrega.
+Ainda aguardo o recebimento.

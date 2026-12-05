@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4bff66c10610e424c94b8cc3ee0f2bea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto parece muito bom. Ele é leve e bem acabado. Funciona, minha lhasa não molha mais tanto os pelos. Espero que o produto seja durável.

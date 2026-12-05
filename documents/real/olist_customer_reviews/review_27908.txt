@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5bc2858d960c9a5452d2f76492bfd948
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Atende o que promete
+
+REVIEW COMMENT:
+Produto atende o que promete relativo a estender internet sem fio. Funciona bem e é fácil de configurar.

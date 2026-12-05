@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 675696464e3f1ec45c04dc5b171b2ed4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo.
+
+REVIEW COMMENT:
+Produto muito bonito, grande e com muitas partições, não gostei muito do plastico que reveste dentro, mão parece ser muito resistente internamente. porém externamente é muito boa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3e77cb3c65a1bac64d0516085c2dda55
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar da credibilidade da empresa lannister, o produto não chegou no prazo estipulado. Continuo aguardando a encomenda.

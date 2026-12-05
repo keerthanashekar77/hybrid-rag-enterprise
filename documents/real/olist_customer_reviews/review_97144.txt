@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a37d916ab96889e59db281905a87514e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+amei meu noteboock
+
+REVIEW COMMENT:
+legal

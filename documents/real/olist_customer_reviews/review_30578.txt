@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 81251f18621a822ad5b09593dfee4fc9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito obrigada , uma atenção nota 10, profissionalismo em alta. 
+
+Sinto me satisfeita. 
+Será recomendada.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ecfe65cfaa102e8a89b64e8847d79314
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Fabuloso 
+
+REVIEW COMMENT:
+Seguro, rápido e ágil.

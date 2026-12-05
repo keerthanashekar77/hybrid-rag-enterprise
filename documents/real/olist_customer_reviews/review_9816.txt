@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d2b4a4076a8cb3ca3b43a1ee90b4a0e2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Compra 5 estrelas.
+
+REVIEW COMMENT:
+Atendimento de primeiro mundo. Fiquei muito satisfeita.

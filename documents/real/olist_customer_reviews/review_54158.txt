@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b19b72e56e6641e94e3858dc4a311b14
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preciso do produto urgentemente e ele não chegou no prazo e até hoje eu espero.

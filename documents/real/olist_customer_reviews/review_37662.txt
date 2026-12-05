@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b02e2c6aae2e972475db33cb658c1674
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Vocês são excelente profissionais,atendimento ao cliente vcs são os melhores, obrigada pela atenção

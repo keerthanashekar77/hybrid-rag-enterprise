@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8d89165df616ded20b2cd1bbf3105d28
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa não entrega os produtos na data e não entra em contato com o cliente.
+
+Também não responde a os e-mails que já enviei para para o shop time.
+
+Péssima.

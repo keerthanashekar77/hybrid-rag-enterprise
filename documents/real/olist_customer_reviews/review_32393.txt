@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 637cd939e435a194d562522d5bdc0d84
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente produto 
+
+REVIEW COMMENT:
+O produto superou minhas expectativas e o prazo de entrega adiantou cerca de 10 dias! ;-)

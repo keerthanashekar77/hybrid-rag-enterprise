@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cca38a223ff57697753d81fdc7bc297b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue em perfeitas condições; dentro do prazo; fui respeitado em todo o processo de compra até a entrega.

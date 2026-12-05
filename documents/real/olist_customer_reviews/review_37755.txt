@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 44da5f6639e6db4190b643017e264022
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Até veio antes do prazo. 
+
+REVIEW COMMENT:
+Bom produto, antes do prazo de entrega, excelente.

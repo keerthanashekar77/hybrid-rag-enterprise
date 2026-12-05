@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: edb14cad806f8ea19a08ed06c26726a2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muita demora na entrega do produto, vc não consegue rastrear o produto não recomendo a loja.

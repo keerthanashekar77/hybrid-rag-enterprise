@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a79648ef5e1a257af5fde4c5f27040da
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto idêntico ao anunciado. Não recebi no prazo pq o caminhão foi roubado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1adbc05f8bb9f7f40e1566992a9b5e8d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Veio faltando o carregado
+
+REVIEW COMMENT:
+Veio tudo bem embalado antes do prazo mas veio faltando o carregador

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1a319e1928be683affb1be930220e2a2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue dentro do Prazo indicado ou ate mesmo alguns dias antes...Com produto sem danos dentro das indicações apresentadas quando selecionei o produto.

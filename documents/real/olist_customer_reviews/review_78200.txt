@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62ff10e32649e2f8d65d3acf35c67580
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recomendo
+
+REVIEW COMMENT:
+Mas o tecido deixou a desejar,a qualidade poderia ser bem melhor pelo preço.

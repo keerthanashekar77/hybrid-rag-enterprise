@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ad6ee9479111c0c9b69de241c98009df
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cheiro do produto e muito forte! Mas pelo preço não tenho do que reclamar!

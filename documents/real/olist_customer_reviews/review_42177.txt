@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe041ba1c9f54016432fa6ee91709dbc
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cartucho está estourado (vazando), já contatei a empresa. Foi-me informado que haverá a troca!

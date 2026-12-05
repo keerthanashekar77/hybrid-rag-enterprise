@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b4d60b8c7aa289e337094f0fb7ec296
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Acabamento ruim
+
+REVIEW COMMENT:
+As peças encontram-se 'remendadas', mal soldadas. Pra quem é detalhista pode se encomodar.

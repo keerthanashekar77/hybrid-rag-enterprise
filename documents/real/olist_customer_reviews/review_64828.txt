@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c047f1058da1c399c10a1526f528855
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Reclamcao
+
+REVIEW COMMENT:
+A entrega foi correta ,porém vocês entregaram em duplicidade é passaram duas vezes o meu cartão,quero ver como podemos resolver isso ,pq eu não preciso de 2
+Fico no aguardo

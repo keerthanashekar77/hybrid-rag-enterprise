@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31edfdd76d49716666c52c80ae236d75
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+entrega boa
+
+REVIEW COMMENT:
+o material nunca é igual a impressão que temos na tela, de toda forma o serviço foi muito bom.

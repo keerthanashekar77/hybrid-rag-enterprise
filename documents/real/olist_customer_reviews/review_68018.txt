@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9953966666a1f0ea583d94649ea21344
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a voltagem aqui e 220 v e veio 110 v , mas ja contactei e o fabricante fui prontamente atendido.

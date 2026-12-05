@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8ec0671b1fcacf329783aefb39813a64
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente
+
+REVIEW COMMENT:
+Super satisfeita com o produto, o atendimento e a logística. Nota 1000! Super recomendo. O produto, a loja e a logística. Parabéns!!!1

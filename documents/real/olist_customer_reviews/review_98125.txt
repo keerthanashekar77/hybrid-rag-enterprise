@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a278d560ec8ffedc0f4e11836858a6f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi até postado no prazo, mas desde 11/12 os correios informaram que o objeto não chegou, enviei email para a targaryen no dia seguinte e até agora nenhum retorno.

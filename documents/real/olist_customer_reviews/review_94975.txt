@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46e0dd5cd4dd2530f0e9563886d82e09
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi entregue, porém a pelicula do celular veio no tamanho incorreto, impedindo o uso.
+Ou seja, usei apenas a capinha, paguei total de 100% para usar 50%.

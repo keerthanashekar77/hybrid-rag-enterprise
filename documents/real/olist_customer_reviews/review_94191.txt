@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa2dc936dd126536c8f2eb4dbaf37333
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Incompleto
+
+REVIEW COMMENT:
+Veio só as cortinas, não chegou o jogo de lençol

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a027e89cd6295407d6e1f2d2a8f73523
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltando uma peça
+
+REVIEW COMMENT:
+Comprei 2 e recebi apenas 1.
+
+Na nota fiscal consta 2 peças e quantidade de VOLUME 1, sendo que dentro do volume só tem um cobertor, que por sinal de qualidade PÉSSIMA.

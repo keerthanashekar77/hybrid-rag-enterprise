@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed362cd4cc1db144970bc67fcf848fd6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Péssima empresa, não entregou o produto e não responde as minhas solicitações de cancelamento.já paguei a primeira parcela e não tive nenhum retorno

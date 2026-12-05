@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e5b56ce7a1b3dd73d7425145a4319df5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cadê o produto? 
+
+REVIEW COMMENT:
+Estão perguntando o q achei do produto e da loja...o detalhe é q ainda n chegou.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b89c3dccabd368d8a4b6778c1094df6b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor entrou em contato comigo, informando que houve um problema na Anvisa com o rótulo desse produto e eu não receberia. Não entendi bem, mas achei atencioso. Recomendo a loja, não o produto.

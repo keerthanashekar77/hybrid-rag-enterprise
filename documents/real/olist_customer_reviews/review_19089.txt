@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 559e95307dd31619f52fde406925e840
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Não recebi o produto cert
+
+REVIEW COMMENT:
+O produto não veio com as 7 peças conforme a publicação do site .so foi entregue 3 peças cortina,prendedor de cortina e suporte de varão.

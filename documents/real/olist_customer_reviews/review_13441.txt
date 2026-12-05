@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c801ee070159af89f5ce2b8c03e9e032
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pagamos para a entrega ser feita em nossa residência e não para retirarmos nos Correios.

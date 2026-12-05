@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1fa4bffa6539c9b85fa24de8db7b2d48
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Ruim 
+
+REVIEW COMMENT:
+Parecia um produto de melhor qualidade

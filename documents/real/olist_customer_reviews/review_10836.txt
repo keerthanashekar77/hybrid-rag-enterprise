@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c067fd2a8d499e47d3399202a11d268d
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Com um pequeno detalhe. Como envia o produto sem nota fiscal. Obrigada. Estou aguardando o nfe

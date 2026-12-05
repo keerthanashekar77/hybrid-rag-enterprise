@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7799fe2d11ea5199a87e247eab4abcd2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+demorou mais chegou
+
+REVIEW COMMENT:
+Tirando a demora..o produto chegou e gostei do material ficou muito bonito em ninha sala

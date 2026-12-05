@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f4929b75acb29f2ae641fdf4848b8ec2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Nunca recomendaria
+
+REVIEW COMMENT:
+Produto veio com avarias no pé. Ligamos para o fabricante que disse que não era problema deles e sim da baratheon e desligou o telefone na minha cara.
+Tentamos troca pela baratheon e sempre dava erro.

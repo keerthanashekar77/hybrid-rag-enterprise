@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2c82d183b4cba4fc52074fe9384150a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Faltou o cordão 
+
+REVIEW COMMENT:
+Faltou o cordão , ao ligar para a empresa , disseram me que resolveriam , mas ,estou no aguardo. Mas é um bom item, farei trilha com ele

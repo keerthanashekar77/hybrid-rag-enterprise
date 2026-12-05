@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f75d04d7bf218d0026ebdbd703d70fa0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super recomendo
+
+REVIEW COMMENT:
+Muito satisfeita com o produto!!! Tudo o que a propaganda fala que é!!! Quem puder adquiri um pen com wifi, vai recomendar, certeza.

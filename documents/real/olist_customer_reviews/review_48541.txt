@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9726615eb24e9b1fa84fe7f8c9a5b54
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não posso crucificar a empresa que comprei o produto tendo em vista que a culpa é dos correios

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1cd4fb5e05e05b44a8a827fd5187095c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não dei nota total por causa da entrega que demorou, mas o problema foi por causa dos correios e não por causa da loja. o produto é original e veio muito bem embalado. Excelente produto!

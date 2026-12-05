@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed1d4b46f3903db668554c9c5b5a1d16
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Só não recebi a nota fiscal.
+
+Assim eu perdi a garantia.

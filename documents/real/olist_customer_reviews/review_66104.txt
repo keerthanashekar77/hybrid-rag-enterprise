@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e5be31b9db540adad7d42899c64aa26
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+SUPER INDICO
+
+REVIEW COMMENT:
+Produto entregue dentro do prazo tudo certinho super indico.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a54a8115a2feb724778f05afb10f69e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto chegou no prazo e bem embalado. A única reclamação a fazer é o preço do frete que, de tão alto, quase fez-me desistir da compra.
+Contudo, recomendo a loja.

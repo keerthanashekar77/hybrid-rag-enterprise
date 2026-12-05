@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba207c0bbc57d7da1d6ef7ebc895fec4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Recomendável
+
+REVIEW COMMENT:
+É um bom fornecedor. Nada a reclamar.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c054ae148086d8edf0f55f1dad0987e7
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ter cuidado na embalagem, pois o produto vazou um pouco e não o botão que aperta na tampa. O produto chegou antes do prazo estabelecido.

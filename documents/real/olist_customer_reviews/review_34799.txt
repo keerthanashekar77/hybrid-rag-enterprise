@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 145e208aa1770c67fd155eb6b4084372
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Recomendo 
+
+REVIEW COMMENT:
+Recebi bem rápido, Mas a bateria da câmera não está carregando, isto é não pega carga....

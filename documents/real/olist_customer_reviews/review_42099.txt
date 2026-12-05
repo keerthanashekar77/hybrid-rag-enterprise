@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a9e3336634f202f7806561c5f41b2e1a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Indignada
+
+REVIEW COMMENT:
+Comprei começo do mês passado.Passou quase 1 mês sem o produto chegar e nem chegou,tanto q cancelei.E ate no cancelamento a loja esta demorando mt pra fazer o estorno. Quero meu dinheiro de volta logo

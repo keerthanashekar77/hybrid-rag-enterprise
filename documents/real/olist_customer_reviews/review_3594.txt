@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5fd42e84b68c024a8dca0dbd781279aa
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde , comprei produto para 110V , porem veio 220V. Gostaria de trocar o mesmo.

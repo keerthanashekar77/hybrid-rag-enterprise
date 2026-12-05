@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69741f6be661e32356395ea391cdca5d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+demora no correios
+
+REVIEW COMMENT:
+eu nao posso falar se nao recebi o produto

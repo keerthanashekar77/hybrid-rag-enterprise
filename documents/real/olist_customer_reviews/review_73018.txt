@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb07507a35cae0089d4c6d94ed9476ca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não recomendo o produto, veio rasgado, não corresponde à qualidade do produto do site.
+Se pudesse gostaria do dinheiro de volta.

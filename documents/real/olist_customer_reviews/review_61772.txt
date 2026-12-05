@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 103555765443ee9231d96d107b9f19ae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio bem embalado e confere com a descrição do anúncio. NF veio junto. Sem problemas. Estou usando, vamos ver se dá resultado.

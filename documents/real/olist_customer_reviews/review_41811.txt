@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa20a93ef3a47575823a475a8dd8399d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Avarias esteticas
+
+REVIEW COMMENT:
+Entrega rápida, porem todas as panelas vieram arranhadas nas laterais, a panela de pressão na primeira utilização soltou tinta, elas não são ruins.Pediria troca se não tivesse doado as minhas antigas.

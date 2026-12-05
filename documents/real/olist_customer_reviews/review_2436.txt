@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ff30df8edae6cbf204b92a93c0b5e0e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o cabo não funcionou em nenhum dos meus dispositivos mesmo confirmando a compatibilidae

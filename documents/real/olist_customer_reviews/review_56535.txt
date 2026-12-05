@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 78d54cc2c9c87e4bc2a38d1443d81cbd
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Linha de peça
+
+REVIEW COMMENT:

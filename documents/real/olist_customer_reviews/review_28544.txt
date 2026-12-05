@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5143a430945a2dd6f4fe4ed2dac0b47a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+quebrado
+
+REVIEW COMMENT:
+o produto veio danificado, ja solicitei a devoluçao ou troca/ressarcimento. recebi um retonro, mas ainda nao recebi o email que ficaram de me enviar para fazer a reclamaçao

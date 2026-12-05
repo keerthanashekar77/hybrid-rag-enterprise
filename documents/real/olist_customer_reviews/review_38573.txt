@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 477f748c749a6106d2abdcc7de0be7d5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+Entrega fora do prazo, além da previsão para o início do próximo mês a entrega se deu com menos de uma semana, parabéns!

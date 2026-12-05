@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8104cba0cfe32e03aa870b61f6cdbf24
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+nao recebemos....
+
+REVIEW COMMENT:
+Não recebemos ainda como dar opiniao ou avaliar?
+Com prazo para responder se recebemos ou nao?

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c88d3aed5c03ca278b7cfae5f6e9d1b1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+excelente produto, apenas os correios que impossibilitaram a agilidade da entrega, mas a loja esta de parabéns...

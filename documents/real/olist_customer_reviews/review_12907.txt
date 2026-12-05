@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e7a95096a126bd49633059c546f38c6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar de estar no prazo de entrega, a falta de informações quanto ao andamento de postagem do produto deixou a desejar, somente me encaminharam quando havia desistido da compra.

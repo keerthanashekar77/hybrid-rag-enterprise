@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 61cc521d6e411ba1d58a700c828665d6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Reclamação
+
+REVIEW COMMENT:
+Bom dia.
+O produto veio quebrado. 
+Quero a troca.

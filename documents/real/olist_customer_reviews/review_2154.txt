@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35ea8c2abca283eff2f0d5c1168bf31c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não foi entregue na minha casa
+Tive q ir buscar na agência
+Paguei 20 reais de frete é ainda assim não recebi em casa

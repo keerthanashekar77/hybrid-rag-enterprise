@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2d2fa725a6a15bb11defd40be0a0f79e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Gostei do bolso externo
+
+REVIEW COMMENT:
+O bolso externo de zíper é ideal para moedas.

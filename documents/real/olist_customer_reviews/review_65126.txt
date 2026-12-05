@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46f294819f56193f9e3566a3cc3ac123
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Excelente foi entregue antes do prazo o que me deixou muito satisfeita. E a qualidade das placas me surpreendeu. São ótimas!

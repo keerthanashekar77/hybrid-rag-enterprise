@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06f4be78b76ba6a42605efa4ce7544d7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei a cadeira, bonita, confortável e fácil de montar. Eu mesma montei.
+Obrigada!

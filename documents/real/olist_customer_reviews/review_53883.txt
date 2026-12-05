@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b266fc1224f5d4b3ea5c8ac9ffaec15e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de produto
+
+REVIEW COMMENT:
+Boa tarde! Recebi apenas uma unidade do produto comprado, por favor, verificar o que houve. Aguardo.

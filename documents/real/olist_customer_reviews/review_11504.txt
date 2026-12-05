@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c4c643aeb02923c77740ba7cd42005bb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Recebi metade do pedido
+
+REVIEW COMMENT:
+Agora ja recebi o que faltava hoje dia 1 de junho.

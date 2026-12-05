@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 16e192db098dd55c18aff27770402968
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+Produto lindo, mas é um pouco frágil, na foto parecia mais resistente.
+Entrega nota 10

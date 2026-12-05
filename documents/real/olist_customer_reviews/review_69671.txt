@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae15bf1ddb1e3e96132e81c6c7fbf7fe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Prezados, necessito que o fornecedor entre em contato com o correios pois o produto parou dentro dos correios.

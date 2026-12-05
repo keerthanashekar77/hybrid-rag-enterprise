@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a0633b045fa76bef36ac14dd4a3f165
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Estou insatisfeito
+
+REVIEW COMMENT:
+Comprei duas torres de cerveja, a transportadora só me entregou uma embalagem e que só tinha uma torre dentro, estou muito insatisfeita!

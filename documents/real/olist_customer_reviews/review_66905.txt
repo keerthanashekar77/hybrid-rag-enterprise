@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce335ca8132267870979c8349b792230
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não recebido.
+
+REVIEW COMMENT:
+Produto ainda não recebido mesmo passado o prazo de entrega. Aguardando resposta do vendedor.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2426a12223a693246063d6236b3010e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Sugiro treinar melhor os atendentes via telefone pois embora a compra e a entrega tenham sido boas, quem me atendeu para esclarecimentos via telefone quase pos tudo a perder

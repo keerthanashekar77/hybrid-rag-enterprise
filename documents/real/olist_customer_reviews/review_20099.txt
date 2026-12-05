@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7cf28b17a5d8877124dfc9146f8f78e1
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Entregue metade
+
+REVIEW COMMENT:
+Comprei 3 unidades..
+Somente foi entregue 1

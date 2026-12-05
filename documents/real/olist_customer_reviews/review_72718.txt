@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7059c2afa0f74d0d09b1a8bd04ed2f7f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+produto bom... mas o vendedor demorou a responder e avançar nos passos da compra atrasando a entrega da mesma.

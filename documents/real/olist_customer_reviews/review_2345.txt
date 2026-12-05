@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cc6e97ae2828fbe0e3d687628b51c155
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Diferente
+
+REVIEW COMMENT:
+Material inferior ao que demonstrava na imagem.

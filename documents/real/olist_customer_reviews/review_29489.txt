@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c96bee3fe3caeb224420da7bc815b0fe
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Faltam peças
+
+REVIEW COMMENT:
+Recebemos o produto faltando peças.
+MANDAMOS E-MAIL FAZENDO CONTATO E NÃO OBTIVEMOS RETORNO.

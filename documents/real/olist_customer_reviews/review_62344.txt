@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35f6a9b17cd336ceb1ac0c37f4ec5c1a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+As entregas da lannister é sempre muito rapidas. Referrente ao produto é razoavel.

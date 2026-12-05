@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36cde427894b4797db8316e92b8e58f2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Venderam produto na qual não tinha no estoque e não me avisaram ... Na qual tive que comprar em outro parceiro

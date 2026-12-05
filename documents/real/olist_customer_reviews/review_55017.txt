@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 766a7aafdf6f237885465c7487a30eb7
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Falta de respeito com o cliente já que o prazo é longo para entrega e mesmo assim não cumprem com o prometido.

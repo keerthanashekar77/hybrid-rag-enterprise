@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d5f7a7805bc55f3aa5f0c267ac2c77ed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A mangueira é boa! Leve, e com opção de ajuste assim sendo ajuda na economia de água. Aprovada!

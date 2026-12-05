@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8057ce8ffded1481446ada68f97941d6
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cadeira pelo preço que ela custa vale a pena comprar .
+Foi entregue bem antes do prazo, nota 10 para este quesito.

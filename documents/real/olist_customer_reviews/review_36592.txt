@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 844b7b992358a3a30d677ea0025e7471
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Estou avaliando Americana
+
+REVIEW COMMENT:
+Recebi o produto errado. Não aceitaram a troca pelo produto correto. Comprei na lannister. A responsabilidade é de vocês. Quero meu dinheiro de volta de imediato.

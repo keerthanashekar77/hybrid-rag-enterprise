@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0d9e44ba18b82a7d8e8a9e61681a3e2a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente atendimento
+
+REVIEW COMMENT:
+Me surpreendeu porque recebi o produto com antecipação de mais de dez dias do prazo dado para entrega. Só tenho a agradecer a toda equipe muito obrigado e Deus os abençoe .

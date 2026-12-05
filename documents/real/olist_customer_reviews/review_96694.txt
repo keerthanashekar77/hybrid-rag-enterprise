@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68fa625f02107978e969340da28d0c89
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O óculos veio em perfeitas condições e chegou bem rápido, porém veio sem a flanelinha

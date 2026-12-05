@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab8d7e03c02e35b89d4eee1dd9ab65ca
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei o produto é não recebir, se não tem competência pra vender e entregar, não vende.
+Quero o meu dinheiro de volta, ou entreguem o meu produto.

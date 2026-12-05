@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 948368c5523e4c43acf831fa3353992b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Loja com a menor taxa de entrega pro meu bairro, com o produto no melhor preço, entregando antes da previsão.
+Estou muito satisfeito

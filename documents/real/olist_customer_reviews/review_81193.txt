@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1577a74e526c643276397c8e3069b37a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Avaliação de Entrega
+
+REVIEW COMMENT:
+Produto entregue e sem danos,e de excelente qualidade.

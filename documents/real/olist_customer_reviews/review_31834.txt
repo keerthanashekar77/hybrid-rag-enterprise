@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 66693edf9fb4880fc5049cd511a55e88
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Ao acompanhar o pedido pelo site, houve um erro nas informações, sendo que a entrega do celular constava dia 06/12, mas na realidade foi entregue depois, dia 08/12.

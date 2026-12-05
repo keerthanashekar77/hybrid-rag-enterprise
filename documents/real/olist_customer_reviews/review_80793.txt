@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7b69c36bb030670f6cdf3f18ef627824
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+bom 
+
+REVIEW COMMENT:
+tinha cancelado, mas por chegar antes do prazo, acabei ficando com o produto!

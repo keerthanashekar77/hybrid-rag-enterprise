@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa1e2a95826b093d8c6bdee094c13c2b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+creio que houve engano 
+
+informo que recebi mesa de piqui nique
+e entrei em contato com empresa sem exito
+mas meu pedido nao foi atendido

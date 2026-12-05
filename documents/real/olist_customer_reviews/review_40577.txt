@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0ee83875134e649fc7cc3b867c337bee
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Está em trânsito há 26 dias e até agora ,nada... acho muito dificil o sistema de comunicação da stark, deveria ter uma forma mais facil de realizar as reclamações!

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f93c4c6491ecf4b1f3980d36ed6dd943
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não havia identificado que o produto não era elétrico. Pretendo trocar. Eu preciso de orientações para troca. Mas aceito o vale compras para substituir pelo que de fato preciso.

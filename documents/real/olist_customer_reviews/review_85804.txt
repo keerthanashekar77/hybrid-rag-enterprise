@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 46e2c9316a4e671b4b4ffb25154c28c5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+RECOMENDO
+
+REVIEW COMMENT:
+Recebi o produto faltando 02 (duas) luminárias

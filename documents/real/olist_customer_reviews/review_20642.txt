@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de260560dd72236bfe5c3c4a7a7053ab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio com defeito, uma das costuras internas não foi feita.
+A qualidade tbm deixou a desejar infelizmente.

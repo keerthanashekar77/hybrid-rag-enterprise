@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73f9e828566dd0de47c067e6ec94c989
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eu recomendo sempre 
+
+REVIEW COMMENT:
+Compro sempre nas lojas lannister, porque além dos preços dos produtos serem mais baratos quê nas outras lojas, à entrega é super rápida... Eles dão um prazo de quase um mês... E chega em 3 dias.

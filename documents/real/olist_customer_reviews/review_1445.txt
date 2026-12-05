@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c83f1117bc97d473fec6e5d6ff5dce92
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super indico
+
+REVIEW COMMENT:
+Maravilhosa

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c87482c77931bd39e99e46dd2a7013d2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi todos os produ
+
+REVIEW COMMENT:
+Falta duas unidades do outro produto que comprei.

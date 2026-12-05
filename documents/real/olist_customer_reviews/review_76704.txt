@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f94b388e21753bb4b820f0f4436bbd8a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Aprovado.
+
+REVIEW COMMENT:
+A entrega foi rápida, antes do prazo previsto.
+O produto corresponde às minhas expectativas até o momento. Está em uso há 4 dias.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a5fc33c79bf3f4d9bbcc3dceb6b67c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa
+
+REVIEW COMMENT:
+tava uma cor no site e o produto veio outra . Mas ele veio em perfeito estado

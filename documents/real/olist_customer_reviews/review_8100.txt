@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0c29afa3d55c9d983ff14ae80e79984a
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi parte da minha encomenda apenas. É uma pena porque o produto é ótimo e veio no prazo. Não entendi porque não veio completo.

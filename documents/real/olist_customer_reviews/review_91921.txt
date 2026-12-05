@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6d5b02afa38b0682ac9c0ca1cc98b463
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Vende e entrega outro
+
+REVIEW COMMENT:
+O produto que comprei, foi o da foto... o que foi entregue foi completamente diferente, da marca da empresa que forneceu... comprei cartão Henry, não cartão Evolution...

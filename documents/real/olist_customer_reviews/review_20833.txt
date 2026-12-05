@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ae444b0ace16023ecd8b22ea477c263d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+MT bom
+
+REVIEW COMMENT:
+Entrega rápida parabéns!

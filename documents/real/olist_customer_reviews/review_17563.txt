@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0bfc01cee9ffff85b714520ca97f4b21
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento
+
+REVIEW COMMENT:
+Logo em seguida que eu fiz o pedido, que verifiquei que teria compro o produto errado solicitei o cancelamento, o qual nao foi realizado, Eu expliquei o motivo falei da troca por outro produto

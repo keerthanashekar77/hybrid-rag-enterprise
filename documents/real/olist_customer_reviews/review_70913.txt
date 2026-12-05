@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4b80b55b32a3549ec05578e46a0f4021
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Olha comprei 2 produto mas foi entregue só um não sei o y aconteceu esse saet sempre entregou correto.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 887fd510f45be7bea78ff0a3b0b334e2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Demorou muito a entrega.
+O SITE fala que são 7 dias a entrega mas depois que vc compra mudou a data pra 3 semanas.
+Não comprei no Aliexpress q era a metade do preço pq tinha pressa.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5288a5c8ebb19306a1564b85ddb068f0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom foi entregue muito antes do prazo de entrega. Eu comprei no dia 22/10/17 e chegou no dia 03/11/17 mais tinha um prazo de 27 dias úteis. Obrigado pela rapidez

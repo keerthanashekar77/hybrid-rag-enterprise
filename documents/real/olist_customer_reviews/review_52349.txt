@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b2dff4323e2a36d0c147d1f883b3ab6e
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bolsa linda e material muito bom. Fiquei muito satisfeita. Super recomendo.

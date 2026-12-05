@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ab5f88ecd8bbfe5386a0b5687ee8beba
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto de acordo com o anunciado. 
+Acabamento do suporte interno não é primoroso.
+Aparência do material não é identica ao aço inox acetinado das melhores cubas do mercado (não tem o mesmo brilho).

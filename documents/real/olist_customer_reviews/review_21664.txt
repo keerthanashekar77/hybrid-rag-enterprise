@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a8a18e23a5c2a59c0a61550c6d690d96
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio é lindo, a foto não faz jus. O único inconveniente é que a caixinha veio completamente quebrada, não possibilitando guardar o relógio nela depois de aberta.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e7f4523b6b3d8e132da47b94e7b09235
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo extensor de lápis
+
+REVIEW COMMENT:
+Produto de excelente qualidade.

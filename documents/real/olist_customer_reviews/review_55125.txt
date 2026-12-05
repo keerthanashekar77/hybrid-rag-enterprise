@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17854cb973394948ffc171595b2ea615
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Ruim. Veio o rosa e pedi 
+
+REVIEW COMMENT:

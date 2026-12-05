@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: adb8036d8a5a923d533101a9a7397523
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Insegurança
+
+REVIEW COMMENT:
+Pelo site da lannister não dá pra acompanhar a movimentação do produto.

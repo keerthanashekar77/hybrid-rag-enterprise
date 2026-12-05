@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d49ed6b5b1dd31d720b321ff3f3874f3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ Pinceis são muito macios e bonitoa, gostei muito mas podiam ser maiores

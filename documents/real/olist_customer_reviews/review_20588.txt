@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce4ba4deb893a9919c6fb459e3d59fcd
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo
+
+REVIEW COMMENT:
+jogaram a mercadoria nos correios e tive que me virar para ir busccar

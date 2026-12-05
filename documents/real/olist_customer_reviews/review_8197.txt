@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: da486904a2675b4a8878493429ead8d0
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A película enviada nao proteje a tela inteira, nem em comprimento nem em largura. Apenas a tela funcional

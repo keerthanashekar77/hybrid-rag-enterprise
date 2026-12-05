@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c66073666890d74637182747a6f4a69
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O atendimento foi muito atencioso. No momento do pedido esqueci de verificar a voltagem, mas o pessoal da Gatolino entrou em contato comigo pra confirmar e deu tudo certo! Os gatinhos estão amando!

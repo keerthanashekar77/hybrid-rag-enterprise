@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ed9f2f1d49ae779e0d1953d6197fbe43
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto veio somente com 2 parafusos de fixação.
+Faltou uma simples conferência.
+Nessa, mais demora para receber as peças que faltam ou ainda ter de devolver o produto.

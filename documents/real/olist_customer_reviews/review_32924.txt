@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 281a4e1ef3ab9d256027ddd2db90c762
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega foi rápida, porém a tampa de uma panela veio cortada. Preciso que façam a troca.

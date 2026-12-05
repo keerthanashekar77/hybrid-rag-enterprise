@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 477a9b413bd2c6a0ce2a9a4135e4b987
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Gostei porém diz que eh pra varao de 2 metros e na vdd é menor.

@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6abaa1126b7b6ae01eb168ec3da96dac
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Material de otima qualida
+
+REVIEW COMMENT:

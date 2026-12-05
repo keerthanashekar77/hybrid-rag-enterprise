@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0af07373c6e0f41a0660087bf63d7c64
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+A entrega foi rápida, mas temos que melhorar no rastreamento, pois a gente quase não consegui rastrear.

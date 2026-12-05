@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9c0267b5762b2d323cb9685eed1d5cfa
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega incompleta
+
+REVIEW COMMENT:
+A compra foi feita de 2 ítens, porém só recebi 1 e na nota constam 2.
+Aguardo retorno com devidas providências.

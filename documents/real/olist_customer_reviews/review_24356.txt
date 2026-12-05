@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b9a422aebaeb3396ee0b761b10c0cc08
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Apesar da demora na entrega pois o produto faltava em estoque mas estava a venda , o problema foi solucionado e o produto satisfez a expectativa

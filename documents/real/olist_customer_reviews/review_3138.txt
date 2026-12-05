@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfcec91a0841313fabd35ed075e4a8f5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Diferente
+
+REVIEW COMMENT:
+Carregador diferente do que está na foto e é paralelo!

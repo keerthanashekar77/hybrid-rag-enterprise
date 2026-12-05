@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c88226c0be178bf303537e6ffddc8dc3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ENTREGUE PELA METADE
+
+REVIEW COMMENT:
+Comprei duas unidades do produto, mas no pacote só veio uma.

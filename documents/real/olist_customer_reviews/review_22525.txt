@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 146bc27ff71043a6ace37bd4dec7b754
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nao gostei do boneco, achei que era original, mal pintado e tudo borrado, pessima qualidade.

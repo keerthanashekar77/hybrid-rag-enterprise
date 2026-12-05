@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee249867fcd2a7c11bfe5fb64f3bbc67
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Demanda alta
+
+REVIEW COMMENT:
+Creio q pela alta demanda de pedidos , o meu foi entregue um pouco atrasado...mas é compreensível

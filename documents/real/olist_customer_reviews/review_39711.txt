@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73ab3121732a6b5bd3e8ad44c1d81c57
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+No rastreio fala que foi entregue, porém não recebi nada. Quero meu produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 019543c0de8386be97738b589ee695aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Inversor de energia 
+
+REVIEW COMMENT:
+Apresentaram um produto que não tinham no estoque

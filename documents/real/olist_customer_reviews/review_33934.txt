@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ee972a8714e62c729101427fc247d37e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Material do produto não vale pelo valor do próprio, material muito fraco, a loja não específica o material se tela ou não.

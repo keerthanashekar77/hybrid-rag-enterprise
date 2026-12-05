@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 02fe1a0806a5041f35fc69f658202c34
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Já solicitei a devolução 
+
+REVIEW COMMENT:
+Produto enviado é falaificado

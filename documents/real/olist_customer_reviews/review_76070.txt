@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6370a08f64a1248435649bd37eae011
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento não efetuado
+
+REVIEW COMMENT:
+Solicitei o cancelamento do produto, porém mesmo assim foi entregue e recebido pela portaria do meu prédio. Me recuso a ter o trabalho de postar no correio.

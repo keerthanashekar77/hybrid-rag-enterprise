@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 927b55d4e72a05e5af01fa69bea2a4ac
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+RELÓGIO FALSO
+
+REVIEW COMMENT:
+Estou escrevendo e-mails ao stark e à loja responsável mas ngm me responde. 
+Os relógios da Casio comercializados não são originais. Não vem na caixa e nem com manual. E cobram preço de original

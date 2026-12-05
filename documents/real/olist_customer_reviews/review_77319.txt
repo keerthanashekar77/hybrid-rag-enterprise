@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35bf7f86bc7add201e5b6573052157f0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Mandaram a cor errada
+
+REVIEW COMMENT:
+Não veio a cor que solicitei marquei azul e veio vermelho estou insatisfeito com o vendedor gostaria de saber qual será a solução que vcs vão me dar

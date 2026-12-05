@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ca33108764fd34547c251d1a4ad73ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado e falso
+
+REVIEW COMMENT:
+Me foi entregue o modelo errado e não e original. Solicitei a devolução.

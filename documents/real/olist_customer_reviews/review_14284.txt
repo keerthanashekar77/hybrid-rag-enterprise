@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a5ec4b722860bf18fd1ff9fd35fbfff8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Boa noite bom produto 
+
+REVIEW COMMENT:
+Boa noite estou com dificuldade de arrumar o RELÓGIO da pulseira e nem conectar o bluetooth

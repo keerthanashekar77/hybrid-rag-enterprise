@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e48c42a05954c6542e0631596bfb6fe2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebi o produdo 
+
+REVIEW COMMENT:
+Data prevista de entrega era dia 10/08 é ainda não recebi.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c08df56684ae2bb49a58393665eee49
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não é original, não consigo usar, ele carrega e quando vou usá-lo está descarregado, Horrível o produto,

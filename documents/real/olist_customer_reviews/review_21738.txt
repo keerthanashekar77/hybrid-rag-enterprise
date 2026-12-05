@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0b8f73a9816cb775a1bf1492c3bca4e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é totalmente de má qualidade, as "bolinhas" são na verdade adesivos de papel, e as latas vem completamente preta por dentro, podiam ser limpas pelo menos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a48ee55f767e23ac20a70709cc399915
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+1
+
+REVIEW COMMENT:
+Só achei grande este modelo de carteira.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a1b499a72aca650e451a357f1eb45c03
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente 
+
+REVIEW COMMENT:
+Produto chegou antes do prazo estimado. Bem embalado. Serviço de rastreamento muito bom. Parabéns a empresa targaryen parceiro da loja lannister.

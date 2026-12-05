@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c440021d0192a2432f4662fc27225d4
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+40 
+
+REVIEW COMMENT:
+Muito bom produto, mas tecido inferior ao que eu imaginava. Ótimo tamanho e chegou muito antes do prazo estipulado. Só ficou um pouco abaixo na qualidade do tecido. Recomendo e farei novas compras.

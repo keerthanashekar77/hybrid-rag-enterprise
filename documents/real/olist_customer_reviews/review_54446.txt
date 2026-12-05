@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8437ae2370954848655235ebb274b59
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Produto inferior
+
+REVIEW COMMENT:
+Produto inferior ao esperado. O mesmo foi comprado em mente a se obter o original do Google, não uma replica mal feita. 
+
+Sem mais
+
+Luis Fernando Brandao

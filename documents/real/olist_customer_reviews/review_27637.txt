@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0562291f2b37f55cc259053d2230fdc5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Queria efetuar troca 
+
+REVIEW COMMENT:
+Depois que a compra foi efetuada desistir do produto mais não pude cancelar . Agora quero trocar por outro produto e também não consigo.

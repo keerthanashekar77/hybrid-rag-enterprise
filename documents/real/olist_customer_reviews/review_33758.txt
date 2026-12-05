@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b178d37bc8cf0346e18f4ebeff294dcc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto mal cuidado
+
+REVIEW COMMENT:
+Produto apresentava bordas amassadas. Infelizmente não fui eu que recebi a encomenda para notar.

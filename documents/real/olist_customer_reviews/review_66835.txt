@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e64b89242bbb62b8ea29c57fc8073fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Atraso na entrega do produto. O relógio era pra ser entregue até o dia 20/12. Não chegou até agora. Fico no aguardo por mais 5 dias.

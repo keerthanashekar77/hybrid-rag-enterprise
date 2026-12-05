@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34b26ad88bd9eea1ef3628bbbc624e8b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bom o método de entrega. Recebi o produto antes do esperado e fiquei muito surpresa!

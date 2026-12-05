@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a6d6282641341836469627a964ade597
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto tem uma boa construção e aparência, apesar de ter vindo com 02 dos seus cantos descascados, além disso, um dos vidros está com uma pequena trinca, acho que deveria ser melhor embalado.

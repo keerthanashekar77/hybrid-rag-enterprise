@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e0236224be5c6d6b07eb06b9f5e0139
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou corretamente, mas achei o frete muito caro, para o prazo de entrega muito longo.

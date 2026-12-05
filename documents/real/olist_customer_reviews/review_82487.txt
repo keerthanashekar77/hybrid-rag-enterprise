@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2680d53d669b7bcd1cfde553ffa78aba
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Muito rápida a entrega
+
+REVIEW COMMENT:
+Porém o produto chegou com cor divergente, comprei uma vermelha mais chegou verde, muito boa a qualidade do produto porém não gostei da cor até mesmo pq meus ontem a de cozinha São todos vermelhos.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 34fefcb94e75fb1b7a0cd863796ce6e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O cobertor de microfibra foi entregue antes do prazo em perfeito estado. Gostei

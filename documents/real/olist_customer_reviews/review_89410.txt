@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 31a9fc3107df7fca6d3e9d14f7b2da84
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Positivo
+
+REVIEW COMMENT:
+Bom Dia.Recomendo a todos.Nuuto Bom o produto Veio muito rápido.bMuuto boa qualidade.

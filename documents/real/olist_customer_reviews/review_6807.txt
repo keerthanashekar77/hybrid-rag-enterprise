@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 877e88c213b1ca25f07ece4878bb8acc
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Média
+
+REVIEW COMMENT:
+Preciso que vcs resolvam o meu problema de trocar o produto

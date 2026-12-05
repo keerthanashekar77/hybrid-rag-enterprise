@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5e0de5e6b42042ea6e00e3d07d4aef84
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Empresa não da nenhuma satisfação. Estava contando com a compra, muita insatisfação.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3275a8f39d7083740fdceb655f9220a2
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Entregou no prazo
+
+REVIEW COMMENT:
+Não recebi o produto que comprei, veio um produto parecido

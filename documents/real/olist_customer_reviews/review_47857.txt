@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ff9dbb3b682b9c1a8f93e22dce70106
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O vendedor compre com o que diz no site, o produto chegou dentro do prazo e e de ótima qualidade.

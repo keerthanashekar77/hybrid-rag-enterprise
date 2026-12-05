@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c72946516d3e28e200d9b9c74077cf5
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entregaram o produto conforme combinado, no prazo certo, nas condições corretas, o produto correto. Não tenho reclamações.

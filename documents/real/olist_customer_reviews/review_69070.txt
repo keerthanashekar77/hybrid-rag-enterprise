@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7e89342f1c29435e98fb7a1c2e5aa945
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta de compromisso
+
+REVIEW COMMENT:
+Falta de compromisso de informação da compra pedido em atraso ninguém resolve o problema ou da satisfação do ocorrido

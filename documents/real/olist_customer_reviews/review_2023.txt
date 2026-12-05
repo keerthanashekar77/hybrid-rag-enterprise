@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e94d8ace7446337ba22419b2218a8303
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Super Recomendo 
+
+REVIEW COMMENT:
+O produto é conforme a foto . atendeu todas minhas expectativas. Super Indico

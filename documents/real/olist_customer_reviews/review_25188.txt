@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1efcc6ba75b519535a510c53153a9256
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bebedouro
+
+REVIEW COMMENT:
+Gostei muito! Logo vou adquir o de maiorr volume! Parabéns!

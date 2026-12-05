@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d1b7637acd3a7a42101faf9066e7309c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Muito ruim
+
+REVIEW COMMENT:
+Comprei 2 saias para cama box,o sedex trouxe 1 só e a nota fiscal dizia que eu estava recebendo as duas,não aceitei a entrega,no dia seguinte vieram entregar a segunda nas mesmas condições da primeira

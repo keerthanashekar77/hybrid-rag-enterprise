@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d9b03cb14fe4fbb8f4e9f3de26048f2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+8
+
+REVIEW COMMENT:
+Esse produto veio certo ,mas já fiz compra anterior que tive que cancelar o pedido pois já estava com atraso de um mês na entrega.

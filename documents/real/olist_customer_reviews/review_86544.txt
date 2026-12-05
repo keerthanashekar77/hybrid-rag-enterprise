@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 083fa2fb9d3de18eabbb3427045a1a1f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Avaliação positiva.
+
+REVIEW COMMENT:
+O produto estava previsto para chegar em de de agosto e o recebi bem antes do prazo, na sexta feira dia 13.

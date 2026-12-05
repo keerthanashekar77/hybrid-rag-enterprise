@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d43302fdeb00a216e03f8c14c1aa95c5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cuidado! Propag enganosa!
+
+REVIEW COMMENT:
+Essa empresa fez uma promoção, descontou do meu cartao e depois não tinha o produto para enviar! Seu não fosse atras não saberia de nada...
+Sai muito prejudicado nessa história!
+Tenham cuidado!!!!

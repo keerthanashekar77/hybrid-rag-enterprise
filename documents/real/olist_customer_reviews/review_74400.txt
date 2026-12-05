@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ba5bea3d3350015cf0511a06893b7617
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ok
+
+REVIEW COMMENT:
+facil de montar

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 93bc6f18eba5e96c71ba3d04e1e8f5d4
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Aguardando o produto chegar ainda, tem 1 mês que foi feito o pedido.

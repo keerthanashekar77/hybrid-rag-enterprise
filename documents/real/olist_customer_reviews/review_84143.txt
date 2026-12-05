@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: de1f7486e03b78ba57d0f814b925ead3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Confesso q comprei com certa desconfiança, porém o produto é sensacional, atende com eficiência e eficácia!!!

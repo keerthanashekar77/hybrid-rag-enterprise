@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 621e3ac1e934f773b4db54dbaa49edab
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa!
+
+REVIEW COMMENT:
+Capinha e muito boa, mas a película e horrível.

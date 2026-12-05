@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b1dacd22636963809c005e934e4f382f
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+não recebi a encomenda descrita, encomendei a esquerda e veio a direita, sendo que estava descrito no titulo "Esquerda"

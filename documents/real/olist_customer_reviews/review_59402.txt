@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4174ab02f93138dbcae799299d390233
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrivel o atendimento
+
+REVIEW COMMENT:
+Fiz a compra, o produto não foi entregue,a nota foi emitida dia 21/05/18 a entrega era para o dia 15/05/18, estou aguardando reembolso, não recomendo a loja, horrível, nunca mais comprarei com eles !

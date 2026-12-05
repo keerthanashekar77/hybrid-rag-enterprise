@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c78d3864787e5e72f651722a8858d8b6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega e garantia
+
+REVIEW COMMENT:
+Produto entregue antes do previsto. Ainda não usei instalei os cartuchos.

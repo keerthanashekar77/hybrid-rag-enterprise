@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 52a96c4082dfe660d01acfdc740c4f61
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto fora da embalagem
+
+REVIEW COMMENT:
+O produto veio somente na caixa de envio, embalado no saco bolha, com aspecto de produto usado.

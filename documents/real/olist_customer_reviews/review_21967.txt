@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ac1ea2931e42e7c924c13f413ad8fdf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não entregue
+
+REVIEW COMMENT:
+Não consigo abrir o rastreamento e consta como entregue, quero o produto. Quero urgente uma posição sobre isso.

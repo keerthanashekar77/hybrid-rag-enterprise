@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 185567188e9560063ce82e8a30f82e03
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi uma nota e email informativo da entrega do produto, o mesmo ainda não ocorreu.
+Gostaria de saber o motivo.

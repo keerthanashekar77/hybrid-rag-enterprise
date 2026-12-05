@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 03681e41ebddb2ca0241b148a40773d0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi o produto correto, porém o mesmo estava com a embalagem interna meio aberta e a capa do travesseiro suja.
+Quanto a embalagem de envio, ok, mas não excelente. No mas, estou satisfeita.

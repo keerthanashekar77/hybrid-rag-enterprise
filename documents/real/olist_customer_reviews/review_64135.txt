@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c130858ff611f05ccbfbac337cd09cdc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+FABRICAÇÃO
+
+REVIEW COMMENT:
+Origem do produto china, qualidade ruim, na hora da compra não ficou claro que se tratava de um produto de origem (pirata) cuja a qualidade é ruim.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ce193276df0831b86cf55d9c47ce8a8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Horrível!!
+
+REVIEW COMMENT:
+Produto de péssima qualidade, nada haver com a foto. A saia não é reta igual na foto, fica cheia de pregas. Não compram, só queria o meu dinheiro de volta!!!

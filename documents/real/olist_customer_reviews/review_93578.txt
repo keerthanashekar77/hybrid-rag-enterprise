@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1ad01d500af41c23f0f84509df94f797
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou no prazo, e acondicionado corretamente, sem avarias ou divergência. Só a película que dá uma diferença da tela do smartphone de 2mm apróx. e pode comprometer a proteção, fora isso ok.

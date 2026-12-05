@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a56861d762ee1f82f5cdc2de2b1f71a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+otimoo
+
+REVIEW COMMENT:
+veioo muito rapido.. e é exelente .. qualidade muito booa ..

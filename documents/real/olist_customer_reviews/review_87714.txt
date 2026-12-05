@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 30f610db02d0880c9687dd1edd8b8710
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Envio incompleto
+
+REVIEW COMMENT:
+Comprei o produto me mandaram fora da embalagem original, dentro de a caixa avulsa tudo solto, não me mandaram a nota fiscal, nem o manual,

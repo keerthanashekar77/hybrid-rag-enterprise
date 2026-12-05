@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5627a31940ca40213ead4a6a71e7b386
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não veio nada ainda 
+
+REVIEW COMMENT:
+Compreendo que estávamos em
+Greve mais até quando chega

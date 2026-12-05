@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6213bd5294a3f8af566aac1eb0b5bce7
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A empresa é boa, mas achei muito alto o preço do frete para o total de produtos comprados.

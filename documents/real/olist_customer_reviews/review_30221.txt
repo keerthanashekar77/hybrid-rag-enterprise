@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a02dc27653c8ef244fd7d8c4d5bc81f5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Indico demais a mericanas
+
+REVIEW COMMENT:

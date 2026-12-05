@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c771daed5a327383979b39b00a919a1f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Case para tablet 7
+
+REVIEW COMMENT:
+Recebi o produto antecipadamente da data programada e o mesmo estava perfeitamente conforme a descrição anunciada.

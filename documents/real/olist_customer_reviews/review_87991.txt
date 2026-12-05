@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 12052ac6aa067434388199224c0f11bc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótimo vendedor
+
+REVIEW COMMENT:
+Ainda não testei o produto mas aparentemente parece ser boa. Depois que eu testar completo meu curriculum mentario

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4017e89aa0de21cfc97ea96afbb9e1bb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Cortina
+
+REVIEW COMMENT:
+Produto igual a da foto. 
+Amei o meu pedido. 
+Super recomendo..

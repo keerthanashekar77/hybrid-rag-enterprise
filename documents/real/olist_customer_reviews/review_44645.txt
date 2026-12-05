@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14ac73e061a88e655cc2d6b984f3c81d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recomendo o produto e o fornecedor, pois o atraso na entrega foi causado pelos serviços dos Correios.

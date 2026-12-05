@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36543b4a82c2c12ec60edfe8b5f67e3c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Os produtos não foram entregues e só após exceder o prazo de entrega é que alteraram o status para produto indisponível e aumentaram o prazo para mais 12 dias úteis. Aguardo meus produtos!

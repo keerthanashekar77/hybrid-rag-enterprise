@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7ba54c67fabcf8bc22e2023e8d81dd84
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Talvez recomendável
+
+REVIEW COMMENT:
+O produto chegou muito rápido embora o modelo do controle não foi o anunciado, e sim um similar e talvez genérico, inclusive a NF menciona o CT-90333 Toshiba, e foi recebido um com modelo CRS7925.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7bdb2d28573c6576a3204c21c98aa93c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não estou satisfeito com o atendimento da targaryen,
+Não recebi a mia encomenda, É está marcado como entregue.

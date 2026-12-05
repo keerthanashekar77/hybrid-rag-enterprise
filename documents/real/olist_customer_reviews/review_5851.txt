@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: feb3bdbaf1981d66fc08d70fca979fd8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Negativo
+
+REVIEW COMMENT:
+O prazo máximo de entrega seria dia 27 de abril, e até a presente data não recebi o produto.

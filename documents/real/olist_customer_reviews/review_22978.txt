@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bb874c45df1a3c97842d52f31efee99a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Bom. 
+
+REVIEW COMMENT:
+Recebi o produto. É de ótima qualidade. Só o cadeado que acompanha o produto que veio com defeito.

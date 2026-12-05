@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ac89e7344d2cb5597d862e338301ef8d
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Raquetes não muito boas
+
+REVIEW COMMENT:
+As raquetes vieram soltando a borracha da Madeira. Tive que colar com uma cola instantânea. Produto nota 3.

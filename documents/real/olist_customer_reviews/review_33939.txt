@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 909d3b2480dfb32ec3a81fb0e9a69627
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Todos saem para trabalho afazeres diarios, um diferencial seria se a empresa entregadora avisasse dia exato e se possível o turno da entrega para alguém ficar para receber. Tem nosso telefone e email.

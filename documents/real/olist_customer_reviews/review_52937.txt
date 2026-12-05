@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f22592e01ddc0711e6794f900fa5e787
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não funciona
+
+REVIEW COMMENT:
+Me senti lesada. Produto não funciona de jeito algum. É uma fraude. E por estar em um site de confiança jurei poder confiar no produto.

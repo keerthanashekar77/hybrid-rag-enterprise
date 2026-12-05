@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 684325e74b4d2f07cfe986595c839a38
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O Tour do celular é lento. Demora ao responder. A empresa não aceita devolução? Foi isso que eu intendi?

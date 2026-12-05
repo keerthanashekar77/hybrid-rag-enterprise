@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c921b31250ffb9719326413202688113
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cozinha turma da Mônica
+
+REVIEW COMMENT:
+Comprei a cozinha da turma da Mônica e foi entregue o mercadinho.

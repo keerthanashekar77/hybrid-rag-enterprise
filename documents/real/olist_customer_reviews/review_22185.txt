@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91be51c856a90d7efe86cf9d082d6ae3
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problemas
+
+REVIEW COMMENT:
+Entregaram apenas um produto dos quatro itens do pedido... Quero o restante do pedido... Cadê?

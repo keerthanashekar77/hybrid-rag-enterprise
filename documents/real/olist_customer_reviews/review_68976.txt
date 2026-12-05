@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 106b93e7196f2acfb1f73a326770c843
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Eficácia
+
+REVIEW COMMENT:
+Foi fácil e simples, como deve ser

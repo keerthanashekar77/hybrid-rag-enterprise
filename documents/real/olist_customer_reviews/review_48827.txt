@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 033cec9a46b0dd28fc10c800f9f3d878
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Correu tudo bem com a compra. O único "problema" foi que durante o pagamento não dá pra saber que a entrega é pelos Correios, e a embalagem veio bem amassada. Preferiria transportadora particular.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e7aa16222b1c59810585e0dc2bf73ed
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Parabéns
+
+REVIEW COMMENT:
+Muito bom bem específicado na descrição, produto chegou no prazo sem defeito, só não chegou antes por demora da agência dos Correios. Parabéns.

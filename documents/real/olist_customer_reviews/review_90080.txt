@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: af7b1f7080ed76cd6d266c0ce5a13044
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não é da marca Mairibel! 
+
+REVIEW COMMENT:
+Entregaram um produto de outra marca, bem inferior! E no anúncio diz marca MAIRIBEL e a foto do produto é da MAIRIBEL.

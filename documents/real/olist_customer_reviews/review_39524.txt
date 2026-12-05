@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fceed72ef6fde5b43c8bcefbdb223edc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problemas na entrega
+
+REVIEW COMMENT:
+Não seria justo não recomendar a loja pois não recebi o produto pois o Correios não entregou. Talvez seria interessante a loja utilizar outra transportadora.

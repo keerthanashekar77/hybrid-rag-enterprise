@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfc9f97fc7ddacf8a3c33c4b2bd15a93
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+reclamação
+
+REVIEW COMMENT:
+Eu encomendei 2 mosquiteiros de solteiro Elegance e 1 queen. Chegaram 3 mosqueteiros de solteiro e nenhum queen. As 3 notas fiscais que vieram descrevem outros produtos, não os encomendados.

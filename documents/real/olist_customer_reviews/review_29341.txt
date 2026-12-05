@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 50bff5996e5e67f6043d3c38633df3ea
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto aderente, fácil aplicação, sem nenhum defeito 
+
+Ficou lindo no quarto do meu Bernardo ;)

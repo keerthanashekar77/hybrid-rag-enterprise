@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bde6e20289749eb6e7fc368efae2b87f
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bom
+
+REVIEW COMMENT:
+Demora a chegar

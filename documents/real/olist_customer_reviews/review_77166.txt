@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d207cc272675637bfed0062edffd0818
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Boa tarde o produto veio correto, porem a entrega é pessima precisei buscar em outra cidade.
+Acho absurdo se comprei pele internet e paguei o frete nao entendi porque nao entregar em minha residencia

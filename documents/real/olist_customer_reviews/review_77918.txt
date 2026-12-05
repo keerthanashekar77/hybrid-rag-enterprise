@@ -1,0 +1,14 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6a8e811c00442dbe2725f7a4edefd6c9
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Problema com a entrega
+
+REVIEW COMMENT:
+O produto não foi entregue. 
+
+Em 19/04 os Correios informaram que houve um imprevisto na entrega.
+
+Solicitei o estorno da compra e estou aguardando as devidas providências.

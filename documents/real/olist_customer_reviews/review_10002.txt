@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 57a382ec5b2ec69093d3bdc7de3ec927
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto foi recebido corretamente, dentro do prazo mas achei curioso o produto ter vindo sem manual. Restaram dúvidas se realmente é original. Fico no aguardo do contato da empresa.

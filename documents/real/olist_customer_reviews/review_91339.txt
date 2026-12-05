@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d7a3ee5e3aeb43589c049d8940e9ba9
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+ A entrega foi rápida e chegou muito bem embalado. O produto é multiuso. Serve para tonificar, massagear e até lixar.

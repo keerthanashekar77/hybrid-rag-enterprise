@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: afe00f151e2a9c5924b2edb95736c11c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto
+
+REVIEW COMMENT:
+Eu comprei 6 Kits e os correios por enquanto entregou apenas 2 deles, preciso muito que os outros 4 sejam entregue, afinal de contas eu comprei para minha empresa e o produto foi muito caro.

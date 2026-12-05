@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e54709b9ea953fc92e1964e0772eecae
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Balancim 100
+
+REVIEW COMMENT:
+Ainda não pode avaliar o produto. Estou aguardando a Matriz e os botões, também comprados no site das Lojas lannister.
+Estou estranhando o fato da nota fiscal desses produtos não ter sido emitida.

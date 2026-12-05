@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d3702a0c7d129ebdb41eb60791ea41e2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não fiquei satisfeito 
+
+REVIEW COMMENT:
+O relógio entregue foi um modelo feminino e não unissex como consta na propaganda. É muito pequeno. No site aparenta ser grande, como desejava. Como não é possível uma troca, solicitei a devolução.

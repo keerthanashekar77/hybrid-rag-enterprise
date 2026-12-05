@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 87ac65278f1ed3a23cd5ba4d867eabbf
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento Aberto
+
+REVIEW COMMENT:
+Estou com um cancelamento em aberto e o prazo de 48h já acabou e eu não obtive retorno. Sinto-me lesada: produto falso. Não arriscarei minha saúde com esse produto duvidoso. Aguardo retorno urgente.

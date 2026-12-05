@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cc606fca85523eee5d51c8d9defe0a5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Fui enganado
+
+REVIEW COMMENT:
+Comprei um estetoscopio e a loja enviou apenas a nota fiscal. Nao chegou o produto. O correio confirmou q foi postado apenas um envelope de 10 gramas. E nao o estetoscopio
+Caso nao chegue processarei

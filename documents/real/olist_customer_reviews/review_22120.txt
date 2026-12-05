@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bfc9b6d89dbb2d9a7dc7fde5843e0ba2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei comprar com vcs, produto excelente, chegou 10 dias antes do prazo estabelecido

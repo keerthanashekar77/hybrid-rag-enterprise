@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aa61e95f95f3ec74b8a3b7c5c174c0c5
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Frustada
+
+REVIEW COMMENT:
+As configurações virem em outra língua, não veio manual em português. 
+Não sou obrigada a saber como mudar no aparelho. Agora tenho que traduzir p/ poder utilizar. O aparelho em si eu sei que é bom.

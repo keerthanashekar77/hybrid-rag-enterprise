@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cee919bd7163243ec1de9cab6b7b7bc8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto errado 
+
+REVIEW COMMENT:
+Nao recebi o produto certo... me senti enganada. E nao é esse fornecedor na nfe

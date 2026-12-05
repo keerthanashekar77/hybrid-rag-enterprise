@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c1875eb040541568d58640849b68b052
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Tempo de espera
+
+REVIEW COMMENT:
+Produto de ótima qualidade, chegou como descrito. Mais a entrega foi mais do que o esperado. Deixou a desejar no tempo de entrega. MUITO DEMORA

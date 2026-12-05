@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 94a475eca54dd55d7b506fa56a0e1695
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto é de excelente qualidade mais não atende minha necessidade, pois não cabe a carteira de identidade.

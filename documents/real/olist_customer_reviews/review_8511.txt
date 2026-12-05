@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36fab5ed597c9dca017dfa0711e84687
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recomendo com otimismo
+
+REVIEW COMMENT:
+Uma entrega bem menos do que foi estipulado.Muito satisfeito,tanto com relação ao produto,quanto a entrega

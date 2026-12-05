@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 96bac00ebfd18ba64dabd7cb27471282
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto deixa a desejar... tem o aspecto bem Paraguai... recebi na data, todo em ordem, mas ele não é bem acabado como imaginei! Esperei mt do produto, e ele não era o que eu esperava!

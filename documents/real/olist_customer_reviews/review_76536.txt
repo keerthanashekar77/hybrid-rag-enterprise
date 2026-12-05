@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6be749c0e984143242faa174d084889f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+super recomendado 
+
+REVIEW COMMENT:
+o tablet veio com defeito o que devo faze ????

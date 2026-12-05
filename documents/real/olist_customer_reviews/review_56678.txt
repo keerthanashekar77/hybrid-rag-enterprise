@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0652543c9f8586d33500c3d0e4ddc6a6
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Superou as minhas expectativas, entregue antes do prazo, bem embalado, produto de acordo com o pedido.

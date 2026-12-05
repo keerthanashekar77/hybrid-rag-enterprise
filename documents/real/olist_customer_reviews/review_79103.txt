@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: aba560ab127e5b68433f34376747f9aa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Falta 1 rede 
+
+REVIEW COMMENT:
+Faltou 1 rede chegar chegou somente 1 rede

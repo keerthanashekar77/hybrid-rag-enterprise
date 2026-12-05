@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 501f63846d45f483acca1c6e89398610
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Eu fiz o cancelamento desse produto e pedi o ressarcimento do valor, porém não me estornarão

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8279b5df6e66fb0dfddfc8a4cd10471b
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Relogio quebrou 
+
+REVIEW COMMENT:
+Relogio não marca com precisão as horas no ponteiro. E o botão de regular simplesmente saiu.

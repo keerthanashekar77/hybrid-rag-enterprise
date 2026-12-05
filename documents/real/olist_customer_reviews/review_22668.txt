@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58d9d5cd92518cf1b61072e5edfd768d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recebimento de produt
+
+REVIEW COMMENT:
+Essa já é a quarta ou quinta compra minha que não chega que esta havendo

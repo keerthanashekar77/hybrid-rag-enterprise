@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7eed6f14f2c4d4696bae38c70dd523b2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Foto
+
+REVIEW COMMENT:
+O produto não foi exatamente conforme foto. Porém mesmo assim será utilizado para outro fim.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c566fd2719c6f9e102a841c474cb490c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tenho como dizer o quanto estou satisfeita com o produto entrega e atendimento. 
+Amei!!

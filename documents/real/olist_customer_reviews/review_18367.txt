@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 027a84a16c22c706669f35d578853f3e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Atraso na entrega 
+
+REVIEW COMMENT:
+Quero saber porque tanto atraso na minha encomenda, porque deram previsão de entrega para o dia 23/4 até hoje nada

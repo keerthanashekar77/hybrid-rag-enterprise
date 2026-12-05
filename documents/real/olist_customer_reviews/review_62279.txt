@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ce2e637f27a33a1fd345f4844e866449
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entrega de peças de infor
+
+REVIEW COMMENT:
+Tudo certo. Recomendo

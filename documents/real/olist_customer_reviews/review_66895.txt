@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bac8ca7a0aea7f37457fb19140d2c5fb
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Acho que a loja deveria cumprir com o prazo da entrega. Até agora não recebi meu produto.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e08bdd0a71b43ba19f8c0a89c8ce665
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+7
+
+REVIEW COMMENT:
+Eu não recebi minha cortina ainda

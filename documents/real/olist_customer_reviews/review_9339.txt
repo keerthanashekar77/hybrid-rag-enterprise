@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7091b998662c89051acb6bcb57cb43a2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Amei!
+
+REVIEW COMMENT:
+Amei o relógio e sua cor, mas veio com umas manchinhas pretas na pulseira, que não saem, porém mal percebe-se! Fora isso seria com certeza 5 estrelas.

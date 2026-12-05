@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f4c5f3682bd5dc074d569ae3b5bc00e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto veio com problema
+
+REVIEW COMMENT:
+Quero um retorno da loja pois estou com problemas ele não liga

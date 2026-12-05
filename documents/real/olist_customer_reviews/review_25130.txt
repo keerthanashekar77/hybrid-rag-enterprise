@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ca1f1a649b410df74285448aa3dcf9c
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto não corresponde às descrições de tamanho e peso contidas no site. É bem menor e muito mais leve.

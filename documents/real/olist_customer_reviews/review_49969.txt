@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2ef87cb1b6109775d8ebcca2ad5f1022
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha opinião é essa por causa da demora 
+
+E ate aqui não chegou meu produto ,já passou do prazo . quero meu produto

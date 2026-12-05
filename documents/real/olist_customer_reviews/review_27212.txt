@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e1a80be84042594d3341864e0f2b082
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A cortina possui um tecido mil vezes mais bonito que o da foto. Estou muito satisfeita. É linda!

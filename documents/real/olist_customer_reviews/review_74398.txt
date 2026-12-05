@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 95b5a24a57e2b8bd97b2998acb594d53
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+1
+
+REVIEW COMMENT:
+Minutos após efetuar a compra pelo site percebi que havia comprado o produto errado. Tentei cancelar através do site, telefone, e-mail. Infelizmente não obtendo resposta e não conseguindo cancelar a c

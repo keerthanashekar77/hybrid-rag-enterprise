@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8809eb241de20bada1a2eedfa3c47504
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O carrinho OHlalà da chicco é simplesmente maravilhoso. Levíssimo, confortável e super prático! Recebi 16 dias antes do prazo! Muito satisfeita com tudo! Grata!

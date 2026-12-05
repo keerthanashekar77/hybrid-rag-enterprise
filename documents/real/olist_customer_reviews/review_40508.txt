@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7de7f006c92939fa56c701362b611030
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Produto bom. Tive que pedir para costureira refazer a barra, pois achei muito fina. No mais, pelo valor cobrado, eu recomendo. Entrega super rápida.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f1254ee692815f607bd748f1b50423db
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente não cumpriram o prazo de entrega e nem é época de natal ou algo assim que justifique o atraso!

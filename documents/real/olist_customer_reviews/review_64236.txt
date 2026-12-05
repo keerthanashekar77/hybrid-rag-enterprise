@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3a44d06429bf2c4072a00c216aee4d04
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Entrega rápida
+
+REVIEW COMMENT:
+A entrega foi rápida, antes do previsto. O único problema é que foram enviadas pilhas no tamanho incorreto. Deveriam ser 2 pilhas AA e vieram 4 pilhas AAA. No geral, satisfeito com o produto.

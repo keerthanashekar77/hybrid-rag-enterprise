@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e567001ce77d68566b016e7929c11bfa
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebemos apenas uma luminária e o pedido era duas. Estamos aguardando resposta da loja.

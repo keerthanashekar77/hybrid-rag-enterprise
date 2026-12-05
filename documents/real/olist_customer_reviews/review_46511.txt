@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 885ba9cdf223d8e0f8979f8d2d6c36a5
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+recebi só um dos itens
+
+REVIEW COMMENT:
+recebi apenas 1 das 2 luminárias, então não entendo como o stark pode setar o produto como entregue.

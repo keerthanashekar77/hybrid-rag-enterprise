@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d6bb547da098f595bc40f00e2d38056e
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Medio
+
+REVIEW COMMENT:
+A cortina e meio fraquinha..em questão de qualidade o acabamento deixou a desejar..Tudo bem que seja barata mais deixou a desejar

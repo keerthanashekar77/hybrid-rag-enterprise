@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5a00ef28abf9645038a7d37c1639d2c2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Relogio casio 
+
+REVIEW COMMENT:
+O produro chegou dentro do prazo, é bem leve e a caixinha é de papelão! Não veio com o certificado de garantia, somente manual. O tamanho é bom e a cor é dourado claro, nada muito chamativo!

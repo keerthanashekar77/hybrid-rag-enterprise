@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 17536125bc0b2189e30b5fa945a8773a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Boa 
+
+REVIEW COMMENT:
+O produto deveria vir com parafusos

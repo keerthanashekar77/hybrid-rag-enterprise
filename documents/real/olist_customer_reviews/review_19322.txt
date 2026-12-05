@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5d30afe97f086b0a5cd532422514c3b1
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Bonito,mas bem simples
+
+REVIEW COMMENT:
+Acabamento e fragilidade no produto, equivalente ao preço pago!veio envolto em um plástico,muito de mal gosto

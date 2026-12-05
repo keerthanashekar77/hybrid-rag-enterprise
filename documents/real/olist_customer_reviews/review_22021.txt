@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 6560fb10610771449cb0463c5ba12199
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Após o produto faturado a loja enviou e-mail que não poderia entregar por falta de estoque. Ao buscar pela compra na internet a loja disponibiliza o produto para venda por um preço superior

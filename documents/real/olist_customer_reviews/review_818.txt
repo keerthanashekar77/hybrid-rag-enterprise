@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 14a05c02d483800864e5c19a3a7f0ee2
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Entrega de encomenda
+
+REVIEW COMMENT:
+Penso que deveria haver um modo de se comunicar com a empresa caso acontecesse de encomenda não ser entregue

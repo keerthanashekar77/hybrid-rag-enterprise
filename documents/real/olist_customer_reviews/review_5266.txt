@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: daa1c13dd8df972cbc97ca351c67f32b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Sejam corretos
+
+REVIEW COMMENT:
+Prescizo dos produtos. Pois os mesmo sã o presente de aniversário de duas crianças. 
+É a primeira vez que compro no site e já acontece isso . Quero os produtos.

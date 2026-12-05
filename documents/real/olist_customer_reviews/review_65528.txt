@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c18f34c7f29606619d5ad1f14849efc
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Preciso de uma posição sobre o produto ou quero que me devolveram o dinheiro pois já foi efetuado o pagamento via cartão.

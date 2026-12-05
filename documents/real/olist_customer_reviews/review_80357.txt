@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8a1a4c9d81475d4f07d558d04598e00c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo!
+
+REVIEW COMMENT:
+Tintas originais, bem embaladas e entregue bem antes do prazo. Indico a loja, principalmente pelo preço do kit das 4 tintas ecotank T664.

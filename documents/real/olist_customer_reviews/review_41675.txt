@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d12bc53f5678ff02dd4b2e82bae44705
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Cor incorreta
+
+REVIEW COMMENT:
+Produto perfeito, mas a cor não veio conforme pedido.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ce15ec3d65174e3ebfd1d12ee096fb6
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estava desistindo da compra por terem alterado a previsão de entrega após o fechamento do pedido, porém me ligaram dizendo que já estava a caminho. Recebi 1 peça do produto, sendo que comprei 2.

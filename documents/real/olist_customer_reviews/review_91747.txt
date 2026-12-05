@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 308cbbff78b182dfef86b37c94f10205
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Satisfeito
+
+REVIEW COMMENT:
+Compro e sempre comprarei com
+Vcs d lannister.com

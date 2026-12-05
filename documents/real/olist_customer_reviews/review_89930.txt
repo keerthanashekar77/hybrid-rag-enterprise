@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: df79dc38cd1e0f49f9ef6385b30caab8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Positiva
+
+REVIEW COMMENT:
+Veio um ótimo produto tanto a capinha como a película são muito adaptáveis.

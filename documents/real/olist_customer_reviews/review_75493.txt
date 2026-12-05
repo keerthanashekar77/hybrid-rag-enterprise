@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c11e1e377e956e9d5bec2b0fa2ddc067
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+ótimo produto 
+
+REVIEW COMMENT:
+boa apresentação do produto, vem numa maleta onde fica bem protegido e apresentável. entrega antes do prazo inclusive!

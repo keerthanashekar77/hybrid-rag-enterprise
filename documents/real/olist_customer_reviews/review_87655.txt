@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 00c763284c0056eed753352f5559ff0a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+****
+
+REVIEW COMMENT:
+nada a declarar por enquanto.

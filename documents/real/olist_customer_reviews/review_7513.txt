@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f6f3648ab3e140b29823bbdb84a34455
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Infelizmente,trava muito!
+
+REVIEW COMMENT:
+No quesito entrega vocês estão de parabéns. Chegou muito antes do previsto. Pena que o tablet trava muito e o sistema usa muito do espaço interno que já não é lá essas coisas.

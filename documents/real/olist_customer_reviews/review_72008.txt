@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 62da6eaeb0bb1013bcd1e66d7a93546e
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+entrega meio confusa
+
+REVIEW COMMENT:
+Minha opinião é que a empresa deveria informar todos os rastreamentos . uma vez que fiz 1 pedido com 03 unidades . sendo que recebi só o primeiro rastreamento que continha 01 unidade. entrei em pânico

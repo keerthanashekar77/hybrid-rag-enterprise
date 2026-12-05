@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 843b65458f7033a466c06769dcfd9ff0
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+ótimo
+
+REVIEW COMMENT:
+apenas não achei errado pois no site informava q funcionava com pressão, e pessoalmente não é bem assim, a barra precisa ser fixada de forma firme.

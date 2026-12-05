@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 38cea9cee434d8caeca46e5b63002eb7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto com defeito!
+
+REVIEW COMMENT:
+2 dos 4 sensores não funciona. Ja foram feito todos os testes e produto não esta funcionando.

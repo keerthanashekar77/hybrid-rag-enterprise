@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ccf8a8b92abacf806c88702be2848cce
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega era dia 27/03/2018 hoje dia 29/03/2018 e ainda não recebi o produto!

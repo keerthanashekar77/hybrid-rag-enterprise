@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 32f0d08563a05bd541da24218934fdab
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei dois falta um
+
+REVIEW COMMENT:
+Não entregaram os dois ainda falta um.

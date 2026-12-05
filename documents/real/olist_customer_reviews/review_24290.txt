@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 40d2a869f24d0fcaf5a569330470313d
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto veio fora do prazo, é só recebi porque solicitei o cancelamento.
+
+Lamentável.

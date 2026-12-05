@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bd4bd0194d6d29f83b8557d4b89b572a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Bom atendimento 
+
+REVIEW COMMENT:

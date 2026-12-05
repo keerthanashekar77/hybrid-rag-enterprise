@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 397362c54ef533a63d68133a45ecf54f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Perfeito
+
+REVIEW COMMENT:
+Muito bom vendedor chegou o produto certinho, lacrado , e no prazo , gostei muito e com certeza ja virei cliente , obrigada.

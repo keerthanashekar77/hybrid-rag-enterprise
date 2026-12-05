@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 451a92b9b2211031e527f7f85525388c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Carregador com defeito
+
+REVIEW COMMENT:
+Carregador com defeito e a loja se recusa a efetuar a troca.

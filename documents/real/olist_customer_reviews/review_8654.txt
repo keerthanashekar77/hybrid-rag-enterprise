@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 149e467b7d8c16156fa0810e8b4e1e8a
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi minha primeira compra dessa forma por iso não dá para fazer uma avaliação exata

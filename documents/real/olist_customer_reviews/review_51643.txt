@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 131ca8643d9f990f2ab26e3a33ec7950
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi feito estorno do produto , mas demora muito grande pra resolver o problema, mas resolvido

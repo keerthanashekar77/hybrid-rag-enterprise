@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fe6c4a42298295647106b42549a98eea
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi um produto de dois, o pedido era uma caixa de transporte e um cobertor....só recebi a caixa, mas o cobertor não

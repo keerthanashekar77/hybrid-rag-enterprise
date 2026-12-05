@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2cba3cbb6058bc3efbf3531e9dcafeb5
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Cancelamento nao efetuado
+
+REVIEW COMMENT:
+Desde que comprei vinha tentando cancelar, mas agora que ja recebi, vou ficar com o produto, stark e targaryen, pessimo atendimento, nao possuem sac!!

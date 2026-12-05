@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 724ce270686637620b2fdeb626828db6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo 
+
+REVIEW COMMENT:
+Meu filho adorou a mochila, peço mais uma vez desculpas pelo transtorno na entrega pois estava viajando

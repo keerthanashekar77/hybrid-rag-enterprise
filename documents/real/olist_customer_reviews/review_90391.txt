@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa2c0183390d96cbabb604c27aedf7e5
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Preço e rapidez
+
+REVIEW COMMENT:
+Bom preço e rapidez condizente com todo o processo envolvido. Recomendo

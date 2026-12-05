@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: ef8ab3e652b44dfe541199dc0b9f5d09
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Não tem como avaliar nem o produto e nem a entrega, além do problema ser em parte dos correios.

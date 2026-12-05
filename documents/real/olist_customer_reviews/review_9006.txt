@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b4c254669bc6861dd75db0886ad8bf97
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+No site informa que o produto foi entregue em 22/05, mas hoje é 24/05 e até o momento não recebi a mercadoria.

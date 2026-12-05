@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 64b644100b812930de2286f0b999ece7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Lindas!!! 
+
+REVIEW COMMENT:
+Amei! A luminária é linda e enorme... Apaixonada

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 56f5835a474cdf734462ea3149a1fa90
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Motivo q um dos fones n consigo sintonizar rádio FM da cor preta n restante parece bom.

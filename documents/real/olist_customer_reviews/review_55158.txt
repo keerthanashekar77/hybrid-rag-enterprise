@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 600b6a5fc944f990a4163f99a9fa69c4
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Satisfeito com o produto. Entregue antes do prazo, e o produto condizia com o que havia no anúncio. Contudo, o rastreamento não estava disponível, não sendo possível acessar a localização do produto

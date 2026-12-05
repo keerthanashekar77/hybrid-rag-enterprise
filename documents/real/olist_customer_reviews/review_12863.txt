@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 99902f632e0a578e6995f6291e0e6cb8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Excelente produto
+
+REVIEW COMMENT:
+Tratando-se de Tramontina não precisa apresentação. Mas o produto é muito bom. Segurança na cozinha é fundamental. A fixação das facas é muito firme. Por isso, não tenha duvidas em fixá- lo na parede

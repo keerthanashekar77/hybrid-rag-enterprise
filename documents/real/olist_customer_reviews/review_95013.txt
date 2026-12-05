@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 82f4c933483d577ca9f00f49b1203155
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto não entregue
+
+REVIEW COMMENT:
+meu produto não foi entregue, querem que eu retire no correio que é do outro lado da cidade, eu paguei para entregar na minha casa.

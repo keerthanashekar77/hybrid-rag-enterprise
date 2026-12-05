@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9d0ead55b274d0c21fe95108b4b3ffe8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Troca de mercadoria
+
+REVIEW COMMENT:
+Recebi uma mercadoria que não pedi, comprei slim life , com as seguintes composição, camu-camu, açaí e guaraná, veio turbo slim Life com picolinato de cromo, gengibre e guaraná, chegou no dia 4 errado

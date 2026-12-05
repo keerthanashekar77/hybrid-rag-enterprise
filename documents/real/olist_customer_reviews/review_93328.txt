@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c0e9ca196d5699995f7b3987a8931ebf
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só deixou a desejar na entrega, quem foi entregar não se deu o trabalho de chamar, apenas pegou o papel e colocou em baixo da porta, eu tive que buscar no correio. Mais o produto chegou certo.

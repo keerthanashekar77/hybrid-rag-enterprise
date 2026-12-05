@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 191a21c0a0934fdb7dcd56c6b28a8682
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+VEIO COM DEFEITO
+
+REVIEW COMMENT:
+O produto é muito bom, só veio com defeito de fábrica. A parte inferior não está encaixando com a parte superior. Fica sambando. A loja é muito boa,porém estou esperando a resposta para a devolução.

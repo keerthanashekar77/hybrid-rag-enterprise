@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a731c3a7a6915d1e0a711b745f73bc49
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou em menos de uma semana, vários dias antes do previsto, e muito bem acomodado no pacote. O produto é excelente, estou muito satisfeito e voltaria a comprar com certeza.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9e8ef3a707f0f0558057a948db92f600
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Compra tranquila.
+
+REVIEW COMMENT:
+Produtos com qualidade, entregues antes do prazo.

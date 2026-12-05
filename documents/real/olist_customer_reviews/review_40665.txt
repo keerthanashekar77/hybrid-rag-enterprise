@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 279f4b9e7b2a4b2b98c0d8c8a8f2a4b2
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+a mercadoria foi entregue de acordo com as condiçoes estabelecidas. Portanto estou muito satisfeito.

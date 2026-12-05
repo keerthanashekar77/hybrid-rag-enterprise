@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 09ce422617b0ec4c246ceb2922ea1ea1
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Entregue antes do prazo.
+
+REVIEW COMMENT:
+Linda peça em ferro. Compra tranquila e entregue antes do prazo.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 312706db2e689abc71142bbcb1b6eb34
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Dessa vez eu recebi o produto antes do prazo, sem ter que retirar nos correios.
+muito obrigado

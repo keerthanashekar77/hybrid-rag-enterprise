@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e9358bf838db65d965ffe0913252ac8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Decepcionado 
+
+REVIEW COMMENT:
+Eu comprei o produto, a qualidade dele não é a oque esperei, o valor na nota fiscal veio diferente do preço anunciado, tentei entrar em contato com vocês 5 vezes, para devolver o produto e vocês nada.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4ec2eea90506ad5dd1284a1a7e4cafee
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Muito bonito, chegou no prazo. Poderiam ter indicado o número do pedido na embalagem para saber!

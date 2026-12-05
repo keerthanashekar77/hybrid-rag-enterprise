@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7a2c45e504da96aebfc8a8268e49b920
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Impecável 
+
+REVIEW COMMENT:
+Sensacional compra. Tudo perfeito. Ganhei até brinde. Recomendo.

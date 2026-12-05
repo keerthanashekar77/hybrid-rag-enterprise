@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 36d80fa68ee43c6ee60518067a8d667b
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Ótima
+
+REVIEW COMMENT:
+Gostei da facilidade!

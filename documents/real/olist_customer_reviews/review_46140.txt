@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bcc8085a0288cf3353fea3d79ae6b9a0
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo loja para compras
+
+REVIEW COMMENT:
+Muito boa loja para comprar produtos de qualidade e com prazo certo de entrega. 
+Muito obrigado targaryen e a loja lannister.

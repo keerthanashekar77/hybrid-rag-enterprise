@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 91d9b7669f0960199e5d2e42a11b6b1d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo!!
+
+REVIEW COMMENT:
+Achei ótimo me entregaram dentro do prazo, mas o prazo pode ser menos em outros sites entrega com menos de 7 dias.

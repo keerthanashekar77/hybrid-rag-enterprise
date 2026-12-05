@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a47d6503b097b0a27377d57e6d5feaf9
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Na foto o cabo está com os conectores instalados mas vieram faltando, alterem a foto.

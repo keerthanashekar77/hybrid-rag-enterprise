@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 88821a1158691d3d5f4e35004aeb2aee
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Jeane Jesus da Silva 
+
+REVIEW COMMENT:
+Eu gostei muito do produto e estou satisfeita,muito obrigado.

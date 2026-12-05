@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 77c885e668bc660993cbf7789930675a
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Feito de madeira q absorve umidade.. 
+Não recomendo. Muito caro para o material utilizado.

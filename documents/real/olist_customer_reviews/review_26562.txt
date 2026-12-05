@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 06b8cdbbc86d64ea69af76036c523827
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Quase perfeito
+
+REVIEW COMMENT:
+No site da lannister a informação do tipo de saco descartável é NANO. No site não diz o número, por isso recebi o NANO 11 que é maior que o saco do aspirador, vou ver se funciona corretamente.

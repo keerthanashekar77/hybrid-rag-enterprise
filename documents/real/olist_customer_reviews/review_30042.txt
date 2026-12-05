@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fdae59a84d3050deb2efafd6b04ff6ef
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto incompleto 
+
+REVIEW COMMENT:
+Eram duas mochilas só recebi uma quero uma posição urgente

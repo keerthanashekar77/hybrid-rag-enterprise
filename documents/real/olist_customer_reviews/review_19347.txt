@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d976668f821dc630fb317d30d3fbc35d
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Bom produto, porém
+
+REVIEW COMMENT:
+Adorei a almofada, só precisam tomar mais cuidado ao embalar a mercadoria, pois socaram numa caixa menor, tanto que o fucinho do unicórnio veio murcho e o chifre viciado em ficar dobrado. :(

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 35e848019d8ceb908dc3729407016572
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi postado os três aparelhos com códigos diferentes e no site da loja lannister foi informado apenas um código para os três aparelhos.

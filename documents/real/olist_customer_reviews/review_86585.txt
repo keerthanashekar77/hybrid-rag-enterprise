@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dd1170f24eb54d1e79df08ccbb49a377
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Produto Falso.
+
+REVIEW COMMENT:
+targaryen, esse parece ser seu único problema pois para mim causou um enorme, nunca mais vou recuperar meus arquivos como dados importantes em um aplicativo que apagou , musicas e principalmente fotos.

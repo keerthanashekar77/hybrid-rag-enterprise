@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 2c6fd1ff4fd89ac1fed1ca1d12af7e26
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Estou parabenizando as lojas lannister e parceiro pela entrega das mercadorias nota 10

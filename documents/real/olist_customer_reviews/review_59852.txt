@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 42a7750bca23818abc83ea9c3298eace
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Postagem
+
+REVIEW COMMENT:
+A residência fica uma pessoa 24 horas. Um absurdo redirecionarem para os Correios. Alegando que tentaram 3 entregas. Recebi produtos de lojas diferentes na mesma data citada.

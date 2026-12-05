@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7d20c79f25c64f2c7feca12d01677c8e
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Comprei 4 produtos e rece
+
+REVIEW COMMENT:
+Comprei 4 produtos e recebi apenas um. Quero receber os três restantes.

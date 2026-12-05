@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c6a9c77bb8c5622e8ce686a274dbf281
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Sensacional.
+
+REVIEW COMMENT:
+Chegou 1 dia antes, véi em perfeito estado e era melhor do que eu esperava. Recomendo o produto e a loja.

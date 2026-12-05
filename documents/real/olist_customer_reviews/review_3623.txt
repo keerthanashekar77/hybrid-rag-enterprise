@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 232ac1c81c6a84fd76f9653b248b5d92
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto falsificado
+
+REVIEW COMMENT:
+O produto é falsificado. Não veio com manual e nem com certificado de garantia da Orient.

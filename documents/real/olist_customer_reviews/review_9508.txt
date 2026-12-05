@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b417d51297514f6e670d1ffb3513ef53
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Está apontando como entregue no rastreamento, mas o produto não foi recebido. Ainda estou no aguardo.

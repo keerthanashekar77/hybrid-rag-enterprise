@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 321b1257cfaf6c0ca8a709d230158920
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Tudo entregue certo, só o tapete que era bem mais claro do que o da foto. Por isso dos 3 pontos

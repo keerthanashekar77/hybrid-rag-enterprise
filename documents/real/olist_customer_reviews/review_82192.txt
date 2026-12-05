@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a2e51589ecc5ce80f0403a55a8f789c
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Rede de dormir 
+
+REVIEW COMMENT:
+O produto é bom,tem qualidade e a entrega foi rápida.

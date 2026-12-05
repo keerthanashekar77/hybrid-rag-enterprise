@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 626d1cc366da566023f1b3d8e202d568
+REVIEW SCORE: 2
+
+REVIEW TITLE:
+Propaganda não condiz 
+
+REVIEW COMMENT:
+A descrição do produto refere-se a um material e acabamento que parece ser muito bom, porém recebi o produto em MDF, que nada mais é que um adesivo, mal colado, com discretas bolhas...

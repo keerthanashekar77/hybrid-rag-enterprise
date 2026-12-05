@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 3d9a71340ea2b14362b1a69f08252e45
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O ponto negativo da compra está relacionado com o fato dq o site errou a data d chegada do produto em um mês. Embora não tenha atrasado, mas sim, adiantado a entrega o site não reflete a data d entreg

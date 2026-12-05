@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1e320b8dbbc014bc3b5c7b82156df80c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O relógio comprado chegou sem a bateria, péssima escolha de loja. Completamente insatisfeita.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58aa4a2e2d2b63972e1c4508ed5f7cd7
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Só uma observação quanto ao frete, é caro! mesmo pra entrega em SP.

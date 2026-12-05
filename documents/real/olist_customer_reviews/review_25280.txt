@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: fa8bc976c444fee300429c2465aa1842
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+A entrega ocorreu até mesmo antes do prazo, nota 100, porém o produto (aparelho) veio com o adesivo das medidas descolado, achei bem sensível esse produto pelo valor pago.

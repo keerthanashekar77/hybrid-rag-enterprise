@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dcbab7ed24e477a8dfa72d7f67ff6352
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+Venda perfeita e confiáve
+
+REVIEW COMMENT:
+Produto bem menor do que o esperado.

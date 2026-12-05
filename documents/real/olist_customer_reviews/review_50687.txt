@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: dced68d765c92476f957de16fe116ecc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Alerta
+
+REVIEW COMMENT:
+A embalagem veio violada

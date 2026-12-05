@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 983416e50ec1adc19bffa333e3dc5bdd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Ótimo produto
+
+REVIEW COMMENT:
+Entrega muito rápida, funcionou perfeitamente, chave idêntica a original. Ótima qualidade.

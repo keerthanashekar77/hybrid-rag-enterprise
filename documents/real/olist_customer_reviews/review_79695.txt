@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 73b72b64fe9ceac200edede7e53ab012
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+gostei
+
+REVIEW COMMENT:
+até hoje tudo que encomendo das lojas lannister vem muito certo...gosto de voces

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0e36a0363ee90aef2a9aed38aa46a2a2
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+pessimo 
+
+REVIEW COMMENT:
+péssimo produto, não funciona, não tem manual legível.

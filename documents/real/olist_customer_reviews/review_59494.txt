@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 387ab69cd89bb3ed95402ff3d7f50b94
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+ baixa qualilidade
+
+REVIEW COMMENT:
+Esperava q a mercadoria tivesse mais qualidade ...pessima qualidade...nao indico a ninguem....

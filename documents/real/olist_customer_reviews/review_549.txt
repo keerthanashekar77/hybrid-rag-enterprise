@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: bf6a2df6b944199274254f8bb0159ec3
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Produto e entrega ótimos
+
+REVIEW COMMENT:
+Apesar da demora em expedir a nota fiscal, depois de expedida a entrega foi rápida e o produto veio bem embalado. Recomendo.

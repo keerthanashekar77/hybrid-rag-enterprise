@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7736401fe4311425d521c73b6d20cdf2
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+o problema que encontrei é que a entrega dos produtos deveriam ser feitas de uma unica so vez,no meu caso por exemplo tenho que deixar sempre alguem de prontidão para cada loja que entrega o produto.

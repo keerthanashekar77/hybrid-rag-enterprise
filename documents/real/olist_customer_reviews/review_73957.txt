@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 58390adf4de979dcc0473f7de06c309a
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Recomendo
+
+REVIEW COMMENT:
+Preço justo do produto e do frete. Site descomplicado. Tudo fácil. Chegou até antes do esperado.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 68810c6b108472c394da03666cf1fe74
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O péssimo trabalho dos correios, nõ entregaram meu produto. Entrei em contato com eles e me disseram que o produto foi devolvido ao remetente, sendo que os mesmos nem chegaram fazer a entrega

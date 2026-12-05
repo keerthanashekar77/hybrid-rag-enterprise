@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d7bcd768f38943877c3298667ecdfbdb
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Confiável
+
+REVIEW COMMENT:
+Recebi o produto dentro do prazo, com todos os itens e em perfeito estado.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c65d58d799052b1354bb0a7063b29621
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não é bom!
+
+REVIEW COMMENT:
+Produto muito diferente da imagem apresentada no site da lannister, o diâmetro não chega nem
+próximo do apresentado no site, não serve na cama Queen Size, péssimo acabamento não tem nada de Elegance

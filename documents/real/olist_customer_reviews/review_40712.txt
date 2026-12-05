@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 423e3739c511dd6b0752a064f9f20527
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto atrasado
+
+REVIEW COMMENT:
+O produto não foi recebido no prazo sem nenhuma justificativa explicando o motivo do atraso

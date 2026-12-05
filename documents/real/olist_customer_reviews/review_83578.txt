@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: e778abcc21ac8c885cf25e865e3ac49b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Minha namorada adorou, recomendo como presente para todos.
+Muito bonito e com design estiloso.

@@ -1,0 +1,12 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ce9fc801207a16522d494fcdc8e9dd6
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Adorei os quadros, são lindos!
+Vieram super bem embalados e a entrega foi bem rápida.
+Recomendo.

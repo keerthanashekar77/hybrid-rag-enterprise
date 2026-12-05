@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 500da3334d495dbdd1c35b6d1a33c004
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Nunca tinha comprado antes primeira compra que fiz confesso está bem satisfeito

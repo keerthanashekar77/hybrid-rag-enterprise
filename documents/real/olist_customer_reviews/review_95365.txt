@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 23bb9807759656cf1a127051f168d6bd
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Embora tenha havido atraso na entrega, fui avisado antes de vencer o prazo. Muito obrigado.

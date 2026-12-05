@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c9fc6a8e6b1fe646f9358b9ea7b1a446
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi a mercadoria com um pouco de atraso mas deve ser considerado os feriados e também os atrasos dos correios.

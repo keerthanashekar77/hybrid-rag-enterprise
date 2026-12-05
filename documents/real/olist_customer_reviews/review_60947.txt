@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8e24261a7e58791d10cb1bf9da94df5c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Anunciam um produto que não tem em estoque e ainda não cancelaram a compra no meu cartão!

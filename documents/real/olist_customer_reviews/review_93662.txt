@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d708b88543d7c2b7c9eb0b31864c8ca1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O produto chegou bem antes do prazo, porém uma das cadeiras estava com a embalagem aberta e dois parafusos haviam se perdido.

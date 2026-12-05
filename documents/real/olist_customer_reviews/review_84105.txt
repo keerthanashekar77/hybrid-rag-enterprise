@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1aa7e7505275a3ce08be4b00f1d7a16d
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+GUSTAVO SANTOS
+
+REVIEW COMMENT:
+Quero um outro produto pois o mesmo nao e da voltagem que preciso

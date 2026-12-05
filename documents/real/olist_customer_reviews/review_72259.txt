@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 53a71627049b3cd04fe655e979d8b4a6
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+não foi entregue no prazo
+
+REVIEW COMMENT:
+sem conseguir acessar a área de cancelamento do pedido

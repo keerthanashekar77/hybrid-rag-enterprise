@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: b128c2e3c0c118fa97dcba44a363c32f
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+foi entregue no prazo e consegui montar. Porém um dos parafusos vieram menor, mas a principio acredito que não interferiu na montagem e na estabilidade. Como sugestão o manual poderia ter mais detalhe

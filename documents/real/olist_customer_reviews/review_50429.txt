@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cd0c854775bce057e6a7e27c79a58f00
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Entrego antes do prazo.Produto correto e recebido sem avarias.. Embalagem devidamente correta. Obrigado.

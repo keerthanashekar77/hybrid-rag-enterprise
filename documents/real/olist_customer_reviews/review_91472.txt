@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 4e55f642a3b11a6cfcec80a9aebbb513
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Mto bom
+
+REVIEW COMMENT:

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 69f645b07a409fb02369b4f665295d7f
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Comprei na quarta-feira (11/04) e na sexta-feira (13/04) chegou o produto. Melhor do que imaginava, produto com qualidade.

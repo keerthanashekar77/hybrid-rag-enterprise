@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 1f08dc147747506f2e887f9df6cf2edf
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Silvan
+
+REVIEW COMMENT:
+Muito bom não tive nem um problemão até hoje nem a minha esposa..

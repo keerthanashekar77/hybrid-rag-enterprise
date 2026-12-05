@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: cbcd88d04afac8b9bfc8e6d7a7f6e491
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Pessima
+
+REVIEW COMMENT:
+Comprei 02 canetas e recebi somente 01, e a NF foi emitida e paga constando duas canetas e ainda aguardando retorno do que ocorreu.

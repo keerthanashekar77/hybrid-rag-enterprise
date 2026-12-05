@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 850a46317b5a1b4eeb14f915fda637c1
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+O prazo de entrega é longo, o valor do frete é muito alto em relação a Porto Velho - RO

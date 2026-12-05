@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: be625dc4e32d2e9edfb3a252306884da
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+Muito bom! 
+
+REVIEW COMMENT:
+O produto chegou em ótima condição. 
+Só o prazo de entrega foi adiado duas vezes. No mais tudo bem.

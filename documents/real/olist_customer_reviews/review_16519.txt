@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8fda9273c38415c07bd4923de4cd82c8
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+Laço Fácil
+
+REVIEW COMMENT:
+O produto chegou em perfeito estado. Eu amei e super recomendo pois também é uma fonte de renda extra. Chegou antes do prazo. Muito satisfeita.

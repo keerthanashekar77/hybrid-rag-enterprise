@@ -1,0 +1,9 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c8c528189310eaa44a745b8d9d26908b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Péssima meu produtdefeito
+
+REVIEW COMMENT:

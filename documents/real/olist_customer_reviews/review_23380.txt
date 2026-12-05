@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 9a7e84a8e7529c1027405b02b74fe068
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Pela segunda vez que compro uma lixeira de modelo parecido, porem marca e fornecedor diferente e o pedido é cancelado por indisponibilidade, sendo que o produto estava disponível para compra no site.

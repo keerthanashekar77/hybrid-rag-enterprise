@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a229af912d66e534353b1fa59daef44b
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Cliente consegue efetuar a compra pelo site da lannister e o produto não tem disponibilidade. Se não tem em estoque, deixe bloqueado a compra no site.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c5effd8bae9508c0e96b2e32b5dc66d8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+produto errado
+
+REVIEW COMMENT:
+comprei liquido e veio comprimidos

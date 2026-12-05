@@ -1,0 +1,13 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a0b44209913b27635b5d9813244b7f87
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Bom dia!
+Paguei por DUAS toalhas e so recebi UMA toalha.
+A loja vai me devolver o dinheiro?
+Aguardo retorno urgente

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: d341bf71429128ec496e8012f3f8e2a0
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Não recomendo.
+
+REVIEW COMMENT:
+Achei muito fino o tecido a costura e muito simples, sei lá parece feito em casa, a almofada que veio estava com uma linha grande no acabamento, tive que cortar. Não gostei.

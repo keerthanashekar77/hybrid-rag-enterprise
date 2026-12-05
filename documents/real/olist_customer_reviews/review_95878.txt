@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 419db5644c25cb5226f64b9b0e4897c8
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+O produto não funciona 
+
+REVIEW COMMENT:
+Apesar de apresentar a descrição correta o produto não funciona, tempo e dinheiro perdido

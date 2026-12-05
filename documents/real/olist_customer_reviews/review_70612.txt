@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 90ae229a4addcfead792e2564554f09c
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Infelizmente o produto ainda não chegou. Houve um problema com ele em trânsito, até agora não saiu do lugar, mas também, houve a infelicidade de coincidir com a greve dos Correios. Estou no aguardo!

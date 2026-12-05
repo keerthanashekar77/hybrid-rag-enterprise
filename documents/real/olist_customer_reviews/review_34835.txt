@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5f0d18fd02d895b6b8d05a96e97d74e7
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Recebi meu produto com defeito. O mop não fica preso ao cabo e faz um barulho imenso ao girar. Gostaria da troca do produto.

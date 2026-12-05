@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: c531e20fbbaf3e7302ff967fb3c7340b
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+é a segunda que compro esse mes, gostamos bastante entregaram antes do prazo ,foi bom.

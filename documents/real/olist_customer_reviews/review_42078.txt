@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 8c6a3fab1ed272b02f23bb7dc9061d9a
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+É muito confusa.
+
+REVIEW COMMENT:
+Comprei duas válvulas solenóides iguais. Paguei o mesmo produto com quantidade 2 (dois). As válvulas são iguais, mas as roscas são diferentes. Uma é BSP, com passo igual a NPT, a outra tem passo maio

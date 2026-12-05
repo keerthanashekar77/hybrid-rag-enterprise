@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 0a154ed7ce417e33453d705b167a3d8c
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+recebi mas ainda não usei
+
+REVIEW COMMENT:
+não posso avaliar o produto pois ainda nao usei, mas os prazos foram cumpridos na entrega

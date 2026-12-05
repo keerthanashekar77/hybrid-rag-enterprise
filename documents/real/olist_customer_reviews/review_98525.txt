@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: f8be452a84b539d25445efac063ac421
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Enganação 
+
+REVIEW COMMENT:
+Ola comprei um filtro original mas me mandaram 2 unidades paralelas ,velho ditado vendendo gato por lebre

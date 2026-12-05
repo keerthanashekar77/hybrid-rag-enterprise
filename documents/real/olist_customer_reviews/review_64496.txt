@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 7f619a0e50f20db4bbddcf9d58a69e56
+REVIEW SCORE: 3
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue apenas 01 tampa e a mesma encontra-se com defeito. Foi aberto uma solicitação para troca e aguardo a entrega da outra.

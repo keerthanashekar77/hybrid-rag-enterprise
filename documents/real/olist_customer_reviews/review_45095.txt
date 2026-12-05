@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5976af9c3477baa56327f8140e7f7996
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+fiz uma ótima compra e entrega antes do prazo, só a capa que não me informou os passos da entrega pra acompanhar.

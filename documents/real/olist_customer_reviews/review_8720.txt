@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 398f1723ca5725d585fbc000ec3edb05
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Grau errado
+
+REVIEW COMMENT:
+Recebi as lentes de contato com o grau errado. Solicitei 1.50 e vieram com 1.75. Triste pois preciso das lentes para sábado dia 19/05.

@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 21a3f15754b759c91fff4535aaeb3486
+REVIEW SCORE: 1
+
+REVIEW TITLE:
+Produto não condiz com es
+
+REVIEW COMMENT:
+A descrição do produto fala q serve para veículos a parti de 2007 O que não é vdd tenho q fazer a troca do produto só serve para modelo 2009 pra frente

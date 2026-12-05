@@ -1,0 +1,10 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: a427db09dd194740f13a3a2c7bcf38bc
+REVIEW SCORE: 4
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+me atendeu, mais não está reconhecendo o cartão de memória, dentro do esperado.

@@ -1,0 +1,11 @@
+SOURCE: Olist customer review dataset
+DATA TYPE: REAL CUSTOMER REVIEW
+ORDER ID: 5ff4c9b40ca89e41de1f71a26d088921
+REVIEW SCORE: 5
+
+REVIEW TITLE:
+
+
+REVIEW COMMENT:
+Foi entregue 2 dias depois da data prevista.
+Fiquei muito satisfeita com o produto, é tudo que eu esperava.
