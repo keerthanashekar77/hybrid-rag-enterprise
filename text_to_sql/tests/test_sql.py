@@ -76,3 +76,9 @@ def test_missing_database(tmp_path):
 def test_row_limit(db):
     sql = "WITH RECURSIVE n(x) AS (SELECT 1 UNION ALL SELECT x+1 FROM n) SELECT x FROM n"
     assert len(run_query(sql, db)["rows"]) == MAX_ROWS
+
+
+def test_one_retry_after_database_error(db):
+    replies = iter(["SELECT nope FROM Products", "SELECT COUNT(*) FROM Products"])
+    out = execute_business_query("How many products?", db, llm=lambda p: next(replies))
+    assert out["success"] and out["rows"] == [[2]]

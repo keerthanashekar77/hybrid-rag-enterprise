@@ -1,7 +1,7 @@
 # Text-to-SQL module (Member 2)
 
 ## Setup
-1. Install Ollama, then run `ollama pull llama3`.
+1. Install Ollama, then run `ollama pull qwen2.5:7b` (change with the `OLLAMA_MODEL` variable).
 2. Install the test tool: `pip install pytest`.
 3. Put the Olist CSVs in `structured_data/raw/`, then from the project root run
    `pip install pandas` and `python src/router/create_database.py`.

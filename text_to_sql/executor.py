@@ -59,4 +59,13 @@ def execute_business_query(question, db_path=None, llm=None):
         return _result(False, error=f"SQL generation failed: {exc}")
     if sql == CANNOT_ANSWER:
         return _result(False, error="The question is unclear or the database cannot answer it.")
-    return run_query(sql, db_path)
+    result = run_query(sql, db_path)
+    # One retry, only for SQL the database could not run (never for unsafe SQL)
+    if not result["success"] and result["error"].startswith("Database error"):
+        try:
+            fixed = generate_sql(question, schema, llm, failed=(sql, result["error"]))
+        except Exception:
+            return result
+        if fixed != CANNOT_ANSWER:
+            result = run_query(fixed, db_path)
+    return result
